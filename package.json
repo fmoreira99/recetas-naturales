@@ -1,0 +1,22 @@
+{
+  "name": "recetas-naturales",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Sitio estático de recetas y remedios naturales; cada video lleva a su receta por ID.",
+  "scripts": {
+    "build": "node build.mjs",
+    "servir": "node scripts/servir.mjs",
+    "nueva": "node scripts/nueva.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "@fontsource/atkinson-hyperlegible": "^5.3.1",
+    "@fontsource/fraunces": "^5.3.2",
+    "@fontsource/young-serif": "^5.3.1",
+    "gray-matter": "^4.0.3",
+    "marked": "^18.4.2"
+  }
+}
