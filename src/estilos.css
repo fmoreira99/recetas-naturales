@@ -151,3 +151,4 @@ p { text-wrap: pretty; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: 0.01ms !important; }
 }
+.receta h1 { text-wrap: pretty; max-width: none; }

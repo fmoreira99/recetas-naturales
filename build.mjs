@@ -170,7 +170,7 @@ function paginaReceta(r, lang, recetas, porId) {
   const mas = [...otras.filter((o) => o.categoria === r.categoria), ...otras.filter((o) => o.categoria !== r.categoria)].slice(0, 8);
   const datos = [
     r.tiempo ? `<li><b>${esc(r.tiempo)}</b> ${T.min}</li>` : '',
-    r.porciones ? `<li><b>${esc(r.porciones)}</b> ${T.porciones}</li>` : '',
+    r.porciones ? `<li>${esc(T.rinde(r.porciones))}</li>` : '',
   ].join('');
   const ad = anuncio(lang, config.adsterra.nativeBanner);
   const cuerpo = `<article class="receta">
