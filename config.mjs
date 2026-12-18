@@ -15,9 +15,12 @@ export default {
   // Adsterra: pegar aquí el código que da el panel (vacío = no se muestra nada).
   // Popunder a propósito NO: asusta al público mayor y Facebook bloquea el dominio.
   adsterra: {
-    nativeBanner: '', // HTML del "Native Banner" (va entre ingredientes y pasos, y antes de "más recetas")
-    socialBar: '',    // <script> del "Social Bar" (una vez por página)
-    banner300: '',    // HTML de un banner 300x250 (opcional, en la lista de la portada)
+    // Sitio natures-daily-finds.pages.dev (ID 6290233). Unidades: NativeBanner_1 32930352, SocialBar_1 32930353, 300x250_1 32930354, 320x50_1 32930355.
+    // Regla: un Native Banner y un banner iframe por página como máximo (comparten variables globales).
+    nativeBanner: '<script async="async" data-cfasync="false" src="https://bauval.org/21/aa4db849442510bc4c0aa6615ad24000"></script>\n<div id="container-aa4db849442510bc4c0aa6615ad24000"></div>',
+    socialBar: '<script data-cfasync="false" src="https://bauval.org/14/b1619195c47467a411e7af679c32b336"></script>',
+    banner300: '<script>atOptions = { \'key\': \'b32e25c6d2599aef102b2e34ee01035d\', \'format\': \'iframe\', \'height\': 250, \'width\': 300, \'params\': {} };</script>\n<script data-cfasync="false" src="https://bauval.org/22/b32e25c6d2599aef102b2e34ee01035d"></script>',
+    banner320: '', // 320x50 (71a04196ddc9093085a3d00288dd38d2): sin usar; chocaría con el 300x250 en la misma página
   },
 
   categorias: {

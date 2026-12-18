@@ -7,7 +7,9 @@
   "scripts": {
     "build": "node build.mjs",
     "servir": "node scripts/servir.mjs",
-    "nueva": "node scripts/nueva.mjs"
+    "nueva": "node scripts/nueva.mjs",
+    "deploy": "wrangler deploy",
+    "preview": "wrangler dev"
   },
   "engines": {
     "node": ">=22"
@@ -17,6 +19,7 @@
     "@fontsource/fraunces": "^5.3.2",
     "@fontsource/young-serif": "^5.3.1",
     "gray-matter": "^4.0.3",
-    "marked": "^18.4.2"
+    "marked": "^18.4.2",
+    "wrangler": "^4.176.0"
   }
 }

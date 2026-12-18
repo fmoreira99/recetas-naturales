@@ -172,7 +172,8 @@ function paginaReceta(r, lang, recetas, porId) {
     r.tiempo ? `<li><b>${esc(r.tiempo)}</b> ${T.min}</li>` : '',
     r.porciones ? `<li>${esc(T.rinde(r.porciones))}</li>` : '',
   ].join('');
-  const ad = anuncio(lang, config.adsterra.nativeBanner);
+  const adNativo = anuncio(lang, config.adsterra.nativeBanner);
+  const adBanner = anuncio(lang, config.adsterra.banner300);
   const cuerpo = `<article class="receta">
   <header class="ancho-lectura receta-cabecera">
     <nav class="miga" aria-label="breadcrumb"><a href="${u(`/${lang}/`)}">${T.inicio}</a> <span aria-hidden="true">/</span> <span>${esc(cat)}</span></nav>
@@ -186,7 +187,7 @@ function paginaReceta(r, lang, recetas, porId) {
       <h2>${T.necesitas}</h2>
       <ul class="ingredientes">${r.ingredientes.map((i) => `<li><label><input type="checkbox"><span>${esc(i)}</span></label></li>`).join('')}</ul>
     </section>
-    ${ad}
+    ${adNativo}
     <section class="pasos-caja">
       <h2>${T.pasos}</h2>
       <ol class="pasos">${r.pasos.map((p) => `<li><span>${esc(p)}</span></li>`).join('')}</ol>
@@ -198,7 +199,7 @@ function paginaReceta(r, lang, recetas, porId) {
   </div>
 </article>
 <section class="ancho lista lista-mas">
-  ${ad}
+  ${adBanner}
   <h2>${T.masRecetas}</h2>
   ${listaFilas(mas, lang, false)}
   <p class="centro"><a class="boton boton-claro" href="${u(`/${lang}/`)}">${T.verTodas} <span aria-hidden="true">→</span></a></p>
