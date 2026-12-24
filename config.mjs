@@ -1,16 +1,17 @@
 // Todo lo que cambia entre publicaciones vive aquí.
-export const idiomas = ['en', 'es'];
-export const idiomaPorDefecto = 'en';
+export const idiomas = ['es', 'en'];
+export const idiomaPorDefecto = 'es'; // la gente llega desde Facebook en español (México, Colombia, Argentina, Perú…)
 
-export default {
+const config = {
   nombre: { en: "Nature's Daily Finds", es: 'Hallazgos Naturales' },
   lema: {
-    en: 'Simple natural recipes and home tips',
-    es: 'Recetas naturales y trucos caseros, fáciles',
+    en: 'Simple natural recipes with what you already have at home',
+    es: 'Recetas naturales con lo que ya tienes en casa',
   },
   // Dominio final, sin barra al final. Se usa en los links para Facebook y en las vistas previas.
   url: process.env.SITIO_URL || 'http://127.0.0.1:4321',
   base: (process.env.SITIO_BASE || '').replace(/\/+$/, ''),
+  facebook: 'https://www.facebook.com/profile.php?id=61584237454869',
 
   // Adsterra: pegar aquí el código que da el panel (vacío = no se muestra nada).
   // Popunder a propósito NO: asusta al público mayor y Facebook bloquea el dominio.
@@ -32,7 +33,43 @@ export default {
   },
   // Categorías que llevan el aviso de salud al pie de la receta.
   conAvisoSalud: ['remedios', 'bebidas', 'belleza'],
+
+  // Guías (guias/<id>.<idioma>.json) en el orden de la portada: primero lo que más gente trae desde Facebook.
+  grupos: {
+    cocina: ['curcuma', 'remolacha', 'ajo', 'jengibre', 'chia', 'aguacate', 'limon', 'avena', 'cebolla', 'te-verde', 'canela', 'papaya', 'zanahoria', 'linaza', 'tomate', 'legumbres', 'jamaica', 'manzanilla'],
+    cuidar: ['digestion', 'corazon', 'energia', 'agua', 'higado', 'rinones', 'sin-azucar', 'dormir', 'huesos', 'caldos'],
+  },
+  // Guías escritas que aún no pasan la revisión de salud: no se publican. Al aprobarlas, se sacan de aquí.
+  enRevision: ['canela', 'papaya', 'zanahoria', 'linaza', 'tomate', 'legumbres', 'jamaica', 'manzanilla', 'huesos', 'caldos'],
+  // Vistas reales del video de Facebook de donde sale cada guía (medidas el 24 dic 2026).
+  vistas: {
+    curcuma: { es: '2,4 millones', en: '2.4 million' },
+    remolacha: { es: '950 mil', en: '950,000' },
+    digestion: { es: '107 mil', en: '107,000' },
+    ajo: { es: '91 mil', en: '91,000' },
+    jengibre: { es: '90 mil', en: '90,000' },
+    corazon: { es: '90 mil', en: '90,000' },
+    energia: { es: '85 mil', en: '85,000' },
+    agua: { es: '80 mil', en: '80,000' },
+    chia: { es: '76 mil', en: '76,000' },
+    aguacate: { es: '74 mil', en: '74,000' },
+    higado: { es: '57 mil', en: '57,000' },
+    rinones: { es: '50 mil', en: '50,000' },
+  },
+  // Recetas retiradas: su link manda a la guía que las reemplaza. (El ajo crudo en miel por semanas es riesgo de botulismo; la guía trae la versión segura.)
+  retiradas: { 'honey-garlic-jar': 'ajo' },
+  // Receta suelta → guía con más recetas del mismo ingrediente.
+  guiaDeReceta: {
+    'golden-milk-turmeric': 'curcuma',
+    'ginger-lemon-honey-tea': 'jengibre',
+    'oatmeal-every-day': 'avena',
+    'cinnamon-water-morning': 'agua',
+    'three-ingredient-banana-cookies': 'sin-azucar',
+  },
 };
+// Para revisar el diseño sin sumar impresiones propias: SIN_ANUNCIOS=1 node build.mjs
+if (process.env.SIN_ANUNCIOS) for (const k of Object.keys(config.adsterra)) config.adsterra[k] = '';
+export default config;
 
 export const textos = {
   en: {
@@ -40,39 +77,89 @@ export const textos = {
     pasos: 'How to make it',
     consejo: 'Good to know',
     masRecetas: 'Keep reading',
-    ultimas: 'Latest recipes',
+    ultimas: 'Quick recipes',
     todas: 'All',
     min: 'min',
     rinde: (n) => `Serves ${n}`,
     verReceta: 'See the recipe',
-    verTodas: 'See all recipes',
-    compartir: 'Share with a friend',
-    aviso: 'This is traditional home knowledge, not medical advice. If you take medicine, are pregnant or have a health condition, ask your doctor first.',
+    verTodas: 'See everything',
+    compartir: 'Share on Facebook',
+    aviso: 'This is home cooking and general information, not medical advice. It does not replace your doctor. If you take medicine, are pregnant or have a health condition, ask first.',
     inicio: 'Home',
     noEncontrada: 'We could not find that page, but here are all our recipes.',
     publicidad: 'Advertisement',
-    destacada: 'New this week',
     saltar: 'Skip to content',
-    idiomaNombre: 'English',
+    // Portada
+    cocina: 'What do you have in your kitchen?',
+    cocinaTexto: 'Pick an ingredient and cook with it today.',
+    cuidar: 'What do you want to take care of?',
+    recetasN: (n) => `${n} recipes`,
+    // Guías
+    verLasRecetas: (n) => `See the ${n} recipes`,
+    delVideo: (v) => `Video with ${v} views`,
+    carta: 'Pick your recipe',
+    preguntas: 'What people ask us most',
+    recetaDe: (i, n) => `Recipe ${i} of ${n}`,
+    volver: 'Back to the list',
+    truco: 'The trick',
+    cuidado: 'Careful',
+    evita: 'Check with your doctor first if…',
+    errores: 'Mistakes that ruin it',
+    mito: 'Myth',
+    verdad: 'Truth',
+    fuentes: 'Where this information comes from',
+    whatsapp: 'Send on WhatsApp',
+    guardar: 'Do you want to keep these recipes?',
+    guardarTexto: 'Send them to yourself or to someone who loves to cook.',
+    tambien: 'You might also like',
+    masCon: (n, chip) => `${n} recipes with this ingredient: ${chip}`,
+    sigue: 'Now try one of these',
+    legal: { acerca: 'About us', privacidad: 'Privacy' },
+    seguir: 'Our Facebook page',
   },
   es: {
     necesitas: 'Lo que necesitas',
     pasos: 'Cómo se prepara',
     consejo: 'Para tener en cuenta',
     masRecetas: 'Sigue leyendo',
-    ultimas: 'Últimas recetas',
+    ultimas: 'Recetas rápidas',
     todas: 'Todas',
     min: 'min',
     rinde: (n) => `Rinde ${n}`,
     verReceta: 'Ver la receta',
-    verTodas: 'Ver todas las recetas',
-    compartir: 'Compartir con una amiga',
-    aviso: 'Es conocimiento casero tradicional, no un consejo médico. Si tomas medicinas, estás embarazada o tienes una enfermedad, consulta antes a tu médico.',
+    verTodas: 'Ver todo',
+    compartir: 'Compartir en Facebook',
+    aviso: 'Es cocina de casa e información general, no un consejo médico, y no reemplaza a tu doctor. Si tomas medicinas, estás embarazada o tienes una enfermedad, consulta antes.',
     inicio: 'Inicio',
     noEncontrada: 'No encontramos esa página, pero aquí están todas las recetas.',
     publicidad: 'Publicidad',
-    destacada: 'Nueva esta semana',
     saltar: 'Saltar al contenido',
-    idiomaNombre: 'Español',
+    // Portada
+    cocina: '¿Qué tienes en tu cocina?',
+    cocinaTexto: 'Elige un ingrediente y cocínalo hoy.',
+    cuidar: '¿Qué quieres cuidar?',
+    recetasN: (n) => `${n} recetas`,
+    // Guías
+    verLasRecetas: (n) => `Ver las ${n} recetas`,
+    delVideo: (v) => `Video con ${v} de vistas`,
+    carta: 'Elige tu receta',
+    preguntas: 'Lo que más nos preguntan',
+    recetaDe: (i, n) => `Receta ${i} de ${n}`,
+    volver: 'Volver a la lista',
+    truco: 'El truco',
+    cuidado: 'Cuidado',
+    evita: 'Consulta antes con tu médico si…',
+    errores: 'Errores que lo arruinan',
+    mito: 'Mito',
+    verdad: 'Verdad',
+    fuentes: 'De dónde sale esta información',
+    whatsapp: 'Enviar por WhatsApp',
+    guardar: '¿Quieres guardar estas recetas?',
+    guardarTexto: 'Envíatelas a ti o a alguien que le guste cocinar.',
+    tambien: 'También te puede gustar',
+    masCon: (n, chip) => `${n} recetas más de este tema: ${chip}`,
+    sigue: 'Ahora prueba con esto',
+    legal: { acerca: 'Quiénes somos', privacidad: 'Privacidad' },
+    seguir: 'Nuestra página de Facebook',
   },
 };

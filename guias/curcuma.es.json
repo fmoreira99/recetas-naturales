@@ -1,0 +1,315 @@
+{
+  "id": "curcuma",
+  "slug": "curcuma",
+  "chip": "Cúrcuma",
+  "emoji": "🟠",
+  "titulo": "Cúrcuma: ¿a qué hora tomarla? Importa más con qué la tomas. 9 recetas",
+  "entrada": "¿En ayunas o de noche? La hora cuenta poco. Aquí tienes con qué tomarla, cómo no confundirla con jengibre y 9 maneras de usarla, del shot al arroz con pollo.",
+  "descripcion": "A qué hora tomar cúrcuma, si sirve igual en polvo, qué hay de cierto con la pimienta y el hígado, y 9 recetas: shot, infusión, café, arroz y más.",
+  "portada": ["¿A QUÉ HORA TOMARLA?", "9 RECETAS"],
+  "fotoPortada": "Real appetizing food photography, fresh turmeric roots snapped in half to show the vivid deep orange inside, beside a small glass of bright golden turmeric and orange juice, a little heap of orange-yellow turmeric powder on a wooden spoon and three black peppercorns, warm side light making the juice glow, dark navy blue background, shallow depth of field, clean empty space above, crisp natural colors, no text, no labels, no people, no hands",
+  "respuestas": [
+    {
+      "p": "¿A qué hora es bueno tomarla?",
+      "r": "Con la comida, a la hora que te acomode. No hay pruebas de que la mañana le gane a la noche: el único estudio que encontramos tuvo solo 4 personas y no resuelve la duda. Lo que sí recomiendan los nutricionistas es acompañarla con grasa buena: aguacate (palta), maní, nueces o aceite de oliva. Así se absorbe mejor."
+    },
+    {
+      "p": "¿Funciona igual en polvo?",
+      "r": "Sí, y rinde más: 1 cucharadita de polvo hace el trabajo de 1 cucharada de raíz fresca rallada. La fresca sabe más cítrica y luce en jugos e infusiones; el polvo va mejor en arroz, sopas y café. Guárdalo en un frasco cerrado y a oscuras. Si ya casi no huele, toca cambiarlo."
+    },
+    {
+      "p": "¿Cómo la distingo del jengibre?",
+      "r": "Raspa la cáscara con la uña. Si sale un naranja intenso que te mancha el dedo, es cúrcuma. Si sale un amarillo pálido que huele picante, es jengibre (kion). Por fuera, la cúrcuma es más delgada y oscura, con anillos; el jengibre es más grande y beige. Son de la misma familia, por eso se confunden."
+    },
+    {
+      "p": "¿Con pimienta negra daña el hígado?",
+      "r": "La pizca que va en la comida no es el problema. Casi todos los casos publicados de daño al hígado son de cápsulas concentradas, y varias traían piperina, un extracto de la pimienta. Además, la pimienta no es obligatoria: los estudios no se ponen de acuerdo en si de verdad ayuda a absorber la cúrcuma."
+    },
+    {
+      "p": "¿La curcumina se activa con el calor?",
+      "r": "No hace falta «activarla». El calor ayuda a que suelte más curcumina en el agua, pero cocinarla mucho rato también gasta una parte. Con 10 minutos de hervor, o 30 segundos en aceite, basta. Falta probar si, hervida, el cuerpo la aprovecha más."
+    },
+    {
+      "p": "¿Para qué ayuda de verdad?",
+      "r": "Lo más prometedor es el dolor y la rigidez de la rodilla con artrosis, pero esos estudios usaron extractos, no la especia. Para lo demás todavía no hay pruebas suficientes. En tu cocina da color, sabor y una buena razón para comer más sopa y más verduras."
+    }
+  ],
+  "recetas": [
+    {
+      "id": "shot-curcuma-jengibre-naranja",
+      "nombre": "Shot de cúrcuma, jengibre y naranja",
+      "gancho": "Licúas una sola vez y tienes listo el shot de 4 desayunos.",
+      "momento": "Con el desayuno",
+      "minutos": 10,
+      "porciones": "4 vasitos de 60 ml",
+      "ingredientes": [
+        "2 trozos de cúrcuma fresca de 5 cm (20 g en total), o 1 cucharadita de polvo",
+        "1 trozo de jengibre (kion) fresco de 2 cm (10 g)",
+        "Jugo de 2 naranjas (180 ml)",
+        "Jugo de 1 limón (30 ml)",
+        "1 pizca de pimienta negra, si te gusta"
+      ],
+      "pasos": [
+        "Lava la cúrcuma y el jengibre, y ráspales la cáscara con una cucharita. Córtalos en rodajas.",
+        "Licúalos con los jugos y la pimienta, 1 minuto a máxima potencia.",
+        "Cuela y aprieta la pulpa con una cuchara, para sacarle todo el jugo.",
+        "Toma un vasito con el desayuno, mejor si lleva huevo, queso o aguacate (palta).",
+        "Guarda los otros 3 en un frasco tapado, en el refrigerador (nevera, heladera), hasta 3 días. Agita antes de servir."
+      ],
+      "truco": "Úntate los dedos con unas gotas de aceite antes de pelar la cúrcuma: la mancha amarilla saldrá mucho más fácil. Lávate con jabón antes de tomar el cuchillo, para que no te resbale.",
+      "cuidado": "Es ácido y pica. Con reflujo o gastritis, mejor la infusión. Enjuágate la boca con agua al terminar, por el esmalte de los dientes.",
+      "foto": "Real food photography, close-up of four small shot glasses filled with bright golden orange turmeric ginger juice, a halved orange, a piece of fresh turmeric root cut open showing deep orange flesh and a slice of ginger beside them, morning side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "infusion-curcuma-naranja-canela",
+      "nombre": "Infusión de cúrcuma fresca, naranja y canela",
+      "gancho": "Un trozo de raíz, 10 minutos de hervor y la cáscara de naranja que ibas a tirar.",
+      "momento": "Media tarde",
+      "minutos": 20,
+      "porciones": "2 tazas grandes",
+      "ingredientes": [
+        "1 trozo de cúrcuma fresca de 5 cm (10 g), o ½ cucharadita de polvo",
+        "3 tazas (750 ml) de agua",
+        "1 rama de canela",
+        "2 tiras de cáscara de naranja, bien lavada",
+        "2 cucharadas de leche entera o de coco, si quieres"
+      ],
+      "pasos": [
+        "Lava la cúrcuma y córtala en rodajas finas. Con cáscara está bien.",
+        "Ponla en una olla con el agua, la canela y la cáscara de naranja. Cuando hierva, baja el fuego y cuenta 10 minutos.",
+        "Apaga, tapa y espera 5 minutos. Cuela.",
+        "Sirve con 1 cucharada de leche por taza, que le quita el sabor a tierra.",
+        "Acompáñala con un puñado de maní (cacahuate) o de nueces: ellos ponen la grasa buena."
+      ],
+      "truco": "No tires las rodajas. Aguantan un segundo hervor, más suave, o las picas y las echas al arroz de la noche.",
+      "foto": "Real food photography, close-up of a clear glass cup of steaming golden turmeric infusion, thin orange slices of fresh turmeric root, a cinnamon stick and strips of orange peel beside it, soft afternoon side light, dark green background, no text, no people"
+    },
+    {
+      "id": "arroz-amarillo-pollo",
+      "nombre": "Arroz amarillo con pollo en una sola olla",
+      "gancho": "El color que otros sacan del cubito, aquí sale de una cucharadita de cúrcuma.",
+      "momento": "Almuerzo",
+      "minutos": 50,
+      "porciones": "4 platos",
+      "ingredientes": [
+        "500 g de muslo de pollo sin hueso, en trozos de 3 cm",
+        "1½ tazas (300 g) de arroz de grano largo",
+        "2¾ tazas (650 ml) de agua caliente",
+        "1 cebolla picada",
+        "3 dientes de ajo picados",
+        "1 zanahoria en cubitos",
+        "1 taza (150 g) de arvejas (chícharos, guisantes)",
+        "1 cucharadita de cúrcuma en polvo",
+        "½ cucharadita de comino",
+        "2 cucharadas de aceite",
+        "1 cucharadita de sal y 1 pizca de pimienta",
+        "½ limón"
+      ],
+      "pasos": [
+        "Sazona el pollo con la pimienta y la mitad de la sal. Dóralo en el aceite 5 minutos, a fuego medio-alto.",
+        "Agrega la cebolla, el ajo y la zanahoria. Cocina 4 minutos.",
+        "Haz un hueco en el centro, echa la cúrcuma y el comino, y revuelve 30 segundos. Suma el arroz y muévelo 1 minuto.",
+        "Vierte el agua caliente y el resto de la sal. Cuando hierva, tapa y cocina 13 minutos a fuego mínimo.",
+        "Pon las arvejas encima, sin revolver. Tapa y cocina 5 minutos más.",
+        "Apaga y espera 10 minutos sin destapar. Suelta el arroz con un tenedor y exprime el limón."
+      ],
+      "truco": "Los 30 segundos de la cúrcuma en el aceite son la clave: pierde el sabor a tierra y pinta grano por grano. Si se pone oscura, amarga.",
+      "foto": "Real food photography, close-up of a wide pot of fluffy bright yellow rice with golden browned chicken pieces, green peas and small carrot cubes, a lemon half on the side, light steam, warm side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "cafe-curcuma-canela",
+      "nombre": "Café con cúrcuma y canela, sin grumos",
+      "gancho": "Tu café de siempre, dorado y sin polvo flotando. El secreto está en el orden.",
+      "momento": "Desayuno",
+      "minutos": 5,
+      "porciones": "1 taza",
+      "ingredientes": [
+        "¼ de cucharadita de cúrcuma en polvo",
+        "1 pizca de canela",
+        "3 cucharadas (45 ml) de leche entera, tibia",
+        "1 taza (240 ml) de café recién hecho",
+        "1 cucharadita de azúcar o panela (piloncillo), si la necesitas"
+      ],
+      "pasos": [
+        "En la taza vacía, mezcla la cúrcuma y la canela con 1 cucharada de leche, hasta que no quede polvo seco.",
+        "Vierte un chorrito de café y revuelve.",
+        "Completa con el resto del café y de la leche.",
+        "Revuelve otra vez a media taza, porque la cúrcuma se asienta en el fondo."
+      ],
+      "truco": "¿Usas cafetera de filtro? Pon la cúrcuma y la canela junto con el café molido. Pasa el aroma y el polvillo se queda en el filtro.",
+      "cuidado": "Si el café te da acidez o palpitaciones, hazlo igual con descafeinado o con leche caliente.",
+      "foto": "Real food photography, close-up of a dark ceramic mug of coffee with a golden orange creamy swirl of turmeric milk, a dusting of cinnamon on top, a small spoon with turmeric powder and a cinnamon stick beside it, early morning side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "tortilla-papa-curcuma",
+      "nombre": "Tortilla de papa y cebolla, amarilla por dentro",
+      "gancho": "La tortilla española de huevo, con las papas hervidas: 2 cucharadas de aceite, no media botella.",
+      "momento": "Desayuno de domingo",
+      "minutos": 40,
+      "porciones": "4 porciones",
+      "ingredientes": [
+        "3 papas medianas (450 g), peladas y en láminas finas",
+        "5 huevos",
+        "1 cebolla en tiras finas",
+        "½ cucharadita de cúrcuma en polvo",
+        "2 cucharadas de aceite de oliva",
+        "½ cucharadita de sal",
+        "1 pizca de pimienta negra"
+      ],
+      "pasos": [
+        "Hierve las papas en agua con la mitad de la sal, 8 minutos: tiernas, pero enteras. Escúrrelas bien.",
+        "Mientras tanto, cocina la cebolla en 1 cucharada de aceite, 8 minutos a fuego medio. Agrega la cúrcuma y revuelve 30 segundos.",
+        "Bate los huevos con la pimienta y el resto de la sal. Mézclalos con las papas y la cebolla.",
+        "Calienta el resto del aceite en una sartén antiadherente de 22 cm. Vierte la mezcla, tapa y cocina 10 minutos a fuego bajo.",
+        "Dale la vuelta con ayuda de un plato y cocina 4 minutos más, hasta que el centro quede firme."
+      ],
+      "truco": "Antes de cocinarla, deja la mezcla quieta 5 minutos. Las papas absorben el huevo y la tortilla no se rompe al darle la vuelta.",
+      "cuidado": "El huevo debe quedar firme, sobre todo en el embarazo, desde los 65 años o con las defensas bajas.",
+      "foto": "Real food photography, close-up of a thick round potato and onion omelet with one wedge cut out, showing bright yellow layers of tender potato inside, golden browned top, chopped parsley, warm morning side light, dark green background, no text, no people"
+    },
+    {
+      "id": "leche-dorada-fria-mango",
+      "nombre": "Leche dorada fría con mango",
+      "gancho": "La leche dorada de siempre, pero helada, espesa y sin miel: la endulza el mango.",
+      "momento": "Merienda con calor",
+      "minutos": 7,
+      "porciones": "2 vasos",
+      "ingredientes": [
+        "1 taza (250 ml) de leche entera fría, o bebida de coco",
+        "1 taza (150 g) de mango maduro en cubos, congelado",
+        "½ cucharadita de cúrcuma en polvo",
+        "¼ de cucharadita de canela",
+        "1 pizca de pimienta negra, si te gusta",
+        "4 cubos de hielo"
+      ],
+      "pasos": [
+        "Calienta 3 cucharadas de la leche con la cúrcuma, la canela y la pimienta, 1 minuto a fuego bajo y sin dejar de mover.",
+        "Pásala a la licuadora con el resto de la leche fría.",
+        "Agrega el mango y el hielo. Licúa 1 minuto, hasta que quede cremosa.",
+        "Sirve enseguida, con un poco de canela por encima."
+      ],
+      "truco": "No te saltes ese minuto de calor: le quita a la cúrcuma el sabor a polvo crudo. En una bebida fría se nota mucho.",
+      "cuidado": "Si cuidas el azúcar, usa ½ taza de mango y 2 hielos más.",
+      "foto": "Real food photography, close-up of two tall glasses of thick frosty golden yellow mango turmeric milk with a dusting of cinnamon, fresh mango cubes beside them, light condensation on the glass, bright summer side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "sopa-lentejas-zapallo",
+      "nombre": "Sopa de lentejas y zapallo con cúrcuma",
+      "gancho": "El zapallo se deshace y espesa el caldo: parece que lleva crema y no lleva.",
+      "momento": "Cena",
+      "minutos": 50,
+      "porciones": "4 platos hondos",
+      "ingredientes": [
+        "1 taza (200 g) de lentejas, lavadas",
+        "2 tazas (300 g) de zapallo (calabaza, auyama) en cubos de 2 cm",
+        "1 cebolla picada",
+        "2 dientes de ajo picados",
+        "1 tomate (jitomate) picado",
+        "1 cucharadita de cúrcuma en polvo",
+        "½ cucharadita de comino",
+        "2 cucharadas de aceite",
+        "6 tazas (litro y medio) de agua",
+        "1 cucharadita de sal",
+        "Jugo de 1 limón",
+        "1 puñado de cilantro picado"
+      ],
+      "pasos": [
+        "Cocina la cebolla y el ajo en el aceite, 4 minutos a fuego medio.",
+        "Agrega la cúrcuma y el comino, y revuelve 30 segundos. Suma el tomate y cocina 2 minutos.",
+        "Echa las lentejas y el agua. Cuando hierva, baja el fuego, tapa y cocina 20 minutos.",
+        "Agrega el zapallo y la sal. Cocina 15 minutos más, hasta que la lenteja esté blanda.",
+        "Aplasta unos cubos de zapallo contra la olla. Apaga y agrega el limón y el cilantro."
+      ],
+      "truco": "El limón va al final, con el fuego apagado. Su vitamina C te ayuda a aprovechar el hierro de las lentejas, y el hervor la gasta.",
+      "foto": "Real food photography, close-up of a deep bowl of thick golden lentil and pumpkin soup, soft orange pumpkin cubes, whole lentils, fresh cilantro and a lemon wedge, gentle steam, cozy evening side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "aderezo-curcuma-limon-mostaza",
+      "nombre": "Aderezo amarillo de limón y mostaza",
+      "gancho": "Aquí la cúrcuma ya viene con su grasa buena: agitas el frasco y la ensalada queda dorada.",
+      "momento": "Con el almuerzo",
+      "minutos": 15,
+      "porciones": "¾ de taza (6 personas)",
+      "ingredientes": [
+        "6 cucharadas (90 ml) de aceite de oliva",
+        "3 cucharadas (45 ml) de jugo de limón",
+        "2 cucharadas (30 ml) de jugo de naranja",
+        "2 cucharaditas de mostaza",
+        "1 cucharadita de cúrcuma en polvo",
+        "¼ de cucharadita de sal",
+        "1 pizca de pimienta negra"
+      ],
+      "pasos": [
+        "Pon todo menos el aceite en un frasco con tapa. Agita hasta que no se vea polvo.",
+        "Agrega el aceite, tapa y agita 20 segundos, hasta que espese.",
+        "Espera 10 minutos antes de servir: la cúrcuma se hidrata y pierde lo áspero.",
+        "Guárdalo en el refrigerador hasta 5 días. Si el aceite se cuaja, sácalo 10 minutos antes y agita."
+      ],
+      "truco": "Báñalo sobre papas recién cocidas, todavía calientes. Lo absorben y quedan amarillas hasta el centro.",
+      "foto": "Real food photography, close-up of a small glass jar of thick bright golden lemon mustard dressing being the hero, a spoon dripping dressing over warm boiled potatoes and green leaves, lemon half beside it, fresh side light, dark green background, no text, no people"
+    },
+    {
+      "id": "pasta-curcuma-frasco",
+      "nombre": "Pasta de cúrcuma para tener en frasco",
+      "gancho": "Una cucharadita de este frasco y la leche, los huevos o el arroz quedan dorados.",
+      "momento": "Para guardar",
+      "minutos": 15,
+      "porciones": "unas 30 cucharaditas",
+      "ingredientes": [
+        "¼ de taza (35 g) de cúrcuma en polvo",
+        "½ taza (125 ml) de agua, y un poco más si espesa de más",
+        "2 cucharadas (30 ml) de aceite de oliva o de coco",
+        "¼ de cucharadita de pimienta negra, si te gusta"
+      ],
+      "pasos": [
+        "Mezcla la cúrcuma con el agua en una olla pequeña, en frío, hasta que no queden grumos.",
+        "Cocina 7 minutos a fuego bajo, sin dejar de mover, hasta que se despegue del fondo. Si se seca, agrega agua, una cucharada a la vez.",
+        "Apaga y mezcla con el aceite y la pimienta, hasta que brille.",
+        "Pásala a un frasco de vidrio limpio. Deja que se enfríe, tapa y refrigera. Dura 1 semana."
+      ],
+      "truco": "Congela la mitad en montoncitos de 1 cucharadita, sobre un plato con papel. Ya duros, pásalos a una bolsa: duran 3 meses y van directo a la olla.",
+      "cuidado": "Cada cucharadita lleva casi ½ cucharadita de polvo: con 1 o 2 al día alcanza. Guárdala en vidrio, porque el plástico se tiñe.",
+      "foto": "Real food photography, close-up of a small open glass jar filled with thick glossy deep orange turmeric paste, a teaspoon scooping some out, turmeric powder and a few peppercorns on a dark wooden surface, warm side light, dark navy background, no text, no people"
+    }
+  ],
+  "cantidad": {
+    "titulo": "¿Cuánta cúrcuma al día?",
+    "texto": "Piensa en ella como especia: hasta 1 cucharadita rasa de polvo al día, sumando todo lo que comes y bebes. Con eso, un adulto queda dentro del límite que usan las autoridades de alimentos. Las cápsulas son otra historia: concentran la curcumina de varias cucharaditas, y de ahí vienen los problemas.",
+    "filas": [
+      ["En polvo", "De ¼ a 1 cucharadita al día, en total"],
+      ["Raíz fresca", "1 trozo de 5 cm (10 g); 2 como máximo"],
+      ["Shot", "1 vasito al día"],
+      ["Infusión", "1 o 2 tazas"],
+      ["Pasta del frasco", "1 o 2 cucharaditas"],
+      ["Cápsulas", "Solo si tu médico lo aprueba"]
+    ]
+  },
+  "evita": [
+    "Si tomas anticoagulantes, como la warfarina: puede aumentar el riesgo de sangrado. Pregunta antes de tomarla todos los días, y avisa si te van a operar.",
+    "Si tienes cálculos en la vesícula, problemas en las vías biliares o una enfermedad del hígado: nada de cápsulas, y pregunta antes de usarla a diario.",
+    "Si has tenido cálculos (piedras) en el riñón, o son comunes en tu familia: la cúrcuma tiene oxalato y los suplementos pueden subir el riesgo.",
+    "Si estás embarazada o amamantas: quédate con la cantidad de la comida. Los suplementos podrían no ser seguros.",
+    "Si recibes quimioterapia o tomas tacrolimus: habla con tu equipo médico, incluso por la que pones en la comida.",
+    "Esta guía no reemplaza a tu médico. Si tomas cápsulas y notas piel u ojos amarillos, orina oscura, náuseas o mucho cansancio, déjalas y busca atención."
+  ],
+  "errores": [
+    "Echar el polvo seco sobre el líquido caliente: hace grumos y se pega a la taza. Mézclalo antes con una cucharada de leche o de aceite.",
+    "Cargar la mano: con más de 1 cucharadita para 4 platos, la comida sabe a tierra y amarga. Espera unos minutos, que el color sigue subiendo.",
+    "Quemarla en la sartén: con 30 segundos basta. Si se puso marrón, empieza de nuevo.",
+    "Comprar polvo sin marca y de un amarillo chillón: en una revisión británica, una muestra tenía unas 10 veces más plomo que la mayoría, quizá por un colorante ilegal. Mejor una marca conocida, o la raíz.",
+    "Cambiar la especia por cápsulas pensando que es lo mismo: son mucho más concentradas, y en esa misma revisión una traía piperina sin decirlo en la etiqueta."
+  ],
+  "mito": {
+    "mito": "Sin pimienta negra, la cúrcuma no sirve de nada.",
+    "verdad": "Esa fama viene de un estudio de 1998 con 2 gramos de curcumina pura, lo que traen más de 10 cucharaditas de cúrcuma. Dos más nuevos, de 2021 y 2025, no vieron ventaja al sumar piperina, el compuesto de la pimienta. Ponle una pizca si te gusta el sabor; si no te gusta, déjala fuera."
+  },
+  "fuentes": [
+    { "nombre": "NCCIH (Institutos Nacionales de Salud de EE. UU.) – Turmeric: Usefulness and Safety (en inglés)", "url": "https://www.nccih.nih.gov/health/turmeric" },
+    { "nombre": "Comité de Toxicidad del Reino Unido – Suplementos de cúrcuma y curcumina: riesgos (2024, en inglés)", "url": "https://www.gov.uk/government/publications/turmeric-and-curcumin-supplements/statement-on-the-potential-risk-to-human-health-of-turmeric-and-curcumin-supplements" },
+    { "nombre": "Cleveland Clinic – Turmeric Health Benefits and Side Effects (en inglés)", "url": "https://health.clevelandclinic.org/turmeric-health-benefits" },
+    { "nombre": "Memorial Sloan Kettering – Turmeric: medicinas con las que choca (en inglés)", "url": "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/turmeric" },
+    { "nombre": "PMC – Cúrcuma por la mañana o por la noche, estudio piloto (Int J Environ Res Public Health, 2020, en inglés)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7312995/" },
+    { "nombre": "PMC – Curcumina con y sin piperina en 9 voluntarios (iScience, 2025, en inglés)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12144411/" }
+  ],
+  "relacionadas": ["jengibre", "higado", "digestion"]
+}

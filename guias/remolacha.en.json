@@ -1,0 +1,311 @@
+{
+  "id": "remolacha",
+  "slug": "beet",
+  "chip": "Beets",
+  "emoji": "🔴",
+  "titulo": "Beets: Raw or Cooked? The Straight Answer, Plus 9 Recipes",
+  "entrada": "One keeps more nutrients; the other is the safer choice if you've had kidney stones. See which one is yours, how much juice is enough, and 9 recipes, breakfast to dessert.",
+  "descripcion": "Beets, raw or cooked? How much juice to drink, what to know about kidneys and diabetes, and 9 recipes with exact amounts, from breakfast to dessert.",
+  "portada": ["RAW OR COOKED?", "9 RECIPES"],
+  "respuestas": [
+    {
+      "p": "Are beets better raw or cooked?",
+      "r": "Raw keeps more nutrients; boiled is the safer choice if you've had kidney stones. Raw beets have more folate (109 micrograms per 100 g versus 80) and more nitrates. Boiled, if you pour off the water, they lose part of the oxalates that form stones. Roasted? They keep the flavor, but the oxalates too."
+    },
+    {
+      "p": "Is beetroot the same thing as beets?",
+      "r": "Yes, it's the same red root: beets in the U.S., beetroot in the U.K., and remolacha or betabel at a Latin market. Pick small or medium ones that feel firm and have smooth skin. Anything wider than 3 inches (8 cm) can turn out tough and stringy."
+    },
+    {
+      "p": "How do I make beet juice, and for how long should I drink it?",
+      "r": "Blend 1 small raw beet (100 g), 1 small carrot, the juice of 2 oranges, and ½ cup of water. That makes 2 glasses; drink one, fresh. There's no set number of days: in studies, people with high blood pressure drank it for 3 to 60 days, and the effect began to fade once they stopped."
+    },
+    {
+      "p": "Are beets bad for your kidneys?",
+      "r": "For most people, no. The caution is about stones: if yours are calcium oxalate, beets are on the list of foods you may need to limit. And if you have kidney disease, count their potassium, about 305 mg per 100 g cooked. Let your doctor or dietitian set the amount."
+    },
+    {
+      "p": "Can people with diabetes eat beets?",
+      "r": "Yes, whole and in measured portions. The American Diabetes Association counts them as a non-starchy vegetable: one serving is ½ cup cooked or 1 cup raw. Juice is different: with no fiber, its sugar hits faster. Have half a glass, with food, and check your glucose. On insulin or pills? Tell your doctor first."
+    },
+    {
+      "p": "Can I have beets if I take blood thinners?",
+      "r": "Ask before you make them a daily habit. What we know: with warfarin, vitamin K matters, and the root has almost none (under 1 microgram per 100 g). The greens have plenty: 400. A sudden change can alter how the drug works, so don't start loading up on the greens overnight."
+    }
+  ],
+  "recetas": [
+    {
+      "id": "jugo-remolacha-zanahoria-naranja",
+      "nombre": "Beet, Carrot, and Orange Juice",
+      "gancho": "The favorite in the comments: sweet with no added sugar, ready in 10 minutes.",
+      "momento": "Breakfast",
+      "minutos": 10,
+      "porciones": "2 glasses (7 oz / 220 ml each)",
+      "ingredientes": [
+        "1 small raw beet, peeled (100 g / 3½ oz)",
+        "1 small carrot (60 g / 2 oz)",
+        "Juice of 2 oranges (about ¾ cup / 170 ml)",
+        "½ cup (120 ml) cold water",
+        "4 ice cubes"
+      ],
+      "pasos": [
+        "Cut the beet and carrot into ½-inch (1 cm) cubes so the blender doesn't jam.",
+        "Blend everything except the ice on high for 2 minutes.",
+        "Taste it. If the pulp bothers you, strain it; if not, leave it in: that's where the fiber is.",
+        "Pour over ice and drink it right away."
+      ],
+      "truco": "Something acidic tames the earthy taste. If you still notice it, add the juice of ½ lemon, stir, and wait 5 minutes.",
+      "cuidado": "If you take pills for blood pressure or diabetes, check with your doctor before drinking this every day."
+    },
+    {
+      "id": "jugo-remolacha-limon-jengibre",
+      "nombre": "Cooked Beet Juice with Lemon and Ginger",
+      "gancho": "Weak blender? Cooked beets blend smooth with no straining, and the ginger adds a little kick.",
+      "momento": "Mid-morning",
+      "minutos": 10,
+      "porciones": "2 glasses",
+      "ingredientes": [
+        "1 small beet, already cooked and peeled (100 g / 3½ oz)",
+        "1 green apple, skin on, seeds removed (150 g / 5 oz)",
+        "½-inch (1 cm) piece of fresh ginger, peeled (5 g)",
+        "Juice of 1 lemon (2 tablespoons)",
+        "1¼ cups (300 ml) cold water"
+      ],
+      "pasos": [
+        "Cut the beet and the apple into small cubes.",
+        "Blend them with the ginger and the water for 2 minutes, until smooth.",
+        "Strain it if you like it light.",
+        "Add the lemon at the end, stir, and serve very cold."
+      ],
+      "truco": "Cook several on Sunday, skins on: 25 to 30 minutes boiled, or 45 to 60 in the oven (400 °F / 200 °C), wrapped in foil. They keep 4 days in the fridge, and this juice takes 10 minutes.",
+      "cuidado": "Lemon and ginger can bother you if you have reflux. If you take blood thinners, ask your doctor first."
+    },
+    {
+      "id": "ensalada-remolacha-manzana-mani",
+      "nombre": "Raw Beet, Apple, and Peanut Salad",
+      "gancho": "Ten minutes in lemon and salt, and raw beet barely tastes earthy anymore.",
+      "momento": "Lunch",
+      "minutos": 20,
+      "porciones": "4 servings",
+      "ingredientes": [
+        "1 medium raw beet, peeled (150 g / 5 oz)",
+        "1 large carrot (100 g / 3½ oz)",
+        "1 green apple (150 g / 5 oz)",
+        "Juice of 1 large lemon (3 tablespoons)",
+        "1 tablespoon olive oil",
+        "¼ teaspoon salt",
+        "¼ cup roasted peanuts, chopped",
+        "2 tablespoons chopped cilantro or parsley"
+      ],
+      "pasos": [
+        "Grate the beet on the large holes. Toss it with the salt and half the lemon juice, then let it sit 10 minutes: it softens and loses most of its earthy taste.",
+        "Grate the carrot and cut the apple into thin matchsticks. Toss them with the rest of the lemon juice.",
+        "Combine everything right before serving, with the oil and the cilantro.",
+        "Finish with the peanuts so they reach the table crunchy."
+      ],
+      "truco": "Rub a drop of oil on your hands before you grate, and the beet stains much less. Mix it in last, too, or the whole salad turns pink."
+    },
+    {
+      "id": "crema-remolacha-papa",
+      "nombre": "Warm Beet and Potato Soup",
+      "gancho": "Restaurant color, grocery-store price, and just one pot to wash.",
+      "momento": "Dinner",
+      "minutos": 40,
+      "porciones": "4 bowls",
+      "ingredientes": [
+        "2 medium beets, peeled, in ½-inch (1 cm) cubes (300 g / 10 oz)",
+        "1 large potato, peeled and cubed (200 g / 7 oz)",
+        "½ onion, chopped",
+        "2 cloves garlic",
+        "1 tablespoon oil",
+        "4 cups (960 ml) water or unsalted broth",
+        "½ teaspoon salt",
+        "1 tablespoon lemon juice",
+        "4 tablespoons plain yogurt"
+      ],
+      "pasos": [
+        "Cook the onion and garlic in the oil for 4 minutes over medium heat.",
+        "Add the beets, potato, water, and salt. Cover and simmer 25 minutes, until a spoon cuts through the beets.",
+        "Let it cool 5 minutes. Blend in two batches, with the lid cracked open and a towel on top so the steam can escape.",
+        "Return it to the pot, warm it without boiling, and stir in the lemon. Taste for salt.",
+        "Serve with 1 tablespoon of yogurt in each bowl."
+      ],
+      "truco": "The lemon goes in last: it brightens the red. Add it at the start and the potato and beets take longer to soften.",
+      "cuidado": "Here you eat the cooking water too. If you've had oxalate stones, boil the beets first, pour off that water, and carry on with fresh water."
+    },
+    {
+      "id": "huevos-hojas-remolacha",
+      "nombre": "Scrambled Eggs with Beet Greens",
+      "gancho": "The part most people throw away tastes like chard, and it's free.",
+      "momento": "Breakfast",
+      "minutos": 12,
+      "porciones": "2 people",
+      "ingredientes": [
+        "2 cups chopped beet greens (about 8 leaves)",
+        "The stems from those leaves, finely chopped",
+        "4 eggs",
+        "¼ onion, chopped",
+        "1 clove garlic, chopped",
+        "1 tablespoon olive oil",
+        "1 pinch each of salt and pepper"
+      ],
+      "pasos": [
+        "Wash the greens twice: they usually hold grit.",
+        "Heat the oil over medium heat. Cook the onion and stems for 3 minutes.",
+        "Add the garlic and greens. Stir for 2 minutes, until they wilt and the water they release dries up.",
+        "Lower the heat, pour in the eggs beaten with the salt and pepper, and stir slowly for 2 to 3 minutes, until set, with no liquid egg left."
+      ],
+      "truco": "Did your beets come without tops? Use Swiss chard: it's the beet's closest relative and cooks the same way.",
+      "cuidado": "The greens are packed with vitamin K: if you take warfarin, ask before eating them often. Same if you've had oxalate stones: beets and chard are both high in oxalates."
+    },
+    {
+      "id": "tostadas-tinga-remolacha",
+      "nombre": "Beet Tinga Tostadas",
+      "gancho": "Looks like chicken tinga, but it's beets with tomato and chipotle.",
+      "momento": "Lunch",
+      "minutos": 35,
+      "porciones": "8 tostadas (serves 4)",
+      "ingredientes": [
+        "2 medium raw beets, peeled (300 g / 10 oz)",
+        "3 ripe tomatoes (350 g / 12 oz)",
+        "1 canned chipotle in adobo (or ½ teaspoon smoked paprika)",
+        "1 onion, in thin strips",
+        "1 clove garlic",
+        "1 tablespoon oil",
+        "½ teaspoon salt",
+        "½ teaspoon oregano",
+        "8 corn tostada shells (or white rice)",
+        "1 ripe avocado",
+        "½ cup crumbled queso fresco or mild feta"
+      ],
+      "pasos": [
+        "Grate the beets on the large holes. Blend the tomatoes with the garlic and chipotle.",
+        "Cook the onion in the oil over medium heat for 5 minutes, until translucent.",
+        "Add the beets and stir for 3 minutes.",
+        "Pour in the sauce, salt, and oregano. Cover and cook over low heat for 15 minutes, until the beets are tender.",
+        "Uncover and cook 3 more minutes so it dries out a little.",
+        "Spread the avocado on the tostadas, pile on the tinga, and finish with the cheese."
+      ],
+      "truco": "The avocado goes underneath, not on top: it seals the tostada so it doesn't get soggy."
+    },
+    {
+      "id": "salsa-rosada-remolacha-yogur",
+      "nombre": "Pink Beet and Yogurt Sauce",
+      "gancho": "Two spoonfuls, and plain boiled potatoes look like party food.",
+      "momento": "On the side",
+      "minutos": 45,
+      "porciones": "1¼ cups",
+      "ingredientes": [
+        "1 small beet, skin on (100 g / 3½ oz)",
+        "¾ cup (180 g) thick plain yogurt, such as Greek",
+        "1 small clove garlic, grated",
+        "1 tablespoon lemon juice",
+        "1 tablespoon olive oil",
+        "¼ teaspoon salt"
+      ],
+      "pasos": [
+        "Boil the beet whole, skin on, for 25 to 30 minutes, until a knife slides in easily.",
+        "Cool it under running water and rub it: the skin slips right off.",
+        "Grate it on the small holes.",
+        "Stir it by hand with the yogurt, garlic, lemon, oil, and salt.",
+        "Chill it for 10 minutes: the color evens out and the garlic mellows."
+      ],
+      "truco": "Don't blend it: the yogurt turns runny. In a hurry? Use the pickled beets from the next recipe and skip the lemon.",
+      "cuidado": "Keep it covered in the fridge and use it within 3 days."
+    },
+    {
+      "id": "remolacha-encurtida-frasco",
+      "nombre": "Pickled Beets to Keep in the Fridge",
+      "gancho": "Cook once on Sunday and salad is ready for two weeks.",
+      "momento": "Make ahead",
+      "minutos": 70,
+      "porciones": "1 quart (1 liter) jar",
+      "ingredientes": [
+        "3 medium beets, skin on (450 g / 1 lb)",
+        "1 cup (240 ml) white or cider vinegar, 5% acidity",
+        "½ cup (120 ml) water",
+        "2 tablespoons sugar",
+        "½ teaspoon salt",
+        "½ red onion, in thin strips",
+        "1 bay leaf",
+        "4 peppercorns"
+      ],
+      "pasos": [
+        "Wash the beets without peeling them and leave 1 inch (2 cm) of stem. Cover with water and boil 35 to 45 minutes, until a knife slides in.",
+        "Pour off that water. Cool the beets, rub off the skins, and cut them into ¼-inch (½ cm) slices.",
+        "Bring the vinegar, the ½ cup of water, sugar, salt, bay leaf, and peppercorns to a boil.",
+        "Add the beets and onion and cook for 3 minutes.",
+        "Rinse a clean glass jar with hot water so it won't crack, then move everything in. The liquid should cover the slices.",
+        "Let it cool slightly, cover, and refrigerate. It's better from the next day on."
+      ],
+      "truco": "Choose beets of the same size so they cook evenly. In a pressure cooker, 15 to 20 minutes is enough.",
+      "cuidado": "This isn't shelf-stable canning: keep it in the fridge at all times and eat it within 2 weeks."
+    },
+    {
+      "id": "torta-chocolate-remolacha",
+      "nombre": "Blender Chocolate Beet Cake",
+      "gancho": "The beets keep it moist, and all you taste is chocolate.",
+      "momento": "Dessert",
+      "minutos": 75,
+      "porciones": "12 servings",
+      "ingredientes": [
+        "1 large raw beet, peeled and cubed (200 g / 7 oz)",
+        "3 eggs",
+        "½ cup (120 ml) oil",
+        "¾ cup (150 g) sugar",
+        "1½ cups (190 g) all-purpose flour",
+        "½ cup (50 g) unsweetened cocoa powder",
+        "2 level teaspoons baking powder",
+        "1 pinch of salt"
+      ],
+      "pasos": [
+        "Heat the oven to 350 °F (180 °C). Grease and flour a 9-inch (22 cm) pan.",
+        "Blend the beet with the eggs, oil, and sugar for 2 minutes, until smooth.",
+        "In a bowl, mix the flour, cocoa, baking powder, and salt.",
+        "Pour the beet mixture over the dry ingredients and stir with a spoon just until you see no flour.",
+        "Bake 35 to 45 minutes, until a toothpick comes out clean. Wait 15 minutes before taking it out of the pan."
+      ],
+      "truco": "Add 2 tablespoons of cold coffee to the blender: you won't taste coffee, just deeper chocolate.",
+      "cuidado": "It's still dessert: each serving has about 3 teaspoons of sugar. If you have diabetes, cut a small piece and don't make it a daily thing."
+    }
+  ],
+  "cantidad": {
+    "titulo": "How much beet is a sensible amount?",
+    "texto": "You don't need it every day. Across seven studies with 218 people who had high blood pressure, 70 to 250 ml a day of straight beet juice (up to about 1 cup), sometimes concentrated, lowered the top number by about 5 points on average; the bottom number barely moved. It helps, but it doesn't replace your pill. At home, think in servings:",
+    "filas": [
+      ["Cooked", "½ cup, sliced"],
+      ["Raw, grated", "1 cup"],
+      ["As juice", "1 glass (about 7 oz / 200 ml), fresh"],
+      ["With diabetes", "Better whole; as juice, ½ glass with food"],
+      ["If you take blood pressure pills", "Ask before drinking the juice daily"]
+    ]
+  },
+  "evita": [
+    "This guide doesn't replace your doctor. If you're in treatment, pregnant, or living with a chronic condition, ask before drinking beet juice every day.",
+    "Calcium oxalate stones or kidney disease: beets add oxalates and potassium, and MedlinePlus lists them among the vegetables you may need to limit. Your doctor or dietitian sets the amount; no potassium salt substitutes without permission.",
+    "Babies 6 months or younger: no beet juice and no homemade beet puree. Beet nitrates can keep the blood from carrying oxygen (MedlinePlus, “Methemoglobinemia”). After that age, ask the pediatrician.",
+    "Low blood pressure or blood pressure pills: the juice can lower it a bit more. If you feel dizzy when you stand up, stop and call your doctor.",
+    "Warfarin: the greens are high in vitamin K. Don't add them all of a sudden; talk to whoever manages your dose.",
+    "Red urine or stool: it's usually just beet color, harmless, and it passes on its own. If it's still there after 48 hours, or you haven't eaten beets, see a doctor."
+  ],
+  "errores": [
+    "Peeling or cutting beets before boiling: the color and flavor go into the water. Cook them whole, skin on, with an inch of stem; the skin slips off afterward.",
+    "Using the cooking water if you've had kidney stones: that's where the oxalates the vegetable let go of end up. In that case, pour it out.",
+    "Making juice for the whole week: it loses color and freshness. Make it the same day; covered in the fridge, 24 hours at most.",
+    "Thinking more is better: a pint of juice packs the sugar of several beets and oranges and, if you strain it, leaves the fiber in the strainer.",
+    "Expecting the same from the juice if you use an antiseptic mouthwash with chlorhexidine every day: it kills the bacteria on your tongue that activate the nitrates. If your dentist prescribed it, finish the treatment."
+  ],
+  "mito": {
+    "mito": "“Beet juice fixes anemia because it's red like blood.”",
+    "verdad": "The red comes from a pigment called betanin, not from iron. 100 g of beets has less than 1 mg of iron; 100 g of cooked lentils has more than 3 mg. Beets do bring folate, which your body uses to make red blood cells, but anemia is confirmed with a blood test and treated by a doctor."
+  },
+  "fuentes": [
+    { "nombre": "Cleveland Clinic – The Health Benefits of Beets", "url": "https://health.clevelandclinic.org/the-health-benefits-of-beets" },
+    { "nombre": "MedlinePlus – Kidney stones: self-care", "url": "https://medlineplus.gov/ency/patientinstructions/000135.htm" },
+    { "nombre": "American Diabetes Association – Non-starchy vegetables", "url": "https://diabetes.org/food-nutrition/reading-food-labels/non-starchy-vegetables" },
+    { "nombre": "PubMed – Beetroot juice and blood pressure: review of 7 trials, 2022", "url": "https://pubmed.ncbi.nlm.nih.gov/35369064/" },
+    { "nombre": "PubMed – Effect of cooking methods on vegetable oxalate content, 2005", "url": "https://pubmed.ncbi.nlm.nih.gov/15826055/" },
+    { "nombre": "USDA FoodData Central – Beets raw, boiled, and greens: nutrients", "url": "https://fdc.nal.usda.gov/food-search/?type=SR%20Legacy&query=beets" }
+  ],
+  "relacionadas": ["corazon", "rinones", "jengibre"]
+}

@@ -1,0 +1,297 @@
+{
+  "id": "rinones",
+  "slug": "rinones",
+  "chip": "Riñones",
+  "emoji": "🧂",
+  "titulo": "3 hábitos que dañan tus riñones y 8 recetas sin sal que sí saben rico",
+  "entrada": "La sal escondida, la pastilla para el dolor de cada día y la presión que nadie mide. Mira qué cambiar y cocina 8 recetas sin sal añadida, empezando por un sazonador para tu salero.",
+  "descripcion": "Los hábitos que dañan los riñones, cuánta agua tomar, si la sal rosada es mejor, el riesgo de la sal sin sodio y 8 recetas sin sal añadida, con sabor.",
+  "portada": ["SIN SAL, CON SABOR", "8 RECETAS"],
+  "fotoPortada": "Real appetizing food photography, a small glass jar of homemade salt-free seasoning made of oregano, garlic powder, paprika and cumin with a wooden spoon in front, golden roasted chicken with herbs and lemon slightly blurred behind it, warm side light, dark navy blue background, crisp natural colors, shallow depth of field, clean empty space above, no text, no labels, no people, no hands",
+  "respuestas": [
+    {
+      "p": "¿Cuáles son los 3 hábitos que más conviene cambiar?",
+      "r": "Comer mucha sal, tomar ibuprofeno o naproxeno casi a diario, y no medirte la presión ni el azúcar: la diabetes y la presión alta son las causas más comunes de enfermedad renal. Al principio no duele. Se descubre con un examen de sangre y otro de orina."
+    },
+    {
+      "p": "¿Cuánta agua tengo que tomar?",
+      "r": "No hay un número igual para todos. Una guía fácil: que la orina salga amarillo claro. Con los años la sed avisa tarde: toma un vaso con cada comida, y más con calor, fiebre o ejercicio. Si tienes insuficiencia cardíaca o renal, o estás en diálisis, quizá te toque tomar menos: pregunta cuál es tu límite."
+    },
+    {
+      "p": "¿La sal rosada es mejor?",
+      "r": "Casi no cambia nada. Una cucharadita trae unos 2200 mg de sodio; la de mesa, 2300. Tiene minerales, pero tan pocos que no cuentan. Y si la que compras no lleva yodo, sales perdiendo: poca sal, y que sea yodada."
+    },
+    {
+      "p": "¿Puedo usar sal sin sodio?",
+      "r": "Solo con permiso de tu médico. Casi siempre es potasio: una cucharadita trae cerca de 3000 mg. Si tus riñones no trabajan bien, o tomas losartán, enalapril o espironolactona, ese potasio puede subir demasiado en la sangre y alterar el ritmo del corazón."
+    },
+    {
+      "p": "¿Y si ya tengo enfermedad renal?",
+      "r": "Entonces tu dieta la pone el nefrólogo o su nutricionista, no esta página. Según la etapa, puede que tengas que limitar potasio, fósforo, proteína y hasta líquidos. Llévales estas recetas y pregunta cuáles te sirven y en qué cantidad."
+    },
+    {
+      "p": "¿Las pastillas para el dolor dañan los riñones?",
+      "r": "Algunas sí, si las tomas por mucho tiempo: ibuprofeno, naproxeno y otros antiinflamatorios (AINE). También pueden dañarlos de golpe si estás deshidratado. Varios antigripales los traen: lee la caja. Si necesitas una casi todos los días, habla con tu médico."
+    }
+  ],
+  "recetas": [
+    {
+      "id": "sazonador-casero-sin-sal",
+      "nombre": "Sazonador casero sin sal, para tu salero",
+      "gancho": "Vacía el salero y llénalo con esto: la mano hace lo de siempre, pero ya no cae sal.",
+      "momento": "Para guardar",
+      "minutos": 10,
+      "porciones": "1 frasco de ½ taza",
+      "ingredientes": [
+        "2 cucharadas de ajo en polvo (no «sal de ajo»)",
+        "2 cucharadas de cebolla en polvo",
+        "2 cucharadas de pimentón dulce (paprika)",
+        "1 cucharada de orégano seco",
+        "1 cucharada de comino molido",
+        "1 cucharadita de pimienta negra",
+        "1 cucharadita de chile en polvo sin sal (opcional)",
+        "Ralladura de 1 limón"
+      ],
+      "pasos": [
+        "Seca la ralladura de limón en una sartén a fuego muy bajo, removiendo, de 3 a 4 minutos, hasta que quede crujiente.",
+        "Agrega el orégano y el comino y tuéstalos 1 minuto, hasta que huelan. Apaga y deja enfriar del todo.",
+        "Mezcla con el resto de las especias y deshaz los grumos con un tenedor.",
+        "Guárdalo en un frasco seco con tapa, lejos de la estufa. Conserva buen sabor unos 3 meses.",
+        "Para usarlo: 1 cucharadita por cada 250 g de pollo, papas o verduras, y unas gotas de limón al servir."
+      ],
+      "truco": "El ajo en polvo se hace piedra con la humedad. Pon 1 cucharadita de arroz crudo en el frasco y seguirá suelto.",
+      "cuidado": "Lee cada etiqueta: el «sazonador completo», el adobo en polvo y muchos chiles con limón ya traen sal.",
+      "foto": "Real food photography, close-up of a small open glass jar filled with a reddish-brown spice blend of oregano, paprika, garlic powder and lemon zest, a wooden spoon with some of the mix beside it, warm side light, dark navy background, no text, no labels, no people"
+    },
+    {
+      "id": "pollo-horno-dos-limones",
+      "nombre": "Pollo al horno con limón en dos tiempos",
+      "gancho": "Un limón antes y otro al sacarlo del horno: el segundo es el que hace olvidar la sal.",
+      "momento": "Almuerzo",
+      "minutos": 70,
+      "porciones": "4 personas",
+      "ingredientes": [
+        "4 piernas de pollo con muslo (poco más de 1 kg)",
+        "2 limones",
+        "4 dientes de ajo machacados",
+        "2 cucharadas de aceite",
+        "1 cucharada del sazonador sin sal (o 2 cucharaditas de pimentón y 1 de orégano)",
+        "½ cucharadita de pimienta",
+        "1 cebolla en gajos gruesos",
+        "3 zanahorias en trozos de 2 cm",
+        "1 ramita de romero o 1 cucharadita de tomillo seco"
+      ],
+      "pasos": [
+        "Hazle a cada pieza 3 cortes hasta el hueso: por ahí entra el sabor.",
+        "Mezcla el jugo de 1 limón, el ajo, el aceite, el sazonador y la pimienta. Frota el pollo por dentro de los cortes y bajo la piel. Déjalo 15 minutos.",
+        "Mientras tanto, calienta el horno a 200 °C (400 °F). Pon la cebolla, la zanahoria y el romero en una bandeja, y encima el pollo con la piel hacia arriba.",
+        "Hornea de 40 a 45 minutos, hasta que el jugo salga claro y marque 74 °C (165 °F) cerca del hueso.",
+        "Sácalo, exprime el segundo limón por encima y deja reposar 5 minutos."
+      ],
+      "truco": "El calor apaga lo ácido. Por eso el limón del principio solo suaviza la carne, y el del final es el que despierta el sabor.",
+      "cuidado": "Revisa que el pollo no diga «marinado» o «con solución»: le inyectan agua con sal. Y no lo laves: el chorro reparte bacterias por la cocina.",
+      "foto": "Real food photography, close-up of golden roasted chicken leg quarters with crisp skin, rosemary, squeezed lemon halves, roasted carrots and onion wedges in a dark tray, warm side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "pan-sarten-ajo-oregano",
+      "nombre": "Pan de sartén con ajo y orégano, sin sal",
+      "gancho": "El pan es de lo que más sal mete en el día sin que se note. Este no lleva ni una pizca.",
+      "momento": "Desayuno",
+      "minutos": 50,
+      "porciones": "8 panes planos",
+      "ingredientes": [
+        "2 tazas (250 g) de harina de trigo",
+        "1 cucharadita de ajo en polvo",
+        "1 cucharadita de orégano seco",
+        "½ cucharadita de comino",
+        "2 cucharadas de aceite",
+        "⅔ taza (160 ml) de agua tibia"
+      ],
+      "pasos": [
+        "Mezcla la harina con las especias. Agrega el aceite y el agua y amasa 5 minutos, hasta que quede suave. Si se pega, suma 1 cucharada de harina.",
+        "Tapa la masa con un paño y déjala reposar 20 minutos. Sin reposo, se encoge al estirarla.",
+        "Haz 8 bolas y estíralas bien delgadas, con un rodillo o una botella.",
+        "Cocina cada una en una sartén seca y muy caliente, de 1 a 2 minutos por lado, hasta que infle y le salgan manchas doradas.",
+        "Cómelas con huevo, aguacate (palta) o tomate con limón."
+      ],
+      "truco": "Apílalas dentro de un paño apenas salen: el vapor las deja blandas. Las que sobren se congelan 1 mes y se calientan en la misma sartén.",
+      "cuidado": "No le pongas polvo de hornear para que infle: también es sodio. Y es pan de trigo, así que no es para celíacos.",
+      "foto": "Real food photography, close-up of a stack of thin golden skillet flatbreads with toasted spots and oregano flecks wrapped in a linen cloth, sliced tomato and garlic beside it, warm morning side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "cubitos-verdes-congelador",
+      "nombre": "Cubitos verdes para jubilar el cubito de caldo",
+      "gancho": "Una bandeja de hielo llena de sabor: sacas dos y ya tienes la base de la sopa o los frijoles.",
+      "momento": "Para el congelador",
+      "minutos": 15,
+      "porciones": "16 cubos",
+      "ingredientes": [
+        "1 atado de cilantro con sus tallos (unas 2 tazas)",
+        "1 pimiento verde (pimentón, morrón)",
+        "1 cebolla",
+        "6 dientes de ajo",
+        "2 ramas de apio",
+        "1 cucharadita de comino",
+        "2 cucharadas de aceite",
+        "¼ taza (60 ml) de agua"
+      ],
+      "pasos": [
+        "Lava y escurre el cilantro y el apio. Quita las semillas del pimiento.",
+        "Corta todo en trozos y licúa con el comino, el aceite y el agua, hasta tener una pasta gruesa.",
+        "Llena una bandeja de hielo, 2 cucharadas por hueco, y congela toda la noche.",
+        "Pasa los cubos a una bolsa sin aire, con la fecha. Úsalos antes de 3 meses.",
+        "Para cocinar, sofríe 2 cubos congelados de 4 a 5 minutos en la olla. Después echa el agua y lo demás."
+      ],
+      "truco": "Sofríelos siempre antes del agua. Crudos saben a hierba; dorados dan ese sabor de fondo que buscabas en el cubito.",
+      "cuidado": "Llevan ajo crudo con aceite: congélalos el mismo día. En el refrigerador (nevera), 4 días como máximo.",
+      "foto": "Real food photography, close-up of bright green frozen herb and pepper cubes in a dark ice cube tray with light frost, a few cubes beside it with cilantro, garlic cloves and green pepper, crisp side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "arroz-ajo-dorado-limon",
+      "nombre": "Arroz con ajo dorado y limón, sin sal",
+      "gancho": "El plato donde más se extraña la sal. Aquí la reemplazan el ajo tostado y la cáscara de limón.",
+      "momento": "Almuerzo o cena",
+      "minutos": 35,
+      "porciones": "4 porciones",
+      "ingredientes": [
+        "1 taza (200 g) de arroz blanco de grano largo",
+        "2 tazas (480 ml) de agua caliente",
+        "5 dientes de ajo en láminas",
+        "2 cucharadas de aceite",
+        "½ cebolla picada fina",
+        "1 limón (la ralladura y el jugo)",
+        "¼ taza de cilantro o perejil picado",
+        "Pimienta al gusto"
+      ],
+      "pasos": [
+        "Pon el aceite y el ajo en la olla todavía fría. Calienta a fuego medio-bajo y saca el ajo cuando esté dorado claro, de 3 a 4 minutos.",
+        "En ese mismo aceite sofríe la cebolla 3 minutos. Agrega el arroz, lavado y bien escurrido, y remueve 2 minutos.",
+        "Echa el agua. Cuando hierva, tapa, baja el fuego al mínimo y cocina 15 minutos sin destapar.",
+        "Apaga y deja reposar 5 minutos, siempre tapado.",
+        "Suelta el arroz con un tenedor y mezcla la ralladura, 2 cucharadas de jugo de limón, el cilantro, la pimienta y el ajo dorado."
+      ],
+      "truco": "Saca el ajo cuando esté dorado claro, nunca café: fuera del aceite se sigue tostando, y quemado amarga toda la olla.",
+      "cuidado": "Guarda lo que sobre en el refrigerador antes de 2 horas. Con diabetes, sirve poco y llena el plato con verduras.",
+      "foto": "Real food photography, close-up of a bowl of fluffy white rice with golden garlic slices, lemon zest and chopped cilantro, a lemon half beside it, gentle steam, warm side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "agua-cebada-limon",
+      "nombre": "Agua de cebada con cáscara de limón",
+      "gancho": "La que la abuela daba «para los riñones». Es rica, barata y refresca, pero no es medicina.",
+      "momento": "Bebida de la tarde",
+      "minutos": 45,
+      "porciones": "5 vasos",
+      "ingredientes": [
+        "⅓ taza (65 g) de cebada perlada",
+        "6 tazas (1400 ml) de agua",
+        "1 manzana roja en trozos, sin semillas",
+        "1 limón grande, bien lavado",
+        "6 hojas de hierbabuena (menta)"
+      ],
+      "pasos": [
+        "Enjuaga la cebada hasta que el agua salga clara.",
+        "Ponla en una olla con el agua y la manzana. Cuando hierva, baja el fuego, tapa y cocina 30 minutos.",
+        "Mientras tanto, saca la cáscara del limón en tiras, sin lo blanco, y ponla en una jarra que aguante el calor.",
+        "Cuela el agua hirviendo sobre la cáscara, tapa y deja enfriar. Después saca la cáscara.",
+        "Agrega 3 cucharadas de jugo de limón y la hierbabuena. Sírvela bien fría. Dura 2 días en el refrigerador."
+      ],
+      "truco": "El agua tiene que caer hirviendo sobre la cáscara: el calor le saca el aceite y la jarra entera huele a limón recién cortado.",
+      "cuidado": "La cebada tiene gluten: no es para celíacos. Si te limitaron los líquidos, este vaso también cuenta.",
+      "foto": "Real food photography, close-up of a tall glass of cloudy pale golden barley water with ice, a curl of lemon peel and mint leaves, a small bowl of pearl barley beside it, light glowing through the drink, dark navy background, no text, no people"
+    },
+    {
+      "id": "curtido-repollo-sin-sal",
+      "nombre": "Curtido de repollo sin sal, el de las pupusas",
+      "gancho": "Un minuto en agua hirviendo ablanda el repollo como lo haría la sal. El vinagre pone el resto.",
+      "momento": "Con la cena",
+      "minutos": 25,
+      "porciones": "1 frasco (unas 4 tazas)",
+      "ingredientes": [
+        "½ repollo (col) pequeño, unos 400 g, en tiras finas",
+        "1 litro de agua hirviendo",
+        "1 zanahoria rallada",
+        "¼ de cebolla morada en tiras finas",
+        "1 chile jalapeño o ají en rodajas (opcional)",
+        "½ taza (120 ml) de vinagre de manzana",
+        "¼ taza (60 ml) de agua",
+        "1 cucharadita de orégano seco"
+      ],
+      "pasos": [
+        "Pon el repollo en un tazón grande, cúbrelo con el agua hirviendo y cuenta 1 minuto.",
+        "Cuélalo, pásalo por agua fría para que siga crujiendo y apriétalo con las manos hasta que no gotee.",
+        "Mezcla el vinagre con el ¼ de taza de agua y el orégano.",
+        "Junta el repollo, la zanahoria, la cebolla y el chile con el vinagre. Espera 10 minutos y sirve.",
+        "Guárdalo en un frasco limpio, en el refrigerador, hasta 5 días. Al día siguiente sabe mejor."
+      ],
+      "truco": "Exprímelo sin miedo. El agua que se queda en el repollo es la que deja el curtido aguado y te hace buscar el salero.",
+      "cuidado": "Con reflujo o gastritis, sirve poco: el vinagre arde. Si tomas warfarina, no cambies de golpe la cantidad de repollo.",
+      "foto": "Real food photography, close-up of an open glass jar and a small plate of crunchy Salvadoran cabbage slaw with grated carrot, red onion, jalapeño slices and oregano, fresh side light, dark navy background, no text, no labels, no people"
+    },
+    {
+      "id": "palomitas-limon-chile",
+      "nombre": "Palomitas con limón y chile, sin sal",
+      "gancho": "Para el antojo frente a la tele: crujen, pican un poco y no hay bolsa de papitas de por medio.",
+      "momento": "Antojo de la tarde",
+      "minutos": 10,
+      "porciones": "7 tazas",
+      "ingredientes": [
+        "¼ taza (50 g) de maíz para palomitas (pochoclo, crispetas, canchita)",
+        "2 cucharadas de aceite",
+        "Ralladura de 1 limón",
+        "½ cucharadita de chile en polvo sin sal",
+        "½ cucharadita de ajo en polvo",
+        "¼ cucharadita de pimentón (paprika)"
+      ],
+      "pasos": [
+        "Mezcla la ralladura de limón con el chile, el ajo y el pimentón.",
+        "Calienta el aceite a fuego medio en una olla con tapa, con 3 granos de maíz. Cuando revienten, echa el resto en una sola capa.",
+        "Tapa y sacude la olla cada 20 segundos. Deja la tapa apenas abierta para que salga el vapor.",
+        "Apaga cuando pasen 3 segundos entre un estallido y otro.",
+        "Pásalas a un tazón y espolvorea las especias enseguida, con las palomitas todavía calientes."
+      ],
+      "truco": "Usa la cáscara del limón, no el jugo. El jugo las moja y las deja como goma; la ralladura da el mismo golpe y siguen crujiendo.",
+      "cuidado": "No se las des a niños menores de 4 años: se pueden atragantar.",
+      "foto": "Real food photography, close-up of a dark bowl of fluffy popcorn dusted with red chili powder and fresh lemon zest, a lemon beside it, warm side light, dark navy background, no text, no people"
+    }
+  ],
+  "cantidad": {
+    "titulo": "¿Cuánto sodio cabe en un día?",
+    "texto": "Menos de 2000 mg, según la OMS: son 5 g de sal, casi una cucharadita rasa, y ahí ya entra lo que traen el pan, el queso y los embutidos. No hace falta llegar de golpe. El gusto se acostumbra: en un estudio, después de unos meses con menos sal, la misma galleta ya sabía más salada.",
+    "filas": [
+      ["Tope de la OMS para un día", "2000 mg"],
+      ["1 cucharadita de sal de mesa", "2300 mg: ya te pasaste"],
+      ["1 cucharadita de sal rosada", "2200 mg: también"],
+      ["Medio cubito de caldo", "Más de 1000 mg en algunas marcas"],
+      ["1 cucharadita del sazonador casero", "Casi cero"],
+      ["Etiqueta con 20 % o más del valor diario", "Es mucho: busca otro"]
+    ]
+  },
+  "evita": [
+    "Con enfermedad renal o en diálisis: no empieces por tu cuenta. El tomate, el aguacate (palta), el plátano (banana) o los frijoles pueden darte demasiado potasio. Y nada de carambola: un riñón enfermo no saca su toxina, que puede causar convulsiones.",
+    "Nada de sal «sin sodio», «light» o de potasio sin permiso del médico, sobre todo si tienes enfermedad renal o tomas medicina para la presión o el corazón.",
+    "Si tienes insuficiencia cardíaca o te limitaron los líquidos: el agua, la sopa, el jugo y hasta la gelatina entran en la cuenta.",
+    "Si tomas litio o diuréticos, o alguna vez te salió bajo el sodio: no quites la sal de golpe. Pregunta antes cuánta necesitas.",
+    "Si tomas warfarina: el cilantro, el perejil y el repollo tienen vitamina K. Come una cantidad parecida cada semana.",
+    "Esta guía no reemplaza a tu médico. Si tienes diabetes, presión alta o familia con enfermedad renal, pide el examen de sangre y orina aunque te sientas bien."
+  ],
+  "errores": [
+    "Cambiar la sal por cubito, salsa de soya (soja) o «sal de ajo»: es la misma sal con otro nombre.",
+    "Poner todo el limón al principio. El calor lo apaga: guarda la mitad para cuando ya esté servido.",
+    "Quitar la sal de un día para otro y rendirte al tercero. Pon la mitad esta semana y vuelve a bajar en dos más.",
+    "Tomar ibuprofeno con diarrea, vómito o después de sudar mucho. Deshidratado, el riñón queda sin defensa: pregunta al farmacéutico qué puedes tomar.",
+    "Usar frijoles o verduras de lata sin enjuagar. El agua se lleva parte de la sal."
+  ],
+  "mito": {
+    "mito": "Hay que tomar 8 vasos de agua al día para lavar los riñones.",
+    "verdad": "Los 8 vasos son una idea general, no una regla médica. Depende de tu tamaño, del calor y de lo que comes: cerca del 20 % del agua llega en la comida. El color de la orina orienta más que un número. Y si tu corazón o tus riñones están enfermos, manda el límite que te dio tu médico."
+  },
+  "fuentes": [
+    { "nombre": "NIDDK (NIH) – Prevención de la enfermedad de los riñones", "url": "https://www.niddk.nih.gov/health-information/informacion-de-la-salud/enfermedades-rinones/informacion-general/prevencion" },
+    { "nombre": "NIDDK (NIH) – Dieta y nutrición para adultos con enfermedad renal crónica avanzada", "url": "https://www.niddk.nih.gov/health-information/informacion-de-la-salud/enfermedades-rinones/informacion-general/alimentos-nutricion/dieta-nutricion-adultos-enfermedad-renal-cronica-avanzada" },
+    { "nombre": "NIDDK (NIH) – Keeping Kidneys Safe: Smart Choices about Medicines (en inglés)", "url": "https://www.niddk.nih.gov/health-information/kidney-disease/keeping-kidneys-safe" },
+    { "nombre": "National Kidney Foundation – 6 Tips To Be «Water Wise» for Healthy Kidneys (en inglés)", "url": "https://www.kidney.org/news-stories/6-tips-to-be-water-wise-healthy-kidneys" },
+    { "nombre": "Harvard T.H. Chan, The Nutrition Source – Salt and Sodium (en inglés)", "url": "https://nutritionsource.hsph.harvard.edu/salt-and-sodium/" },
+    { "nombre": "OMS – Reducción de la ingesta de sodio", "url": "https://www.who.int/es/news-room/fact-sheets/detail/sodium-reduction" }
+  ],
+  "relacionadas": ["corazon", "agua", "limon"]
+}

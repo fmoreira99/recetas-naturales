@@ -1,0 +1,276 @@
+{
+  "id": "chia",
+  "slug": "chia",
+  "chip": "Chia seeds",
+  "emoji": "🌱",
+  "titulo": "Chia Seeds: The Mistake That Ruins Them and 8 Recipes That Taste Good",
+  "entrada": "Think chia is awful? It probably needed more liquid and more time. Here's the exact ratio, how much to eat a day, and 8 recipes where it finally tastes like something.",
+  "descripcion": "How long to soak chia seeds, how much to eat a day, whole or ground, and 8 recipes with exact amounts: smoothie, pudding, meatballs, jam, and more.",
+  "portada": ["THE CHIA MISTAKE", "8 RECIPES"],
+  "respuestas": [
+    {
+      "p": "How do you eat chia, and what's the most common mistake?",
+      "r": "Always soaked: 1 tablespoon in 1 glass of water (8 oz / 250 ml), 15 minutes. The mistake is eating it dry: it soaks up about 10 times its weight, and what it didn't drink in the glass, it drinks inside you. One published case: a man swallowed a dry spoonful, drank water, and landed in the ER, his esophagus blocked."
+    },
+    {
+      "p": "How long should chia seeds soak?",
+      "r": "For drinks, 15 minutes; for pudding, 4 hours or overnight in the fridge. Stir when you add them and again after 5 minutes, so they don't clump. Want gel for the week? ¼ cup of chia in 1 cup of water, covered and cold. Don't drink it all at once: ¼ cup of gel has almost 1 tablespoon of chia."
+    },
+    {
+      "p": "How much chia should I eat a day?",
+      "r": "Start with 1 tablespoon and work up to 2, drinking more water than usual. Two tablespoons (28 g) have about 140 calories, close to 10 g of fiber, and 5 g of plant omega-3. More isn't better: at 50 g a day for 12 weeks, one study saw no change in weight, blood pressure, or cholesterol."
+    },
+    {
+      "p": "Is chia better whole or ground?",
+      "r": "Ground, because you absorb more of its omega-3; whole works too, if it's well soaked. In a 10-week study, blood levels rose 58% with ground chia, while whole made no clear difference. You get the fiber from both. Grind a small batch, keep it in the fridge, and always stir it into something wet too."
+    },
+    {
+      "p": "How long does chia pudding last?",
+      "r": "Made with milk, 3 to 4 days in the fridge, in a covered jar. Chia gel made with water keeps up to 1 week. Add fresh fruit when you serve it, because fruit is the first thing to spoil. If it smells sour or has changed color, throw it out without tasting it."
+    },
+    {
+      "p": "Chia tastes awful to me. What can I do?",
+      "r": "It isn't the taste, it's the texture: on its own, chia tastes like almost nothing. If the little beads bother you, grind it and you won't notice: try the cocoa mousse. If it needs flavor, give it something tart and something sweet: lime, mango, or apple with cinnamon. In plain water it will always let you down."
+    }
+  ],
+  "recetas": [
+    {
+      "id": "batido-papaya-avena-chia",
+      "nombre": "Papaya, Oat, and Chia Smoothie",
+      "gancho": "Someone asked in the comments: yes, chia is great with blended papaya and oats.",
+      "momento": "Breakfast",
+      "minutos": 20,
+      "porciones": "2 glasses",
+      "ingredientes": [
+        "1 tablespoon chia seeds",
+        "½ cup (120 ml) water",
+        "1½ cups ripe papaya, cubed (220 g / 8 oz)",
+        "3 tablespoons rolled oats",
+        "¾ cup (180 ml) cold milk or plant-based milk",
+        "Juice of ½ lime (1 tablespoon)"
+      ],
+      "pasos": [
+        "Stir the chia into the water in a glass. Stir again after 5 minutes and wait 10 more, until it turns to gel.",
+        "Blend the papaya, oats, milk, and lime for 1 minute, until you can't feel the oats.",
+        "Add the gel and stir with a spoon. Don't like the beads? Blend 30 seconds more.",
+        "Drink it right away."
+      ],
+      "truco": "Don't store it once it has milk: papaya has an enzyme that turns milk bitter before long. Taking it to go? Swap the milk for water or orange juice."
+    },
+    {
+      "id": "agua-limon-pepino-chia",
+      "nombre": "Lime, Cucumber, and Chia Water",
+      "gancho": "The classic from Mexican lunch counters, minus the clump of seeds at the bottom.",
+      "momento": "Mid-afternoon",
+      "minutos": 20,
+      "porciones": "4 glasses (1 quart / 1 liter)",
+      "ingredientes": [
+        "2 tablespoons chia seeds",
+        "4 cups (960 ml) cold water",
+        "Juice of 3 limes (about 6 tablespoons / 90 ml)",
+        "½ cucumber, thinly sliced",
+        "8 mint leaves",
+        "2 tablespoons sugar, if you want it sweet"
+      ],
+      "pasos": [
+        "Put the chia and 1 cup of the water in a jar with a lid. Shake for 10 seconds.",
+        "Wait 5 minutes and shake again. Give it 10 more minutes, until the seeds float in gel.",
+        "In a pitcher, mix the rest of the water with the lime juice, sugar, cucumber, and mint.",
+        "Add the swollen chia, stir, and serve over ice."
+      ],
+      "truco": "Use a jar, not a spoon: two good shakes separate the seeds far better. It keeps 1 day in the fridge; stir before every glass.",
+      "cuidado": "Lime can bother you if you have reflux and, over time, it wears down tooth enamel: rinse your mouth with water when you finish."
+    },
+    {
+      "id": "pudin-chia-mango-coco",
+      "nombre": "Mango Coconut Chia Pudding",
+      "gancho": "10 minutes today, 4 hours in the fridge, and breakfast is waiting tomorrow.",
+      "momento": "Overnight",
+      "minutos": 10,
+      "porciones": "2 jars (plus 4 h to chill)",
+      "ingredientes": [
+        "4 tablespoons chia seeds",
+        "1⅓ cups (320 ml) milk (or half milk, half coconut milk)",
+        "½ teaspoon vanilla",
+        "1 teaspoon sugar, if you want it",
+        "1 ripe mango (200 g / 7 oz of flesh)",
+        "2 tablespoons shredded coconut"
+      ],
+      "pasos": [
+        "Mix the chia, milk, vanilla, and sugar in a jar with a lid.",
+        "Wait 5 minutes and stir again, scraping the bottom. This is the step that prevents lumps.",
+        "Cover and refrigerate for at least 4 hours; overnight is better.",
+        "Mash half the mango with a fork and cube the rest.",
+        "Serve in layers: pudding, mango puree, cubes, and coconut."
+      ],
+      "truco": "The ratio to remember: 3 tablespoons of chia per cup of milk. Too stiff? Add a splash of milk. Too thin? 1 more teaspoon of chia and 20 minutes.",
+      "cuidado": "Each jar has 2 tablespoons of chia, the full amount for a day. If you're just starting out, eat half."
+    },
+    {
+      "id": "colada-manzana-canela-chia",
+      "nombre": "Warm Apple Cinnamon Chia Drink",
+      "gancho": "Thick like a Mexican atole, but with no flour: the blended apple and the chia do that job.",
+      "momento": "Evening",
+      "minutos": 30,
+      "porciones": "4 cups",
+      "ingredientes": [
+        "2 tablespoons chia seeds",
+        "3 cups (720 ml) water",
+        "3 red apples, skin on (400 g / 14 oz)",
+        "1 cinnamon stick",
+        "2 whole cloves",
+        "1 tablespoon brown sugar, if you want it sweeter",
+        "1 teaspoon lemon juice"
+      ],
+      "pasos": [
+        "Soak the chia in ½ cup of the water. Stir after 5 minutes and set it aside.",
+        "Cube the apples and discard the seeds. Boil them, covered, with the rest of the water, the cinnamon, and the cloves for 12 minutes, until soft.",
+        "Take out the cinnamon and cloves. Let it cool 5 minutes, then blend the apples with their water, with the lid cracked open and a towel on top.",
+        "Return it to the pot with the chia and brown sugar. Heat for 3 minutes, stirring.",
+        "Turn off the heat, add the lemon, and serve in mugs."
+      ],
+      "truco": "Don't peel the apples: the red skin adds color, aroma, and body. It's a good home for the ones that have started to wrinkle."
+    },
+    {
+      "id": "albondigas-lentejas-chia",
+      "nombre": "Lentil Chia Meatballs in Tomato Sauce",
+      "gancho": "No meat and no eggs: the chia gel is what holds them together.",
+      "momento": "Lunch",
+      "minutos": 50,
+      "porciones": "16 meatballs (4 plates)",
+      "ingredientes": [
+        "2 tablespoons chia seeds",
+        "6 tablespoons (90 ml) water",
+        "2 cups cooked lentils, well drained (400 g / 14 oz)",
+        "¾ cup rolled oats or breadcrumbs (60 g / 2 oz)",
+        "½ onion, grated",
+        "2 cloves garlic, chopped",
+        "1 teaspoon cumin",
+        "¾ teaspoon salt",
+        "2 tablespoons oil",
+        "2 cups (480 ml) homemade or plain tomato sauce"
+      ],
+      "pasos": [
+        "Mix the chia with the water and wait 10 minutes. That gel stands in for 2 eggs.",
+        "Mash the lentils with a fork until almost everything is a puree: whole ones make the balls crack.",
+        "Squeeze the onion dry with your hand. Add it with the gel, oats, garlic, cumin, and salt. Mix and let it rest 15 minutes: the oats dry out the mixture.",
+        "With damp hands, roll 16 balls and press them firmly.",
+        "Brown them in the oil over medium heat for 6 to 8 minutes, turning them gently.",
+        "Heat the sauce, add the meatballs, cover, and leave 5 minutes over low heat."
+      ],
+      "truco": "Test one before you fry them all. If it cracks open, add 2 tablespoons of oats and wait 5 minutes. Once they're in the sauce, don't stir: shake the pan."
+    },
+    {
+      "id": "ensalada-vinagreta-limon-chia",
+      "nombre": "Salad with Lemon Chia Vinaigrette",
+      "gancho": "The dressing turns creamy without a drop of cream, and it clings to the vegetables.",
+      "momento": "Dinner",
+      "minutos": 15,
+      "porciones": "4 servings",
+      "ingredientes": [
+        "2 teaspoons chia seeds",
+        "3 tablespoons water",
+        "3 tablespoons lemon juice",
+        "3 tablespoons olive oil",
+        "1 teaspoon mustard",
+        "¼ teaspoon salt",
+        "3 tomatoes",
+        "1 cucumber",
+        "¼ red onion",
+        "4 large lettuce leaves"
+      ],
+      "pasos": [
+        "Mix the chia with the water in a jar with a lid and wait 10 minutes.",
+        "Add the lemon juice, oil, mustard, and salt. Cover and shake for 15 seconds.",
+        "Thinly slice the tomatoes, cucumber, and onion. Tear the lettuce by hand.",
+        "Dress the salad right before you eat."
+      ],
+      "truco": "Double the dressing: it keeps 4 days in the fridge and also goes with boiled potatoes, chicken, or lentils. If it thickens, add 1 tablespoon of water and shake."
+    },
+    {
+      "id": "mermelada-fresa-chia",
+      "nombre": "Quick Strawberry Chia Jam",
+      "gancho": "Traditional jam has almost as much sugar as fruit. This one has 2 tablespoons.",
+      "momento": "Make ahead",
+      "minutos": 35,
+      "porciones": "1 jar (about 300 g / 10 oz)",
+      "ingredientes": [
+        "2 cups chopped strawberries (300 g / 10 oz)",
+        "1 tablespoon lemon juice",
+        "2 tablespoons sugar",
+        "2 tablespoons chia seeds"
+      ],
+      "pasos": [
+        "Cook the strawberries with the lemon juice and sugar over medium heat for 8 minutes, mashing them with a fork.",
+        "Turn off the heat and add the chia. Stir for 1 minute so it doesn't clump.",
+        "Wait 20 minutes and stir again: it thickens as it cools, not in the pot.",
+        "Spoon it into a clean jar, cover, and refrigerate."
+      ],
+      "truco": "Strawberries too expensive? Blackberries, pineapple, or mango work just as well, fresh or frozen. If the fruit is very ripe, use only 1 tablespoon of sugar.",
+      "cuidado": "With this little sugar it isn't shelf-stable: keep it in the fridge and eat it within 1 week."
+    },
+    {
+      "id": "mousse-cacao-platano-chia",
+      "nombre": "Chocolate Banana Chia Mousse",
+      "gancho": "For anyone who hates the beads: here the chia is ground and you can't feel it.",
+      "momento": "Dessert",
+      "minutos": 10,
+      "porciones": "4 small cups (plus 2 h to chill)",
+      "ingredientes": [
+        "3 tablespoons chia seeds",
+        "1 cup (240 ml) cold milk",
+        "2 very ripe bananas",
+        "3 tablespoons unsweetened cocoa powder",
+        "½ teaspoon vanilla",
+        "1 pinch of salt"
+      ],
+      "pasos": [
+        "Grind the dry chia for 20 seconds, in a coffee grinder or a completely dry blender, until it looks like flour. If the blender can't catch it, grind double and keep the extra in the fridge.",
+        "Add the milk, bananas, cocoa, vanilla, and salt. Blend for 1 minute, until smooth.",
+        "Divide among 4 cups and refrigerate for 2 hours: it sets like mousse.",
+        "Serve with a little cocoa on top. It's best the same day."
+      ],
+      "truco": "The banana does the sweetening: with black spots on the peel you don't need sugar. If yours is still yellow, add 1 tablespoon."
+    }
+  ],
+  "cantidad": {
+    "titulo": "How much chia a day, and with how much liquid?",
+    "texto": "Two tablespoons is the goal, not the starting point. Fiber helps when it comes with water: for every tablespoon of chia, count on at least one glass of liquid (8 oz / 250 ml) between the recipe and what you drink. These are the measurements worth remembering:",
+    "filas": [
+      ["First two weeks", "1 tablespoon a day"],
+      ["After that", "Up to 2 tablespoons (28 g), spread out"],
+      ["For drinks", "1 tablespoon per 8 oz (250 ml) glass, 15 minutes"],
+      ["For pudding", "3 tablespoons per cup of milk, 4 hours"],
+      ["Gel for the week", "¼ cup in 1 cup of water; use ¼ cup of gel a day"],
+      ["To replace 1 egg", "1 tablespoon + 3 of water, 10 minutes"]
+    ]
+  },
+  "evita": [
+    "Trouble swallowing, a narrow esophagus, or frequent choking: talk to your doctor before eating chia, even soaked.",
+    "Severe constipation or a past bowel obstruction: ask first. Without enough water, that much fiber makes the problem worse.",
+    "Blood pressure pills: chia flour lowered blood pressure in one study, and that effect could add to your medicine. Check your numbers and tell your doctor.",
+    "Diabetes treated with insulin or pills: chia can soften the rise in blood sugar. Tell your doctor before eating it daily, and check your glucose.",
+    "Allergies: they're rare, but there are published cases of severe reactions to chia. A swollen face, hives, or trouble breathing is an emergency.",
+    "This guide doesn't replace your doctor. Ask first if you're pregnant, take blood thinners, or have kidney disease. Take your thyroid pill separately: that much fiber can get in its way. For children, always soak it."
+  ],
+  "errores": [
+    "Swallowing it dry and chasing it with water: it swells on the way down. First in the glass, then in your mouth.",
+    "Stirring it in and drinking right away: after 2 minutes it's still hard. Give it 15; it's ready when every seed has its own coat of gel.",
+    "Stirring only once: you get a ball with a dry center. The second stir, 5 minutes in, fixes it.",
+    "Going from zero to 3 tablespoons a day: here come the gas and bloating. Build up slowly, over about two weeks.",
+    "Paying more for white chia: according to Harvard, black and white are nutritionally the same."
+  ],
+  "mito": {
+    "mito": "“A glass of chia water on an empty stomach makes you lose weight.”",
+    "verdad": "It has been put to the test. For 12 weeks, 76 overweight adults drank water with 25 g of chia, or with a placebo, twice a day: before their first and last meals. In the end, there was no difference in weight between the groups. Chia brings fiber and can keep you full for a while, but an empty stomach gives it no special powers."
+  },
+  "fuentes": [
+    { "nombre": "Harvard, The Nutrition Source – Chia Seeds", "url": "https://nutritionsource.hsph.harvard.edu/food-features/chia-seeds/" },
+    { "nombre": "Cleveland Clinic – Benefits of Chia Seeds", "url": "https://health.clevelandclinic.org/benefits-of-chia-seeds" },
+    { "nombre": "Memorial Sloan Kettering – Chia: safety, allergies, and interactions", "url": "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/chia" },
+    { "nombre": "MedlinePlus – Chia seeds", "url": "https://medlineplus.gov/ency/patientinstructions/000727.htm" },
+    { "nombre": "PubMed – Chia and weight: 12-week trial, 2009", "url": "https://pubmed.ncbi.nlm.nih.gov/19628108/" },
+    { "nombre": "PubMed – Whole vs. milled chia: 10-week trial, 2012", "url": "https://pubmed.ncbi.nlm.nih.gov/22830971/" }
+  ],
+  "relacionadas": ["avena", "digestion", "sin-azucar"]
+}

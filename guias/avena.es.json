@@ -1,0 +1,321 @@
+{
+  "id": "avena",
+  "slug": "avena",
+  "chip": "Avena",
+  "emoji": "🥣",
+  "titulo": "Avena: cuál comprar, cuál dejar y 9 recetas que no saben a castigo",
+  "entrada": "Dos avenas del mismo estante, y una te sube más el azúcar. Aquí ves cuál llevar, si va cruda o cocida y 9 recetas: sopa, arepitas, granola y hasta postre.",
+  "descripcion": "Qué avena comprar (hojuelas, cortada o instantánea), si va cruda o cocida, con leche o agua, y 9 recetas dulces y saladas con cantidades exactas.",
+  "portada": ["¿CUÁL COMPRAR?", "9 RECETAS"],
+  "fotoPortada": "Real food photography of a rustic ceramic bowl of creamy oatmeal topped with golden cinnamon apple slices and a few walnuts, whole rolled oat flakes scattered around the base, gentle steam, dark navy background, soft warm side light, crisp detail, appetizing, one clear hero subject with empty space around it, no text, no people",
+  "respuestas": [
+    {
+      "p": "¿Cuál compro: hojuelas, instantánea o cortada?",
+      "r": "Hojuelas enteras (en Argentina, «arrollada» gruesa): son baratas y sirven para todo. La cortada es igual de buena, pero tarda 25 a 30 minutos. Deja los sobres con sabor, que traen azúcar. Índice glucémico (más bajo, sube más lento): hojuelas 53, cortada 55, rápida 71, instantánea 75."
+    },
+    {
+      "p": "¿Se come cruda o cocida?",
+      "r": "De las dos formas. La hojuela ya recibió vapor en la fábrica, así que basta remojarla 6 horas en el refrigerador, nunca en la mesa. Cocida queda más suave y caliente. Lo que no va es seca y a cucharadas. La cortada no pasa por el mismo vapor: esa, mejor cocida."
+    },
+    {
+      "p": "¿El agua de avena sirve?",
+      "r": "Para refrescarte, sí; para adelgazar, no hay estudios que lo muestren. Con nuestra receta, cada vaso lleva unos 10 g de avena, la cuarta parte de un plato. Y si la cuelas, buena parte de la fibra se queda en el colador. ¿Buscas lo que aporta la avena? Cómete el plato."
+    },
+    {
+      "p": "¿Con leche o con agua?",
+      "r": "Como más te guste: la avena es la misma. Un plato con agua tiene unas 150 calorías. Con 1 taza de leche entera sumas otras 150 y casi 8 g de proteína; con descremada, unas 85. ¿Un punto medio? Mitad agua y mitad leche: queda cremosa y gastas menos."
+    },
+    {
+      "p": "¿La avena engorda?",
+      "r": "Por sí sola, no. Media taza seca (40 g) tiene unas 150 calorías, 5 g de proteína y 4 g de fibra, y deja satisfecho. Lo que cambia la cuenta es lo que le echas: 2 cucharadas de azúcar son 100 calorías más. Que el dulce lo ponga la fruta: manzana rallada, pasas o plátano maduro."
+    },
+    {
+      "p": "¿Los celíacos pueden comer avena?",
+      "r": "Solo la que dice «sin gluten» en el empaque, y con permiso de su médico. La avena no es trigo, pero la común suele procesarse en las mismas máquinas y se contamina. Aun con la certificada, a unas pocas personas les cae mal: se empieza con poco y con control."
+    }
+  ],
+  "recetas": [
+    {
+      "id": "avena-nocturna-pay-manzana",
+      "nombre": "Avena de la noche con sabor a pay de manzana",
+      "gancho": "Se hace sola mientras duermes; la manzana y las pasas ponen el dulce.",
+      "momento": "Desayuno",
+      "minutos": 10,
+      "porciones": "2 frascos (más 6 h de frío)",
+      "ingredientes": [
+        "1 taza de avena en hojuelas (80 g)",
+        "1 taza (240 ml) de leche",
+        "½ taza (120 g) de yogur natural sin azúcar",
+        "1 manzana roja rallada, con cáscara (150 g)",
+        "2 cucharadas de pasas",
+        "1 cucharadita de canela",
+        "1 pizca de sal",
+        "2 cucharadas de nueces o maní (cacahuate), picados"
+      ],
+      "pasos": [
+        "Mezcla la avena, la leche, el yogur, la manzana, las pasas, la canela y la sal.",
+        "Reparte en 2 frascos, tapa y lleva de inmediato al refrigerador, 6 horas o toda la noche.",
+        "Por la mañana revuelve y pon las nueces encima, para que sigan crocantes.",
+        "Cómela fría. ¿La quieres caliente? Quita la tapa y dale 1 minuto en el microondas."
+      ],
+      "truco": "La pizca de sal separa el pay (la tarta) del engrudo: despierta la canela y hace que la manzana sepa más dulce sin poner azúcar.",
+      "cuidado": "Va siempre en el refrigerador y se come en 2 días. Si pasó la noche en la mesa, bótala.",
+      "foto": "Real food photography, glass jar of creamy overnight oats with grated red apple, cinnamon, raisins and chopped walnuts on top, cinnamon stick and half an apple beside it, light wooden table, soft morning light, close-up, no text, no people"
+    },
+    {
+      "id": "agua-avena-canela",
+      "nombre": "Agua de avena con canela, sin baba",
+      "gancho": "El secreto son 30 segundos de licuadora, ni uno más.",
+      "momento": "Con el almuerzo",
+      "minutos": 20,
+      "porciones": "4 vasos",
+      "ingredientes": [
+        "½ taza de avena en hojuelas (40 g)",
+        "4 tazas (960 ml) de agua bien fría",
+        "1 cucharadita de canela en polvo",
+        "1 cucharadita de vainilla",
+        "2 cucharadas de azúcar o panela (piloncillo), si la quieres dulce",
+        "1 pizca de sal",
+        "1 taza de hielo"
+      ],
+      "pasos": [
+        "Remoja la avena en 1 taza del agua 15 minutos, dentro del refrigerador.",
+        "Licúala con esa misma agua, la canela, la vainilla, el azúcar y la sal, 30 segundos.",
+        "Agrega el resto del agua y licúa 5 segundos más, solo para mezclar.",
+        "Sirve con hielo y revuelve antes de cada vaso."
+      ],
+      "truco": "La baba sale por licuar de más y con agua tibia. Con agua helada y poco tiempo no hace falta colarla, y así la fibra se queda en tu vaso.",
+      "cuidado": "Guárdala en el refrigerador y tómala en 24 horas.",
+      "foto": "Real food photography, tall glass of iced creamy oat and cinnamon drink, cinnamon dust on the ice, cinnamon sticks and rolled oats beside it, condensation on the glass, dark blue background, bright side light, close-up, no text, no people"
+    },
+    {
+      "id": "colada-avena-maracuya",
+      "nombre": "Colada (atole) de avena y maracuyá",
+      "gancho": "La colada de la abuela, con un punto ácido que quita lo empalagoso.",
+      "momento": "Merienda",
+      "minutos": 20,
+      "porciones": "4 tazas",
+      "ingredientes": [
+        "½ taza de avena en hojuelas (40 g)",
+        "4 tazas (960 ml) de agua",
+        "1 rama de canela",
+        "La pulpa de 3 maracuyás (parchitas), o ½ taza de jugo de naranja",
+        "3 cucharadas de panela (piloncillo) rallada",
+        "1 pizca de sal"
+      ],
+      "pasos": [
+        "Hierve 3 tazas del agua con la canela 5 minutos.",
+        "Licúa la avena con la taza de agua que queda, 30 segundos. Échala a la olla sin dejar de mover.",
+        "Cocina a fuego bajo 8 minutos, moviendo, hasta que espese y cubra la cuchara.",
+        "Apaga. Agrega la panela, la sal y la pulpa de maracuyá pasada por un colador.",
+        "Sírvela tibia, o fría con hielo."
+      ],
+      "truco": "La fruta entra con el fuego apagado: si hierve, amarga y pierde el aroma.",
+      "foto": "Real food photography, rustic ceramic cup of warm creamy oat and passion fruit drink, halved passion fruits with bright yellow pulp and a cinnamon stick beside it, gentle steam, dark wooden table, warm light, close-up, no text, no people"
+    },
+    {
+      "id": "sopa-avena-dorada-tomate",
+      "nombre": "Sopa de avena dorada con tomate",
+      "gancho": "Se hace como la sopa de fideo, y dorarla primero evita el engrudo.",
+      "momento": "Almuerzo",
+      "minutos": 30,
+      "porciones": "4 platos",
+      "ingredientes": [
+        "¾ de taza de avena en hojuelas (60 g)",
+        "1 cucharada de aceite",
+        "3 tomates (jitomates) maduros (350 g)",
+        "¼ de cebolla",
+        "1 diente de ajo",
+        "5 tazas (1,2 litros) de caldo de pollo o de verduras, sin sal",
+        "1 zanahoria en cubitos (80 g)",
+        "½ cucharadita de sal",
+        "1 rama de cilantro",
+        "1 limón en cuartos"
+      ],
+      "pasos": [
+        "Dora la avena en el aceite a fuego medio 4 minutos, sin dejar de mover, hasta que huela a nuez.",
+        "Licúa los tomates con la cebolla y el ajo. Cuela sobre la avena y cocina 3 minutos, hasta que el tomate se oscurezca.",
+        "Agrega el caldo, la zanahoria, la sal y el cilantro.",
+        "Cocina a fuego medio-bajo 15 minutos, hasta que la zanahoria esté tierna.",
+        "Sirve con limón."
+      ],
+      "truco": "La avena sigue bebiendo caldo aunque apagues. Para recalentarla, agrega ½ taza de caldo o agua y vuelve a quedar como recién hecha.",
+      "foto": "Real food photography, bowl of light red tomato broth soup with toasted oat flakes and small carrot cubes, cilantro leaves and a lime wedge, gentle steam, rustic clay bowl, dark background, warm light, close-up, no text, no people"
+    },
+    {
+      "id": "arepitas-avena-queso",
+      "nombre": "Arepitas de avena y queso",
+      "gancho": "Sin harina de trigo, sin amasar y con el borde de queso crocante.",
+      "momento": "Cena",
+      "minutos": 20,
+      "porciones": "4 arepitas (2 personas)",
+      "ingredientes": [
+        "1 taza de avena en hojuelas (80 g)",
+        "½ cucharadita de polvo de hornear",
+        "1 pizca de sal",
+        "1 huevo",
+        "½ taza de queso blanco o mozzarella, rallado (60 g)",
+        "3 cucharadas de leche",
+        "1 cucharadita de aceite"
+      ],
+      "pasos": [
+        "Muele la avena en la licuadora seca 20 segundos, hasta que parezca harina.",
+        "Mézclala con el polvo de hornear y la sal. Agrega el huevo, el queso y la leche.",
+        "Espera 5 minutos: la mezcla pasa de aguada a moldeable. ¿Todavía se pega mucho? Suma 1 cucharada de avena molida.",
+        "Con las manos húmedas forma 4 arepitas de 1 cm de grosor.",
+        "Cocínalas en una sartén engrasada, tapadas, a fuego medio-bajo, 4 minutos por lado."
+      ],
+      "truco": "La tapa es la clave: el vapor cocina el centro sin quemar la orilla. Cuando se despegan solas, es hora de voltearlas.",
+      "foto": "Real food photography, stack of small golden oat and cheese arepas, the top one torn open with melted cheese stretching, crispy cheese edges, small plate on a dark wooden table, warm light, close-up, appetizing, no text, no people"
+    },
+    {
+      "id": "tortitas-atun-avena",
+      "nombre": "Tortitas de atún y avena",
+      "gancho": "Una sola lata de atún y comen cuatro.",
+      "momento": "Almuerzo",
+      "minutos": 35,
+      "porciones": "8 tortitas (4 personas)",
+      "ingredientes": [
+        "1 taza de avena en hojuelas (80 g)",
+        "½ taza (120 ml) de agua caliente",
+        "1 lata de atún en agua, escurrida (unos 120 g)",
+        "2 huevos",
+        "1 zanahoria rallada (80 g)",
+        "¼ de cebolla picada fina",
+        "2 cucharadas de cilantro o perejil picado",
+        "½ cucharadita de sal",
+        "1 pizca de pimienta",
+        "2 cucharadas de aceite"
+      ],
+      "pasos": [
+        "Mezcla la avena con el agua caliente y espera 10 minutos: queda blanda y pegajosa.",
+        "Agrega el atún, los huevos, la zanahoria, la cebolla, el cilantro, la sal y la pimienta. Mezcla bien.",
+        "Calienta la mitad del aceite a fuego medio. Pon 4 porciones de ¼ de taza y aplánalas a 1 cm.",
+        "Cocina 4 minutos por lado, sin moverlas los primeros 3. Repite con el resto.",
+        "Sírvelas con limón y ensalada."
+      ],
+      "truco": "Si la mezcla está floja, no eches más huevo: agrega 2 cucharadas de avena y espera 5 minutos. También sale con sardina o pollo desmenuzado.",
+      "foto": "Real food photography, golden pan-fried tuna and oat patties stacked on a plate, one broken open showing flakes of tuna and orange carrot, lime wedge and green salad beside it, natural light, close-up, appetizing, no text, no people"
+    },
+    {
+      "id": "ensalada-crocante-avena",
+      "nombre": "Ensalada con crocante salado de avena",
+      "gancho": "Adiós, pan tostado: avena con pimentón, lista en 5 minutos de sartén.",
+      "momento": "Cena",
+      "minutos": 15,
+      "porciones": "4 porciones",
+      "ingredientes": [
+        "½ taza de avena en hojuelas (40 g)",
+        "2 cucharadas de semillas de girasol o maní picado",
+        "2 cucharadas de aceite de oliva",
+        "½ cucharadita de pimentón (paprika)",
+        "½ cucharadita de sal",
+        "2 tomates",
+        "1 pepino",
+        "1 aguacate (palta)",
+        "¼ de cebolla morada",
+        "El jugo de 1 limón"
+      ],
+      "pasos": [
+        "Mezcla la avena con las semillas, 1 cucharada de aceite, el pimentón y la mitad de la sal.",
+        "Tuéstala en una sartén a fuego medio 5 minutos, moviendo, hasta que esté dorada. Pásala a un plato: se pone crocante al enfriarse.",
+        "Corta las verduras y el aguacate en cubos. Aliña con el limón y el resto del aceite y la sal.",
+        "Pon el crocante encima justo antes de comer."
+      ],
+      "truco": "Haz el doble del crocante: en un frasco bien tapado dura 2 semanas y levanta sopas, arroz, frijoles (porotos) o huevos.",
+      "foto": "Real food photography, colorful tomato, cucumber and avocado salad topped with golden crunchy toasted oats and sunflower seeds with paprika, wide ceramic bowl, bright natural light, close-up, fresh and appetizing, no text, no people"
+    },
+    {
+      "id": "granola-sarten-mani",
+      "nombre": "Granola de sartén con maní y canela",
+      "gancho": "Sin horno: 10 minutos de sartén y tienes frasco para dos semanas.",
+      "momento": "Para guardar",
+      "minutos": 35,
+      "porciones": "1 frasco (unas 11 porciones)",
+      "ingredientes": [
+        "2 tazas de avena en hojuelas (160 g)",
+        "½ taza de maní (cacahuate) sin sal (70 g)",
+        "2 cucharadas de aceite",
+        "3 cucharadas de miel",
+        "1 cucharadita de canela",
+        "1 pizca de sal",
+        "⅓ de taza de pasas (50 g)"
+      ],
+      "pasos": [
+        "Tuesta la avena y el maní en una sartén grande a fuego medio-bajo 5 minutos, sin dejar de mover.",
+        "Mezcla en un vaso el aceite, la miel, la canela y la sal. Viértelo sobre la avena.",
+        "Revuelve 5 minutos más, hasta que esté dorada y huela a galleta.",
+        "Apaga, agrega las pasas y extiéndela en una bandeja.",
+        "Espera 20 minutos sin tocarla: ahí se pone crocante.",
+        "Guárdala en un frasco bien tapado, hasta 2 semanas."
+      ],
+      "truco": "Sácala un tono antes de lo que te parece: sigue dorándose fuera del fuego, y la miel pasa de dorada a amarga en segundos.",
+      "cuidado": "Lleva miel: no se la des a menores de 1 año. Sírvete ¼ de taza, unas 150 calorías: del frasco es fácil pasarse.",
+      "foto": "Real food photography, open glass jar of golden pan-toasted granola with peanuts and raisins spilling onto a dark tray, honey dipper beside it, crunchy clusters in sharp focus, warm side light, close-up, no text, no people"
+    },
+    {
+      "id": "pina-caliente-crocante-avena",
+      "nombre": "Piña caliente con crocante de avena",
+      "gancho": "Sabe a postre recién horneado y no enciendes el horno.",
+      "momento": "Postre",
+      "minutos": 20,
+      "porciones": "4 porciones",
+      "ingredientes": [
+        "3 tazas de piña (ananá) en cubos (500 g)",
+        "½ cucharadita de canela",
+        "1 cucharada de mantequilla (manteca en Argentina)",
+        "½ taza de avena en hojuelas (40 g)",
+        "1 cucharada de azúcar morena o panela",
+        "1 pizca de sal",
+        "4 cucharadas de yogur natural frío"
+      ],
+      "pasos": [
+        "Cocina la piña con la canela en una sartén ancha, a fuego medio-alto, 8 minutos, hasta que se dore y casi no quede jugo.",
+        "En otra sartén derrite la mantequilla. Agrega la avena, el azúcar y la sal.",
+        "Revuelve a fuego medio 5 minutos, hasta que huela a galleta.",
+        "Sirve la piña caliente con el crocante encima y 1 cucharada de yogur."
+      ],
+      "truco": "No tapes la piña: con tapa hierve en su jugo y no se dora. Funciona igual con manzana, pera o durazno (melocotón).",
+      "foto": "Real food photography, warm caramelized pineapple cubes in a small bowl topped with golden buttery oat crumble and a spoonful of cold white yogurt, cinnamon dust, dark background, warm side light, close-up, appetizing, no text, no people"
+    }
+  ],
+  "cantidad": {
+    "titulo": "¿Cuánta avena al día?",
+    "texto": "Un plato lleva ½ taza seca. Si buscas bajar el colesterol, la cantidad estudiada es 3 g diarios de betaglucano, su fibra soluble: unos 75 g de avena seca, casi 1 taza. En promedio bajó el colesterol total unos 12 puntos. Es una ayuda, no un reemplazo de tu tratamiento.",
+    "filas": [
+      ["Un plato", "½ taza seca (40 g)"],
+      ["Meta para el colesterol", "Casi 1 taza seca (75 g), en dos comidas"],
+      ["Para cocinarla", "1 parte de avena por 2 de agua o leche"],
+      ["Para remojarla", "Partes iguales, 6 horas en el refrigerador"],
+      ["Para agua de avena", "½ taza por litro"]
+    ]
+  },
+  "evita": [
+    "Celiaquía: solo avena que diga «sin gluten» y con el visto bueno de tu médico.",
+    "Diabetes con insulina o pastillas: la avena también es carbohidrato. Elige hojuelas enteras, mide tu glucosa y avisa a tu médico antes de cambiar tu desayuno.",
+    "Enfermedad renal: tiene fósforo y potasio. La cantidad la pone tu médico o nutricionista, y nada de sal sustituta de potasio sin permiso.",
+    "Pastilla de la tiroides (levotiroxina): tómala sola, con agua, y espera de 30 a 60 minutos para la avena. La fibra puede estorbar su absorción.",
+    "Digestión lenta (gastroparesia), intestino estrecho o cirugía digestiva reciente: pregunta antes. Y si comes poca fibra, empieza con ¼ de taza y sube en dos semanas, con más agua: de golpe da gases.",
+    "Esta guía no reemplaza a tu médico. No dejes ni bajes tus pastillas para el colesterol o la presión por comer avena."
+  ],
+  "errores": [
+    "Dejarla en remojo toda la noche en la mesa: a temperatura ambiente pueden crecer bacterias que dan vómito y diarrea, y calentarla después no lo arregla. Siempre en el refrigerador.",
+    "Comprar los sobres con sabor creyendo que son lo mismo: mira la etiqueta. El único ingrediente debe ser avena.",
+    "Cocinarla sin sal: una pizca basta para que deje de saber a engrudo, aunque la comas dulce.",
+    "Licuarla dos minutos: se pone babosa. Con 30 segundos basta.",
+    "Servirla a ojo: un puñado generoso puede ser el doble. Mide ½ taza seca, que al cocerse crece y llena el plato."
+  ],
+  "mito": {
+    "mito": "«El agua de avena en ayunas adelgaza como las inyecciones para bajar de peso».",
+    "verdad": "No hay estudios de esa bebida para bajar de peso. La avena entera ayuda a sentirse lleno, pero en los ensayos no siempre baja el peso, y un vaso de agua de avena lleva apenas unos 10 g. No actúa como esos medicamentos. Tómala porque es rica y barata; si quieres llenarte, cómete el plato."
+  },
+  "fuentes": [
+    { "nombre": "Harvard, The Nutrition Source – Oats (en inglés)", "url": "https://nutritionsource.hsph.harvard.edu/food-features/oats/" },
+    { "nombre": "PubMed – Tipos de avena e índice glucémico: revisión, 2015 (en inglés)", "url": "https://pubmed.ncbi.nlm.nih.gov/26330200/" },
+    { "nombre": "Universidad Estatal de Ohio – Seguridad de la avena cruda (en inglés)", "url": "https://cfaes.osu.edu/fact-sheet/raw-oat-safety" },
+    { "nombre": "Extensión de Carolina del Norte – Avena remojada y refrigeración (en inglés)", "url": "https://brunswick.ces.ncsu.edu/news/overnight-oatmeal-safety/" },
+    { "nombre": "Southern Cross University – ¿Funciona la bebida de avena para bajar de peso? (en inglés)", "url": "https://www.scu.edu.au/news/2026/tc-what-is-oatzempic-does-it-actually-work-for-weightloss/" },
+    { "nombre": "FDA, 21 CFR 101.81 – Fibra soluble de avena y corazón (en inglés)", "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-E/section-101.81" }
+  ],
+  "relacionadas": ["chia", "corazon", "sin-azucar"]
+}

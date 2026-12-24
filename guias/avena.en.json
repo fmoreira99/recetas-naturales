@@ -1,0 +1,311 @@
+{
+  "id": "avena",
+  "slug": "oats",
+  "chip": "Oats",
+  "emoji": "🥣",
+  "titulo": "Oats: Which to Buy, Which to Skip & 9 Recipes That Don't Taste Like Punishment",
+  "entrada": "Two boxes on the same shelf, and one raises your blood sugar more. See which to buy, raw or cooked, and 9 recipes: soup, cheesy arepas, granola, even dessert.",
+  "descripcion": "Which oats to buy (rolled, steel-cut, or instant), raw or cooked, milk or water, and 9 sweet and savory recipes with exact amounts.",
+  "portada": ["WHICH OATS TO BUY?", "9 RECIPES"],
+  "respuestas": [
+    {
+      "p": "Which should I buy: rolled, instant, or steel-cut?",
+      "r": "Old-fashioned rolled oats: they're cheap and work for everything. Steel-cut are just as good but take 25 to 30 minutes. Skip the flavored packets, which come with sugar. Glycemic index (lower means a slower rise): rolled 53, steel-cut 55, quick 71, instant 75."
+    },
+    {
+      "p": "Do you eat oats raw or cooked?",
+      "r": "Either way. Rolled oats were already steamed at the mill, so 6 hours of soaking is enough, in the fridge and never on the counter. Cooked, they're softer and warm. What doesn't work is eating them dry by the spoonful. Steel-cut oats don't get that same steaming: those are better cooked."
+    },
+    {
+      "p": "Is oat water any good?",
+      "r": "To cool off, yes; to lose weight, there are no studies that show it. In our recipe, each glass has about 10 g of oats, a quarter of a bowl. And if you strain it, a good part of the fiber stays in the strainer. Want what oats have to offer? Eat the bowl."
+    },
+    {
+      "p": "With milk or with water?",
+      "r": "Whichever you like: the oats are the same. A bowl made with water has about 150 calories. One cup of whole milk adds another 150 and almost 8 g of protein; skim adds about 85. A happy medium? Half water, half milk: it comes out creamy and costs less."
+    },
+    {
+      "p": "Do oats make you gain weight?",
+      "r": "Not on their own. Half a cup dry (40 g) has about 150 calories, 5 g of protein, and 4 g of fiber, and it's filling. What changes the math is what you add: 2 tablespoons of sugar is 100 more calories. Let fruit do the sweetening: grated apple, raisins, or ripe banana."
+    },
+    {
+      "p": "Can people with celiac disease eat oats?",
+      "r": "Only oats labeled “gluten-free,” and with their doctor's okay. Oats aren't wheat, but regular ones are often processed on the same equipment and get contaminated. Even certified oats bother a few people: start small and with medical follow-up."
+    }
+  ],
+  "recetas": [
+    {
+      "id": "avena-nocturna-pay-manzana",
+      "nombre": "Apple Pie Overnight Oats",
+      "gancho": "They make themselves while you sleep; the apple and raisins bring the sweetness.",
+      "momento": "Breakfast",
+      "minutos": 10,
+      "porciones": "2 jars (plus 6 h to chill)",
+      "ingredientes": [
+        "1 cup rolled oats (80 g)",
+        "1 cup (240 ml) milk",
+        "½ cup (120 g) plain unsweetened yogurt",
+        "1 red apple, grated, skin on (150 g / 5 oz)",
+        "2 tablespoons raisins",
+        "1 teaspoon cinnamon",
+        "1 pinch of salt",
+        "2 tablespoons chopped walnuts or peanuts"
+      ],
+      "pasos": [
+        "Mix the oats, milk, yogurt, apple, raisins, cinnamon, and salt.",
+        "Divide between 2 jars, cover, and put them straight in the fridge for 6 hours or overnight.",
+        "In the morning, stir and add the nuts on top so they stay crunchy.",
+        "Eat it cold. Want it warm? Take off the lid and microwave it for 1 minute."
+      ],
+      "truco": "That pinch of salt is the difference between pie and paste: it wakes up the cinnamon and makes the apple taste sweeter without any sugar.",
+      "cuidado": "Always keep it in the fridge and eat it within 2 days. If it spent the night on the counter, throw it out."
+    },
+    {
+      "id": "agua-avena-canela",
+      "nombre": "Cinnamon Oat Water Without the Slime",
+      "gancho": "The secret is 30 seconds in the blender, not one more.",
+      "momento": "With lunch",
+      "minutos": 20,
+      "porciones": "4 glasses",
+      "ingredientes": [
+        "½ cup rolled oats (40 g)",
+        "4 cups (960 ml) very cold water",
+        "1 teaspoon ground cinnamon",
+        "1 teaspoon vanilla",
+        "2 tablespoons sugar, if you want it sweet",
+        "1 pinch of salt",
+        "1 cup ice"
+      ],
+      "pasos": [
+        "Soak the oats in 1 cup of the water for 15 minutes, in the fridge.",
+        "Blend them with that same water, the cinnamon, vanilla, sugar, and salt for 30 seconds.",
+        "Add the rest of the water and blend 5 seconds more, just to combine.",
+        "Serve over ice and stir before every glass."
+      ],
+      "truco": "The slime comes from blending too long and from warm water. With ice-cold water and a short spin there's no need to strain, so the fiber stays in your glass.",
+      "cuidado": "Keep it in the fridge and drink it within 24 hours."
+    },
+    {
+      "id": "colada-avena-maracuya",
+      "nombre": "Warm Passion Fruit Oat Drink (Colada)",
+      "gancho": "Grandma's colada, with a tart edge so it never gets cloying.",
+      "momento": "Afternoon snack",
+      "minutos": 20,
+      "porciones": "4 cups",
+      "ingredientes": [
+        "½ cup rolled oats (40 g)",
+        "4 cups (960 ml) water",
+        "1 cinnamon stick",
+        "Pulp of 3 passion fruits, or ½ cup orange juice",
+        "3 tablespoons brown sugar or grated panela",
+        "1 pinch of salt"
+      ],
+      "pasos": [
+        "Boil 3 cups of the water with the cinnamon for 5 minutes.",
+        "Blend the oats with the remaining cup of water for 30 seconds. Pour it into the pot, stirring the whole time.",
+        "Cook over low heat for 8 minutes, stirring, until it thickens and coats the spoon.",
+        "Turn off the heat. Add the brown sugar, the salt, and the passion fruit pulp pressed through a strainer.",
+        "Serve it warm, or cold over ice."
+      ],
+      "truco": "The fruit goes in with the heat off: if it boils, it turns bitter and loses its aroma."
+    },
+    {
+      "id": "sopa-avena-dorada-tomate",
+      "nombre": "Toasted Oat and Tomato Soup",
+      "gancho": "Made like Mexican noodle soup, and toasting first keeps it from going gluey.",
+      "momento": "Lunch",
+      "minutos": 30,
+      "porciones": "4 bowls",
+      "ingredientes": [
+        "¾ cup rolled oats (60 g / 2 oz)",
+        "1 tablespoon oil",
+        "3 ripe tomatoes (350 g / 12 oz)",
+        "¼ onion",
+        "1 clove garlic",
+        "5 cups (1.2 liters) unsalted chicken or vegetable broth",
+        "1 carrot, in small cubes (80 g / 3 oz)",
+        "½ teaspoon salt",
+        "1 sprig of cilantro",
+        "1 lime, quartered"
+      ],
+      "pasos": [
+        "Toast the oats in the oil over medium heat for 4 minutes, stirring the whole time, until they smell nutty.",
+        "Blend the tomatoes with the onion and garlic. Strain over the oats and cook 3 minutes, until the tomato darkens.",
+        "Add the broth, carrot, salt, and cilantro.",
+        "Cook over medium-low heat for 15 minutes, until the carrot is tender.",
+        "Serve with lime."
+      ],
+      "truco": "Oats keep drinking broth even after you turn off the heat. When you reheat it, add ½ cup of broth or water and it's as good as fresh."
+    },
+    {
+      "id": "arepitas-avena-queso",
+      "nombre": "Little Oat and Cheese Arepas",
+      "gancho": "No wheat flour, no kneading, and a crisp cheesy edge.",
+      "momento": "Dinner",
+      "minutos": 20,
+      "porciones": "4 small arepas (serves 2)",
+      "ingredientes": [
+        "1 cup rolled oats (80 g)",
+        "½ teaspoon baking powder",
+        "1 pinch of salt",
+        "1 egg",
+        "½ cup grated queso blanco or mozzarella (60 g / 2 oz)",
+        "3 tablespoons milk",
+        "1 teaspoon oil"
+      ],
+      "pasos": [
+        "Grind the oats in a dry blender for 20 seconds, until they look like flour.",
+        "Mix with the baking powder and salt. Add the egg, cheese, and milk.",
+        "Wait 5 minutes: the mixture goes from runny to moldable. Still too sticky? Add 1 tablespoon of ground oats.",
+        "With damp hands, shape 4 patties about ½ inch (1 cm) thick.",
+        "Cook them in a greased skillet, covered, over medium-low heat, 4 minutes per side."
+      ],
+      "truco": "The lid is the key: steam cooks the center without burning the edges. When they let go of the pan on their own, it's time to flip."
+    },
+    {
+      "id": "tortitas-atun-avena",
+      "nombre": "Tuna and Oat Patties",
+      "gancho": "One can of tuna feeds four.",
+      "momento": "Lunch",
+      "minutos": 35,
+      "porciones": "8 patties (serves 4)",
+      "ingredientes": [
+        "1 cup rolled oats (80 g)",
+        "½ cup (120 ml) hot water",
+        "1 can tuna in water, drained (about 120 g / 4 oz)",
+        "2 eggs",
+        "1 carrot, grated (80 g / 3 oz)",
+        "¼ onion, finely chopped",
+        "2 tablespoons chopped cilantro or parsley",
+        "½ teaspoon salt",
+        "1 pinch of pepper",
+        "2 tablespoons oil"
+      ],
+      "pasos": [
+        "Stir the oats into the hot water and wait 10 minutes: they turn soft and sticky.",
+        "Add the tuna, eggs, carrot, onion, cilantro, salt, and pepper. Mix well.",
+        "Heat half the oil over medium heat. Drop in 4 portions of ¼ cup each and flatten them to ½ inch (1 cm).",
+        "Cook 4 minutes per side, without moving them for the first 3. Repeat with the rest.",
+        "Serve with lime and salad."
+      ],
+      "truco": "If the mixture is loose, don't add more egg: stir in 2 tablespoons of oats and wait 5 minutes. Canned sardines or shredded chicken work too."
+    },
+    {
+      "id": "ensalada-crocante-avena",
+      "nombre": "Salad with Savory Oat Crunch",
+      "gancho": "Goodbye, croutons: oats with paprika, 5 minutes in a skillet.",
+      "momento": "Dinner",
+      "minutos": 15,
+      "porciones": "4 servings",
+      "ingredientes": [
+        "½ cup rolled oats (40 g)",
+        "2 tablespoons sunflower seeds or chopped peanuts",
+        "2 tablespoons olive oil",
+        "½ teaspoon paprika",
+        "½ teaspoon salt",
+        "2 tomatoes",
+        "1 cucumber",
+        "1 avocado",
+        "¼ red onion",
+        "Juice of 1 lime"
+      ],
+      "pasos": [
+        "Mix the oats with the seeds, 1 tablespoon of the oil, the paprika, and half the salt.",
+        "Toast in a skillet over medium heat for 5 minutes, stirring, until golden. Move to a plate: it crisps as it cools.",
+        "Cube the vegetables and avocado. Dress them with the lime juice and the rest of the oil and salt.",
+        "Add the crunch right before you eat."
+      ],
+      "truco": "Make a double batch of the crunch: in a tightly closed jar it keeps 2 weeks and perks up soups, rice, beans, or eggs."
+    },
+    {
+      "id": "granola-sarten-mani",
+      "nombre": "Stovetop Peanut Cinnamon Granola",
+      "gancho": "No oven: 10 minutes in a skillet and you have a jar for two weeks.",
+      "momento": "Make ahead",
+      "minutos": 35,
+      "porciones": "1 jar (about 11 servings)",
+      "ingredientes": [
+        "2 cups rolled oats (160 g)",
+        "½ cup unsalted peanuts (70 g / 2½ oz)",
+        "2 tablespoons oil",
+        "3 tablespoons honey",
+        "1 teaspoon cinnamon",
+        "1 pinch of salt",
+        "⅓ cup raisins (50 g)"
+      ],
+      "pasos": [
+        "Toast the oats and peanuts in a large skillet over medium-low heat for 5 minutes, stirring the whole time.",
+        "In a glass, mix the oil, honey, cinnamon, and salt. Pour it over the oats.",
+        "Stir 5 minutes more, until golden and smelling like cookies.",
+        "Turn off the heat, add the raisins, and spread it on a tray.",
+        "Leave it alone for 20 minutes: that's when it turns crunchy.",
+        "Store in a tightly closed jar for up to 2 weeks."
+      ],
+      "truco": "Pull it off the heat one shade before you think it's ready: it keeps browning, and honey goes from golden to bitter in seconds.",
+      "cuidado": "Contains honey: never give it to a baby under 1 year. Serve yourself ¼ cup, about 150 calories: it's easy to overdo it straight from the jar."
+    },
+    {
+      "id": "pina-caliente-crocante-avena",
+      "nombre": "Warm Pineapple with Oat Crumble",
+      "gancho": "Tastes fresh-baked, and you never turn on the oven.",
+      "momento": "Dessert",
+      "minutos": 20,
+      "porciones": "4 servings",
+      "ingredientes": [
+        "3 cups cubed pineapple (500 g / 1 lb 2 oz)",
+        "½ teaspoon cinnamon",
+        "1 tablespoon butter",
+        "½ cup rolled oats (40 g)",
+        "1 tablespoon brown sugar",
+        "1 pinch of salt",
+        "4 tablespoons cold plain yogurt"
+      ],
+      "pasos": [
+        "Cook the pineapple with the cinnamon in a wide skillet over medium-high heat for 8 minutes, until golden and almost no juice is left.",
+        "In another skillet, melt the butter. Add the oats, brown sugar, and salt.",
+        "Stir over medium heat for 5 minutes, until it smells like cookies.",
+        "Serve the pineapple warm with the crumble on top and 1 tablespoon of yogurt."
+      ],
+      "truco": "Don't cover the pineapple: with a lid it boils in its own juice and never browns. Apples, pears, or peaches work just as well."
+    }
+  ],
+  "cantidad": {
+    "titulo": "How much oatmeal a day?",
+    "texto": "A bowl takes ½ cup dry. If you're trying to lower your cholesterol, the amount studied is 3 g a day of beta-glucan, the soluble fiber in oats: about 75 g of dry oats, almost 1 cup. On average, total cholesterol dropped about 12 points. It's a help, not a replacement for your treatment.",
+    "filas": [
+      ["One bowl", "½ cup dry (40 g)"],
+      ["Cholesterol goal", "Almost 1 cup dry (75 g), over two meals"],
+      ["To cook them", "1 part oats to 2 parts water or milk"],
+      ["To soak them", "Equal parts, 6 hours in the fridge"],
+      ["For oat water", "½ cup per quart (liter)"]
+    ]
+  },
+  "evita": [
+    "Celiac disease: only oats labeled “gluten-free,” and with your doctor's okay.",
+    "Diabetes treated with insulin or pills: oats are carbs too. Choose rolled oats, check your glucose, and tell your doctor before you change your breakfast.",
+    "Kidney disease: oats contain phosphorus and potassium. Your doctor or dietitian sets the amount, and no potassium salt substitutes without permission.",
+    "Thyroid pill (levothyroxine): take it on its own, with water, and wait 30 to 60 minutes before your oats. Fiber can get in the way of absorbing it.",
+    "Slow digestion (gastroparesis), a narrowed intestine, or recent digestive surgery: ask first. And if you don't eat much fiber, start with ¼ cup and build up over two weeks, with more water: all at once, it brings gas.",
+    "This guide doesn't replace your doctor. Don't stop or cut your cholesterol or blood pressure pills because you're eating oats."
+  ],
+  "errores": [
+    "Leaving oats to soak on the counter overnight: at room temperature, bacteria that cause vomiting and diarrhea can grow, and reheating won't fix it. Always use the fridge.",
+    "Buying flavored packets as if they were the same thing: read the label. The only ingredient should be oats.",
+    "Cooking them without salt: one pinch is enough to stop them tasting like paste, even when you eat them sweet.",
+    "Blending them for two minutes: they turn slimy. 30 seconds is plenty.",
+    "Eyeballing the serving: a generous handful can be double. Measure ½ cup dry; it swells as it cooks and fills the bowl."
+  ],
+  "mito": {
+    "mito": "“Oat water on an empty stomach slims you down like the weight-loss shots.”",
+    "verdad": "There are no studies of that drink for weight loss. Whole oats help you feel full, but in trials they don't always bring weight down, and a glass of oat water has only about 10 g of oats. It doesn't work the way those drugs do. Drink it because it's tasty and cheap; if you want to feel full, eat the bowl."
+  },
+  "fuentes": [
+    { "nombre": "Harvard, The Nutrition Source – Oats", "url": "https://nutritionsource.hsph.harvard.edu/food-features/oats/" },
+    { "nombre": "PubMed – Oat processing and glycemic index: review, 2015", "url": "https://pubmed.ncbi.nlm.nih.gov/26330200/" },
+    { "nombre": "Ohio State University – Raw Oat Safety", "url": "https://cfaes.osu.edu/fact-sheet/raw-oat-safety" },
+    { "nombre": "N.C. Cooperative Extension – Overnight Oatmeal Safety", "url": "https://brunswick.ces.ncsu.edu/news/overnight-oatmeal-safety/" },
+    { "nombre": "Southern Cross University – Does the oat drink work for weight loss?", "url": "https://www.scu.edu.au/news/2026/tc-what-is-oatzempic-does-it-actually-work-for-weightloss/" },
+    { "nombre": "FDA, 21 CFR 101.81 – Soluble oat fiber and heart disease", "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-E/section-101.81" }
+  ],
+  "relacionadas": ["chia", "corazon", "sin-azucar"]
+}

@@ -1,0 +1,305 @@
+{
+  "id": "curcuma",
+  "slug": "turmeric",
+  "chip": "Turmeric",
+  "emoji": "🟠",
+  "titulo": "Turmeric: Morning or Night? What You Take It With Matters More. 9 Recipes",
+  "entrada": "First thing in the morning or at bedtime? The clock hardly matters. Here's what to take it with, how to tell it from ginger, and 9 ways to use it, from a shot to chicken and rice.",
+  "descripcion": "When to take turmeric, if powder works like fresh, the truth about black pepper and your liver, and 9 recipes: shot, tea, coffee, yellow rice and more.",
+  "portada": ["MORNING OR NIGHT?", "9 RECIPES"],
+  "respuestas": [
+    {
+      "p": "What time of day is best?",
+      "r": "With a meal, at whatever hour suits you. There's no proof that morning beats night: the only study we found had just 4 people and doesn't settle it. What dietitians do recommend is pairing it with a little healthy fat, such as avocado, peanuts, nuts or olive oil, because you absorb it better that way."
+    },
+    {
+      "p": "Does the powder work just as well?",
+      "r": "Yes, and it goes further: 1 teaspoon of powder does the job of 1 tablespoon of freshly grated root. Fresh tastes brighter and shines in juices and teas; powder works better in rice, soups and coffee. Keep it in a closed jar, away from light. If it barely smells, it's time for a new one."
+    },
+    {
+      "p": "How do I tell it apart from ginger?",
+      "r": "Scratch the skin with your fingernail. Deep orange that stains your finger means turmeric. Pale yellow with a spicy smell means ginger. On the outside, turmeric is thinner and darker, with rings; ginger is bigger and tan. They belong to the same family, which is why people mix them up."
+    },
+    {
+      "p": "Does black pepper with turmeric harm the liver?",
+      "r": "The pinch in your food isn't the problem. Nearly all published cases of liver injury involve concentrated supplements, and several of those contained piperine, a black pepper extract. You don't need the pepper anyway: studies disagree on whether it really helps you absorb turmeric."
+    },
+    {
+      "p": "Does heat activate the curcumin?",
+      "r": "It doesn't need \"activating.\" Heat helps it release more curcumin into the water, but long cooking also breaks some of it down. A 10-minute simmer, or 30 seconds in oil, is enough. No one has shown yet that your body uses more of it once it's boiled."
+    },
+    {
+      "p": "What does it really help with?",
+      "r": "The most promising results are for knee pain and stiffness from osteoarthritis, but those studies used extracts, not the spice. For everything else there isn't enough proof yet. In your kitchen it brings color, flavor and a good reason to eat more soup and more vegetables."
+    }
+  ],
+  "recetas": [
+    {
+      "id": "shot-curcuma-jengibre-naranja",
+      "nombre": "Turmeric, Ginger and Orange Shot",
+      "gancho": "Blend once and you have shots ready for 4 breakfasts.",
+      "momento": "With breakfast",
+      "minutos": 10,
+      "porciones": "4 shots (2 oz / 60 ml each)",
+      "ingredientes": [
+        "2 pieces of fresh turmeric, 2 inches each (20 g total), or 1 teaspoon ground",
+        "1 piece of fresh ginger, ¾ inch (10 g)",
+        "Juice of 2 oranges (¾ cup / 180 ml)",
+        "Juice of 1 lemon (2 tablespoons / 30 ml)",
+        "1 pinch of black pepper, if you like it"
+      ],
+      "pasos": [
+        "Wash the turmeric and ginger and scrape off the skin with a teaspoon. Slice them.",
+        "Blend them with the juices and the pepper for 1 minute on high.",
+        "Strain, pressing the pulp with a spoon to get all the juice out.",
+        "Have one shot with breakfast, ideally one with egg, cheese or avocado.",
+        "Keep the other 3 in a covered jar in the fridge for up to 3 days. Shake before pouring."
+      ],
+      "truco": "Rub a few drops of oil on your fingers before you peel the turmeric: the yellow stain will come off much more easily. Wash with soap before you pick up the knife, so it won't slip.",
+      "cuidado": "It's acidic and spicy. If you have reflux or gastritis, go for the tea instead. Rinse your mouth with water when you finish, to protect your tooth enamel."
+    },
+    {
+      "id": "infusion-curcuma-naranja-canela",
+      "nombre": "Fresh Turmeric Tea with Orange and Cinnamon",
+      "gancho": "One piece of root, a 10-minute simmer and the orange peel you were about to throw away.",
+      "momento": "Mid-afternoon",
+      "minutos": 20,
+      "porciones": "2 large cups",
+      "ingredientes": [
+        "1 piece of fresh turmeric, 2 inches (10 g), or ½ teaspoon ground",
+        "3 cups (750 ml) water",
+        "1 cinnamon stick",
+        "2 strips of orange peel, well washed",
+        "2 tablespoons whole milk or coconut milk, if you like"
+      ],
+      "pasos": [
+        "Wash the turmeric and slice it thin. You can leave the skin on.",
+        "Put it in a pot with the water, cinnamon and orange peel. Once it boils, lower the heat and time 10 minutes.",
+        "Turn off the heat, cover and wait 5 minutes. Strain.",
+        "Stir 1 tablespoon of milk into each cup to take away the earthy taste.",
+        "Have it with a handful of peanuts or walnuts: they bring the healthy fat."
+      ],
+      "truco": "Don't toss the slices. They'll give you a second, milder pot, or you can chop them into tonight's rice."
+    },
+    {
+      "id": "arroz-amarillo-pollo",
+      "nombre": "One-Pot Yellow Rice with Chicken",
+      "gancho": "The color other people get from a bouillon cube comes from one teaspoon of turmeric here.",
+      "momento": "Lunch",
+      "minutos": 50,
+      "porciones": "4 plates",
+      "ingredientes": [
+        "1 lb (500 g) boneless chicken thighs, in 1-inch pieces",
+        "1½ cups (300 g) long-grain rice",
+        "2¾ cups (650 ml) hot water",
+        "1 onion, chopped",
+        "3 garlic cloves, minced",
+        "1 carrot, diced",
+        "1 cup (150 g) peas, fresh or frozen",
+        "1 teaspoon ground turmeric",
+        "½ teaspoon ground cumin",
+        "2 tablespoons oil",
+        "1 teaspoon salt and 1 pinch of pepper",
+        "½ lemon"
+      ],
+      "pasos": [
+        "Season the chicken with the pepper and half the salt. Brown it in the oil for 5 minutes over medium-high heat.",
+        "Add the onion, garlic and carrot. Cook for 4 minutes.",
+        "Clear a space in the middle, add the turmeric and cumin, and stir for 30 seconds. Add the rice and stir for 1 minute.",
+        "Pour in the hot water and the rest of the salt. Once it boils, cover and cook for 13 minutes on the lowest heat.",
+        "Put the peas on top without stirring. Cover and cook 5 minutes more.",
+        "Turn off the heat and wait 10 minutes with the lid on. Fluff the rice with a fork and squeeze the lemon over it."
+      ],
+      "truco": "Those 30 seconds in the oil are the key: the turmeric loses its earthy taste and colors every grain. If it turns dark, it goes bitter."
+    },
+    {
+      "id": "cafe-curcuma-canela",
+      "nombre": "Turmeric Cinnamon Coffee, No Clumps",
+      "gancho": "Your usual coffee, golden and with no powder floating on top. The secret is the order.",
+      "momento": "Breakfast",
+      "minutos": 5,
+      "porciones": "1 cup",
+      "ingredientes": [
+        "¼ teaspoon ground turmeric",
+        "1 pinch of cinnamon",
+        "3 tablespoons (45 ml) whole milk, warm",
+        "1 cup (240 ml) freshly brewed coffee",
+        "1 teaspoon sugar, if you need it"
+      ],
+      "pasos": [
+        "In the empty cup, mix the turmeric and cinnamon with 1 tablespoon of the milk until there's no dry powder left.",
+        "Pour in a splash of coffee and stir.",
+        "Fill the cup with the rest of the coffee and milk.",
+        "Stir again halfway through, because the turmeric settles at the bottom."
+      ],
+      "truco": "Using a drip coffee maker? Put the turmeric and cinnamon in with the ground coffee. The aroma comes through and the grit stays in the filter.",
+      "cuidado": "If coffee gives you heartburn or palpitations, make it the same way with decaf or hot milk."
+    },
+    {
+      "id": "tortilla-papa-curcuma",
+      "nombre": "Potato and Onion Omelet, Golden Inside",
+      "gancho": "A Spanish tortilla with boiled potatoes: 2 tablespoons of oil, not half a bottle.",
+      "momento": "Sunday breakfast",
+      "minutos": 40,
+      "porciones": "4 servings",
+      "ingredientes": [
+        "3 medium potatoes (1 lb / 450 g), peeled and thinly sliced",
+        "5 eggs",
+        "1 onion, thinly sliced",
+        "½ teaspoon ground turmeric",
+        "2 tablespoons olive oil",
+        "½ teaspoon salt",
+        "1 pinch of black pepper"
+      ],
+      "pasos": [
+        "Boil the potatoes in water with half the salt for 8 minutes: tender, but still whole. Drain them well.",
+        "Meanwhile, cook the onion in 1 tablespoon of the oil for 8 minutes over medium heat. Add the turmeric and stir for 30 seconds.",
+        "Beat the eggs with the pepper and the rest of the salt. Mix them with the potatoes and onion.",
+        "Heat the rest of the oil in a 9-inch (22 cm) nonstick skillet. Pour in the mixture, cover and cook for 10 minutes on low.",
+        "Flip it with the help of a plate and cook 4 minutes more, until the center is firm."
+      ],
+      "truco": "Let the mixture sit for 5 minutes before cooking it. The potatoes soak up the egg, and the omelet won't break when you flip it.",
+      "cuidado": "The egg should be fully set, especially if you're pregnant, over 65 or have a weak immune system."
+    },
+    {
+      "id": "leche-dorada-fria-mango",
+      "nombre": "Iced Golden Milk with Mango",
+      "gancho": "The golden milk you know, but icy, thick and honey-free: the mango sweetens it.",
+      "momento": "Hot afternoon",
+      "minutos": 7,
+      "porciones": "2 glasses",
+      "ingredientes": [
+        "1 cup (250 ml) cold whole milk, or coconut beverage",
+        "1 cup (150 g) ripe mango chunks, frozen",
+        "½ teaspoon ground turmeric",
+        "¼ teaspoon cinnamon",
+        "1 pinch of black pepper, if you like it",
+        "4 ice cubes"
+      ],
+      "pasos": [
+        "Warm 3 tablespoons of the milk with the turmeric, cinnamon and pepper for 1 minute over low heat, stirring the whole time.",
+        "Pour it into the blender with the rest of the cold milk.",
+        "Add the mango and ice. Blend for 1 minute, until creamy.",
+        "Serve right away with a little cinnamon on top."
+      ],
+      "truco": "Don't skip that minute of heat: it takes away the raw, powdery taste of the turmeric. In a cold drink you really notice it.",
+      "cuidado": "Watching your sugar? Use ½ cup of mango and 2 more ice cubes."
+    },
+    {
+      "id": "sopa-lentejas-zapallo",
+      "nombre": "Lentil and Squash Soup with Turmeric",
+      "gancho": "The squash melts and thickens the broth: it tastes like there's cream in it, and there isn't.",
+      "momento": "Dinner",
+      "minutos": 50,
+      "porciones": "4 bowls",
+      "ingredientes": [
+        "1 cup (200 g) lentils, rinsed",
+        "2 cups (300 g) butternut squash or pumpkin, in ¾-inch cubes",
+        "1 onion, chopped",
+        "2 garlic cloves, minced",
+        "1 tomato, chopped",
+        "1 teaspoon ground turmeric",
+        "½ teaspoon ground cumin",
+        "2 tablespoons oil",
+        "6 cups (1.5 liters) water",
+        "1 teaspoon salt",
+        "Juice of 1 lemon",
+        "1 handful of chopped cilantro"
+      ],
+      "pasos": [
+        "Cook the onion and garlic in the oil for 4 minutes over medium heat.",
+        "Add the turmeric and cumin and stir for 30 seconds. Add the tomato and cook for 2 minutes.",
+        "Add the lentils and water. Once it boils, lower the heat, cover and cook for 20 minutes.",
+        "Add the squash and salt. Cook 15 minutes more, until the lentils are soft.",
+        "Mash a few squash cubes against the side of the pot. Turn off the heat and add the lemon and cilantro."
+      ],
+      "truco": "The lemon goes in last, with the heat off. Its vitamin C helps you use the iron in the lentils, and boiling wears it away."
+    },
+    {
+      "id": "aderezo-curcuma-limon-mostaza",
+      "nombre": "Golden Lemon Mustard Dressing",
+      "gancho": "The turmeric already comes with its healthy fat: shake the jar and your salad turns golden.",
+      "momento": "With lunch",
+      "minutos": 15,
+      "porciones": "¾ cup (6 people)",
+      "ingredientes": [
+        "6 tablespoons (90 ml) olive oil",
+        "3 tablespoons (45 ml) lemon juice",
+        "2 tablespoons (30 ml) orange juice",
+        "2 teaspoons mustard",
+        "1 teaspoon ground turmeric",
+        "¼ teaspoon salt",
+        "1 pinch of black pepper"
+      ],
+      "pasos": [
+        "Put everything except the oil in a jar with a lid. Shake until you can't see any powder.",
+        "Add the oil, close the lid and shake for 20 seconds, until it thickens.",
+        "Wait 10 minutes before serving: the turmeric hydrates and loses its rough edge.",
+        "Keep it in the fridge for up to 5 days. If the oil hardens, take it out 10 minutes early and shake."
+      ],
+      "truco": "Pour it over just-boiled potatoes while they're still hot. They soak it up and turn yellow all the way through."
+    },
+    {
+      "id": "pasta-curcuma-frasco",
+      "nombre": "Turmeric Paste to Keep in a Jar",
+      "gancho": "One teaspoon from this jar turns your milk, eggs or rice golden.",
+      "momento": "Make ahead",
+      "minutos": 15,
+      "porciones": "about 30 teaspoons",
+      "ingredientes": [
+        "¼ cup (35 g) ground turmeric",
+        "½ cup (125 ml) water, plus a little more if it gets too thick",
+        "2 tablespoons (30 ml) olive or coconut oil",
+        "¼ teaspoon black pepper, if you like it"
+      ],
+      "pasos": [
+        "Mix the turmeric with the cold water in a small pot until there are no lumps.",
+        "Cook for 7 minutes over low heat, stirring the whole time, until it pulls away from the bottom. If it dries out, add water a tablespoon at a time.",
+        "Turn off the heat and stir in the oil and pepper until glossy.",
+        "Spoon it into a clean glass jar. Let it cool, cover and refrigerate. It keeps for 1 week."
+      ],
+      "truco": "Freeze half of it in 1-teaspoon dollops on a paper-lined plate. Once they're hard, move them to a bag: they keep for 3 months and go straight into the pot.",
+      "cuidado": "Each teaspoon has almost ½ teaspoon of powder, so 1 or 2 a day is plenty. Store it in glass, because it stains plastic."
+    }
+  ],
+  "cantidad": {
+    "titulo": "How Much Turmeric a Day?",
+    "texto": "Think of it as a spice: up to 1 level teaspoon of powder a day, counting everything you eat and drink. That keeps an adult within the limit that food safety authorities use. Capsules are another story: they pack the curcumin of several teaspoons, and that's where the trouble comes from.",
+    "filas": [
+      ["Powder", "¼ to 1 teaspoon a day, in total"],
+      ["Fresh root", "1 piece, 2 inches (10 g); 2 at most"],
+      ["Shot", "1 small glass a day"],
+      ["Tea", "1 or 2 cups"],
+      ["Paste from the jar", "1 or 2 teaspoons"],
+      ["Capsules", "Only if your doctor approves"]
+    ]
+  },
+  "evita": [
+    "If you take blood thinners, such as warfarin: it may raise the risk of bleeding. Ask your doctor before having it every day, and mention it before any surgery.",
+    "If you have gallstones, bile duct problems or liver disease: no capsules, and ask before using it daily.",
+    "If you've had kidney stones, or they run in your family: turmeric contains oxalate, and supplements may raise the risk.",
+    "If you're pregnant or breastfeeding: stick to the amount used in food. Supplements may not be safe.",
+    "If you're having chemotherapy or take tacrolimus: talk to your care team, even about the turmeric you cook with.",
+    "This guide doesn't replace your doctor. If you take capsules and notice yellow skin or eyes, dark urine, nausea or unusual tiredness, stop and get medical care."
+  ],
+  "errores": [
+    "Dropping dry powder onto hot liquid: it clumps and sticks to the cup. Mix it first with a tablespoon of milk or oil.",
+    "Using a heavy hand: with more than 1 teaspoon for 4 plates, food tastes earthy and bitter. Wait a few minutes, because the color keeps building.",
+    "Burning it in the pan: 30 seconds is enough. If it turned brown, start over.",
+    "Buying no-name powder in a neon yellow: in a British review, one sample had about 10 times more lead than most of the others, possibly from an illegal dye. Go for a brand you know, or the whole root.",
+    "Swapping the spice for capsules as if they were the same: they're far more concentrated, and in that same review one contained piperine without saying so on the label."
+  ],
+  "mito": {
+    "mito": "Without black pepper, turmeric is useless.",
+    "verdad": "That idea comes from a 1998 study with 2 grams of pure curcumin, what you'd get from more than 10 teaspoons of turmeric. Two newer ones, from 2021 and 2025, saw no advantage from adding piperine, the compound in pepper. Add a pinch if you like the taste; if you don't, leave it out."
+  },
+  "fuentes": [
+    { "nombre": "NCCIH, National Institutes of Health – Turmeric: Usefulness and Safety", "url": "https://www.nccih.nih.gov/health/turmeric" },
+    { "nombre": "UK Committee on Toxicity – Turmeric and curcumin supplements: potential risks (2024)", "url": "https://www.gov.uk/government/publications/turmeric-and-curcumin-supplements/statement-on-the-potential-risk-to-human-health-of-turmeric-and-curcumin-supplements" },
+    { "nombre": "Cleveland Clinic – Turmeric Health Benefits and Side Effects", "url": "https://health.clevelandclinic.org/turmeric-health-benefits" },
+    { "nombre": "Memorial Sloan Kettering – Turmeric: medicines it interacts with", "url": "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/turmeric" },
+    { "nombre": "PMC – Morning vs. evening turmeric, a pilot study (Int J Environ Res Public Health, 2020)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7312995/" },
+    { "nombre": "PMC – Curcumin with and without piperine in 9 volunteers (iScience, 2025)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12144411/" }
+  ],
+  "relacionadas": ["jengibre", "higado", "digestion"]
+}

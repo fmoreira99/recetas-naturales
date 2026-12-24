@@ -1,0 +1,295 @@
+{
+  "id": "cebolla",
+  "slug": "onion",
+  "chip": "Onion",
+  "emoji": "🧅",
+  "titulo": "Onions Without Tears: Chill Them or Sharpen the Knife? 9 Recipes",
+  "entrada": "Raw or cooked? Red or white? Why do they sit so heavy? Short answers, what really helps with the tears, and 9 low-cost recipes from breakfast to dinner.",
+  "descripcion": "How to cut onions without crying, per a 2025 study, whether raw or cooked is better, how to tame the bite, onion-honey syrup, and 9 easy recipes.",
+  "portada": ["ONIONS, NO TEARS", "9 RECIPES"],
+  "respuestas": [
+    {
+      "p": "How do I cut onions without crying?",
+      "r": "Sharpen your knife and cut slowly. In a 2025 study, a dull blade threw off up to 40 times more droplets, and fast cutting about 4 times more. Chilling didn't help: cold onions released more liquid. (They measured droplets, not tears.) Open a window and leave the root end for last."
+    },
+    {
+      "p": "Is it better raw or cooked?",
+      "r": "Both work; let your stomach decide. Raw is sharper and can bring on heartburn. Cooked is milder and keeps much of its flavonoids, the antioxidants in onion: baking lost none, boiling lost 14 to 20%, and frying lost 33%. If you boil onions, drink the broth."
+    },
+    {
+      "p": "Red or white?",
+      "r": "For antioxidants, yellow and red come out ahead: in one study, yellow onions had 11 times the flavonoids of white ones. In the kitchen: red for salads and pickles, white for tacos and salsas, yellow for browning."
+    },
+    {
+      "p": "How do I tame the bite?",
+      "r": "Slice the onion, rub it with salt, cover it with cold water for 10 minutes, rinse, and drain. In a hurry? One minute under running water. Another option: 15 minutes in lemon juice or vinegar; red onions turn mild and pink."
+    },
+    {
+      "p": "Why do onions sit so heavy on my stomach?",
+      "r": "Blame the fructans, a fiber that ferments in the gut and causes gas. Cooking doesn't remove them: eat less, use the green part of scallions, or brown one big piece in oil and take it out: the flavor stays. If heartburn is your problem, raw onion can make it worse."
+    },
+    {
+      "p": "Does onion and honey syrup help a cough?",
+      "r": "The part with evidence is the honey: in children, it eased coughs better than giving nothing, mostly over the first 3 days. We found no good trials on the onion. Never give it to a baby under 1 year. If someone is short of breath, go to the ER."
+    }
+  ],
+  "recetas": [
+    {
+      "id": "huevos-pericos",
+      "nombre": "Colombian Eggs with Onion and Tomato",
+      "gancho": "Colombia's 15-minute scramble (huevos pericos): creamy, with no puddle on the plate.",
+      "momento": "Breakfast",
+      "minutos": 15,
+      "porciones": "2 people",
+      "ingredientes": [
+        "4 eggs",
+        "½ medium white onion (2½ oz / 75 g)",
+        "1 medium, firm tomato",
+        "1 tablespoon butter or oil",
+        "¼ teaspoon salt"
+      ],
+      "pasos": [
+        "Dice the onion. Scoop out the tomato seeds and dice the tomato the same size.",
+        "Cook the onion in the butter over medium heat for 4 minutes, until see-through.",
+        "Add the tomato and salt. Cook for 3 minutes, until no juice is left.",
+        "Lower the heat and pour in the beaten eggs. Stir slowly for 2 or 3 minutes, until they set but aren't dry."
+      ],
+      "truco": "The secret is cooking off the tomato juice before the eggs go in. Skip that and the scramble turns watery. Serve with an arepa, a tortilla, or toast."
+    },
+    {
+      "id": "cebolla-morada-encurtida",
+      "nombre": "Pickled Red Onions, Pink and Crunchy",
+      "gancho": "Keep a jar in the fridge and any taco, sandwich, or bowl of rice tastes like the weekend.",
+      "momento": "Make ahead",
+      "minutos": 45,
+      "porciones": "1 jar (about 16 oz / 500 ml)",
+      "ingredientes": [
+        "1 large red onion (9 oz / 250 g)",
+        "½ cup white or cider vinegar (120 ml)",
+        "½ cup water (120 ml)",
+        "1 tablespoon sugar",
+        "1 teaspoon salt",
+        "5 peppercorns",
+        "½ teaspoon dried oregano"
+      ],
+      "pasos": [
+        "Wash a glass jar and its lid well and rinse the jar with hot water, so it won't crack. Slice the onion into thin strips and pack them in.",
+        "Boil the vinegar with the water, sugar, salt, peppercorns, and oregano for 2 minutes.",
+        "Pour the hot liquid over the onion. Press down with a spoon until it's covered.",
+        "Wait 30 minutes and it's ready to eat. Close the jar and keep it in the fridge."
+      ],
+      "truco": "The hot liquid does two jobs: it tames the bite and draws out the color. The next day it's even better.",
+      "cuidado": "This belongs in the fridge, not the pantry: use it within 2 weeks and always take it out with a clean fork."
+    },
+    {
+      "id": "bistec-encebollado",
+      "nombre": "Juicy Steak and Onions (Bistec Encebollado)",
+      "gancho": "One skillet, 25 minutes, and a sauce that begs for rice, tortillas, or bread.",
+      "momento": "Lunch",
+      "minutos": 25,
+      "porciones": "4 people",
+      "ingredientes": [
+        "1 lb thin-cut beef steak (500 g)",
+        "2 medium onions (10 oz / 300 g), in rings",
+        "2 tablespoons oil",
+        "1 tablespoon vinegar or Worcestershire sauce",
+        "½ cup broth or water (120 ml)",
+        "½ teaspoon ground cumin",
+        "¾ teaspoon salt",
+        "¼ teaspoon pepper"
+      ],
+      "pasos": [
+        "Pat the meat dry with paper towels and add the salt, pepper, and cumin.",
+        "Get the skillet very hot with half of the oil. Sear the meat in 2 batches, 1 or 2 minutes per side. Set it aside.",
+        "Add the rest of the oil and the onions to the same skillet. Cook for 7 minutes, until the edges brown.",
+        "Add the vinegar and broth. Scrape the bottom with a spoon and let it bubble for 2 minutes.",
+        "Return the meat with its juices, give it 1 minute, and serve."
+      ],
+      "truco": "Dry meat, a very hot pan, and only a few pieces at a time. Crowd them and they steam in their own juice and turn tough."
+    },
+    {
+      "id": "ensalada-tomate-cebolla-suave",
+      "nombre": "Chilean Tomato Salad with No-Bite Onions",
+      "gancho": "Tomato, onion, and cilantro. The secret takes 10 minutes, and salt does the work.",
+      "momento": "Salad",
+      "minutos": 20,
+      "porciones": "4 people",
+      "ingredientes": [
+        "1 medium white onion (5 oz / 150 g)",
+        "4 firm tomatoes (about 1 lb / 500 g)",
+        "1 teaspoon salt",
+        "4 tablespoons chopped cilantro",
+        "2 tablespoons oil",
+        "1 tablespoon lemon juice or vinegar",
+        "1 green chili, seeded (optional)"
+      ],
+      "pasos": [
+        "Slice the onion into very thin strips. Rub it with the salt, using your hands, for 1 minute.",
+        "Cover it with cold water and wait 10 minutes. Rinse, drain, and dry it in a clean towel.",
+        "Cut the tomatoes into thin wedges.",
+        "Toss everything with the cilantro, chili, oil, and lemon juice. Taste for salt and serve right away."
+      ],
+      "truco": "Chileans call it \"amortiguar,\" or softening the blow: salt pulls out the harsh juice and water carries it away. It works for tacos and ceviche, too."
+    },
+    {
+      "id": "fugazzeta-de-sarten",
+      "nombre": "Skillet Fugazzeta: Argentine Onion Cheese Pizza",
+      "gancho": "Buenos Aires in a skillet: no oven, no yeast, and a dough that's ready in 12 minutes.",
+      "momento": "Afternoon craving",
+      "minutos": 40,
+      "porciones": "2 pizzas (4 people)",
+      "ingredientes": [
+        "1½ cups all-purpose flour (190 g)",
+        "2 teaspoons baking powder",
+        "½ teaspoon salt",
+        "⅔ cup thick plain yogurt (160 g)",
+        "1 large onion (9 oz / 250 g)",
+        "2 tablespoons oil",
+        "5 oz melting cheese, such as mozzarella (150 g)",
+        "1 teaspoon dried oregano"
+      ],
+      "pasos": [
+        "Slice the onion into thin strips and cook it in half of the oil for 8 minutes, until soft and barely golden.",
+        "Mix the flour, baking powder, salt, and yogurt. Knead for 2 minutes and rest for 10. If it's sticky, add 1 tablespoon of flour; if it cracks, 1 of water.",
+        "Divide the dough in 2 and roll out circles about 9 inches (22 cm) wide.",
+        "Cook one circle in the skillet with a few drops of oil, covered, over medium-low heat for 4 minutes.",
+        "Flip it. Add half of the cheese, onion, and oregano. Cover for 5 minutes, until the cheese melts. Repeat with the other one."
+      ],
+      "truco": "The lid is your oven: steam melts the cheese while the bottom browns. Don't lift it too soon."
+    },
+    {
+      "id": "sopa-de-cebolla",
+      "nombre": "Onion Soup with Bread and Melted Cheese",
+      "gancho": "Four onions turn sweet and dark. All they ask for is patience and low heat.",
+      "momento": "Dinner",
+      "minutos": 65,
+      "porciones": "4 bowls",
+      "ingredientes": [
+        "4 medium onions (1½ lb / 700 g)",
+        "2 tablespoons butter",
+        "1 tablespoon oil",
+        "1 tablespoon all-purpose flour",
+        "5 cups low-sodium broth (1.2 liters)",
+        "1 bay leaf",
+        "4 thick slices of toasted bread",
+        "1 cup grated melting cheese (3½ oz / 100 g)"
+      ],
+      "pasos": [
+        "Slice the onions. Cook them with the butter and oil, covered, for 10 minutes over medium heat.",
+        "Uncover, lower the heat a little, and keep going for 25 minutes. Stir often, until they're the color of caramel.",
+        "Sprinkle in the flour and stir for 1 minute.",
+        "Pour in the broth, add the bay leaf, and simmer gently for 15 minutes. Taste for salt.",
+        "Melt the cheese on the bread, in the oven or in a covered skillet. Set one toast on each bowl."
+      ],
+      "truco": "If the onions stick, add 2 tablespoons of water and scrape. That golden layer on the bottom is the flavor of the soup."
+    },
+    {
+      "id": "arroz-lentejas-cebolla-dorada",
+      "nombre": "Rice and Lentils with Golden Onions",
+      "gancho": "A pound of onions turns two humble pantry staples into a meal for 6.",
+      "momento": "Budget lunch",
+      "minutos": 65,
+      "porciones": "6 people",
+      "ingredientes": [
+        "3 medium onions (about 1 lb / 500 g)",
+        "4 tablespoons oil",
+        "1½ cups lentils (10½ oz / 300 g)",
+        "1½ cups long-grain rice (10½ oz / 300 g)",
+        "6 cups water (1.4 liters)",
+        "1½ teaspoons ground cumin",
+        "1½ teaspoons salt"
+      ],
+      "pasos": [
+        "Slice the onions. Cook them in the oil over medium heat for 25 to 30 minutes, stirring often, until deep golden.",
+        "Meanwhile, boil the lentils in the water for 15 minutes. They should still be firm. Don't pour off the water.",
+        "Add the rice, cumin, salt, and half of the onions to the lentils.",
+        "Cover and cook on low for 18 minutes. Turn off the heat and let it rest for 10 minutes with the lid on.",
+        "Fluff with a fork and pile the rest of the onions on top."
+      ],
+      "truco": "Save the darkest, crispiest onions for last: that's where the flavor is. Plain yogurt or a squeeze of lemon finishes it off."
+    },
+    {
+      "id": "mermelada-de-cebolla",
+      "nombre": "Sweet and Savory Onion Jam",
+      "gancho": "A pound of onions fits in one little jar. One spoonful changes plain bread and cheese.",
+      "momento": "For spreading",
+      "minutos": 50,
+      "porciones": "1 jar (about 8 oz / 250 ml)",
+      "ingredientes": [
+        "1 lb red onions (500 g, 3 medium)",
+        "2 tablespoons oil",
+        "¼ cup packed brown sugar (50 g)",
+        "¼ cup vinegar (60 ml)",
+        "½ teaspoon salt",
+        "¼ teaspoon pepper"
+      ],
+      "pasos": [
+        "Slice the onions into thin strips.",
+        "Cook them with the oil and salt, covered and on low, for 20 minutes. Stir now and then.",
+        "Add the sugar and pepper. Cook for 5 minutes without the lid.",
+        "Add the vinegar and keep going for 15 minutes on low, until thick and shiny.",
+        "Let it cool and spoon it into a clean jar."
+      ],
+      "truco": "It's done when you drag the spoon through and the bottom of the pot stays visible for 2 seconds.",
+      "cuidado": "This isn't a pantry preserve: it goes in the fridge and keeps for 1 week. It has sugar; with diabetes, stick to a teaspoon."
+    },
+    {
+      "id": "jarabe-cebolla-miel",
+      "nombre": "Onion-Honey Syrup for Tonight",
+      "gancho": "Grandma's syrup in a small batch: make it today, use it today and tomorrow, then toss it.",
+      "momento": "Before bed",
+      "minutos": 10,
+      "porciones": "about 8 teaspoons",
+      "ingredientes": [
+        "½ medium onion (2½ oz / 75 g)",
+        "2 tablespoons honey (40 g)",
+        "1 teaspoon lemon juice"
+      ],
+      "pasos": [
+        "Chop the onion fine and put it in a clean jar.",
+        "Cover it with the honey and lemon juice. Stir and close the jar.",
+        "Leave it in the fridge for 4 hours, not on the counter: the onion releases its juice and makes the syrup.",
+        "Strain. Adults: 1 teaspoon, up to 3 times a day. Children over 1 year: ½ teaspoon before bed."
+      ],
+      "truco": "Can't stand the taste? What's been studied is the honey: 1 teaspoon on its own before bed works, too.",
+      "cuidado": "Never for babies under 1 year, because of the honey. Keep 2 days in the fridge. With diabetes, count it as sugar. If a cough lasts over 10 days, brings up blood, or you're short of breath, see a doctor."
+    }
+  ],
+  "cantidad": {
+    "titulo": "How much onion a day?",
+    "texto": "There's no official dose: it counts as a vegetable. The WHO recommends at least 400 g (14 oz) of fruit and vegetables a day, and half a medium onion adds about 75 g (2½ oz). If you eat it raw, start small and see how it sits.",
+    "filas": [
+      ["Raw", "2 or 3 tablespoons per meal"],
+      ["Cooked", "½ to 1 medium onion"],
+      ["Pickled", "2 tablespoons (has salt and sugar)"],
+      ["Honey syrup, adults", "1 teaspoon, up to 3 times a day"],
+      ["Already chopped, in the fridge", "Covered, up to 7 days"]
+    ]
+  },
+  "evita": [
+    "If you have heartburn or reflux: raw onion can make it worse. Try it cooked or leave it out.",
+    "If you have irritable bowel syndrome: the fructans in onions cause gas and pain. Use the green part of scallions and ask a dietitian for help.",
+    "Babies under 1 year: no honey syrup, not even a drop.",
+    "A cough that lasts more than 10 days, or comes with blood, fever, or wheezing: see a doctor. Trouble breathing is an emergency.",
+    "If you take medicine, are pregnant, or have a chronic condition, check before using onion as a remedy. This guide doesn't replace your doctor."
+  ],
+  "errores": [
+    "Peeling off too many layers: the outer ones have the most flavonoids. Remove only the dry skin.",
+    "Rushing the browning on high heat: it burns outside and stays raw inside. To turn sweet, it needs about 30 minutes on medium-low.",
+    "Leaving it chopped on the counter: cover it and keep it in the fridge, up to 7 days.",
+    "Giving leftovers with onion to the dog or cat: the FDA lists it among the foods that are dangerous for pets."
+  ],
+  "mito": {
+    "mito": "A cut onion in the bedroom traps viruses, and yesterday's chopped onion is poisonous.",
+    "verdad": "Neither one is true. There's no evidence that an onion absorbs germs from the air: flu passes from person to person. And chopped onion, covered and cold, is fine for up to 7 days. What can make you sick is leaving cut food at room temperature for hours."
+  },
+  "fuentes": [
+    { "nombre": "Cornell University – The droplets that fly when you cut an onion, 2025 study (arXiv)", "url": "https://arxiv.org/abs/2505.06016" },
+    { "nombre": "PubMed – How much onions lose when fried, boiled, or baked (J Agric Food Chem, 2008)", "url": "https://pubmed.ncbi.nlm.nih.gov/18759442/" },
+    { "nombre": "PubMed – Differences among yellow, red, and white onions (J Agric Food Chem, 2004)", "url": "https://pubmed.ncbi.nlm.nih.gov/15506817/" },
+    { "nombre": "Cochrane – Honey for acute cough in children", "url": "https://www.cochrane.org/evidence/CD007094_honey-acute-cough-children" },
+    { "nombre": "Monash University – Cooking with onion and garlic if you have irritable bowel syndrome", "url": "https://www.monashfodmap.com/blog/cooking-with-onion-and-garlic-myths-and/" },
+    { "nombre": "PubMed – Raw onions and reflux (Am J Gastroenterol, 1990)", "url": "https://pubmed.ncbi.nlm.nih.gov/2327378/" }
+  ],
+  "relacionadas": ["ajo", "digestion", "limon"]
+}

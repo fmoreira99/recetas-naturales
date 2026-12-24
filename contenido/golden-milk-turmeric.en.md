@@ -18,5 +18,5 @@ pasos:
   - "Stir for 5 minutes without letting it boil."
   - "Turn off the heat and add the honey."
   - "Serve in your favorite mug."
-consejo: "The pinch of black pepper is the secret. Do not skip it."
+consejo: "The pinch of pepper may help your body absorb turmeric, though studies disagree. The fat in the milk is the part worth keeping. Honey is not safe for babies under 1 year."
 ---

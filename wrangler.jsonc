@@ -1,11 +1,8 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "recetas-naturales",
+  "name": "natures-daily-finds",
+  "pages_build_output_dir": "dist",
   "compatibility_date": "2026-12-16",
-  "observability": {
-    "enabled": true
-  },
-  "assets": {
-    "directory": "dist"
-  }
+  // Contador de visitas gratis (functions/v.js). Sin cookies.
+  "analytics_engine_datasets": [{ "binding": "VISITAS", "dataset": "visitas_recetas" }]
 }

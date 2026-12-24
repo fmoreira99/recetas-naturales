@@ -1,0 +1,316 @@
+{
+  "id": "aguacate",
+  "slug": "aguacate",
+  "chip": "Aguacate",
+  "emoji": "🥑",
+  "titulo": "¿Medio aguacate al día o entero? 9 recetas y cómo evitar que se ponga negro",
+  "entrada": "Medio aguacate (palta) basta para casi todos, y dejar la semilla en el guacamole no evita que se ponga negro. Aquí está lo que sí funciona y 9 recetas para no tirar ninguno.",
+  "descripcion": "Cuánto aguacate comer al día, si engorda, cómo madurarlo o frenarlo, y 9 recetas: tostada, salsa verde, palta rellena, locro y mousse de chocolate.",
+  "portada": ["¿MEDIO O ENTERO?", "9 RECETAS"],
+  "fotoPortada": "Real appetizing food photography, one ripe avocado cut in half with the seed still in one half, bright green creamy flesh, a lime wedge and a pinch of coarse salt beside it, tiny water droplets on the dark bumpy skin, soft window light from the side, deep dark green background, shallow depth of field, clean empty space above the avocado, no text, no people, no hands",
+  "respuestas": [
+    {
+      "p": "¿Un cuarto, medio o entero al día?",
+      "r": "Medio al día es buena medida para la mayoría: de 120 a 160 calorías y unos 5 gramos de fibra. Si cuidas el peso, quédate en un tercio. Uno entero también cabe, siempre que reemplace otra grasa y no se sume a ella."
+    },
+    {
+      "p": "¿El aguacate engorda?",
+      "r": "Por sí solo, no. En un estudio con unas mil personas de cintura ancha, la mitad comió uno grande al día durante 6 meses y su peso cambió igual que el de los demás. Eso sí: uno grande ronda las 300 calorías. Úsalo en lugar de la mantequilla o la mayonesa, no encima."
+    },
+    {
+      "p": "¿Ayuda con el colesterol?",
+      "r": "Un poco. En un estudio que pagó la propia industria del aguacate, uno al día durante 6 meses bajó el LDL (el «malo») apenas 2 o 3 puntos. Rinde más cuando saca del plato la mantequilla, el queso o los embutidos. No reemplaza las pastillas que te recetaron."
+    },
+    {
+      "p": "¿Cómo evito que se ponga negro?",
+      "r": "Limón en la pulpa, plástico bien pegado y al refrigerador (nevera, heladera): aguanta más o menos un día. La parte oscura se puede comer; si no te gusta, raspa la capa de arriba. Nunca lo guardes en agua: ahí se multiplican las bacterias."
+    },
+    {
+      "p": "¿Cómo lo maduro rápido o lo freno?",
+      "r": "Sobre la mesa tarda 2 o 3 días; en una bolsa de papel con un plátano (banano), menos. Cuando ceda al apretarlo suave, pásalo entero al refrigerador y ganas uno o dos días. ¿Maduraron todos juntos? Congélalos en cubos: es la última receta."
+    },
+    {
+      "p": "¿Se puede comer la semilla?",
+      "r": "Mejor no. No hay suficientes estudios en personas que demuestren que es segura, ni en polvo ni en té. Además amarga y puede caer pesada. Lo bueno está en la pulpa; la semilla (hueso, pepa), a la maceta."
+    }
+  ],
+  "recetas": [
+    {
+      "id": "tostada-aguacate-huevo",
+      "nombre": "Tostada de aguacate con huevo y limón",
+      "gancho": "Medio aguacate por persona: la medida justa en un desayuno que sí llena.",
+      "momento": "Desayuno",
+      "minutos": 15,
+      "porciones": "2 personas",
+      "ingredientes": [
+        "2 huevos",
+        "2 rebanadas grandes de pan integral (o 2 tostadas de maíz)",
+        "1 aguacate (palta) maduro",
+        "2 cucharaditas de jugo de limón",
+        "1 pizca de sal",
+        "4 rodajas de tomate (jitomate)",
+        "1 cucharada de ajonjolí (sésamo) o semillas de girasol"
+      ],
+      "pasos": [
+        "Hierve agua, baja los huevos con una cuchara y cuenta 10 minutos para yema firme (7 para yema cremosa).",
+        "Pásalos a agua fría 2 minutos y pélalos.",
+        "Mientras tanto, tuesta el pan hasta que quede bien dorado.",
+        "Aplasta el aguacate con el limón y la sal. Deja algunos trocitos enteros.",
+        "Unta el pan, pon encima el tomate y el huevo partido, y termina con las semillas."
+      ],
+      "truco": "Mezcla el limón con el aguacate antes de untarlo, no lo eches por encima: sazona parejo, necesitas menos sal y tarda más en oscurecerse.",
+      "cuidado": "Desde los 65 años, en el embarazo, con diabetes o con las defensas bajas, come la yema firme.",
+      "foto": "Real food photography, close-up of a thick slice of toasted whole wheat bread spread with chunky mashed avocado, two tomato slices and a halved boiled egg with a golden yolk on top, sesame seeds sprinkled, lime wedge beside it, rustic ceramic plate, soft morning window light, dark green background, no text, no people"
+    },
+    {
+      "id": "licuado-aguacate-platano",
+      "nombre": "Licuado cremoso de aguacate y plátano",
+      "gancho": "En Brasil el aguacate se toma dulce, con leche. Aquí endulza el plátano, no el azúcar.",
+      "momento": "Merienda",
+      "minutos": 5,
+      "porciones": "2 vasos",
+      "ingredientes": [
+        "½ aguacate maduro y frío",
+        "1 plátano (banano, guineo) maduro, mejor si está congelado",
+        "1½ tazas (360 ml) de leche fría, de vaca o vegetal",
+        "1 cucharadita de jugo de limón",
+        "½ cucharadita de vainilla",
+        "4 cubos de hielo"
+      ],
+      "pasos": [
+        "Pon la leche en la licuadora y encima el plátano en trozos, el aguacate, el limón y la vainilla.",
+        "Licúa 1 minuto, hasta que no quede ningún grumo.",
+        "Agrega el hielo y licúa 15 segundos más.",
+        "Sirve enseguida, bien frío."
+      ],
+      "truco": "La leche va primero: así las cuchillas agarran y no peleas con la mezcla. Si queda muy espeso, suma 2 cucharadas de leche.",
+      "foto": "Real food photography, close-up of a tall glass filled with a thick pale green avocado banana smoothie, creamy frothy top, a few banana slices and half an avocado beside the glass, light condensation, natural side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "sopa-fria-aguacate-pepino",
+      "nombre": "Sopa fría de aguacate y pepino",
+      "gancho": "Diez minutos, licuadora y nada de fuego: para cuando hace tanto calor que no dan ganas de cocinar.",
+      "momento": "Almuerzo de calor",
+      "minutos": 10,
+      "porciones": "4 tazas",
+      "ingredientes": [
+        "1 aguacate grande y maduro",
+        "1 pepino mediano (unos 250 g), pelado",
+        "1 taza (240 ml) de yogur natural sin azúcar",
+        "1 taza (240 ml) de agua muy fría",
+        "2 cucharadas de jugo de limón",
+        "½ diente de ajo",
+        "8 hojas de hierbabuena (menta) o cilantro",
+        "½ cucharadita de sal",
+        "1 cucharadita de aceite de oliva, para servir"
+      ],
+      "pasos": [
+        "Aparta un trozo de pepino y pícalo en cubitos para decorar.",
+        "Licúa el resto del pepino con el agua, el limón, el ajo, la hierbabuena y la sal, 1 minuto.",
+        "Agrega el aguacate y el yogur. Licúa 30 segundos, hasta que quede cremosa.",
+        "Sirve bien fría, con los cubitos de pepino y unas gotas de aceite."
+      ],
+      "truco": "Mete los platos 10 minutos al congelador antes de servir: la sopa llega fría hasta la última cucharada.",
+      "foto": "Real food photography, close-up of a white ceramic bowl of silky pale green chilled avocado cucumber soup, topped with tiny cucumber cubes, mint leaves and a few drops of olive oil, light condensation on the bowl, bright soft daylight, deep green background, no text, no people"
+    },
+    {
+      "id": "palta-rellena-atun",
+      "nombre": "Palta rellena de atún, a la peruana",
+      "gancho": "Así se almuerza en Lima sin prender el fuego: una lata de atún, medio aguacate y diez minutos.",
+      "momento": "Almuerzo rápido",
+      "minutos": 10,
+      "porciones": "2 personas",
+      "ingredientes": [
+        "1 aguacate (palta) grande, maduro pero firme",
+        "1 lata de atún en agua (unos 120 g escurrido)",
+        "2 cucharadas de yogur natural (o 1 de mayonesa)",
+        "¼ de taza de choclo (elote, maíz) cocido",
+        "½ tomate (jitomate) sin semillas, en cubitos",
+        "2 cucharadas de cebolla morada picada fina",
+        "1 cucharada de jugo de limón",
+        "1 pizca de pimienta",
+        "4 hojas de lechuga"
+      ],
+      "pasos": [
+        "Enjuaga la cebolla picada en agua fría y escúrrela: así pierde lo picante.",
+        "Mezcla el atún, el yogur, el choclo, el tomate, la cebolla, la pimienta y la mitad del limón.",
+        "Lava el aguacate, pártelo a lo largo y saca la semilla con una cuchara.",
+        "Pela las mitades con cuidado y mójalas con el resto del limón.",
+        "Ponlas sobre la lechuga y rellénalas."
+      ],
+      "truco": "Rebana una lámina fina de la base de cada mitad: queda plana y no rueda por el plato.",
+      "foto": "Real food photography, close-up of a peeled avocado half filled with creamy tuna salad with corn kernels, diced tomato and red onion, sitting on crisp lettuce leaves on a white plate, lime wedge, bright natural light, dark navy background, no text, no people"
+    },
+    {
+      "id": "locro-papa-aguacate",
+      "nombre": "Locro de papa con queso y aguacate",
+      "gancho": "La sopa espesa de la sierra ecuatoriana: el aguacate entra al final, nunca a la olla.",
+      "momento": "Noche de frío",
+      "minutos": 45,
+      "porciones": "5 platos hondos",
+      "ingredientes": [
+        "1 kg de papas (patatas), peladas y en trozos de 3 cm",
+        "1 cucharada de aceite",
+        "1 cebolla mediana picada",
+        "2 dientes de ajo picados",
+        "½ cucharadita de comino",
+        "1 cucharadita de achiote en polvo o pimentón dulce",
+        "¾ de cucharadita de sal",
+        "5 tazas (1,2 litros) de agua caliente",
+        "1 taza (240 ml) de leche",
+        "120 g de queso fresco en cubitos",
+        "1 aguacate en rodajas",
+        "2 cucharadas de cilantro picado"
+      ],
+      "pasos": [
+        "Sofríe la cebolla en el aceite a fuego medio, 5 minutos. Suma el ajo, el comino, el achiote y la sal, y revuelve 1 minuto.",
+        "Agrega las papas y muévelas 2 minutos para que tomen color.",
+        "Cubre con el agua caliente, tapa y cocina 25 minutos, hasta que las papas se rompan solas.",
+        "Aplasta la mitad de las papas dentro de la olla: eso espesa la sopa.",
+        "Baja el fuego, agrega la leche y el queso, y calienta 4 minutos sin que hierva. Prueba la sal: el queso ya trae.",
+        "Sirve y pon encima el aguacate y el cilantro."
+      ],
+      "truco": "Usa papas harinosas, de las que sirven para puré. Y no hiervas el aguacate: con mucho calor se pone amargo.",
+      "cuidado": "Papa y aguacate suman mucho potasio. Con enfermedad renal, pregunta antes a tu nutricionista.",
+      "foto": "Real food photography, close-up of a rustic clay bowl of thick golden Ecuadorian potato soup with melting cubes of white fresh cheese, avocado slices fanned on top and chopped cilantro, gentle steam rising, warm evening light, dark wooden table, dark green background, no text, no people"
+    },
+    {
+      "id": "salsa-verde-aguacate",
+      "nombre": "Salsa verde de aguacate y tomatillo",
+      "gancho": "El ácido del tomatillo y del limón la mantiene verde más tiempo que un guacamole.",
+      "momento": "Salsa",
+      "minutos": 10,
+      "porciones": "1½ tazas",
+      "ingredientes": [
+        "4 tomatillos (tomate verde de cáscara), unos 200 g",
+        "1 aguacate maduro",
+        "1 chile verde (ají), sin semillas si la quieres suave",
+        "½ taza de cilantro",
+        "½ diente de ajo",
+        "1 cucharada de jugo de limón",
+        "¼ de taza (60 ml) de agua",
+        "½ cucharadita de sal"
+      ],
+      "pasos": [
+        "Quita la cáscara a los tomatillos y lávalos hasta que no queden pegajosos.",
+        "Licúa los tomatillos, el chile, el ajo, el cilantro, el limón, el agua y la sal, 30 segundos.",
+        "Agrega el aguacate y licúa hasta que quede cremosa.",
+        "Pásala a un frasco, pega plástico a la superficie y guárdala en el refrigerador. Úsala en 2 o 3 días."
+      ],
+      "truco": "¿No consigues tomatillo? Usa 1 tomate verde común y 2 cucharadas de vinagre blanco: queda parecida a la guasacaca venezolana.",
+      "foto": "Real food photography, close-up of a small glass jar of bright green creamy avocado tomatillo salsa with a spoon lifting some of it, whole tomatillos, a green chile and cilantro sprigs around, a warm corn tortilla at the edge, natural side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "ensalada-aguacate-naranja",
+      "nombre": "Ensalada de aguacate, naranja y cebolla morada",
+      "gancho": "Dulce, fresca y crujiente: el jugo de la naranja es el aderezo y además cuida el color.",
+      "momento": "Cena ligera",
+      "minutos": 10,
+      "porciones": "2 personas",
+      "ingredientes": [
+        "2 naranjas",
+        "1 aguacate firme, en cubos",
+        "¼ de cebolla morada en tiras finas",
+        "2 tazas de lechuga, berro o rúcula",
+        "2 cucharadas de maní (cacahuate) tostado o semillas de calabaza",
+        "1 cucharada de aceite de oliva",
+        "1 pizca de sal y pimienta"
+      ],
+      "pasos": [
+        "Remoja la cebolla 5 minutos en agua fría y escúrrela.",
+        "Pela las naranjas a cuchillo, sin la parte blanca, y rebánalas sobre un tazón para no perder el jugo.",
+        "Agrega el aguacate y báñalo con ese jugo.",
+        "Suma la cebolla, las hojas, el aceite, la sal y la pimienta. Mezcla suave, con las manos.",
+        "Echa el maní justo antes de comer, para que cruja."
+      ],
+      "truco": "Escoge la naranja más pesada para su tamaño: trae más jugo, y aquí el jugo es casi todo el aderezo.",
+      "foto": "Real food photography, close-up of a salad with juicy orange rounds, avocado cubes, thin purple onion strips, green leaves and toasted peanuts on a dark ceramic plate, glossy citrus juice, fresh bright side light, dark green background, no text, no people"
+    },
+    {
+      "id": "mousse-chocolate-aguacate",
+      "nombre": "Mousse de chocolate con aguacate, sin azúcar añadida",
+      "gancho": "Bien fría y con cacao, nadie adivina que lleva aguacate.",
+      "momento": "Postre",
+      "minutos": 15,
+      "porciones": "4 vasitos",
+      "ingredientes": [
+        "1 aguacate grande, muy maduro",
+        "1 plátano (banano) muy maduro",
+        "¼ de taza (40 g) de pasas sin semilla",
+        "¼ de taza (60 ml) de leche",
+        "4 cucharadas de cacao puro, sin azúcar",
+        "½ cucharadita de vainilla",
+        "1 pizca de sal"
+      ],
+      "pasos": [
+        "Remoja las pasas 10 minutos en agua caliente y escúrrelas.",
+        "Licúa las pasas con la leche y el plátano, hasta que no queden trozos.",
+        "Agrega el aguacate, el cacao, la vainilla y la sal. Licúa 1 minuto y baja con una espátula lo que se pegue.",
+        "Reparte en 4 vasitos y enfría 30 minutos en el refrigerador."
+      ],
+      "truco": "No te saltes la sal ni el frío: la pizca de sal realza el cacao y los 30 minutos apagan el sabor a aguacate.",
+      "cuidado": "Sin azúcar añadida no es sin azúcar: el plátano y las pasas traen la suya. Con diabetes, un solo vasito, después de comer.",
+      "foto": "Real food photography, close-up of a small glass cup of dark glossy chocolate avocado mousse with a silky swirl on top, dusted with cocoa powder, one raspberry, half an avocado softly blurred behind, moody side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "cubos-aguacate-congelado",
+      "nombre": "Cubos de aguacate para el congelador",
+      "gancho": "Para cuando maduran todos el mismo día: así duran 3 meses y no se tira ninguno.",
+      "momento": "Para guardar",
+      "minutos": 10,
+      "porciones": "12 cubos",
+      "ingredientes": [
+        "2 aguacates maduros",
+        "1 cucharada de jugo de limón",
+        "1 bandeja limpia para cubos de hielo"
+      ],
+      "pasos": [
+        "Lava los aguacates por fuera antes de abrirlos.",
+        "Aplasta la pulpa con el limón hasta tener un puré liso.",
+        "Llena la bandeja, alisa y tapa con plástico pegado al puré.",
+        "Congela toda la noche. Pasa los cubos a una bolsa, sácale el aire y anota la fecha.",
+        "Usa 2 o 3 cubos sin descongelar en licuados y salsas. Para untar, descongélalos en el refrigerador."
+      ],
+      "truco": "La medida es 1 cucharada de limón por cada 2 aguacates. Y congélalo en puré: en rodajas se descongela aguado.",
+      "foto": "Real food photography, close-up of an ice cube tray filled with smooth bright green avocado puree cubes, a few frosty cubes popped out in front, lime half beside it, cool clean light, dark navy background, no text, no people"
+    }
+  ],
+  "cantidad": {
+    "titulo": "¿Cuánto aguacate al día?",
+    "texto": "Medio aguacate mediano tiene de 120 a 160 calorías. Un estudio siguió 30 años a más de 110 mil personas: quienes comían al menos dos mitades por semana tuvieron un riesgo 16 % menor de enfermedad del corazón y las arterias. No prueba que sea solo por el aguacate, pero la pista es clara: ayuda más cuando reemplaza a la mantequilla, el queso o los embutidos.",
+    "filas": [
+      ["Si cuidas el peso", "⅓ al día (unas 80 calorías)"],
+      ["Para la mayoría", "½ al día"],
+      ["Uno entero", "Solo si reemplaza otra grasa (240 calorías o más)"],
+      ["Lo mínimo con menos riesgo en ese estudio", "2 mitades por semana"],
+      ["Con enfermedad renal", "Lo que indique tu nutricionista"]
+    ]
+  },
+  "evita": [
+    "Si tomas warfarina (anticoagulante): el aguacate tiene vitamina K. Avisa a tu médico y come siempre una cantidad parecida, sin cambios bruscos.",
+    "Si tienes enfermedad renal o el potasio alto: medio aguacate trae de 360 a 490 mg de potasio según el tamaño, tanto como un plátano. Tu nutricionista decide cuánto.",
+    "Si eres alérgico al látex: el aguacate también puede darte reacción. Si te pica la boca o te salen ronchas, deja de comerlo y consulta.",
+    "Si tienes colon irritable: en porciones grandes puede dar gases y dolor. Prueba primero con 2 cucharadas.",
+    "Esta guía informa y no reemplaza a tu médico. Si tomas medicinas a diario, estás embarazada o sigues una dieta indicada, pregúntale antes de cambiarla."
+  ],
+  "errores": [
+    "Guardarlo en agua para que no se oscurezca: la FDA lo desaconseja, porque la listeria de la cáscara puede multiplicarse y pasar a la pulpa.",
+    "Cortarlo sin lavarlo: el cuchillo arrastra a la pulpa lo que hay en la cáscara.",
+    "Sacar la semilla a golpe de cuchillo: si resbala, el corte va a la mano. Usa una cuchara.",
+    "Hervirlo o freírlo mucho rato: amarga. Agrégalo al final, ya en el plato.",
+    "Sumarlo a la mantequilla, el queso y la mayonesa en vez de ponerlo en su lugar."
+  ],
+  "mito": {
+    "mito": "Dejar la semilla dentro del guacamole evita que se ponga negro.",
+    "verdad": "Solo protege el pedacito que toca, porque le tapa el aire. El resto se oscurece igual. Lo que funciona es limón, plástico pegado a la superficie y frío. ¿Ya se oscureció? Retira la capa de arriba: lo de abajo sigue bueno."
+  },
+  "fuentes": [
+    { "nombre": "Harvard T.H. Chan, The Nutrition Source – Avocados (en inglés)", "url": "https://nutritionsource.hsph.harvard.edu/avocados/" },
+    { "nombre": "PubMed – Un aguacate al día durante 6 meses, ensayo con 1008 personas (J Am Heart Assoc, 2022, en inglés)", "url": "https://pubmed.ncbi.nlm.nih.gov/35861827/" },
+    { "nombre": "Cleveland Clinic – How to Safely Store Avocados (No Water Required!) (en inglés)", "url": "https://health.clevelandclinic.org/how-to-store-avocados-safely" },
+    { "nombre": "Cleveland Clinic – Why Avocados Are So Good for You (en inglés)", "url": "https://health.clevelandclinic.org/can-you-eat-too-much-avocado" },
+    { "nombre": "Poison Control (EE. UU.) – Are Avocado Pits Safe to Eat? (en inglés)", "url": "https://www.poison.org/articles/are-avocado-pits-safe-to-eat" },
+    { "nombre": "National Kidney Foundation – Avocados (en inglés)", "url": "https://www.kidney.org/kidney-topics/avocados" }
+  ],
+  "relacionadas": ["corazon", "sin-azucar", "limon"]
+}

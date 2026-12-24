@@ -1,0 +1,314 @@
+{
+  "id": "ajo",
+  "slug": "ajo",
+  "chip": "Ajo",
+  "emoji": "🧄",
+  "titulo": "Ajo: el truco de los 10 minutos, cuántos dientes al día y 9 recetas",
+  "entrada": "Si picas el ajo y lo echas enseguida a la olla, pierdes parte de lo bueno. Espera 10 minutos: aquí está el porqué, la medida diaria y 9 recetas baratas.",
+  "descripcion": "Por qué esperar 10 minutos antes de cocinar el ajo, cuántos dientes al día, qué hacer con el aliento, cómo guardarlo sin riesgo y 9 recetas fáciles.",
+  "portada": ["ESPERA 10 MINUTOS", "9 RECETAS CON AJO"],
+  "fotoPortada": "Hero shot of one whole garlic head with a few peeled cloves and a small mound of freshly chopped garlic on a dark slate board, crisp fresh texture, dramatic side light, deep navy background, real appetizing food photography, no text, no people",
+  "respuestas": [
+    {
+      "p": "¿Por qué hay que esperar 10 minutos?",
+      "r": "Para que la alicina se forme antes de tocar el fuego. Es el compuesto más estudiado del ajo y nace al picarlo, gracias a una enzima que el calor apaga. Si esperas 10 minutos, ya está hecha. En laboratorio, ese reposo conservó parte de lo que se perdía al calentarlo enseguida."
+    },
+    {
+      "p": "¿Crudo, en comidas o en ayunas?",
+      "r": "Con comida. En ayunas no tiene ventaja probada, y mucho ajo crudo con el estómago vacío puede caerte mal. Crudo es más fuerte. Cocinado también sirve: pícalo, espera 10 minutos y échalo al final. En laboratorio aguantó bien hasta 3 minutos de calor."
+    },
+    {
+      "p": "¿Cuántos dientes al día?",
+      "r": "De 1 a 2 dientes (unos 4 g): es lo que se considera seguro para un adulto sano. Si nunca lo comes crudo, empieza con medio. Más no es mejor: irrita el estómago y, en grandes cantidades, favorece el sangrado."
+    },
+    {
+      "p": "¿Sirve el ajo con miel en ayunas?",
+      "r": "Como gusto, sí; como remedio, no está probado. Una cucharadita, mejor con comida. No dejes ajo crudo dentro de la miel: puede causar botulismo. La Universidad Estatal de Oregón solo da por segura la miel calentada con el ajo y colada. No es para menores de 1 año, embarazadas ni personas con defensas bajas."
+    },
+    {
+      "p": "¿Cómo se quita el aliento a ajo?",
+      "r": "Come enseguida manzana cruda, lechuga o unas hojas de menta: en una prueba con personas bajaron todos los olores del ajo. El yogur natural atrapó el 99 % en laboratorio, aunque falta probarlo en gente. El té verde no ayudó."
+    },
+    {
+      "p": "¿Por qué se pone verde o azul?",
+      "r": "Es una reacción natural del ajo con el ácido del vinagre o del limón, más común en ajos tiernos. Se puede comer sin problema. El moho es otra cosa: si ves pelusa, está blando o huele mal, tíralo."
+    }
+  ],
+  "recetas": [
+    {
+      "id": "tostada-tomate-ajo",
+      "nombre": "Tostada con tomate y ajo frotado",
+      "gancho": "El ajo no se pica: se frota sobre el pan caliente y se derrite ahí mismo.",
+      "momento": "Desayuno",
+      "minutos": 10,
+      "porciones": "2 personas (4 tostadas)",
+      "ingredientes": [
+        "4 rebanadas de pan del día anterior",
+        "2 tomates (jitomates) bien maduros, unos 250 g",
+        "1 diente de ajo grande, pelado",
+        "2 cucharadas de aceite de oliva",
+        "¼ de cucharadita de sal"
+      ],
+      "pasos": [
+        "Corta los tomates por la mitad y rállalos por el lado grueso. Tira la piel y mezcla la pulpa con la sal.",
+        "Tuesta el pan en una sartén o comal, 3 minutos por lado, hasta que quede dorado y áspero.",
+        "Frota el diente de ajo crudo sobre el pan caliente, 3 o 4 pasadas por rebanada.",
+        "Reparte el tomate, rocía el aceite y come enseguida, antes de que el pan se ablande."
+      ],
+      "truco": "El pan bien tostado funciona como rallador. Con 3 pasadas sabe a ajo; con 10, pica. Si quieres un desayuno completo, ponle encima un huevo o queso fresco.",
+      "foto": "Toasted rustic bread slices rubbed with garlic and topped with fresh grated tomato and shiny olive oil, on a wooden board with one garlic clove beside, soft morning light, real food photography, close-up, no text, no people"
+    },
+    {
+      "id": "gazpacho-para-beber",
+      "nombre": "Gazpacho frío para beber en vaso",
+      "gancho": "Cinco vasos de verdura fresca. Un solo diente de ajo les da todo el carácter.",
+      "momento": "Mediodía con calor",
+      "minutos": 15,
+      "porciones": "5 vasos",
+      "ingredientes": [
+        "1 kg de tomates (jitomates) muy maduros",
+        "1 pepino mediano (200 g), pelado",
+        "½ pimiento verde (morrón, pimentón)",
+        "1 diente de ajo pequeño",
+        "3 cucharadas de aceite de oliva",
+        "2 cucharadas de vinagre",
+        "1 cucharadita de sal",
+        "½ taza de agua fría (120 ml)"
+      ],
+      "pasos": [
+        "Pica el ajo y déjalo reposar mientras cortas en trozos el tomate, el pepino y el pimiento.",
+        "Licúa todo, menos el aceite, durante 2 minutos.",
+        "Con la licuadora encendida, agrega el aceite en un hilo fino.",
+        "Cuela si lo quieres más suave y enfría 1 hora en el refrigerador.",
+        "Agita y sirve en vaso, solo o con cubitos de pepino."
+      ],
+      "truco": "El aceite va al final y en hilo: la mezcla se vuelve cremosa y anaranjada sin una gota de crema.",
+      "cuidado": "Guárdalo en frío y termínalo en 2 días: el ajo crudo se vuelve más fuerte con las horas.",
+      "foto": "Tall glass of creamy orange-red gazpacho topped with tiny cucumber cubes and a thread of olive oil, condensation on the glass, ripe tomatoes and a garlic clove behind, real food photography, close-up, no text, no people"
+    },
+    {
+      "id": "miel-ajo-4-dias",
+      "nombre": "Miel con ajo para 4 días, no para meses",
+      "gancho": "El frasco de la abuela, pero seguro: la miel se calienta con el ajo, se cuela y va al frío.",
+      "momento": "Con el desayuno",
+      "minutos": 35,
+      "porciones": "unas 8 cucharaditas",
+      "ingredientes": [
+        "2 dientes de ajo (unos 8 g)",
+        "3 cucharadas de miel (60 g)",
+        "1 frasco de vidrio pequeño con tapa"
+      ],
+      "pasos": [
+        "Pela el ajo, pícalo fino y espera 10 minutos. Mientras, lava el frasco y la tapa con agua caliente y jabón, y sécalos muy bien.",
+        "Pon el ajo y la miel en una taza de metal o de vidrio que aguante el calor. Métela en una olla con 3 cm de agua.",
+        "Calienta. Cuando el agua haga burbujas suaves, cuenta 15 minutos y revuelve de vez en cuando. La miel debe pasar de 60 °C (140 °F), pero sin hervir.",
+        "Cuela la miel caliente en el frasco, tapa y anota la fecha. Guárdala en el refrigerador (nevera, heladera).",
+        "Toma 1 cucharadita con comida: sobre pan, avena o yogur. Máximo 2 al día. A los 4 días, tira lo que quede."
+      ],
+      "truco": "No le pongas más ajo: su agua afloja la miel y la vuelve menos segura. El que colaste no se tira: úsalo hoy en el arroz o la ensalada.",
+      "cuidado": "El ajo crudo guardado en miel puede causar botulismo, que no se ve ni se huele: por eso se calienta y se cuela. No es para menores de 1 año, embarazadas ni personas con defensas bajas. Con diabetes, cuenta como azúcar.",
+      "foto": "Small clear glass jar of smooth strained golden honey with no garlic pieces inside, a teaspoon dripping honey and a small steel strainer with chopped garlic beside it, a few garlic cloves on a light stone counter, real food photography, close-up, no text, no people"
+    },
+    {
+      "id": "pollo-al-ajillo",
+      "nombre": "Pollo al ajillo en una sola sartén",
+      "gancho": "Lleva una cabeza entera de ajo y no pica: una parte se dora y la otra entra al final.",
+      "momento": "Comida del domingo",
+      "minutos": 55,
+      "porciones": "4 personas",
+      "ingredientes": [
+        "1 kg de piernas y muslos de pollo, con piel",
+        "1 cabeza de ajo (unos 12 dientes)",
+        "3 cucharadas de aceite",
+        "½ taza de caldo o agua (120 ml)",
+        "3 cucharadas de jugo de limón o vinagre (45 ml)",
+        "1 hoja de laurel",
+        "1 cucharadita de sal",
+        "½ cucharadita de pimienta",
+        "2 cucharadas de perejil picado"
+      ],
+      "pasos": [
+        "Pela y pica 4 dientes de ajo y resérvalos. Aplasta los otros 8 con su piel. Seca el pollo y ponle la sal y la pimienta.",
+        "Dora el pollo en el aceite caliente, primero por el lado de la piel, 6 minutos por lado. Sácalo.",
+        "Baja el fuego y dora los 8 dientes aplastados 2 minutos, sin que se oscurezcan.",
+        "Regresa el pollo con el caldo y el laurel. Tapa y cocina 25 minutos a fuego bajo.",
+        "Destapa y deja que la salsa se reduzca 3 minutos. Agrega el ajo picado y el limón, y cuenta 3 minutos más. Termina con perejil."
+      ],
+      "truco": "Deja la piel en los dientes aplastados: los protege del fuego y quedan cremosos por dentro, listos para untar en pan.",
+      "cuidado": "El pollo está listo cuando el centro llega a 74 °C (165 °F). ¿Sin termómetro? El jugo sale transparente y la carne se suelta del hueso.",
+      "foto": "Golden crispy chicken thighs and drumsticks in a cast iron skillet with whole browned garlic cloves, glossy lemon garlic sauce and chopped parsley, real food photography, close-up, no text, no people"
+    },
+    {
+      "id": "pepinos-machacados-ajo",
+      "nombre": "Pepinos machacados con ajo",
+      "gancho": "La ensalada que se hace a golpes: cruje, refresca y cuesta casi nada.",
+      "momento": "Ensalada",
+      "minutos": 25,
+      "porciones": "4 personas",
+      "ingredientes": [
+        "2 pepinos grandes (unos 600 g)",
+        "2 dientes de ajo",
+        "½ cucharadita de sal",
+        "1 cucharada de salsa de soya (sillao)",
+        "1 cucharada de vinagre",
+        "1 cucharadita de azúcar",
+        "1 cucharada de aceite (de ajonjolí o sésamo, si tienes)",
+        "1 pizca de chile o ají seco (opcional)"
+      ],
+      "pasos": [
+        "Pica el ajo fino y déjalo reposar 10 minutos.",
+        "Lava los pepinos y golpéalos con el lado plano del cuchillo hasta que se abran. Pártelos en bocados.",
+        "Mézclalos con la sal y déjalos 15 minutos en un colador. Escúrrelos bien.",
+        "Une el ajo, la soya, el vinagre, el azúcar, el aceite y el chile.",
+        "Baña los pepinos justo antes de servir, bien fríos."
+      ],
+      "truco": "Golpeados, no rebanados: los bordes rotos atrapan el aderezo; los lisos lo dejan resbalar.",
+      "cuidado": "La salsa de soya es muy salada. Con presión alta o enfermedad del riñón, usa la mitad y enjuaga el pepino después de salarlo.",
+      "foto": "Smashed cucumber salad in a shallow ceramic bowl, jagged juicy green chunks glistening with garlic and soy dressing, a few red chili flakes, real food photography, close-up, no text, no people"
+    },
+    {
+      "id": "salsa-ajo-yogur",
+      "nombre": "Salsa cremosa de ajo, sin huevo crudo",
+      "gancho": "Como la de los puestos de comida, pero con yogur. Para papas, tacos, arepas o pollo.",
+      "momento": "Para acompañar",
+      "minutos": 15,
+      "porciones": "1 taza (6 personas)",
+      "ingredientes": [
+        "1 taza de yogur natural espeso, sin azúcar (240 g)",
+        "2 dientes de ajo",
+        "1 cucharada de jugo de limón",
+        "1 cucharada de aceite de oliva",
+        "¼ de cucharadita de sal",
+        "1 cucharada de perejil o cilantro picado"
+      ],
+      "pasos": [
+        "Ralla el ajo y déjalo reposar 10 minutos.",
+        "Mezcla el yogur con el limón, el aceite y la sal.",
+        "Agrega el ajo y el perejil, revuelve y prueba.",
+        "Sírvela fría. Si puedes, déjala 20 minutos en el refrigerador: el sabor se reparte mejor."
+      ],
+      "truco": "¿La quieres suave? Haz lo contrario: ralla el ajo directo sobre el limón. El ácido frena el picor al instante.",
+      "cuidado": "Guárdala en el refrigerador y termínala en 3 días.",
+      "foto": "Thick white garlic yogurt sauce in a small ceramic bowl with chopped parsley and a thread of olive oil, crispy golden potato wedges around it, real food photography, close-up, no text, no people"
+    },
+    {
+      "id": "sopa-de-ajo-huevo",
+      "nombre": "Sopa de ajo con huevo y pan de ayer",
+      "gancho": "Ocho dientes, pan duro y un huevo por plato: cena caliente con lo que ya tienes.",
+      "momento": "Cena",
+      "minutos": 35,
+      "porciones": "4 platos",
+      "ingredientes": [
+        "8 dientes de ajo",
+        "3 cucharadas de aceite de oliva",
+        "2 tazas de pan duro en cubos (unos 100 g)",
+        "2 cucharaditas de pimentón dulce (paprika, ají de color)",
+        "5 tazas de caldo bajo en sal (1.2 litros)",
+        "4 huevos",
+        "½ cucharadita de sal",
+        "2 cucharadas de perejil picado"
+      ],
+      "pasos": [
+        "Corta el ajo en láminas y déjalo reposar 10 minutos.",
+        "Dóralo en el aceite a fuego bajo, 2 o 3 minutos, hasta que apenas tome color.",
+        "Suma el pan y revuelve 2 minutos para que se tueste.",
+        "Retira la olla del fuego, agrega el pimentón, mezcla y vierte el caldo enseguida.",
+        "Regresa al fuego y cocina 12 minutos, suave. Prueba la sal.",
+        "Rompe los huevos encima, tapa y espera 4 minutos, hasta que cuajen. Sirve con perejil."
+      ],
+      "truco": "El pimentón se quema en segundos y amarga toda la sopa. Por eso se echa con la olla fuera del fuego.",
+      "cuidado": "En el embarazo, después de los 65 o con defensas bajas, deja el huevo 3 minutos más, hasta que la yema quede firme.",
+      "foto": "Rustic clay bowl of Spanish garlic soup with paprika-red broth, soaked bread cubes, golden garlic slices and one poached egg on top, gentle steam, real food photography, close-up, no text, no people"
+    },
+    {
+      "id": "ajo-asado-para-untar",
+      "nombre": "Ajo asado que se unta como mantequilla",
+      "gancho": "El horno le quita el picor, y también casi toda la alicina: este se come por puro gusto.",
+      "momento": "Entrada o antojo",
+      "minutos": 70,
+      "porciones": "4 personas",
+      "ingredientes": [
+        "2 cabezas de ajo enteras",
+        "2 cucharaditas de aceite de oliva",
+        "1 pizca de sal",
+        "1 pizca de orégano o tomillo seco",
+        "8 rebanadas de pan tostado"
+      ],
+      "pasos": [
+        "Enciende el horno a 180 °C (350 °F). Corta la punta de cada cabeza, 1 cm, para que se vean los dientes.",
+        "Rocía con el aceite, la sal y el orégano. Envuélvelas en papel aluminio.",
+        "Hornea entre 45 y 60 minutos, hasta que estén muy blandas.",
+        "¿Sin horno? Cuécelas tapadas con 1 cm de agua, 25 minutos, y dóralas boca abajo 3 minutos en una sartén con aceite.",
+        "Aprieta desde la base: el ajo sale como pasta. Úntalo en el pan."
+      ],
+      "truco": "Machácalo con 1 cucharada de mantequilla o con medio aguacate (palta) y tienes pan de ajo al instante.",
+      "cuidado": "Lo que sobre va al refrigerador y se come en 4 días, también si lo cubres con aceite. A temperatura ambiente, nunca.",
+      "foto": "Whole roasted garlic head cut open showing soft caramelized golden cloves, one clove spread on crusty toasted bread, thyme sprig, real food photography, close-up, no text, no people"
+    },
+    {
+      "id": "ajo-en-vinagre",
+      "nombre": "Ajo en vinagre, el frasco que sí aguanta",
+      "gancho": "Dura unos 4 meses en el refrigerador: el ácido del vinagre lo protege. El aceite, no.",
+      "momento": "Para guardar",
+      "minutos": 20,
+      "porciones": "1 frasco de 400 ml",
+      "ingredientes": [
+        "3 cabezas de ajo (unos 30 dientes, 150 g)",
+        "1 taza de vinagre blanco o de vino, de 5 % de acidez y sin diluir (240 ml)",
+        "½ cucharadita de sal",
+        "1 hoja de laurel seca",
+        "6 granos de pimienta",
+        "½ cucharadita de orégano seco",
+        "1 chile o ají seco (opcional)"
+      ],
+      "pasos": [
+        "Lava un frasco de vidrio y su tapa con agua caliente y jabón. Sécalos.",
+        "Pela los dientes. Descarta los blandos o con manchas.",
+        "Mételos en el frasco con la sal y las especias secas.",
+        "Cubre por completo con vinagre puro. Sin agua y sin aceite.",
+        "Tapa, escribe la fecha y guárdalo en el refrigerador. Está listo en 1 semana."
+      ],
+      "truco": "Usa también el vinagre: 1 cucharada en la ensalada ya trae el ajo puesto.",
+      "cuidado": "Siempre en el refrigerador. Si un diente se pone azul o verde, es seguro. Si ves moho en la superficie, tira todo.",
+      "foto": "Clear glass jar full of peeled garlic cloves in vinegar with a bay leaf, black peppercorns and one dried red chili, on a dark wooden table, real food photography, close-up, no text, no people"
+    }
+  ],
+  "cantidad": {
+    "titulo": "¿Cuánto ajo al día?",
+    "texto": "No hay una dosis oficial. Una revisión publicada para médicos de familia considera seguro que un adulto coma 1 o 2 dientes crudos al día. Repártelos en la comida: saben mejor y caen mejor. Las cápsulas son otra historia: están concentradas y se consultan antes.",
+    "filas": [
+      ["Si empiezas con el crudo", "½ diente, picado y con comida"],
+      ["Adulto sano", "1 o 2 dientes al día (unos 4 g)"],
+      ["Miel con ajo", "1 cucharadita, máximo 2 al día"],
+      ["Ajo en polvo", "⅛ de cucharadita equivale a 1 diente"],
+      ["Niños", "Solo el que ya lleva la comida"]
+    ]
+  },
+  "evita": [
+    "Si tomas anticoagulantes (como warfarina) o aspirina: pregunta antes de comer mucho ajo a diario o tomar cápsulas. Puede aumentar el sangrado.",
+    "Si te van a operar o a sacar una muela: avisa cuánto ajo comes. Según la fuente, piden dejarlo entre 7 días y 2 semanas antes.",
+    "Si tomas medicinas para la diabetes, la presión, el VIH o un trasplante: las cápsulas de ajo pueden interferir. El de la comida rara vez da problemas.",
+    "Si tienes reflujo, gastritis o colon irritable: el crudo suele caer peor. Prueba poco y cocido, o evítalo.",
+    "Embarazo y lactancia: como condimento, sí. Cápsulas o grandes cantidades, no sin permiso de tu médico.",
+    "Esta guía no reemplaza a tu médico. El ajo puede acompañar tu tratamiento, no ocupar su lugar."
+  ],
+  "errores": [
+    "Guardar ajo crudo en aceite, o en miel, fuera del refrigerador: puede formarse la toxina del botulismo, que no se ve ni se huele. En aceite y en frío, máximo 4 días. Para más tiempo, congélalo.",
+    "Echarlo al aceite muy caliente: se quema en segundos y amarga toda la olla. Fuego bajo y 1 o 2 minutos bastan.",
+    "Meterlo entero al microondas para pelarlo: en laboratorio, 1 minuto bastó para apagar la enzima de la alicina. Aplástalo con el cuchillo y la piel sale sola.",
+    "Ponerlo crudo sobre la piel, una muela o un hongo: puede causar irritación fuerte y quemaduras químicas."
+  ],
+  "mito": {
+    "mito": "Mientras más ajo crudo en ayunas, mejor: baja la presión y el colesterol por sí solo.",
+    "verdad": "Los estudios vieron bajas modestas, y casi siempre con suplementos en dosis medidas, no con puñados de ajo en ayunas. Pasarte suma ardor y riesgo de sangrado, no beneficio. Un diente con la comida es un plan más sensato, y tus pastillas no se dejan."
+  },
+  "fuentes": [
+    { "nombre": "Instituto Linus Pauling, Universidad Estatal de Oregón – Ajo y el reposo de 10 minutos (en inglés)", "url": "https://lpi.oregonstate.edu/mic/food-beverages/garlic" },
+    { "nombre": "American Family Physician – Efectos del ajo en la salud: dosis y precauciones (en inglés)", "url": "https://www.aafp.org/pubs/afp/issues/2005/0701/p103.html" },
+    { "nombre": "Manual MSD – Ajo: efectos secundarios e interacciones (en español)", "url": "https://www.msdmanuals.com/es/hogar/temas-especiales/complementos-diet%C3%A9ticos-y-vitaminas/ajo" },
+    { "nombre": "CDC – Prevención del botulismo: aceite con ajo y miel (en inglés)", "url": "https://www.cdc.gov/botulism/prevention/index.html" },
+    { "nombre": "Universidad Estatal de Oregón, Extensión – Cómo infusionar miel de forma segura: ajo, hierbas y especias (2026, en inglés)", "url": "https://extension.oregonstate.edu/catalog/em-9885-infusing-honey-safely" },
+    { "nombre": "Universidad de California – Ajo: métodos seguros para guardarlo (PDF, en inglés)", "url": "https://ccfruitandnuts.ucanr.edu/sites/default/files/2020-09/335681.pdf" }
+  ],
+  "relacionadas": ["cebolla", "corazon", "limon"]
+}

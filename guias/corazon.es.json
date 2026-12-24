@@ -1,0 +1,306 @@
+{
+  "id": "corazon",
+  "slug": "corazon",
+  "chip": "Corazón",
+  "emoji": "❤️",
+  "titulo": "Señales de un infarto, incluso sin dolor de pecho, y 8 recetas para tu corazón",
+  "entrada": "Primero lo urgente: cuándo llamar a emergencias. Después, 8 recetas con sabor a comida de verdad: lentejas que huelen a chorizo, hamburguesas jugosas y hasta chocolate.",
+  "descripcion": "Señales de un infarto y qué hacer, si el vino tinto ayuda, con qué aceite cocinar, huevos sí o no, cuánta sal al día y 8 recetas fáciles y baratas.",
+  "portada": ["SEÑALES DE INFARTO", "Y 8 RECETAS"],
+  "fotoPortada": "Real appetizing food photography, one colorful plate with baked salmon, black beans, avocado slices, tomato and leafy greens, a small bowl of walnuts and a drizzle of olive oil beside it, warm side light, dark navy blue background, crisp natural colors, shallow depth of field, clean empty space above, no text, no labels, no people, no hands",
+  "respuestas": [
+    {
+      "p": "¿Qué se siente antes de un infarto?",
+      "r": "Presión o dolor en el pecho que dura más de unos minutos, o que va y viene por horas. También falta de aire, sudor frío, náusea, mareo, o dolor en brazos, espalda, cuello o mandíbula. Aunque dudes, llama ya: 911 en México, EE. UU. y Ecuador; 107 o 911 en Argentina; 123 en Colombia; 106 en Perú."
+    },
+    {
+      "p": "¿Y si no me duele el pecho?",
+      "r": "También puede ser un infarto. En mujeres, adultos mayores y personas con diabetes a veces solo hay falta de aire, náusea o un cansancio raro, incluso por días. No esperes a que se pase ni manejes tú: llama, siéntate, afloja la ropa y no te quedes solo."
+    },
+    {
+      "p": "¿El vino tinto ayuda al corazón?",
+      "r": "No como para empezar a tomarlo. Ningún estudio ha probado que el alcohol proteja el corazón, y en algunas personas 1 o 2 copas al día ya suben la presión. Lo bueno del vino también está en la uva, sobre todo en la cáscara, y ahí viene sin alcohol."
+    },
+    {
+      "p": "¿Con qué grasa cocino?",
+      "r": "Con aceite líquido: canola, girasol, maíz, soya (soja), maní (cacahuate) u oliva. Sirve el que puedas pagar. Deja para rara vez la mantequilla (manteca, en Argentina), la manteca de cerdo y los aceites de coco y de palma. Mide con cuchara, no a chorro, y no lo reúses."
+    },
+    {
+      "p": "¿Huevos sí o no?",
+      "r": "Sí, para la mayoría. En dos estudios grandes con adultos sanos, comer hasta uno al día no se asoció con más enfermedad del corazón. Si tienes diabetes, colesterol alto o ya tuviste un infarto, pregunta a tu médico cuántos. Y mira la compañía: el tocino, el chorizo y la mantequilla suman grasa saturada y sal."
+    },
+    {
+      "p": "¿Cuánta sal al día?",
+      "r": "Menos de 5 g, casi una cucharadita rasa, contando todo el día (OMS). El salero es solo una parte: en EE. UU., más del 70 % del sodio llega en comida empacada y de restaurante. Revisa pan, quesos, embutidos, sopas instantáneas y cubitos, y sazona con limón, ajo y especias."
+    }
+  ],
+  "recetas": [
+    {
+      "id": "lentejas-sabor-a-chorizo",
+      "nombre": "Lentejas con sabor a chorizo, sin chorizo",
+      "gancho": "El sabor del chorizo no está en la grasa: está en el pimentón ahumado, el ajo y el vinagre.",
+      "momento": "Almuerzo",
+      "minutos": 50,
+      "porciones": "4 platos",
+      "ingredientes": [
+        "1½ tazas (300 g) de lentejas, lavadas",
+        "2 cucharadas de aceite",
+        "1 cebolla picada",
+        "2 zanahorias en cubos pequeños",
+        "3 dientes de ajo picados",
+        "1 cucharada de pimentón ahumado (paprika)",
+        "1 cucharadita de orégano seco",
+        "½ cucharadita de comino",
+        "2 tomates (jitomates) rallados",
+        "5 tazas (1200 ml) de agua caliente",
+        "1 cucharada de vinagre",
+        "½ cucharadita de sal, para toda la olla"
+      ],
+      "pasos": [
+        "Sofríe la cebolla y la zanahoria en el aceite, a fuego medio, unos 8 minutos, hasta que la cebolla dore en los bordes.",
+        "Baja el fuego. Agrega el ajo, el pimentón, el orégano y el comino y remueve 30 segundos. Si el pimentón se quema, amarga.",
+        "Echa el tomate y cocina 3 minutos.",
+        "Suma las lentejas y el agua. Cuando hierva, tapa a medias y cocina a fuego bajo de 25 a 30 minutos, hasta que estén suaves.",
+        "Agrega la sal y el vinagre. Aplasta un cucharón de lentejas contra la olla para espesar, remueve y deja reposar 5 minutos."
+      ],
+      "truco": "¿No hay pimentón ahumado? Usa pimentón dulce y un chile chipotle seco entero, que sacas antes de servir. En Perú, 1 cucharada de ají panca hace el mismo trabajo.",
+      "cuidado": "Guarda lo que sobre en el refrigerador antes de 2 horas: dura 3 días, o congélalo en porciones.",
+      "foto": "Real food photography, close-up of a rustic bowl of thick brick-red lentil stew with small carrot cubes, a drizzle of oil and fresh herbs on top, a little smoked paprika and garlic beside it, gentle steam, warm side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "huevos-rancheros-sin-freir",
+      "nombre": "Huevos rancheros sin freír",
+      "gancho": "El huevo se cuaja dentro de la salsa: sabor de domingo con 2 cucharaditas de aceite.",
+      "momento": "Desayuno",
+      "minutos": 20,
+      "porciones": "2 personas",
+      "ingredientes": [
+        "2 huevos",
+        "2 tortillas de maíz (o 2 arepas delgadas)",
+        "1 taza de frijoles negros (porotos, caraotas) cocidos, enjuagados",
+        "2 tomates (jitomates) maduros, unos 250 g",
+        "¼ de cebolla",
+        "1 diente de ajo",
+        "½ chile jalapeño, o al gusto",
+        "2 cucharaditas de aceite",
+        "2 cucharadas de cilantro picado",
+        "½ limón"
+      ],
+      "pasos": [
+        "Licúa el tomate, la cebolla, el ajo y el chile, sin agua.",
+        "Calienta el aceite en una sartén pequeña con tapa (unos 20 cm) y cocina la salsa 6 minutos a fuego medio, hasta que oscurezca y espese.",
+        "Mientras tanto, aplasta los frijoles con un tenedor y caliéntalos. Tuesta las tortillas en una sartén seca.",
+        "Haz dos huecos en la salsa, rompe un huevo en cada uno, tapa y cocina a fuego bajo de 5 a 6 minutos, hasta que la yema esté firme.",
+        "Unta los frijoles en las tortillas, pon encima el huevo con su salsa y termina con cilantro y limón."
+      ],
+      "truco": "Deja que la salsa oscurezca antes de poner los huevos. El tomate concentrado y el limón hacen el trabajo de la sal: por eso aquí no hay.",
+      "foto": "Real food photography, close-up of two eggs set in thick dark red tomato salsa over toasted corn tortillas with mashed black beans, chopped cilantro and a lime wedge, warm morning side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "copa-uva-sin-alcohol",
+      "nombre": "Copa de uva con burbujas, sin alcohol",
+      "gancho": "Lo bueno de la uva tinta está en la cáscara, no en el alcohol. Aquí va entera a la licuadora.",
+      "momento": "Para brindar",
+      "minutos": 10,
+      "porciones": "2 copas",
+      "ingredientes": [
+        "1½ tazas (225 g) de uvas moradas con cáscara",
+        "1 cucharada de jugo de limón",
+        "1 taza (240 ml) de agua con gas bien fría",
+        "1 taza de hielo",
+        "4 hojas de hierbabuena (menta)"
+      ],
+      "pasos": [
+        "Lava las uvas y sepáralas del racimo. Si traen semillas, quítalas: licuadas amargan.",
+        "Licúalas con el limón unos 40 segundos, hasta que la cáscara quede en puntitos.",
+        "Cuela solo si te molesta la pulpa: ahí va la cáscara.",
+        "Reparte en 2 copas con el hielo y completa con el agua con gas.",
+        "Aprieta la hierbabuena entre las manos para que suelte olor y ponla encima."
+      ],
+      "truco": "Congela un puñado de uvas la noche anterior y úsalas como hielo: enfrían la copa y no la aguan.",
+      "cuidado": "Trae el azúcar de la uva: con diabetes, mejor un puñado de uvas enteras con la comida. Uvas enteras o congeladas, nunca a niños menores de 4 años: se pueden atragantar.",
+      "foto": "Real food photography, close-up of a stemmed glass of sparkling deep purple grape drink with frozen grapes as ice, tiny bubbles and a mint leaf, a bunch of dark grapes beside it, light glowing through the drink, dark navy background, no text, no people"
+    },
+    {
+      "id": "hamburguesa-mitad-champinon",
+      "nombre": "Hamburguesas jugosas, mitad carne y mitad champiñón",
+      "gancho": "Con la mitad de la carne quedan más jugosas: el champiñón suelta sabor, no grasa.",
+      "momento": "Comida del sábado",
+      "minutos": 35,
+      "porciones": "4 hamburguesas",
+      "ingredientes": [
+        "250 g de carne de res molida, magra",
+        "250 g de champiñones (hongos)",
+        "⅓ taza (30 g) de avena en hojuelas",
+        "1 huevo",
+        "1 diente de ajo picado",
+        "1 cucharadita de comino",
+        "½ cucharadita de pimienta",
+        "¼ cucharadita de sal",
+        "1 cucharada de aceite",
+        "4 hojas grandes de lechuga, o 4 panes",
+        "1 tomate (jitomate) en rodajas"
+      ],
+      "pasos": [
+        "Pica los champiñones muy finos, con cuchillo o a toques cortos en la licuadora.",
+        "Cocínalos en una sartén sin aceite, a fuego medio-alto, de 6 a 8 minutos, hasta que no quede nada de agua. Deja enfriar 5 minutos.",
+        "Mézclalos con la carne, la avena, el huevo, el ajo, las especias y la sal. Forma 4 tortitas y déjalas reposar 5 minutos.",
+        "Dóralas en el aceite, a fuego medio, 5 minutos por lado, hasta que no quede nada rosado por dentro (71 °C o 160 °F).",
+        "Sírvelas con la lechuga, el tomate y 1 cucharada del chimichurri de la receta 5."
+      ],
+      "truco": "No te saltes el paso de secar los champiñones. Con agua adentro, la hamburguesa se desarma y se cuece en vez de dorarse.",
+      "cuidado": "El pan de hamburguesa trae bastante sal: usa solo la tapa, o envuélvela en lechuga. Celíacos: avena certificada sin gluten.",
+      "foto": "Real food photography, close-up of a thick juicy browned burger patty with crisp lettuce, tomato slices and green chimichurri sauce, sautéed mushrooms beside it, warm side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "chimichurri-de-frasco",
+      "nombre": "Chimichurri para el frasco, con poca sal",
+      "gancho": "Con dos cucharadas, hasta una papa hervida sabe a asado. El vinagre y el orégano hacen el trabajo.",
+      "momento": "Para el frasco",
+      "minutos": 30,
+      "porciones": "1 frasco (1 taza)",
+      "ingredientes": [
+        "1 taza de hojas de perejil fresco, lavadas y muy bien secas",
+        "3 dientes de ajo picados finos",
+        "1 cucharada de orégano seco",
+        "½ cucharadita de ají molido (chile en hojuelas)",
+        "2 cucharadas de agua tibia",
+        "¼ taza (60 ml) de vinagre",
+        "¼ cucharadita de sal",
+        "⅓ taza (80 ml) de aceite de oliva o de girasol",
+        "Pimienta al gusto"
+      ],
+      "pasos": [
+        "Remoja el orégano y el ají en el agua tibia 5 minutos: así sueltan todo el sabor.",
+        "Agrega el vinagre, la sal y el ajo. Espera 5 minutos más para que el ajo pierda lo bravo.",
+        "Pica el perejil con cuchillo y mézclalo. Al final van el aceite y la pimienta.",
+        "Deja reposar 15 minutos antes de servir. Calcula 1 o 2 cucharadas por plato."
+      ],
+      "truco": "Nada de licuadora: el perejil molido queda como pasto y amarga. A cuchillo y bien seco, se mantiene verde y fresco.",
+      "cuidado": "Lleva ajo crudo en aceite: siempre en el refrigerador (nevera, heladera) y 4 días como máximo. Lo que sobre, congélalo en cubitos.",
+      "foto": "Real food photography, close-up of an open glass jar of bright green chimichurri with parsley, garlic, oregano and red chili flakes in golden oil, a spoon dripping the sauce over boiled potatoes, warm side light, dark navy background, no text, no labels, no people"
+    },
+    {
+      "id": "pescado-empapelado",
+      "nombre": "Pescado empapelado con verduras",
+      "gancho": "Se cocina en su propio vapor: no se pega, no se seca y no hay sartén que lavar.",
+      "momento": "Cena",
+      "minutos": 30,
+      "porciones": "2 personas",
+      "ingredientes": [
+        "2 filetes de pescado blanco de 150 g (tilapia, merluza, mojarra)",
+        "1 calabacín (calabacita, zapallito) en rodajas finas",
+        "1 tomate (jitomate) en rodajas",
+        "¼ de cebolla morada en tiras finas",
+        "2 dientes de ajo en láminas",
+        "1 limón",
+        "1 cucharada de aceite",
+        "1 cucharadita de orégano seco",
+        "¼ cucharadita de sal, para los dos",
+        "Pimienta al gusto",
+        "2 hojas grandes de papel para hornear"
+      ],
+      "pasos": [
+        "Prende el horno a 200 °C (400 °F). Corta medio limón en rodajas y guarda la otra mitad.",
+        "En el centro de cada papel haz una cama de calabacín, tomate y cebolla. Pon encima el pescado.",
+        "Reparte el ajo, el orégano, la sal, la pimienta, el aceite y las rodajas de limón.",
+        "Junta los bordes del papel y dóblalos varias veces para que no salga vapor. Hornea de 15 a 18 minutos.",
+        "Abre con cuidado, que quema. El pescado debe separarse fácil con el tenedor (63 °C o 145 °F). Exprime el otro medio limón y sirve."
+      ],
+      "truco": "¿Sin horno? Pon los paquetes en una sartén con 3 cucharadas de agua debajo, tapa y cocina de 12 a 14 minutos a fuego medio-bajo. Que el papel no asome por el borde: se quema.",
+      "foto": "Real food photography, close-up of a white fish fillet steamed in an open parchment paper parcel with lemon slices, thin zucchini, tomato and red onion, light steam rising, warm side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "ensalada-pollo-manzana-nueces",
+      "nombre": "Ensalada de pollo, manzana y nueces",
+      "gancho": "La de las fiestas, con yogur en lugar de mayonesa y crema: cruje, llena y es un poco dulce.",
+      "momento": "Almuerzo rápido",
+      "minutos": 15,
+      "porciones": "3 platos",
+      "ingredientes": [
+        "2 tazas (280 g) de pollo cocido, desmenuzado",
+        "1 manzana roja en cubos, con cáscara",
+        "2 ramas de apio en rodajas finas",
+        "⅓ taza (40 g) de nueces o maní (cacahuate), sin sal",
+        "½ taza (120 g) de yogur natural espeso, sin azúcar",
+        "1 cucharada de jugo de limón",
+        "1 cucharadita de mostaza",
+        "3 tazas de lechuga en trozos",
+        "Pimienta al gusto"
+      ],
+      "pasos": [
+        "Tuesta las nueces en una sartén seca, de 3 a 4 minutos, y pícalas.",
+        "Moja la manzana con el limón para que no se ponga café.",
+        "Mezcla el yogur, la mostaza y la pimienta. Agrega el pollo, la manzana y el apio.",
+        "Sirve sobre la lechuga y pon las nueces al final, para que sigan crujiendo."
+      ],
+      "truco": "¿El pollo de ayer quedó seco? Déjalo 10 minutos dentro del aderezo antes de sumar lo demás y vuelve a quedar jugoso.",
+      "cuidado": "El pollo rostizado de tienda suele venir con mucha sal: quítale la piel y no agregues más. Con alergia a las nueces, usa semillas de girasol. En el refrigerador dura 2 días.",
+      "foto": "Real food photography, close-up of a bowl of creamy chicken salad with red apple cubes, celery and toasted walnuts on green lettuce leaves, a small bowl of walnuts beside it, fresh side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "racimos-mani-chocolate",
+      "nombre": "Racimos de maní y chocolate amargo",
+      "gancho": "El puñado de maní del día, vestido de postre. Con 2 alcanza para quitar el antojo.",
+      "momento": "Postre",
+      "minutos": 20,
+      "porciones": "12 racimos",
+      "ingredientes": [
+        "1 taza (140 g) de maní (cacahuate) pelado, sin sal",
+        "100 g de chocolate amargo, con 60 % de cacao o más",
+        "2 cucharadas de pasas",
+        "½ cucharadita de canela",
+        "Ralladura de ½ naranja"
+      ],
+      "pasos": [
+        "Tuesta el maní en una sartén seca, a fuego medio-bajo, de 4 a 5 minutos. Déjalo enfriar.",
+        "Hierve dos dedos de agua en una olla y apaga. Pon encima un tazón con el chocolate en trozos, sin que toque el agua, y remueve hasta que quede liso.",
+        "Mezcla el chocolate con el maní, las pasas, la canela y la naranja.",
+        "Con una cuchara, forma 12 montoncitos sobre papel para hornear.",
+        "Enfría 1 hora en el refrigerador. En una caja con tapa duran 2 semanas."
+      ],
+      "truco": "El tazón y la cuchara van bien secos. Una gota de agua basta para que el chocolate se ponga duro y con grumos.",
+      "cuidado": "No es para alérgicos al maní, ni para niños menores de 4 años: el maní entero los puede atragantar.",
+      "foto": "Real food photography, close-up of glossy dark chocolate and roasted peanut clusters with raisins and fine orange zest on parchment paper, one broken in half, warm side light, dark navy background, no text, no people"
+    }
+  ],
+  "cantidad": {
+    "titulo": "¿Cuánto de cada cosa?",
+    "texto": "Cuenta la semana entera, no un solo plato. La OMS pide menos de 5 g de sal al día. La Asociación Americana del Corazón pone el máximo en 2300 mg de sodio y dice que 1500 sería mejor para la mayoría. Un plato de las lentejas de arriba lleva unos 300 mg.",
+    "filas": [
+      ["Sal, sumando todo", "Menos de 5 g al día: casi 1 cucharadita rasa"],
+      ["Huevos", "Hasta 1 al día, si tu médico no te dijo otra cosa"],
+      ["Pescado", "2 porciones por semana, de unos 85 g ya cocidos"],
+      ["Legumbres, nueces y semillas", "4 o 5 porciones por semana (dieta DASH). Una es ½ taza de frijoles o ⅓ taza de nueces"],
+      ["Vino y otro alcohol", "Si no tomas, no empieces"]
+    ]
+  },
+  "evita": [
+    "Con dolor o presión en el pecho, falta de aire o un brazo dormido, no prepares nada de esta página: llama a emergencias y no manejes tú.",
+    "Si tienes insuficiencia cardíaca: tu médico pone el límite de sal, y a veces también el de agua. Respeta los dos aunque la receta diga otra cosa.",
+    "Si tomas losartán, enalapril o espironolactona, o tienes enfermedad renal: no uses sal «light» o de potasio sin permiso. El potasio puede subir demasiado en la sangre.",
+    "Si tomas warfarina: no cambies de golpe la cantidad de hojas verdes, perejil o aguacate (palta). Su vitamina K cambia el efecto de la medicina.",
+    "Si usas insulina o pastillas para la diabetes: avisa a tu médico antes de cambiar lo que comes. La uva, las pasas y los frijoles también cuentan.",
+    "Esta guía no reemplaza a tu médico. No dejes la pastilla de la presión o del colesterol porque ya comes mejor o te sientes bien."
+  ],
+  "errores": [
+    "Esperar a ver si se pasa, o toser fuerte como dicen las cadenas de WhatsApp: no sirve. En promedio, la gente tarda 3 horas en pedir ayuda por un infarto, y ese tiempo le cuesta músculo al corazón.",
+    "Quitar la sal y poner cubito de caldo. En algunas marcas, medio cubito trae más de 1000 mg de sodio: la mitad de lo que la OMS permite en un día.",
+    "Buscar una aspirina antes que el teléfono. Primero llama: el operador te dirá si te conviene, porque a algunas personas les hace daño.",
+    "Pasarte al aceite de coco porque suena natural. Tiene mucha más grasa saturada que el de girasol, maíz o canola.",
+    "Confiar en la palabra «light» sin voltear el paquete. Si trae el sello «exceso de sodio» o «alto en sodio», o marca 20 % o más del valor diario, lleva mucha sal."
+  ],
+  "mito": {
+    "mito": "Una copa de vino tinto al día protege el corazón.",
+    "verdad": "Nadie ha probado que sea el vino. Quienes toman poco quizá también comen mejor y se mueven más, y eso confunde los estudios. Los mismos compuestos están en la uva y los arándanos. La Asociación Americana del Corazón no recomienda tomar vino por salud: si no tomas, no empieces; si tomas, que sea poco."
+  },
+  "fuentes": [
+    { "nombre": "NHLBI (NIH) – Ataque cardíaco: síntomas", "url": "https://www.nhlbi.nih.gov/es/salud/ataque-cardiaco/sintomas" },
+    { "nombre": "MedlinePlus – Primeros auxilios en caso de ataque cardíaco", "url": "https://medlineplus.gov/spanish/ency/article/000063.htm" },
+    { "nombre": "OMS – Reducción de la ingesta de sodio", "url": "https://www.who.int/es/news-room/fact-sheets/detail/sodium-reduction" },
+    { "nombre": "American Heart Association – 9 pasos para una alimentación saludable (2026)", "url": "https://newsroom.heart.org/news/seguir-9-pasos-clave-para-una-vida-de-alimentacion-saludable-puede-reforzar-la-salud-cardiovascular" },
+    { "nombre": "American Heart Association – Is drinking alcohol part of a healthy lifestyle? (en inglés)", "url": "https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/nutrition-basics/alcohol-and-heart-health" },
+    { "nombre": "Harvard T.H. Chan, The Nutrition Source – Eggs (en inglés)", "url": "https://nutritionsource.hsph.harvard.edu/food-features/eggs/" }
+  ],
+  "relacionadas": ["rinones", "avena", "ajo"]
+}

@@ -1,6 +1,9 @@
 node_modules/
 dist/
 links.txt
+.cache/
+img/g/*.crudo.jpg
+img/g/*.tmp.jpg
 
 # wrangler files
 .wrangler

@@ -1,0 +1,316 @@
+{
+  "id": "jengibre",
+  "slug": "jengibre",
+  "chip": "Jengibre",
+  "emoji": "🟡",
+  "titulo": "Jengibre: 9 recetas y la cantidad que no debes pasar (mira tu pulgar)",
+  "entrada": "El tope del día cabe en tu pulgar. Aquí lo tienes también en cucharaditas y en polvo, con 9 recetas para tomarlo, comerlo, guardarlo en frasco y congelarlo.",
+  "descripcion": "Cuánto jengibre tomar al día, si va con cáscara o en ayunas, cuánto dura en el refrigerador y 9 recetas: té en termo, batido, pollo, crema y encurtido.",
+  "portada": ["¿CUÁNTO ES MUCHO?", "9 RECETAS"],
+  "fotoPortada": "Real appetizing food photography, one plump fresh ginger root with smooth beige skin, one end sliced to show juicy pale yellow flesh, a few thin slices and a small mound of freshly grated ginger on a wooden spoon beside it, tiny droplets of juice, warm side light, deep dark green background, shallow depth of field, clean empty space above, crisp natural colors, no text, no labels, no people, no hands",
+  "respuestas": [
+    {
+      "p": "¿Cuánto jengibre puedo tomar al día?",
+      "r": "Un trozo como tu pulgar: 1 cucharada de jengibre fresco rallado. En polvo, 1½ cucharaditas. Equivale a unos 3 gramos de jengibre seco, y los expertos aconsejan no pasar de 3 o 4 al día. Con más de 6 suelen aparecer reflujo, acidez y diarrea. En el embarazo es menos, y con permiso del médico."
+    },
+    {
+      "p": "¿Es mejor en té, rallado o en la comida?",
+      "r": "Como más lo disfrutes: lo que cuenta es la suma del día. Crudo y rallado pica más, porque conserva más gingerol. En té cae más suave. En la comida es difícil pasarse. El calor cambia parte del gingerol en otros compuestos, así que mezclar crudo y cocido te da lo mejor de los dos."
+    },
+    {
+      "p": "¿Con cáscara o sin cáscara?",
+      "r": "Las dos sirven. La cáscara se come y también tiene compuestos propios del jengibre, según un análisis de 2021. Para té o caldo, cepíllala bajo el agua y déjala. Para rallar, licuar o encurtir, quítala raspando con una cucharita: es más fibrosa y se queda entre los dientes."
+    },
+    {
+      "p": "¿Conviene en ayunas?",
+      "r": "No hay pruebas de que así haga más efecto, y a mucha gente le arde. En un estudio con 11 personas con indigestión, tomarlo 1 hora antes de comer vació más rápido el estómago, pero ellas no se sintieron mejor. Si te arde, tómalo con el desayuno o después. Con reflujo o gastritis, nunca con el estómago vacío."
+    },
+    {
+      "p": "¿Cuánto dura en el refrigerador o congelado?",
+      "r": "Entero, con cáscara y en bolsa bien cerrada, de 4 a 6 semanas en el refrigerador (nevera, heladera). Pelado, 2 o 3 semanas. En el congelador está en su punto unos 3 meses, y se ralla sin descongelar. Si está blando, con moho o huele raro, a la basura."
+    },
+    {
+      "p": "¿Para qué ayuda de verdad?",
+      "r": "Donde hay mejores pruebas es en las náuseas del embarazo, y ahí se toma con permiso del médico. Para el mareo al viajar, la mayoría de los estudios no le encontró ayuda. Para los cólicos menstruales y la rodilla con artrosis hay datos iniciales, casi todos con cápsulas."
+    }
+  ],
+  "recetas": [
+    {
+      "id": "termo-jengibre-manzana",
+      "nombre": "Termo de jengibre y manzana",
+      "gancho": "Echas un pulgar de jengibre y te olvidas: es el tope del día, repartido en 4 tazas.",
+      "momento": "Para toda la mañana",
+      "minutos": 25,
+      "porciones": "4 tazas",
+      "ingredientes": [
+        "1 trozo de jengibre (kion) fresco del tamaño de tu pulgar (15 g)",
+        "½ manzana con cáscara",
+        "4 tazas (1 litro) de agua",
+        "½ limón"
+      ],
+      "pasos": [
+        "Cepilla el jengibre bajo el agua y córtalo, con cáscara, en láminas muy finas. Corta igual la manzana, sin semillas.",
+        "Hierve el agua. Enjuaga el termo con un chorro, para que no enfríe lo que viene.",
+        "Echa el jengibre y la manzana, llena con el agua hirviendo y tapa.",
+        "Espera 20 minutos. Sirve y agrega unas gotas de limón en cada taza."
+      ],
+      "truco": "¿Sin termo? Apaga, pon la olla tapada en la mesa y envuélvela en una toalla gruesa, lejos del fuego: sigue caliente casi una hora. Al final, cómete la manzana.",
+      "cuidado": "El termo guarda el agua muy caliente: deja entibiar la taza unos minutos. Si tomas anticoagulantes, no lo hagas costumbre sin preguntar.",
+      "foto": "Real food photography, close-up of an open steel thermos beside a clear glass cup of pale golden ginger tea with thin ginger slices and apple slices floating in it, light steam, half a lemon, soft morning side light, dark green background, no text, no people"
+    },
+    {
+      "id": "batido-papaya-naranja-jengibre",
+      "nombre": "Batido de papaya y naranja con chispa de jengibre",
+      "gancho": "Para quien dice que no le gusta la papaya: el jengibre y la naranja le cambian el sabor.",
+      "momento": "Desayuno",
+      "minutos": 7,
+      "porciones": "2 vasos",
+      "ingredientes": [
+        "2 tazas (300 g) de papaya (lechosa, fruta bomba) en cubos",
+        "Jugo de 2 naranjas (180 ml)",
+        "1 cucharadita de jengibre fresco rallado",
+        "3 cucharadas de avena en hojuelas",
+        "½ taza (120 ml) de agua fría",
+        "½ limón"
+      ],
+      "pasos": [
+        "Licúa la avena con el agua, 20 segundos, para que no quede arenosa.",
+        "Agrega la papaya, el jugo de naranja y el jengibre. Licúa 40 segundos.",
+        "Exprime el limón, da un último golpe de licuadora y sirve enseguida."
+      ],
+      "truco": "Congela la papaya en cubos cuando esté barata. El batido sale helado, espeso y sin hielo que lo agüe.",
+      "cuidado": "Suma ½ cucharadita de jengibre por vaso a tu cuenta del día.",
+      "foto": "Real food photography, close-up of two glasses of thick bright orange papaya smoothie, a sprinkle of oats and a little freshly grated ginger on top, papaya cubes and orange halves beside them, fresh morning side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "pollo-salteado-jengibre",
+      "nombre": "Pollo salteado con jengibre y brócoli",
+      "gancho": "Como el del restaurante chino, en 25 minutos y con mucha menos sal.",
+      "momento": "Almuerzo",
+      "minutos": 25,
+      "porciones": "4 porciones",
+      "ingredientes": [
+        "500 g de pechuga o muslo de pollo, en tiras finas",
+        "1 cucharada de jengibre fresco rallado",
+        "3 dientes de ajo picados",
+        "2 tazas (150 g) de brócoli en ramitos pequeños",
+        "1 pimiento (pimentón, morrón) en tiras",
+        "1 cebolla en gajos finos",
+        "3 cucharadas (45 ml) de salsa de soya (sillao) baja en sal",
+        "1 cucharadita de maicena (fécula de maíz)",
+        "½ taza (120 ml) de agua",
+        "2 cucharadas de aceite",
+        "½ limón"
+      ],
+      "pasos": [
+        "Mezcla la soya, la maicena y la mitad del agua en una taza. Ten todo picado antes de encender el fuego.",
+        "Dora el pollo en 1 cucharada de aceite, 5 minutos a fuego alto y sin amontonarlo. Sácalo.",
+        "En la misma sartén, con el resto del aceite, saltea la cebolla, el pimiento y el brócoli 2 minutos. Agrega el resto del agua, tapa y espera 2 minutos.",
+        "Haz un hueco en el centro, echa el ajo y el jengibre, y revuelve 30 segundos.",
+        "Devuelve el pollo, vierte la salsa y cocina 2 minutos, hasta que espese y el pollo no tenga nada rosado por dentro. Apaga y exprime el limón."
+      ],
+      "truco": "El ajo y el jengibre entran casi al final. Si van desde el principio con el fuego alto, se queman y amargan todo el plato.",
+      "cuidado": "La soya trae mucho sodio, también la baja en sal. Si tienes la presión alta, usa 2 cucharadas y más limón.",
+      "foto": "Real food photography, close-up of a dark skillet with glossy stir-fried chicken strips, bright green broccoli, red bell pepper and fine shreds of ginger, light steam, a lemon half beside it, warm side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "refresco-jengibre-casero",
+      "nombre": "Refresco de jengibre casero, con burbujas",
+      "gancho": "Una gaseosa con jengibre de verdad y unas 2 cucharaditas de azúcar por vaso.",
+      "momento": "Tarde de calor",
+      "minutos": 25,
+      "porciones": "6 vasos",
+      "ingredientes": [
+        "3 cucharadas (45 g) de jengibre fresco rallado",
+        "1½ tazas (375 ml) de agua",
+        "¼ de taza (50 g) de panela (piloncillo, papelón) rallada, o azúcar",
+        "Jugo de 1 limón (30 ml)",
+        "1 litro de agua con gas, bien fría",
+        "Hielo al gusto"
+      ],
+      "pasos": [
+        "Hierve el jengibre con el agua y la panela, 10 minutos a fuego bajo.",
+        "Apaga, tapa y espera 10 minutos. Cuela y aprieta bien la pulpa.",
+        "Agrega el limón y deja enfriar este jarabe 1 hora en el refrigerador.",
+        "Pon hielo en cada vaso, 3 cucharadas (45 ml) de jarabe y llena con agua con gas. Revuelve una sola vez, para no perder las burbujas."
+      ],
+      "truco": "Guarda el jarabe en un frasco, hasta 5 días en el refrigerador. Con agua caliente en vez de agua con gas, se vuelve té en 10 segundos.",
+      "cuidado": "Cada vaso lleva como medio pulgar de jengibre: con 2 ya llegaste al tope del día.",
+      "foto": "Real food photography, close-up of a tall glass of sparkling homemade ginger ale with ice, pale golden color, lively bubbles, a lemon slice and thin ginger slices, a small bottle of golden ginger syrup behind, light condensation, bright side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "crema-zanahoria-jengibre",
+      "nombre": "Crema de zanahoria con jengibre en dos tiempos",
+      "gancho": "La mitad del jengibre se cocina y la otra entra cruda al final: ahí está la diferencia.",
+      "momento": "Cena",
+      "minutos": 40,
+      "porciones": "4 platos",
+      "ingredientes": [
+        "6 zanahorias grandes (800 g), en rodajas",
+        "1 papa mediana (150 g), en cubos",
+        "1 cebolla picada",
+        "1 cucharada de jengibre fresco rallado",
+        "2 cucharadas de aceite",
+        "4 tazas (1 litro) de agua o caldo bajo en sal",
+        "1 cucharadita de sal",
+        "Jugo de ½ naranja",
+        "4 cucharadas de yogur natural, para servir"
+      ],
+      "pasos": [
+        "Cocina la cebolla en el aceite, 5 minutos a fuego medio. Agrega la mitad del jengibre y revuelve 1 minuto.",
+        "Suma la zanahoria, la papa, el agua y la sal. Cuando hierva, tapa y cocina 20 minutos, hasta que la zanahoria se aplaste con un tenedor.",
+        "Apaga, destapa y espera 5 minutos.",
+        "Licúa por partes con el jugo de naranja y el resto del jengibre. Llena la licuadora solo hasta la mitad.",
+        "Sirve con 1 cucharada de yogur en cada plato."
+      ],
+      "truco": "El jengibre cocido da un calorcito suave; el crudo, el aroma. Si lo pones todo al principio, al servir casi no se siente.",
+      "cuidado": "El vapor puede hacer saltar la tapa de la licuadora: quita el tapón del centro y cúbrelo con un paño doblado.",
+      "foto": "Real food photography, close-up of a bowl of velvety bright orange carrot soup with a swirl of white yogurt, a little freshly grated ginger and black pepper on top, a piece of ginger root beside it, gentle steam, cozy evening side light, dark green background, no text, no people"
+    },
+    {
+      "id": "repollo-mani-jengibre",
+      "nombre": "Repollo crujiente con aderezo de maní y jengibre",
+      "gancho": "El aderezo que convierte un repollo barato en lo primero que se acaba.",
+      "momento": "Almuerzo para llevar",
+      "minutos": 20,
+      "porciones": "4 porciones",
+      "ingredientes": [
+        "4 tazas (300 g) de repollo (col) en tiras finas",
+        "2 zanahorias ralladas",
+        "½ taza de cilantro picado",
+        "2 cucharadas (30 g) de crema de maní (cacahuate) sin azúcar",
+        "2 cucharaditas de jengibre fresco rallado",
+        "3 cucharadas (45 ml) de jugo de limón",
+        "1 cucharada de salsa de soya (sillao) baja en sal",
+        "1 cucharadita de azúcar o panela",
+        "2 cucharadas de agua tibia",
+        "2 cucharadas de maní tostado, picado"
+      ],
+      "pasos": [
+        "Mezcla la crema de maní con el agua tibia, hasta que quede lisa.",
+        "Agrega el jengibre, el limón, la soya y el azúcar. Revuelve bien.",
+        "Junta el repollo, la zanahoria y el cilantro en un tazón grande.",
+        "Baña con el aderezo y mezcla con las manos, apretando un poco, para que el repollo se ablande sin perder lo crujiente.",
+        "Termina con el maní picado."
+      ],
+      "truco": "Prepáralo hoy para mañana: al día siguiente sigue crujiente, cosa que la lechuga no logra. Con pollo desmenuzado ya es almuerzo completo.",
+      "cuidado": "Con alergia al maní, cambia todo el maní por crema y semillas de girasol. Lleva ½ cucharadita de jengibre por porción.",
+      "foto": "Real food photography, close-up of a bowl of crunchy shredded cabbage and carrot salad coated in creamy peanut ginger dressing, chopped roasted peanuts and cilantro on top, a lime wedge beside it, fresh side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "pina-asada-jengibre",
+      "nombre": "Piña asada en sartén con jengibre y panela",
+      "gancho": "Un postre de 15 minutos: la piña se dora y el jengibre le quita lo empalagoso.",
+      "momento": "Postre",
+      "minutos": 15,
+      "porciones": "4 porciones",
+      "ingredientes": [
+        "4 rodajas de piña (ananá) sin cáscara, del grueso de un dedo (400 g)",
+        "1 cucharada de mantequilla o aceite",
+        "1 cucharadita de jengibre fresco rallado",
+        "1 cucharada de panela (piloncillo) rallada, o azúcar morena",
+        "2 cucharadas de agua",
+        "½ limón",
+        "4 cucharadas de yogur natural, para servir"
+      ],
+      "pasos": [
+        "Seca las rodajas con papel de cocina. Mojadas se cuecen; secas se doran.",
+        "Derrite la mantequilla en una sartén ancha, a fuego medio-alto, y dora la piña 3 minutos por lado.",
+        "Baja el fuego. Agrega la panela, el jengibre y el agua, y deja burbujear 1 minuto.",
+        "Voltea la piña para bañarla en esa salsa. Apaga y exprime el limón.",
+        "Sírvela tibia, con 1 cucharada de yogur."
+      ],
+      "truco": "Huele la piña por abajo antes de comprarla. Si huele dulce, está lista; si no huele a nada, le faltan días.",
+      "cuidado": "Si cuidas el azúcar, no le pongas panela: bien dorada, la piña ya es dulce.",
+      "foto": "Real food photography, close-up of golden caramelized pineapple slices in a dark cast iron skillet, glossy ginger syrup bubbling around them, a spoonful of white yogurt melting on top, fine shreds of ginger, warm side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "jengibre-encurtido-frasco",
+      "nombre": "Jengibre encurtido rosado, como el del sushi",
+      "gancho": "El rosado sale de 2 rodajas de remolacha. Una lámina despierta un arroz, un pescado o un huevo.",
+      "momento": "Para guardar",
+      "minutos": 25,
+      "porciones": "1 frasco de 400 ml",
+      "ingredientes": [
+        "200 g de jengibre fresco, firme y de piel lisa",
+        "¾ de taza (180 ml) de vinagre blanco o de manzana (5 % de acidez)",
+        "¼ de taza (60 ml) de agua",
+        "3 cucharadas (40 g) de azúcar",
+        "1 cucharadita de sal",
+        "2 rodajas finas de remolacha (betabel) cruda, para el color"
+      ],
+      "pasos": [
+        "Raspa la cáscara con una cucharita y saca láminas finas con el pelador de papas.",
+        "Hiérvelas 2 minutos en agua y escúrrelas: así pican menos.",
+        "Ponlas con la remolacha en un frasco de vidrio limpio, enjuagado con agua hirviendo.",
+        "Hierve 1 minuto el vinagre con el agua, el azúcar y la sal. Vierte sobre el jengibre hasta cubrirlo.",
+        "Deja que se enfríe, tapa y refrigera. Al día siguiente ya está bueno y al tercero, mejor. Dura 1 mes."
+      ],
+      "truco": "No tires el vinagre del frasco: 1 cucharada aliña una ensalada entera o revive un arroz de ayer.",
+      "cuidado": "Siempre en el refrigerador y con tenedor limpio. Cuenta 5 láminas finas como 1 cucharadita de jengibre.",
+      "foto": "Real food photography, close-up of a small glass jar packed with thin translucent pink pickled ginger slices in clear rosy brine, a fork lifting a few slices, a slice of raw beet beside it, bright side light, dark green background, no text, no people"
+    },
+    {
+      "id": "cubitos-jengibre-limon",
+      "nombre": "Cubitos de jengibre y limón para el congelador",
+      "gancho": "Se acabó el jengibre seco en el fondo del cajón: cada cubito es 1 cucharadita, ya medida.",
+      "momento": "Para congelar",
+      "minutos": 15,
+      "porciones": "unos 25 cubitos",
+      "ingredientes": [
+        "125 g de jengibre fresco (unos 8 pulgares)",
+        "Jugo de 4 limones (125 ml)",
+        "½ taza (125 ml) de agua"
+      ],
+      "pasos": [
+        "Raspa la cáscara del jengibre con una cucharita y córtalo en rodajas finas.",
+        "Licúalo con el jugo de limón y el agua, 1 minuto, hasta que parezca puré.",
+        "Reparte 1 cucharada (15 ml) en cada hueco de la bandeja de hielo (cubetera).",
+        "Congela 4 horas. Pasa los cubitos a una bolsa cerrada, con la fecha. Úsalos antes de 3 meses."
+      ],
+      "truco": "Un cubito en una taza de agua caliente es té en 10 segundos. También va directo a la sopa, al salteado o a la limonada.",
+      "cuidado": "Con 3 cubitos ya llegaste al tope del día.",
+      "foto": "Real food photography, close-up of pale yellow frozen ginger lemon cubes spilling from an ice cube tray, frosty texture, fresh ginger root and lemon halves beside them, cool bright side light, dark navy background, no text, no people"
+    }
+  ],
+  "cantidad": {
+    "titulo": "El tope del día, en medidas de cocina",
+    "texto": "Los expertos hablan de 3 o 4 gramos al día, contados como jengibre seco. El fresco pesa más porque es casi 80 % agua: un trozo como tu pulgar (unos 15 g) da 1 cucharada rallada y equivale a unos 3 gramos de polvo. Por eso el pulgar: en casa nadie pesa el jengibre. Suma todo lo del día: el té, el batido, la sopa y hasta el dulce.",
+    "filas": [
+      ["Fresco, rallado", "1 cucharada (un trozo como tu pulgar)"],
+      ["En polvo", "1½ cucharaditas"],
+      ["Cubitos con limón", "3"],
+      ["Refresco casero", "2 vasos"],
+      ["En el embarazo", "Solo con tu médico, y no más de 1 cucharadita rallada"],
+      ["Cápsulas", "No, sin tu médico"]
+    ]
+  },
+  "evita": [
+    "Si tomas anticoagulantes (warfarina, dabigatrán), aspirina o ibuprofeno a diario: nada de té cargado, shots ni cápsulas sin permiso. Un hombre de 80 años con anticoagulante murió de una hemorragia que empezó 3 días después de tomar jengibre con canela.",
+    "Si te van a operar: los suplementos se dejan 2 semanas antes; avisa también si tomas té a diario. Si tomas tacrolimus o ciclosporina por un trasplante: pregunta antes, porque podría cambiar su nivel en la sangre.",
+    "Si usas insulina o pastillas para la diabetes: en cantidad podría bajar más el azúcar. Avisa a tu médico y mídete.",
+    "Si tienes cálculos en la vesícula: evita las cápsulas, porque pueden mover la bilis, y pregunta por el uso diario.",
+    "Si estás embarazada o amamantas: los expertos no se ponen de acuerdo en qué tan seguro es a diario. Que lo decida tu médico.",
+    "Si tienes reflujo o gastritis: puede arder. Y esta guía no reemplaza a tu médico."
+  ],
+  "errores": [
+    "Contar solo el té: el batido, la crema, el dulce y las cápsulas también suman.",
+    "Tomarlo concentrado para que «haga más»: pasada la medida, lo que crece es la acidez.",
+    "Cambiar fresco por polvo en la misma cantidad: el polvo es más concentrado. Usa la mitad, o menos.",
+    "Comprarlo arrugado: el bueno está firme, pesa y tiene la piel lisa. Si se dobla, ya perdió el jugo.",
+    "Guardarlo pelado y suelto en el refrigerador: se reseca. Mejor entero, con cáscara y en bolsa cerrada, o rallado y al congelador."
+  ],
+  "mito": {
+    "mito": "Es natural, así que puedo tomar todo el que quiera.",
+    "verdad": "Natural también tiene medida. Con más de 6 gramos al día, unas 2 cucharadas de jengibre rallado, suelen aparecer reflujo, acidez y diarrea. Y si tomas anticoagulantes, el riesgo es mucho más serio que un ardor. Un pulgar al día alcanza para dar sabor a todo lo que cocines."
+  },
+  "fuentes": [
+    { "nombre": "UCLA Health – Cuánto jengibre al día y sus equivalencias (2022, en inglés)", "url": "https://www.uclahealth.org/news/article/why-you-should-consider-adding-ginger-to-your-diet" },
+    { "nombre": "Universidad Estatal de Iowa, Extensión – Storing Fresh Ginger (en inglés)", "url": "https://blogs.extension.iastate.edu/answerline/2019/03/25/how-to-store-fresh-ginger/" },
+    { "nombre": "NCCIH (Institutos Nacionales de Salud de EE. UU.) – Ginger: Usefulness and Safety (en inglés)", "url": "https://www.nccih.nih.gov/health/ginger" },
+    { "nombre": "Memorial Sloan Kettering – Ginger: medicinas con las que choca (en inglés)", "url": "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/ginger" },
+    { "nombre": "PMC – Jengibre en ayunas y vaciado del estómago (World J Gastroenterol, 2011, en inglés)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3016669/" },
+    { "nombre": "PubMed – Compuestos de la cáscara y de la pulpa del jengibre (2021, en inglés)", "url": "https://pubmed.ncbi.nlm.nih.gov/33326132/" }
+  ],
+  "relacionadas": ["curcuma", "digestion", "limon"]
+}

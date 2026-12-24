@@ -1,0 +1,306 @@
+{
+  "id": "aguacate",
+  "slug": "avocado",
+  "chip": "Avocado",
+  "emoji": "🥑",
+  "titulo": "Half an avocado a day, or a whole one? 9 recipes and how to keep it green",
+  "entrada": "Half an avocado is plenty for almost everyone, and leaving the pit in the guacamole won't keep it green. Here's what does work, plus 9 recipes so none go to waste.",
+  "descripcion": "How much avocado to eat a day, whether it makes you gain weight, how to ripen it or keep it green, and 9 easy recipes, from egg toast to chocolate mousse.",
+  "portada": ["HALF OR WHOLE?", "9 RECIPES"],
+  "respuestas": [
+    {
+      "p": "A quarter, a half or a whole one a day?",
+      "r": "Half a day is a good amount for most people: 120 to 160 calories and about 5 grams of fiber. Watching your weight? Stay at a third. A whole one can fit too, as long as it replaces another fat instead of piling on top of it."
+    },
+    {
+      "p": "Does avocado make you gain weight?",
+      "r": "Not by itself. In a study of about 1,000 people with a large waist, half of them ate one large avocado a day for 6 months, and their weight changed no more than everyone else's. Still, a large one has around 300 calories, so use it instead of butter or mayo, not along with them."
+    },
+    {
+      "p": "Does it help with cholesterol?",
+      "r": "A little. In a study paid for by the avocado industry itself, one a day for 6 months lowered LDL (the \"bad\" kind) by only 2 or 3 points. It does more when it pushes butter, cheese or deli meats off your plate. It does not replace the pills you were prescribed."
+    },
+    {
+      "p": "How do I keep it from turning brown?",
+      "r": "Lemon or lime on the flesh, plastic wrap pressed right against it, and into the fridge: it holds for about a day. The brown part is safe to eat; if you don't like it, scrape off the top layer. Never store it in water, where bacteria can multiply."
+    },
+    {
+      "p": "How do I ripen it fast, or slow it down?",
+      "r": "On the counter it takes 2 or 3 days; in a paper bag with a banana, less. Once it gives when you squeeze it gently, move it whole to the fridge and you gain a day or two. All of them ripe at once? Freeze them in cubes: that's the last recipe."
+    },
+    {
+      "p": "Can you eat the pit?",
+      "r": "Better not. There aren't enough studies in people to show it is safe, whether ground into powder or brewed as tea. It's also bitter and can upset your stomach. The good part is the flesh. Plant the pit in a pot instead."
+    }
+  ],
+  "recetas": [
+    {
+      "id": "tostada-aguacate-huevo",
+      "nombre": "Avocado Toast with Egg and Lime",
+      "gancho": "Half an avocado per person: just the right amount, in a breakfast that fills you up.",
+      "momento": "Breakfast",
+      "minutos": 15,
+      "porciones": "Serves 2",
+      "ingredientes": [
+        "2 eggs",
+        "2 large slices of whole wheat bread (or 2 corn tostadas)",
+        "1 ripe avocado",
+        "2 teaspoons lime or lemon juice",
+        "1 pinch of salt",
+        "4 tomato slices",
+        "1 tablespoon sesame or sunflower seeds"
+      ],
+      "pasos": [
+        "Bring water to a boil, lower the eggs in with a spoon and cook 10 minutes for a firm yolk (7 for a creamy one).",
+        "Move them to cold water for 2 minutes, then peel.",
+        "Meanwhile, toast the bread until it's deep golden.",
+        "Mash the avocado with the lime juice and salt. Leave a few chunks.",
+        "Spread it on the toast, add the tomato and halved egg, and finish with the seeds."
+      ],
+      "truco": "Mix the lime into the avocado before you spread it instead of squeezing it on top. It seasons evenly, you need less salt, and it takes longer to brown.",
+      "cuidado": "If you are 65 or older, pregnant, or have diabetes or a weak immune system, cook the yolk until firm."
+    },
+    {
+      "id": "licuado-aguacate-platano",
+      "nombre": "Creamy Avocado Banana Smoothie",
+      "gancho": "In Brazil, avocado is a sweet drink made with milk. Here the banana does the sweetening, not sugar.",
+      "momento": "Afternoon snack",
+      "minutos": 5,
+      "porciones": "2 glasses",
+      "ingredientes": [
+        "½ ripe avocado, chilled",
+        "1 ripe banana, frozen if possible",
+        "1½ cups cold milk, dairy or plant-based",
+        "1 teaspoon lime or lemon juice",
+        "½ teaspoon vanilla extract",
+        "4 ice cubes"
+      ],
+      "pasos": [
+        "Pour the milk into the blender first. Add the banana in chunks, the avocado, the lime juice and the vanilla.",
+        "Blend for 1 minute, until there are no lumps.",
+        "Add the ice and blend 15 seconds more.",
+        "Serve right away, good and cold."
+      ],
+      "truco": "Milk goes in first so the blades can catch and you don't have to fight the mix. Too thick? Add 2 tablespoons of milk."
+    },
+    {
+      "id": "sopa-fria-aguacate-pepino",
+      "nombre": "Chilled Avocado Cucumber Soup",
+      "gancho": "Ten minutes, one blender, no stove: made for days when it's too hot to cook.",
+      "momento": "Hot-day lunch",
+      "minutos": 10,
+      "porciones": "4 cups",
+      "ingredientes": [
+        "1 large ripe avocado",
+        "1 medium cucumber (about 9 oz), peeled",
+        "1 cup plain unsweetened yogurt",
+        "1 cup very cold water",
+        "2 tablespoons lime or lemon juice",
+        "½ garlic clove",
+        "8 mint or cilantro leaves",
+        "½ teaspoon salt",
+        "1 teaspoon olive oil, for serving"
+      ],
+      "pasos": [
+        "Set aside a piece of the cucumber and dice it small for topping.",
+        "Blend the rest of the cucumber with the water, lime juice, garlic, mint and salt for 1 minute.",
+        "Add the avocado and yogurt. Blend 30 seconds, until creamy.",
+        "Serve ice cold, topped with the diced cucumber and a few drops of oil."
+      ],
+      "truco": "Put the bowls in the freezer for 10 minutes before serving. The soup stays cold down to the last spoonful."
+    },
+    {
+      "id": "palta-rellena-atun",
+      "nombre": "Peruvian Tuna-Stuffed Avocado (Palta Rellena)",
+      "gancho": "How Lima does lunch without turning on the stove: a can of tuna, half an avocado, ten minutes.",
+      "momento": "Quick lunch",
+      "minutos": 10,
+      "porciones": "Serves 2",
+      "ingredientes": [
+        "1 large avocado, ripe but firm",
+        "1 can (5 oz) tuna in water, drained",
+        "2 tablespoons plain yogurt (or 1 of mayonnaise)",
+        "¼ cup cooked corn kernels",
+        "½ tomato, seeded and diced",
+        "2 tablespoons finely chopped red onion",
+        "1 tablespoon lime or lemon juice",
+        "1 pinch of black pepper",
+        "4 lettuce leaves"
+      ],
+      "pasos": [
+        "Rinse the chopped onion in cold water and drain it. That takes the bite out.",
+        "Mix the tuna, yogurt, corn, tomato, onion, pepper and half of the lime juice.",
+        "Wash the avocado, cut it lengthwise and scoop out the pit with a spoon.",
+        "Peel the halves carefully and wet them with the rest of the lime juice.",
+        "Set them on the lettuce and fill them."
+      ],
+      "truco": "Shave a thin slice off the bottom of each half. It sits flat and won't roll around the plate."
+    },
+    {
+      "id": "locro-papa-aguacate",
+      "nombre": "Ecuadorian Potato Soup with Cheese and Avocado",
+      "gancho": "Locro, the thick soup of the Andes: the avocado goes on at the end, never in the pot.",
+      "momento": "Cold night",
+      "minutos": 45,
+      "porciones": "5 large bowls",
+      "ingredientes": [
+        "2¼ lb (1 kg) russet potatoes, peeled and cut in 1-inch chunks",
+        "1 tablespoon oil",
+        "1 medium onion, chopped",
+        "2 garlic cloves, chopped",
+        "½ teaspoon ground cumin",
+        "1 teaspoon ground annatto (achiote) or sweet paprika",
+        "¾ teaspoon salt",
+        "5 cups hot water",
+        "1 cup milk",
+        "4 oz queso fresco, cut in small cubes",
+        "1 avocado, sliced",
+        "2 tablespoons chopped cilantro"
+      ],
+      "pasos": [
+        "Cook the onion in the oil over medium heat for 5 minutes. Add the garlic, cumin, annatto and salt, and stir 1 minute.",
+        "Add the potatoes and stir for 2 minutes so they pick up the color.",
+        "Pour in the hot water, cover and cook 25 minutes, until the potatoes fall apart.",
+        "Mash half of the potatoes right in the pot. That thickens the soup.",
+        "Lower the heat, add the milk and cheese, and warm for 4 minutes without letting it boil. Taste for salt: the cheese brings its own.",
+        "Serve and top with the avocado and cilantro."
+      ],
+      "truco": "Use starchy potatoes, the kind you'd mash. And don't boil the avocado: too much heat makes it bitter.",
+      "cuidado": "Potatoes and avocado add up to a lot of potassium. If you have kidney disease, ask your dietitian first."
+    },
+    {
+      "id": "salsa-verde-aguacate",
+      "nombre": "Creamy Avocado Tomatillo Salsa",
+      "gancho": "The acid in the tomatillos and lime keeps it green longer than guacamole.",
+      "momento": "Salsa",
+      "minutos": 10,
+      "porciones": "1½ cups",
+      "ingredientes": [
+        "4 tomatillos (about 7 oz)",
+        "1 ripe avocado",
+        "1 jalapeño or serrano, seeded if you want it mild",
+        "½ cup cilantro",
+        "½ garlic clove",
+        "1 tablespoon lime juice",
+        "¼ cup water",
+        "½ teaspoon salt"
+      ],
+      "pasos": [
+        "Peel the husks off the tomatillos and wash them until they no longer feel sticky.",
+        "Blend the tomatillos, chile, garlic, cilantro, lime juice, water and salt for 30 seconds.",
+        "Add the avocado and blend until creamy.",
+        "Pour it into a jar, press plastic wrap onto the surface and refrigerate. Use it within 2 or 3 days."
+      ],
+      "truco": "No tomatillos? Use 1 regular green tomato and 2 tablespoons of white vinegar. It comes out close to Venezuelan guasacaca."
+    },
+    {
+      "id": "ensalada-aguacate-naranja",
+      "nombre": "Avocado, Orange and Red Onion Salad",
+      "gancho": "Sweet, fresh and crunchy: the orange juice is the dressing, and it protects the color too.",
+      "momento": "Light dinner",
+      "minutos": 10,
+      "porciones": "Serves 2",
+      "ingredientes": [
+        "2 oranges",
+        "1 firm avocado, cubed",
+        "¼ red onion, thinly sliced",
+        "2 cups lettuce, watercress or arugula",
+        "2 tablespoons roasted peanuts or pumpkin seeds",
+        "1 tablespoon olive oil",
+        "1 pinch of salt and pepper"
+      ],
+      "pasos": [
+        "Soak the onion in cold water for 5 minutes and drain.",
+        "Cut the peel and white pith off the oranges, then slice them over a bowl to catch the juice.",
+        "Add the avocado and coat it with that juice.",
+        "Add the onion, greens, oil, salt and pepper. Toss gently with your hands.",
+        "Sprinkle on the peanuts right before eating so they stay crunchy."
+      ],
+      "truco": "Pick the orange that feels heaviest for its size. It holds more juice, and here the juice is most of the dressing."
+    },
+    {
+      "id": "mousse-chocolate-aguacate",
+      "nombre": "Chocolate Avocado Mousse, No Added Sugar",
+      "gancho": "Served cold, with real cocoa, nobody guesses there's avocado in it.",
+      "momento": "Dessert",
+      "minutos": 15,
+      "porciones": "4 small cups",
+      "ingredientes": [
+        "1 large, very ripe avocado",
+        "1 very ripe banana",
+        "¼ cup seedless raisins",
+        "¼ cup milk",
+        "4 tablespoons unsweetened cocoa powder",
+        "½ teaspoon vanilla extract",
+        "1 pinch of salt"
+      ],
+      "pasos": [
+        "Soak the raisins in hot water for 10 minutes, then drain.",
+        "Blend the raisins with the milk and banana until there are no bits left.",
+        "Add the avocado, cocoa, vanilla and salt. Blend 1 minute, scraping down the sides.",
+        "Divide among 4 small cups and chill 30 minutes in the fridge."
+      ],
+      "truco": "Don't skip the salt or the chill. The pinch of salt brings out the cocoa, and those 30 minutes quiet the avocado taste.",
+      "cuidado": "No added sugar isn't sugar-free: the banana and raisins bring their own. If you have diabetes, have one small cup, after a meal."
+    },
+    {
+      "id": "cubos-aguacate-congelado",
+      "nombre": "Freezer Avocado Cubes",
+      "gancho": "For when they all ripen on the same day: they keep 3 months and none go to waste.",
+      "momento": "Make ahead",
+      "minutos": 10,
+      "porciones": "12 cubes",
+      "ingredientes": [
+        "2 ripe avocados",
+        "1 tablespoon lemon or lime juice",
+        "1 clean ice cube tray"
+      ],
+      "pasos": [
+        "Wash the avocados before you cut them open.",
+        "Mash the flesh with the lemon juice until smooth.",
+        "Fill the tray, level it and press plastic wrap against the puree.",
+        "Freeze overnight. Move the cubes to a freezer bag, squeeze out the air and write the date.",
+        "Use 2 or 3 frozen cubes straight in smoothies and salsas. To spread it, thaw it in the fridge."
+      ],
+      "truco": "The ratio is 1 tablespoon of lemon juice for every 2 avocados. And freeze it mashed: slices turn watery when they thaw."
+    }
+  ],
+  "cantidad": {
+    "titulo": "How much avocado a day?",
+    "texto": "Half a medium avocado has 120 to 160 calories. A 30-year study followed more than 110,000 people: those who ate at least two halves a week had a 16% lower risk of heart and artery disease. That doesn't prove avocado alone did it, but the hint is clear: it helps most when it replaces butter, cheese or processed meats.",
+    "filas": [
+      ["If you're watching your weight", "⅓ a day (about 80 calories)"],
+      ["For most people", "½ a day"],
+      ["A whole one", "Only if it replaces another fat (240 calories or more)"],
+      ["The least linked to lower risk in that study", "2 halves a week"],
+      ["With kidney disease", "Whatever your dietitian says"]
+    ]
+  },
+  "evita": [
+    "If you take warfarin (a blood thinner): avocado has vitamin K. Tell your doctor and keep your portion steady, with no sudden changes.",
+    "If you have kidney disease or high potassium: half an avocado has 360 to 490 mg of potassium depending on its size, as much as a banana. Your dietitian decides how much.",
+    "If you're allergic to latex: avocado can trigger a reaction too. If your mouth itches or you get hives, stop eating it and see your doctor.",
+    "If you have irritable bowel syndrome: large portions can cause gas and pain. Try 2 tablespoons first.",
+    "This guide is information and does not replace your doctor. If you take daily medicine, are pregnant or follow a prescribed diet, ask before you change it."
+  ],
+  "errores": [
+    "Storing it in water so it won't brown: the FDA advises against it, because listeria on the skin can multiply and get into the flesh.",
+    "Cutting it without washing it: the knife drags whatever is on the skin into the flesh.",
+    "Whacking the pit with a knife: if it slips, it goes into your hand. Use a spoon.",
+    "Boiling or frying it for long: it turns bitter. Add it at the end, on the plate.",
+    "Adding it on top of butter, cheese and mayo instead of putting it in their place."
+  ],
+  "mito": {
+    "mito": "Leaving the pit in the guacamole keeps it from turning brown.",
+    "verdad": "It only protects the little spot it touches, because it blocks the air there. The rest browns just the same. What works is lime, plastic wrap pressed onto the surface, and cold. Already brown? Scrape off the top layer: what's underneath is still good."
+  },
+  "fuentes": [
+    { "nombre": "Harvard T.H. Chan, The Nutrition Source – Avocados", "url": "https://nutritionsource.hsph.harvard.edu/avocados/" },
+    { "nombre": "PubMed – One avocado a day for 6 months: a trial of 1,008 people (J Am Heart Assoc, 2022)", "url": "https://pubmed.ncbi.nlm.nih.gov/35861827/" },
+    { "nombre": "Cleveland Clinic – How to Safely Store Avocados (No Water Required!)", "url": "https://health.clevelandclinic.org/how-to-store-avocados-safely" },
+    { "nombre": "Cleveland Clinic – Why Avocados Are So Good for You", "url": "https://health.clevelandclinic.org/can-you-eat-too-much-avocado" },
+    { "nombre": "Poison Control – Are Avocado Pits Safe to Eat?", "url": "https://www.poison.org/articles/are-avocado-pits-safe-to-eat" },
+    { "nombre": "National Kidney Foundation – Avocados", "url": "https://www.kidney.org/kidney-topics/avocados" }
+  ],
+  "relacionadas": ["corazon", "sin-azucar", "limon"]
+}

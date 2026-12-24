@@ -1,0 +1,288 @@
+{
+  "id": "rinones",
+  "slug": "kidneys",
+  "chip": "Kidneys",
+  "emoji": "🧂",
+  "titulo": "3 habits that hurt your kidneys, plus 8 no-salt recipes full of flavor",
+  "entrada": "Hidden salt, the daily painkiller and the blood pressure nobody checks. See what to change and cook 8 recipes with no added salt, starting with a seasoning for your shaker.",
+  "descripcion": "The habits that hurt your kidneys, how much water to drink, whether pink salt is better, the risk of salt substitutes, and 8 tasty no-salt-added recipes.",
+  "portada": ["NO SALT, BIG FLAVOR", "8 RECIPES"],
+  "respuestas": [
+    {
+      "p": "Which 3 habits are most worth changing?",
+      "r": "Eating a lot of salt, taking ibuprofen or naproxen almost every day, and not checking your blood pressure or blood sugar: diabetes and high blood pressure are the most common causes of kidney disease. Early on it doesn't hurt. It takes a blood test and a urine test to find it."
+    },
+    {
+      "p": "How much water do I need to drink?",
+      "r": "There's no single number for everyone. An easy guide: light yellow urine. Thirst shows up late as you get older: have a glass with each meal, and more in hot weather, with a fever or when you exercise. If you have heart or kidney failure, or are on dialysis, you may need to drink less: ask what your limit is."
+    },
+    {
+      "p": "Is pink salt better?",
+      "r": "It hardly changes a thing. A teaspoon has about 2,200 mg of sodium; table salt has 2,300. It does have minerals, but too few to count. And if the one you buy isn't iodized, you lose out: use little salt, and make it iodized."
+    },
+    {
+      "p": "Can I use a salt substitute?",
+      "r": "Only with your doctor's OK. It's almost always potassium: a teaspoon has close to 3,000 mg. If your kidneys don't work well, or you take losartan, enalapril or spironolactone, that potassium can climb too high in your blood and upset your heart rhythm."
+    },
+    {
+      "p": "What if I already have kidney disease?",
+      "r": "Then your diet comes from your kidney doctor or their dietitian, not from this page. Depending on the stage, you may have to limit potassium, phosphorus, protein and even fluids. Take these recipes to them and ask which ones suit you, and how much."
+    },
+    {
+      "p": "Do pain pills hurt your kidneys?",
+      "r": "Some do, if you take them for a long time: ibuprofen, naproxen and other anti-inflammatories (NSAIDs). They can also cause sudden damage if you're dehydrated. Several cold medicines contain them: read the box. If you need one almost every day, talk to your doctor."
+    }
+  ],
+  "recetas": [
+    {
+      "id": "sazonador-casero-sin-sal",
+      "nombre": "Homemade Salt-Free Seasoning for Your Shaker",
+      "gancho": "Empty the salt shaker and fill it with this: your hand does what it always does, but no salt falls out.",
+      "momento": "To keep on hand",
+      "minutos": 10,
+      "porciones": "1 jar (½ cup)",
+      "ingredientes": [
+        "2 tablespoons garlic powder (not garlic salt)",
+        "2 tablespoons onion powder",
+        "2 tablespoons sweet paprika",
+        "1 tablespoon dried oregano",
+        "1 tablespoon ground cumin",
+        "1 teaspoon black pepper",
+        "1 teaspoon salt-free chili powder (optional)",
+        "Zest of 1 lemon"
+      ],
+      "pasos": [
+        "Dry the lemon zest in a skillet over very low heat, stirring, for 3 to 4 minutes, until crisp.",
+        "Add the oregano and cumin and toast them 1 minute, until you can smell them. Turn off the heat and let it cool completely.",
+        "Mix in the rest of the spices and break up the lumps with a fork.",
+        "Store it in a dry jar with a lid, away from the stove. It keeps its flavor for about 3 months.",
+        "To use it: 1 teaspoon for every ½ lb (250 g) of chicken, potatoes or vegetables, and a few drops of lemon when you serve."
+      ],
+      "truco": "Garlic powder turns to rock in humid weather. Put 1 teaspoon of uncooked rice in the jar and it will stay loose.",
+      "cuidado": "Read every label: all-purpose seasoning, powdered adobo and many chili-lime blends already contain salt."
+    },
+    {
+      "id": "pollo-horno-dos-limones",
+      "nombre": "Roast Chicken with Two-Step Lemon",
+      "gancho": "One lemon before and another when it leaves the oven: the second one makes you forget the salt.",
+      "momento": "Lunch",
+      "minutos": 70,
+      "porciones": "Serves 4",
+      "ingredientes": [
+        "4 chicken leg quarters (about 2½ lb)",
+        "2 lemons",
+        "4 garlic cloves, crushed",
+        "2 tablespoons oil",
+        "1 tablespoon of the salt-free seasoning (or 2 teaspoons paprika and 1 of oregano)",
+        "½ teaspoon black pepper",
+        "1 onion, cut into thick wedges",
+        "3 carrots, cut into ¾-inch pieces",
+        "1 small sprig of rosemary or 1 teaspoon dried thyme"
+      ],
+      "pasos": [
+        "Make 3 cuts down to the bone in each piece: that's where the flavor gets in.",
+        "Mix the juice of 1 lemon with the garlic, oil, seasoning and pepper. Rub it into the cuts and under the skin. Let it sit 15 minutes.",
+        "Meanwhile, heat the oven to 400 °F (200 °C). Put the onion, carrot and rosemary on a sheet pan and the chicken on top, skin side up.",
+        "Roast 40 to 45 minutes, until the juices run clear and it reads 165 °F (74 °C) near the bone.",
+        "Take it out, squeeze the second lemon over it and let it rest 5 minutes."
+      ],
+      "truco": "Heat dulls acidity. That's why the first lemon only softens the meat, and the last one is what wakes up the flavor.",
+      "cuidado": "Check that the package doesn't say “marinated” or “with solution”: that chicken has salt water injected into it. And don't rinse it: the splashing spreads germs around your kitchen."
+    },
+    {
+      "id": "pan-sarten-ajo-oregano",
+      "nombre": "Garlic-Oregano Skillet Flatbread, No Salt",
+      "gancho": "Bread is one of the biggest sources of salt in your day, and you don't notice. This one has none.",
+      "momento": "Breakfast",
+      "minutos": 50,
+      "porciones": "8 flatbreads",
+      "ingredientes": [
+        "2 cups (250 g) all-purpose flour",
+        "1 teaspoon garlic powder",
+        "1 teaspoon dried oregano",
+        "½ teaspoon ground cumin",
+        "2 tablespoons oil",
+        "⅔ cup (160 ml) warm water"
+      ],
+      "pasos": [
+        "Mix the flour with the spices. Add the oil and water and knead 5 minutes, until smooth. If it sticks, add 1 tablespoon of flour.",
+        "Cover the dough with a towel and let it rest 20 minutes. Without the rest, it shrinks back when you roll it.",
+        "Make 8 balls and roll them out very thin, with a rolling pin or a bottle.",
+        "Cook each one in a dry, very hot skillet, 1 to 2 minutes per side, until it puffs up and gets golden spots.",
+        "Eat them with eggs, avocado, or tomato with lemon."
+      ],
+      "truco": "Stack them inside a towel as they come off the pan: the steam keeps them soft. Freeze the extras for up to 1 month and reheat them in the same skillet.",
+      "cuidado": "Don't add baking powder to make them puff: that's sodium too. And this is wheat bread, so it isn't for people with celiac disease."
+    },
+    {
+      "id": "cubitos-verdes-congelador",
+      "nombre": "Green Flavor Cubes to Retire the Bouillon Cube",
+      "gancho": "An ice cube tray full of flavor: take out two and you have the base for your soup or beans.",
+      "momento": "For the freezer",
+      "minutos": 15,
+      "porciones": "16 cubes",
+      "ingredientes": [
+        "1 bunch cilantro with its stems (about 2 cups)",
+        "1 green bell pepper",
+        "1 onion",
+        "6 garlic cloves",
+        "2 celery stalks",
+        "1 teaspoon ground cumin",
+        "2 tablespoons oil",
+        "¼ cup (60 ml) water"
+      ],
+      "pasos": [
+        "Wash and drain the cilantro and celery. Take the seeds out of the pepper.",
+        "Cut everything into chunks and blend with the cumin, oil and water until you have a thick paste.",
+        "Fill an ice cube tray, 2 tablespoons per slot, and freeze overnight.",
+        "Move the cubes to a bag, press out the air and write the date on it. Use them within 3 months.",
+        "To cook, sauté 2 frozen cubes in the pot for 4 to 5 minutes. Then add the water and everything else."
+      ],
+      "truco": "Always sauté them before the water goes in. Raw, they taste like grass; browned, they give you that deep flavor you wanted from the bouillon.",
+      "cuidado": "They have raw garlic and oil: freeze them the same day. In the fridge, 4 days at most."
+    },
+    {
+      "id": "arroz-ajo-dorado-limon",
+      "nombre": "Golden Garlic and Lemon Rice, No Salt",
+      "gancho": "The dish where you miss salt the most. Here, toasted garlic and lemon peel take its place.",
+      "momento": "Lunch or dinner",
+      "minutos": 35,
+      "porciones": "4 servings",
+      "ingredientes": [
+        "1 cup (200 g) long-grain white rice",
+        "2 cups (480 ml) hot water",
+        "5 garlic cloves, sliced",
+        "2 tablespoons oil",
+        "½ onion, finely chopped",
+        "1 lemon (zest and juice)",
+        "¼ cup chopped cilantro or parsley",
+        "Black pepper to taste"
+      ],
+      "pasos": [
+        "Put the oil and garlic in the pot while it's still cold. Heat over medium-low and take the garlic out when it's light golden, 3 to 4 minutes.",
+        "Cook the onion in that same oil for 3 minutes. Add the rice, rinsed and well drained, and stir 2 minutes.",
+        "Add the water. Once it boils, cover, turn the heat to the lowest setting and cook 15 minutes without lifting the lid.",
+        "Turn off the heat and let it rest 5 minutes, still covered.",
+        "Fluff the rice with a fork and mix in the zest, 2 tablespoons of lemon juice, the cilantro, the pepper and the golden garlic."
+      ],
+      "truco": "Take the garlic out when it's light golden, never brown: it keeps toasting after it leaves the oil, and burnt garlic turns the whole pot bitter.",
+      "cuidado": "Put leftovers in the fridge within 2 hours. With diabetes, serve a small portion and fill the plate with vegetables."
+    },
+    {
+      "id": "agua-cebada-limon",
+      "nombre": "Barley Water with Lemon Peel",
+      "gancho": "What Grandma gave you “for the kidneys.” It's tasty, cheap and refreshing, but it isn't medicine.",
+      "momento": "Afternoon drink",
+      "minutos": 45,
+      "porciones": "5 glasses",
+      "ingredientes": [
+        "⅓ cup (65 g) pearl barley",
+        "6 cups (1.4 liters) water",
+        "1 red apple, in chunks, no seeds",
+        "1 large lemon, well washed",
+        "6 mint leaves"
+      ],
+      "pasos": [
+        "Rinse the barley until the water runs clear.",
+        "Put it in a pot with the water and the apple. Once it boils, lower the heat, cover, and cook 30 minutes.",
+        "Meanwhile, peel the lemon in strips, without the white part, and put them in a pitcher that can take the heat.",
+        "Strain the boiling water over the peel, cover and let it cool. Then take out the peel.",
+        "Add 3 tablespoons of lemon juice and the mint. Serve it very cold. It keeps 2 days in the fridge."
+      ],
+      "truco": "The water has to hit the peel boiling hot: the heat pulls out the oil, and the whole pitcher smells like a freshly cut lemon.",
+      "cuidado": "Barley has gluten: not for people with celiac disease. If your fluids are limited, this glass counts too."
+    },
+    {
+      "id": "curtido-repollo-sin-sal",
+      "nombre": "No-Salt Curtido, the Cabbage Slaw for Pupusas",
+      "gancho": "One minute in boiling water softens the cabbage the way salt would. Vinegar does the rest.",
+      "momento": "With dinner",
+      "minutos": 25,
+      "porciones": "1 jar (about 4 cups)",
+      "ingredientes": [
+        "½ small cabbage, about 14 oz (400 g), thinly sliced",
+        "4 cups (1 liter) boiling water",
+        "1 carrot, grated",
+        "¼ red onion, thinly sliced",
+        "1 jalapeño, sliced (optional)",
+        "½ cup (120 ml) apple cider vinegar",
+        "¼ cup (60 ml) water",
+        "1 teaspoon dried oregano"
+      ],
+      "pasos": [
+        "Put the cabbage in a large bowl, cover it with the boiling water and count 1 minute.",
+        "Drain it, run it under cold water so it stays crunchy, and squeeze it with your hands until it stops dripping.",
+        "Mix the vinegar with the ¼ cup of water and the oregano.",
+        "Toss the cabbage, carrot, onion and jalapeño with the vinegar. Wait 10 minutes and serve.",
+        "Keep it in a clean jar in the fridge for up to 5 days. It tastes better the next day."
+      ],
+      "truco": "Squeeze hard. The water that stays in the cabbage is what makes curtido watery and sends you looking for the salt shaker.",
+      "cuidado": "With reflux or gastritis, serve only a little: vinegar burns. If you take warfarin, don't make sudden changes in how much cabbage you eat."
+    },
+    {
+      "id": "palomitas-limon-chile",
+      "nombre": "Lemon-Chili Popcorn, No Salt",
+      "gancho": "For cravings in front of the TV: crunchy, a little spicy, and no bag of chips involved.",
+      "momento": "Afternoon snack",
+      "minutos": 10,
+      "porciones": "7 cups",
+      "ingredientes": [
+        "¼ cup (50 g) popcorn kernels",
+        "2 tablespoons oil",
+        "Zest of 1 lemon",
+        "½ teaspoon salt-free chili powder",
+        "½ teaspoon garlic powder",
+        "¼ teaspoon paprika"
+      ],
+      "pasos": [
+        "Mix the lemon zest with the chili powder, garlic powder and paprika.",
+        "Heat the oil over medium heat in a pot with a lid, with 3 kernels in it. When they pop, add the rest in a single layer.",
+        "Cover and shake the pot every 20 seconds. Leave the lid open just a crack so the steam gets out.",
+        "Turn off the heat when 3 seconds go by between pops.",
+        "Pour it into a bowl and dust on the spices right away, while the popcorn is still hot."
+      ],
+      "truco": "Use the peel of the lemon, not the juice. Juice makes popcorn wet and rubbery; the zest gives you the same punch and it stays crunchy.",
+      "cuidado": "Don't give it to children under 4: they can choke."
+    }
+  ],
+  "cantidad": {
+    "titulo": "How much sodium fits in a day?",
+    "texto": "Less than 2,000 mg, according to the WHO: that's 5 g of salt, just under a level teaspoon, and it already includes what comes in your bread, cheese and deli meats. You don't have to get there overnight. Taste adapts: in one study, after a few months with less salt, the same cracker tasted saltier.",
+    "filas": [
+      ["WHO limit for one day", "2,000 mg"],
+      ["1 teaspoon of table salt", "2,300 mg: you're already over"],
+      ["1 teaspoon of pink salt", "2,200 mg: over too"],
+      ["Half a bouillon cube", "More than 1,000 mg in some brands"],
+      ["1 teaspoon of the homemade seasoning", "Almost zero"],
+      ["Label with 20% or more of the daily value", "That's a lot: pick another"]
+    ]
+  },
+  "evita": [
+    "With kidney disease or on dialysis: don't start on your own. Tomatoes, avocado, bananas and beans can give you too much potassium. And no star fruit (carambola): damaged kidneys can't clear its toxin, which can cause seizures.",
+    "No “sodium-free,” “lite” or potassium salt without your doctor's OK, especially if you have kidney disease or take medicine for your blood pressure or heart.",
+    "If you have heart failure or your fluids are limited: water, soup, juice and even gelatin go into the count.",
+    "If you take lithium or diuretics, or have ever had low sodium: don't drop salt all at once. Ask first how much you need.",
+    "If you take warfarin: cilantro, parsley and cabbage have vitamin K. Eat about the same amount every week.",
+    "This guide does not replace your doctor. If you have diabetes, high blood pressure or family with kidney disease, ask for the blood and urine tests even if you feel fine."
+  ],
+  "errores": [
+    "Swapping salt for bouillon, soy sauce or garlic salt: it's the same salt under another name.",
+    "Adding all the lemon at the start. Heat dulls it: save half for when the food is already on the plate.",
+    "Cutting salt overnight and giving up on day three. Use half this week, then cut back again two weeks later.",
+    "Taking ibuprofen when you have diarrhea or vomiting, or after sweating a lot. When you're dehydrated, your kidneys are left without protection: ask a pharmacist what you can take.",
+    "Using canned beans or vegetables without rinsing them. The water carries away part of the salt."
+  ],
+  "mito": {
+    "mito": "You have to drink 8 glasses of water a day to wash your kidneys.",
+    "verdad": "Eight glasses is a general idea, not a medical rule. It depends on your size, the heat and what you eat: about 20% of your water comes in food. The color of your urine tells you more than a number does. And if you have heart or kidney disease, the limit your doctor gave you comes first."
+  },
+  "fuentes": [
+    { "nombre": "NIDDK (NIH) – Preventing Chronic Kidney Disease", "url": "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/prevention" },
+    { "nombre": "NIDDK (NIH) – Healthy Eating for Adults with Chronic Kidney Disease", "url": "https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/healthy-eating-adults-chronic-kidney-disease" },
+    { "nombre": "NIDDK (NIH) – Keeping Kidneys Safe: Smart Choices about Medicines", "url": "https://www.niddk.nih.gov/health-information/kidney-disease/keeping-kidneys-safe" },
+    { "nombre": "National Kidney Foundation – 6 Tips To Be “Water Wise” for Healthy Kidneys", "url": "https://www.kidney.org/news-stories/6-tips-to-be-water-wise-healthy-kidneys" },
+    { "nombre": "Harvard T.H. Chan, The Nutrition Source – Salt and Sodium", "url": "https://nutritionsource.hsph.harvard.edu/salt-and-sodium/" },
+    { "nombre": "WHO – Sodium reduction", "url": "https://www.who.int/news-room/fact-sheets/detail/sodium-reduction" }
+  ],
+  "relacionadas": ["corazon", "agua", "limon"]
+}

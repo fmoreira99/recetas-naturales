@@ -1,0 +1,285 @@
+{
+  "id": "chia",
+  "slug": "chia",
+  "chip": "Chía",
+  "emoji": "🌱",
+  "titulo": "Chía: el error que la arruina y 8 recetas que sí saben bien",
+  "entrada": "¿Te parece horrible? Casi siempre le faltó líquido y tiempo. Aquí tienes la medida exacta, cuánta comer al día y 8 recetas donde la chía por fin sabe a algo.",
+  "descripcion": "Cuánto se remoja la chía, cuánta comer al día, entera o molida, y 8 recetas con medidas exactas: batido, pudín, albóndigas, mermelada y más.",
+  "portada": ["EL ERROR CON LA CHÍA", "8 RECETAS"],
+  "fotoPortada": "Real food photography of a clear glass jar filled with thick glossy chia pudding and a layer of bright golden mango puree, a wooden spoon lifting a creamy spoonful so the gelled seeds are visible, a few dry chia seeds scattered at the base, deep green background, soft side light, crisp macro detail, appetizing, one clear hero subject with empty space around it, no text, no people",
+  "respuestas": [
+    {
+      "p": "¿Cómo se toma la chía y cuál es el error más común?",
+      "r": "Siempre remojada: 1 cucharada en 1 vaso de agua (250 ml), 15 minutos. El error es comerla seca: absorbe unas 10 veces su peso, y lo que no bebió en el vaso lo bebe dentro de ti. Hay un caso publicado: un hombre tragó una cucharada seca, tomó agua y acabó en urgencias, con el esófago tapado."
+    },
+    {
+      "p": "¿Cuánto tiempo se remoja la chía?",
+      "r": "Para beber, 15 minutos; para pudín, 4 horas o toda la noche en el refrigerador. Revuelve al echarla y otra vez a los 5 minutos: así no se hace bola. ¿Gel para la semana? ¼ de taza de chía en 1 taza de agua, tapado y en frío. No lo bebas de una vez: ¼ de taza de gel trae casi 1 cucharada de chía."
+    },
+    {
+      "p": "¿Cuánta chía se come al día?",
+      "r": "Empieza con 1 cucharada y sube poco a poco hasta 2, con más agua que de costumbre. Dos cucharadas (28 g) traen unas 140 calorías, cerca de 10 g de fibra y 5 g de omega-3 vegetal. Más no es mejor: con 50 g al día durante 12 semanas, un estudio no vio cambios en peso, presión ni colesterol."
+    },
+    {
+      "p": "¿Es mejor entera o molida?",
+      "r": "Molida, porque aprovechas más su omega-3; entera también sirve, si va bien remojada. En un estudio de 10 semanas, ese omega-3 subió 58 % en la sangre con la molida, y con la entera no cambió de forma clara. La fibra la dan las dos. Muele poca, guárdala en el refrigerador y échala también en algo con líquido."
+    },
+    {
+      "p": "¿Cuánto dura el pudín de chía?",
+      "r": "Con leche, de 3 a 4 días en el refrigerador, en frasco tapado. El gel de chía con agua, hasta 1 semana. Pon la fruta fresca al momento de servir, porque es lo primero que se daña. Si huele agrio o cambió de color, a la basura: no lo pruebes."
+    },
+    {
+      "p": "La chía me sabe horrible. ¿Qué hago?",
+      "r": "No es el sabor, es la textura: la chía sola casi no sabe a nada. Si te molestan las bolitas, muélela y ni se siente: prueba el mousse de cacao. Si lo que falta es gusto, dale algo ácido y algo dulce: limón, mango o manzana con canela. Con agua sola siempre va a decepcionar."
+    }
+  ],
+  "recetas": [
+    {
+      "id": "batido-papaya-avena-chia",
+      "nombre": "Batido de papaya, avena y chía",
+      "gancho": "Lo preguntaron en los comentarios: sí, la chía va perfecta con papaya y avena licuada.",
+      "momento": "Desayuno",
+      "minutos": 20,
+      "porciones": "2 vasos",
+      "ingredientes": [
+        "1 cucharada de chía",
+        "½ taza (120 ml) de agua",
+        "1½ tazas de papaya (lechosa) madura en cubos (220 g)",
+        "3 cucharadas de avena en hojuelas",
+        "¾ de taza (180 ml) de leche o bebida vegetal, fría",
+        "El jugo de ½ limón (1 cucharada)"
+      ],
+      "pasos": [
+        "Mezcla la chía con el agua en un vaso. Revuelve a los 5 minutos y espera 10 más, hasta que se haga gel.",
+        "Licúa la papaya, la avena, la leche y el limón 1 minuto, hasta que no sientas la avena.",
+        "Agrega el gel y revuelve con cuchara. ¿No te gustan las bolitas? Licúa 30 segundos más.",
+        "Tómalo enseguida."
+      ],
+      "truco": "Con leche no lo guardes: la papaya tiene una enzima que la vuelve amarga en un rato. ¿Es para llevar? Cambia la leche por agua o jugo de naranja.",
+      "foto": "Real food photography, tall glass of thick orange papaya smoothie with visible chia seeds, a ripe papaya half with its black seeds and a spoon of rolled oats beside it, light wooden table, bright morning light, close-up, fresh and appetizing, no text, no people"
+    },
+    {
+      "id": "agua-limon-pepino-chia",
+      "nombre": "Agua de limón con pepino y chía",
+      "gancho": "La clásica de las fondas mexicanas, pero sin la bola de semillas en el fondo.",
+      "momento": "Media tarde",
+      "minutos": 20,
+      "porciones": "4 vasos (1 litro)",
+      "ingredientes": [
+        "2 cucharadas de chía",
+        "4 tazas (960 ml) de agua fría",
+        "El jugo de 3 limones (unos 90 ml)",
+        "½ pepino en rodajas finas",
+        "8 hojas de menta o hierbabuena",
+        "2 cucharadas de azúcar o panela (piloncillo), si la quieres dulce"
+      ],
+      "pasos": [
+        "Pon la chía y 1 taza del agua en un frasco con tapa. Agita 10 segundos.",
+        "Espera 5 minutos y agita otra vez. Deja 10 minutos más, hasta que las semillas floten en gel.",
+        "En una jarra mezcla el resto del agua con el limón, el azúcar, el pepino y la menta.",
+        "Agrega la chía ya hinchada, revuelve y sirve con hielo."
+      ],
+      "truco": "Usa un frasco, no una cuchara: agitar dos veces separa las semillas mucho mejor. Se guarda 1 día en el refrigerador; revuelve antes de cada vaso.",
+      "cuidado": "El limón puede molestar si tienes reflujo y, con el tiempo, desgasta el esmalte: al terminar, enjuágate la boca con agua.",
+      "foto": "Real food photography, clear glass pitcher and one glass of lime water with floating gelled chia seeds, thin cucumber slices, fresh mint and ice, condensation drops, deep green background, bright natural side light, close-up, refreshing, no text, no people"
+    },
+    {
+      "id": "pudin-chia-mango-coco",
+      "nombre": "Pudín de chía con mango y coco",
+      "gancho": "10 minutos hoy, 4 horas de frío y mañana el desayuno te está esperando.",
+      "momento": "De un día para otro",
+      "minutos": 10,
+      "porciones": "2 frascos (más 4 h de frío)",
+      "ingredientes": [
+        "4 cucharadas de chía",
+        "1⅓ tazas (320 ml) de leche (o mitad leche y mitad leche de coco)",
+        "½ cucharadita de vainilla",
+        "1 cucharadita de azúcar, si la quieres",
+        "1 mango maduro (200 g de pulpa)",
+        "2 cucharadas de coco rallado"
+      ],
+      "pasos": [
+        "Mezcla la chía, la leche, la vainilla y el azúcar en un frasco con tapa.",
+        "Espera 5 minutos y revuelve otra vez, raspando el fondo. Este paso evita los grumos.",
+        "Tapa y refrigera 4 horas como mínimo; mejor, toda la noche.",
+        "Aplasta la mitad del mango con un tenedor y corta el resto en cubos.",
+        "Sirve en capas: pudín, puré de mango, cubos y coco."
+      ],
+      "truco": "La medida para recordar: 3 cucharadas de chía por cada taza de leche. ¿Quedó duro? Un chorrito de leche. ¿Aguado? 1 cucharadita más de chía y 20 minutos.",
+      "cuidado": "Cada frasco lleva 2 cucharadas de chía, la medida de todo el día. Si apenas empiezas, come medio.",
+      "foto": "Real food photography, two small glass jars with layers of creamy white chia pudding and bright mango puree, mango cubes and toasted coconut on top, dark slate surface, soft window light, close-up, appetizing, no text, no people"
+    },
+    {
+      "id": "colada-manzana-canela-chia",
+      "nombre": "Colada caliente de manzana, canela y chía",
+      "gancho": "Espesa como un atole, pero sin harina: ese trabajo lo hacen la manzana licuada y la chía.",
+      "momento": "Noche",
+      "minutos": 30,
+      "porciones": "4 tazas",
+      "ingredientes": [
+        "2 cucharadas de chía",
+        "3 tazas (720 ml) de agua",
+        "3 manzanas rojas con cáscara (400 g)",
+        "1 rama de canela",
+        "2 clavos de olor",
+        "1 cucharada de panela o azúcar, si la quieres más dulce",
+        "1 cucharadita de jugo de limón"
+      ],
+      "pasos": [
+        "Remoja la chía en ½ taza del agua. Revuelve a los 5 minutos y déjala aparte.",
+        "Corta las manzanas en cubos, sin semillas. Hiérvelas tapadas con el resto del agua, la canela y los clavos 12 minutos, hasta que estén blandas.",
+        "Saca la canela y los clavos. Deja entibiar 5 minutos y licúa la manzana con su agua, con la tapa entreabierta y un paño encima.",
+        "Devuelve a la olla con la chía y la panela. Calienta 3 minutos, moviendo.",
+        "Apaga, agrega el limón y sirve en taza."
+      ],
+      "truco": "No peles las manzanas: la cáscara roja da color, aroma y cuerpo. Es buen destino para las que ya se arrugaron.",
+      "foto": "Real food photography, ceramic mug of thick warm apple cinnamon drink with chia seeds, cinnamon stick and thin red apple slices beside it, gentle steam, cozy evening light, dark wooden table, close-up, no text, no people"
+    },
+    {
+      "id": "albondigas-lentejas-chia",
+      "nombre": "Albóndigas de lentejas y chía en salsa de tomate",
+      "gancho": "Sin carne ni huevo: el gel de chía es el que las mantiene enteras.",
+      "momento": "Almuerzo",
+      "minutos": 50,
+      "porciones": "16 albóndigas (4 platos)",
+      "ingredientes": [
+        "2 cucharadas de chía",
+        "6 cucharadas (90 ml) de agua",
+        "2 tazas de lentejas cocidas y bien escurridas (400 g)",
+        "¾ de taza de avena en hojuelas o pan rallado (60 g)",
+        "½ cebolla rallada",
+        "2 dientes de ajo picados",
+        "1 cucharadita de comino",
+        "¾ de cucharadita de sal",
+        "2 cucharadas de aceite",
+        "2 tazas (480 ml) de salsa de tomate casera"
+      ],
+      "pasos": [
+        "Mezcla la chía con el agua y espera 10 minutos. Ese gel reemplaza a 2 huevos.",
+        "Aplasta las lentejas con un tenedor hasta que casi todo sea puré: los granos enteros hacen que se abran.",
+        "Exprime la cebolla con la mano. Agrégala con el gel, la avena, el ajo, el comino y la sal. Mezcla y deja reposar 15 minutos: la avena seca la masa.",
+        "Con las manos húmedas forma 16 bolitas y apriétalas bien.",
+        "Dóralas en el aceite a fuego medio 6 a 8 minutos, girándolas con cuidado.",
+        "Calienta la salsa, pon las albóndigas, tapa y deja 5 minutos a fuego bajo."
+      ],
+      "truco": "Prueba con una sola antes de freír todas. Si se abre, agrega 2 cucharadas de avena y espera 5 minutos. En la salsa no las revuelvas: mueve la sartén.",
+      "foto": "Real food photography, skillet of browned lentil meatballs in rich red tomato sauce, one cut open showing lentils and tiny chia seeds, fresh herbs on top, rustic dark table, warm light, close-up, appetizing, no text, no people"
+    },
+    {
+      "id": "ensalada-vinagreta-limon-chia",
+      "nombre": "Ensalada con vinagreta de limón y chía",
+      "gancho": "La vinagreta queda cremosa, sin una gota de crema, y se pega a la verdura.",
+      "momento": "Cena",
+      "minutos": 15,
+      "porciones": "4 porciones",
+      "ingredientes": [
+        "2 cucharaditas de chía",
+        "3 cucharadas de agua",
+        "3 cucharadas de jugo de limón",
+        "3 cucharadas de aceite de oliva",
+        "1 cucharadita de mostaza",
+        "¼ de cucharadita de sal",
+        "3 tomates (jitomates)",
+        "1 pepino",
+        "¼ de cebolla morada",
+        "4 hojas grandes de lechuga"
+      ],
+      "pasos": [
+        "Mezcla la chía con el agua en un frasco con tapa y espera 10 minutos.",
+        "Agrega el limón, el aceite, la mostaza y la sal. Tapa y agita 15 segundos.",
+        "Corta los tomates, el pepino y la cebolla en rodajas finas. Trocea la lechuga con las manos.",
+        "Baña la ensalada justo antes de comer."
+      ],
+      "truco": "Haz el doble de vinagreta: aguanta 4 días en el refrigerador y también va con papas hervidas, pollo o lentejas. Si espesa, 1 cucharada de agua y agita.",
+      "foto": "Real food photography, fresh tomato, cucumber and red onion salad on crisp lettuce, glossy lemon chia vinaigrette being poured from a small glass jar, seeds visible on the vegetables, white plate, bright natural light, close-up, no text, no people"
+    },
+    {
+      "id": "mermelada-fresa-chia",
+      "nombre": "Mermelada rápida de fresa y chía",
+      "gancho": "La tradicional lleva casi tanta azúcar como fruta. Esta, 2 cucharadas.",
+      "momento": "Para guardar",
+      "minutos": 35,
+      "porciones": "1 frasco (unos 300 g)",
+      "ingredientes": [
+        "2 tazas de fresas (frutillas) picadas (300 g)",
+        "1 cucharada de jugo de limón",
+        "2 cucharadas de azúcar",
+        "2 cucharadas de chía"
+      ],
+      "pasos": [
+        "Cocina las fresas con el limón y el azúcar a fuego medio 8 minutos, aplastándolas con un tenedor.",
+        "Apaga el fuego y agrega la chía. Revuelve 1 minuto para que no se junte.",
+        "Espera 20 minutos y revuelve otra vez: espesa al enfriarse, no en la olla.",
+        "Pasa a un frasco limpio, tapa y refrigera."
+      ],
+      "truco": "¿Fresas caras? Sale igual con mora, piña o mango, frescos o congelados. Si la fruta está muy madura, usa solo 1 cucharada de azúcar.",
+      "cuidado": "Con tan poca azúcar no es una conserva: va en el refrigerador y se come en 1 semana.",
+      "foto": "Real food photography, open glass jar of glossy red strawberry chia jam with visible seeds, a slice of toast spread with it in front, fresh strawberries around, light background, soft morning light, close-up, no text, no people"
+    },
+    {
+      "id": "mousse-cacao-platano-chia",
+      "nombre": "Mousse de cacao y plátano con chía",
+      "gancho": "Para quien odia las bolitas: aquí la chía va molida y no se siente.",
+      "momento": "Postre",
+      "minutos": 10,
+      "porciones": "4 copas (más 2 h de frío)",
+      "ingredientes": [
+        "3 cucharadas de chía",
+        "1 taza (240 ml) de leche fría",
+        "2 plátanos (bananas) muy maduros",
+        "3 cucharadas de cacao en polvo sin azúcar",
+        "½ cucharadita de vainilla",
+        "1 pizca de sal"
+      ],
+      "pasos": [
+        "Muele la chía seca 20 segundos, en molinillo de café o en la licuadora bien seca, hasta que parezca harina. Si la licuadora no la agarra, muele el doble y guarda lo que sobre en frío.",
+        "Agrega la leche, los plátanos, el cacao, la vainilla y la sal. Licúa 1 minuto, hasta que quede liso.",
+        "Reparte en 4 copas y refrigera 2 horas: espesa como mousse.",
+        "Sirve con un poco de cacao encima. Está mejor el mismo día."
+      ],
+      "truco": "El dulce lo pone el plátano: con manchas negras en la cáscara no hace falta azúcar. Si el tuyo está amarillo, agrega 1 cucharada.",
+      "foto": "Real food photography, small glass cup of silky dark chocolate banana mousse, light dusting of cocoa, two banana slices on the rim, spoon with a creamy bite beside it, dark moody background, soft side light, close-up, no text, no people"
+    }
+  ],
+  "cantidad": {
+    "titulo": "¿Cuánta chía al día y con cuánto líquido?",
+    "texto": "Dos cucharadas es la meta, no el punto de partida. La fibra ayuda cuando llega con agua: por cada cucharada de chía, cuenta al menos un vaso de líquido (250 ml) entre la receta y lo que bebes. Estas son las medidas que conviene recordar:",
+    "filas": [
+      ["Primeras dos semanas", "1 cucharada al día"],
+      ["Después", "Hasta 2 cucharadas (28 g), repartidas"],
+      ["Para beber", "1 cucharada por vaso de 250 ml, 15 minutos"],
+      ["Para pudín", "3 cucharadas por taza de leche, 4 horas"],
+      ["Gel para la semana", "¼ de taza en 1 taza de agua; usa ¼ de taza de gel al día"],
+      ["Para reemplazar 1 huevo", "1 cucharada + 3 de agua, 10 minutos"]
+    ]
+  },
+  "evita": [
+    "Dificultad para tragar, esófago estrecho o atragantamientos frecuentes: habla con tu médico antes de comerla, incluso remojada.",
+    "Estreñimiento fuerte u obstrucción intestinal en el pasado: pregunta primero. Con poca agua, tanta fibra empeora el problema.",
+    "Pastillas para la presión: la harina de chía la bajó en un estudio y ese efecto podría sumarse al de tu medicina. Mídetela y avisa a tu médico.",
+    "Diabetes con insulina o pastillas: la chía puede suavizar la subida del azúcar. Avisa a tu médico antes de comerla a diario y mide tu glucosa.",
+    "Alergias: es raro, pero hay casos publicados de reacción fuerte a la chía. Hinchazón de la cara, ronchas o falta de aire son una emergencia.",
+    "Esta guía no reemplaza a tu médico. Consulta antes si estás embarazada, tomas anticoagulantes o tienes enfermedad renal. La pastilla de la tiroides va aparte: tanta fibra puede estorbarla. A los niños, siempre remojada."
+  ],
+  "errores": [
+    "Tragarla seca y tomar agua detrás: se hincha en el camino. Primero en el vaso, después en la boca.",
+    "Echarla al vaso y beber enseguida: a los 2 minutos todavía está dura. Dale 15; está lista cuando cada semilla tiene su capa de gel.",
+    "Revolver una sola vez: se forma una bola con el centro seco. La segunda vuelta, a los 5 minutos, lo arregla.",
+    "Pasar de cero a 3 cucharadas por día: llegan los gases y la hinchazón. Sube de a poco, en unas dos semanas.",
+    "Pagar más por la chía blanca: según Harvard, la negra y la blanca alimentan igual."
+  ],
+  "mito": {
+    "mito": "«Un vaso de agua con chía en ayunas te hace bajar de peso».",
+    "verdad": "Ya se puso a prueba. Durante 12 semanas, 76 adultos con sobrepeso tomaron agua con 25 g de chía, o con un placebo, dos veces al día: antes de la primera y de la última comida. Al final no hubo diferencia de peso entre los grupos. La chía aporta fibra y puede llenarte un rato, pero el ayuno no le da poderes."
+  },
+  "fuentes": [
+    { "nombre": "Harvard, The Nutrition Source – Chia Seeds (en inglés)", "url": "https://nutritionsource.hsph.harvard.edu/food-features/chia-seeds/" },
+    { "nombre": "Cleveland Clinic – Benefits of Chia Seeds (en inglés)", "url": "https://health.clevelandclinic.org/benefits-of-chia-seeds" },
+    { "nombre": "Memorial Sloan Kettering – Chia: seguridad, alergias e interacciones (en inglés)", "url": "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/chia" },
+    { "nombre": "MedlinePlus – Semillas de chía", "url": "https://medlineplus.gov/spanish/ency/patientinstructions/000727.htm" },
+    { "nombre": "PubMed – Chía y peso: ensayo de 12 semanas, 2009 (en inglés)", "url": "https://pubmed.ncbi.nlm.nih.gov/19628108/" },
+    { "nombre": "PubMed – Chía entera o molida: ensayo de 10 semanas, 2012 (en inglés)", "url": "https://pubmed.ncbi.nlm.nih.gov/22830971/" }
+  ],
+  "relacionadas": ["avena", "digestion", "sin-azucar"]
+}

@@ -1,0 +1,306 @@
+{
+  "id": "jengibre",
+  "slug": "ginger",
+  "chip": "Ginger",
+  "emoji": "🟡",
+  "titulo": "Ginger: 9 Recipes and the Daily Limit (Look at Your Thumb)",
+  "entrada": "Your limit for the day fits in your thumb. Here it is in teaspoons and in powder too, with 9 recipes to drink it, eat it, keep it in a jar and freeze it.",
+  "descripcion": "How much ginger a day, peel on or off, on an empty stomach or not, how long it keeps, and 9 recipes: thermos tea, smoothie, stir-fry, soup and pickles.",
+  "portada": ["HOW MUCH PER DAY?", "9 RECIPES"],
+  "respuestas": [
+    {
+      "p": "How much ginger can I have a day?",
+      "r": "A piece the size of your thumb: 1 tablespoon of freshly grated ginger. In powder, 1½ teaspoons. That equals about 3 grams of dried ginger, and experts advise no more than 3 or 4 a day. Above 6, reflux, heartburn and diarrhea tend to show up. During pregnancy it's less, and only with your doctor's okay."
+    },
+    {
+      "p": "Is it better as tea, grated or in food?",
+      "r": "However you enjoy it most: what counts is the day's total. Raw and grated is spicier, because it keeps more gingerol. Tea is gentler. In food it's hard to overdo it. Heat turns part of the gingerol into other compounds, so mixing raw and cooked gives you the best of both."
+    },
+    {
+      "p": "Peel on or peel off?",
+      "r": "Both work. The peel is edible and has ginger compounds of its own, according to a 2021 analysis. For tea or broth, scrub it under running water and leave it on. For grating, blending or pickling, scrape it off with a teaspoon: it's more fibrous and gets stuck in your teeth."
+    },
+    {
+      "p": "Should I have it on an empty stomach?",
+      "r": "There's no proof it does more that way, and for a lot of people it burns. In a study of 11 people with indigestion, taking it 1 hour before eating made the stomach empty faster, but they didn't feel any better. If it burns, have it with breakfast or after. With reflux or gastritis, never on an empty stomach."
+    },
+    {
+      "p": "How long does it keep in the fridge or freezer?",
+      "r": "Whole, unpeeled and in a tightly closed bag, 4 to 6 weeks in the fridge. Peeled, 2 or 3 weeks. In the freezer it's at its best for about 3 months, and you can grate it still frozen. If it's soft, moldy or smells off, throw it out."
+    },
+    {
+      "p": "What does it really help with?",
+      "r": "The best evidence is for nausea during pregnancy, and there you take it with your doctor's okay. For motion sickness, most studies found no benefit. For menstrual cramps and knee osteoarthritis there are early results, almost all of them with capsules."
+    }
+  ],
+  "recetas": [
+    {
+      "id": "termo-jengibre-manzana",
+      "nombre": "Ginger Apple Thermos",
+      "gancho": "Drop in one thumb of ginger and forget about it: that's your day's limit, spread over 4 cups.",
+      "momento": "All morning",
+      "minutos": 25,
+      "porciones": "4 cups",
+      "ingredientes": [
+        "1 piece of fresh ginger the size of your thumb (½ oz / 15 g)",
+        "½ apple, skin on",
+        "4 cups (1 liter) water",
+        "½ lemon"
+      ],
+      "pasos": [
+        "Scrub the ginger under running water and slice it very thin, peel and all. Slice the apple the same way, without the seeds.",
+        "Boil the water. Rinse the thermos with a splash of it, so it doesn't cool down what comes next.",
+        "Add the ginger and apple, fill with the boiling water and close.",
+        "Wait 20 minutes. Pour and add a few drops of lemon to each cup."
+      ],
+      "truco": "No thermos? Turn off the stove, move the covered pot to the table and wrap it in a thick towel, away from any flame: it stays hot for almost an hour. At the end, eat the apple.",
+      "cuidado": "A thermos keeps water very hot: let your cup cool for a few minutes. If you take blood thinners, don't make this a habit without asking."
+    },
+    {
+      "id": "batido-papaya-naranja-jengibre",
+      "nombre": "Papaya Orange Smoothie with a Ginger Kick",
+      "gancho": "For anyone who says they don't like papaya: ginger and orange change the way it tastes.",
+      "momento": "Breakfast",
+      "minutos": 7,
+      "porciones": "2 glasses",
+      "ingredientes": [
+        "2 cups (300 g) papaya chunks",
+        "Juice of 2 oranges (¾ cup / 180 ml)",
+        "1 teaspoon freshly grated ginger",
+        "3 tablespoons rolled oats",
+        "½ cup (120 ml) cold water",
+        "½ lemon"
+      ],
+      "pasos": [
+        "Blend the oats with the water for 20 seconds, so the smoothie isn't gritty.",
+        "Add the papaya, orange juice and ginger. Blend for 40 seconds.",
+        "Squeeze in the lemon, give it one last pulse and serve right away."
+      ],
+      "truco": "Freeze papaya chunks when it's cheap. The smoothie comes out icy and thick, with no ice to water it down.",
+      "cuidado": "Add ½ teaspoon of ginger per glass to your count for the day."
+    },
+    {
+      "id": "pollo-salteado-jengibre",
+      "nombre": "Ginger Chicken and Broccoli Stir-Fry",
+      "gancho": "Like takeout, in 25 minutes and with a lot less salt.",
+      "momento": "Lunch",
+      "minutos": 25,
+      "porciones": "4 servings",
+      "ingredientes": [
+        "1 lb (500 g) chicken breast or thighs, in thin strips",
+        "1 tablespoon freshly grated ginger",
+        "3 garlic cloves, minced",
+        "2 cups (150 g) small broccoli florets",
+        "1 bell pepper, in strips",
+        "1 onion, in thin wedges",
+        "3 tablespoons (45 ml) low-sodium soy sauce",
+        "1 teaspoon cornstarch",
+        "½ cup (120 ml) water",
+        "2 tablespoons oil",
+        "½ lemon"
+      ],
+      "pasos": [
+        "Mix the soy sauce, cornstarch and half the water in a cup. Have everything chopped before you turn on the heat.",
+        "Brown the chicken in 1 tablespoon of the oil for 5 minutes over high heat, without crowding it. Take it out.",
+        "In the same pan, with the rest of the oil, stir-fry the onion, pepper and broccoli for 2 minutes. Add the rest of the water, cover and wait 2 minutes.",
+        "Clear a space in the middle, add the garlic and ginger, and stir for 30 seconds.",
+        "Return the chicken, pour in the sauce and cook for 2 minutes, until it's thick and the chicken has no pink inside. Turn off the heat and squeeze in the lemon."
+      ],
+      "truco": "Garlic and ginger go in near the end. If they start over high heat from the beginning, they burn and turn the whole dish bitter.",
+      "cuidado": "Soy sauce has a lot of sodium, even the low-sodium kind. If you have high blood pressure, use 2 tablespoons and more lemon."
+    },
+    {
+      "id": "refresco-jengibre-casero",
+      "nombre": "Homemade Ginger Ale",
+      "gancho": "A soda with real ginger and about 2 teaspoons of sugar per glass.",
+      "momento": "Hot afternoon",
+      "minutos": 25,
+      "porciones": "6 glasses",
+      "ingredientes": [
+        "3 tablespoons (45 g) freshly grated ginger",
+        "1½ cups (375 ml) water",
+        "¼ cup (50 g) sugar, white or brown",
+        "Juice of 1 lemon (2 tablespoons / 30 ml)",
+        "1 quart (1 liter) very cold sparkling water",
+        "Ice to taste"
+      ],
+      "pasos": [
+        "Simmer the ginger with the water and sugar for 10 minutes over low heat.",
+        "Turn off the heat, cover and wait 10 minutes. Strain and press the pulp well.",
+        "Add the lemon and let this syrup cool in the fridge for 1 hour.",
+        "Put ice in each glass, add 3 tablespoons (45 ml) of syrup and fill with sparkling water. Stir just once, so you don't lose the bubbles."
+      ],
+      "truco": "Keep the syrup in a jar in the fridge for up to 5 days. With hot water instead of sparkling, it turns into tea in 10 seconds.",
+      "cuidado": "Each glass has about half a thumb of ginger: 2 glasses and you've reached the day's limit."
+    },
+    {
+      "id": "crema-zanahoria-jengibre",
+      "nombre": "Creamy Carrot Soup with Ginger Added Twice",
+      "gancho": "Half the ginger cooks and the other half goes in raw at the end: that's the difference.",
+      "momento": "Dinner",
+      "minutos": 40,
+      "porciones": "4 bowls",
+      "ingredientes": [
+        "6 large carrots (1¾ lb / 800 g), sliced",
+        "1 medium potato (5 oz / 150 g), cubed",
+        "1 onion, chopped",
+        "1 tablespoon freshly grated ginger",
+        "2 tablespoons oil",
+        "4 cups (1 liter) water or low-sodium broth",
+        "1 teaspoon salt",
+        "Juice of ½ orange",
+        "4 tablespoons plain yogurt, for serving"
+      ],
+      "pasos": [
+        "Cook the onion in the oil for 5 minutes over medium heat. Add half the ginger and stir for 1 minute.",
+        "Add the carrots, potato, water and salt. Once it boils, cover and cook for 20 minutes, until you can mash the carrot with a fork.",
+        "Turn off the heat, uncover and wait 5 minutes.",
+        "Blend in batches with the orange juice and the rest of the ginger. Fill the blender only halfway.",
+        "Serve with 1 tablespoon of yogurt in each bowl."
+      ],
+      "truco": "Cooked ginger gives a gentle warmth; raw ginger gives the aroma. If it all goes in at the start, you can barely taste it when you serve.",
+      "cuidado": "Steam can blow the lid off the blender: take out the center cap and cover the hole with a folded towel."
+    },
+    {
+      "id": "repollo-mani-jengibre",
+      "nombre": "Crunchy Cabbage with Peanut Ginger Dressing",
+      "gancho": "The creamy dressing that turns a cheap cabbage into the first thing to run out.",
+      "momento": "Lunch to go",
+      "minutos": 20,
+      "porciones": "4 servings",
+      "ingredientes": [
+        "4 cups (300 g) thinly shredded cabbage",
+        "2 carrots, grated",
+        "½ cup chopped cilantro",
+        "2 tablespoons (30 g) unsweetened peanut butter",
+        "2 teaspoons freshly grated ginger",
+        "3 tablespoons (45 ml) lime juice",
+        "1 tablespoon low-sodium soy sauce",
+        "1 teaspoon sugar",
+        "2 tablespoons warm water",
+        "2 tablespoons roasted peanuts, chopped"
+      ],
+      "pasos": [
+        "Mix the peanut butter with the warm water until smooth.",
+        "Add the ginger, lime juice, soy sauce and sugar. Stir well.",
+        "Combine the cabbage, carrots and cilantro in a large bowl.",
+        "Pour on the dressing and mix with your hands, squeezing a little, so the cabbage softens without losing its crunch.",
+        "Finish with the chopped peanuts."
+      ],
+      "truco": "Make it today for tomorrow: it's still crunchy the next day, which lettuce can't manage. With shredded chicken it's a full lunch.",
+      "cuidado": "If there's a peanut allergy, swap all the peanut for sunflower seed butter and sunflower seeds. It has ½ teaspoon of ginger per serving."
+    },
+    {
+      "id": "pina-asada-jengibre",
+      "nombre": "Skillet Pineapple with Ginger and Brown Sugar",
+      "gancho": "A 15-minute dessert: the pineapple turns golden and ginger keeps it from being too sweet.",
+      "momento": "Dessert",
+      "minutos": 15,
+      "porciones": "4 servings",
+      "ingredientes": [
+        "4 slices of peeled pineapple, as thick as your finger (14 oz / 400 g)",
+        "1 tablespoon butter or oil",
+        "1 teaspoon freshly grated ginger",
+        "1 tablespoon brown sugar",
+        "2 tablespoons water",
+        "½ lime",
+        "4 tablespoons plain yogurt, for serving"
+      ],
+      "pasos": [
+        "Dry the slices with paper towels. Wet pineapple steams; dry pineapple browns.",
+        "Melt the butter in a wide skillet over medium-high heat and brown the pineapple for 3 minutes per side.",
+        "Lower the heat. Add the sugar, ginger and water, and let it bubble for 1 minute.",
+        "Turn the pineapple to coat it in that sauce. Turn off the heat and squeeze in the lime.",
+        "Serve warm with 1 tablespoon of yogurt."
+      ],
+      "truco": "Smell the bottom of the pineapple before you buy it. If it smells sweet, it's ready; if it doesn't smell like anything, it needs a few more days.",
+      "cuidado": "If you're watching your sugar, leave out the brown sugar: well browned, pineapple is already sweet."
+    },
+    {
+      "id": "jengibre-encurtido-frasco",
+      "nombre": "Pink Pickled Ginger, Like at the Sushi Bar",
+      "gancho": "The pink comes from 2 slices of beet. One piece wakes up plain rice, fish or an egg.",
+      "momento": "Make ahead",
+      "minutos": 25,
+      "porciones": "1 jar (14 oz / 400 ml)",
+      "ingredientes": [
+        "7 oz (200 g) fresh ginger, firm and smooth-skinned",
+        "¾ cup (180 ml) white or cider vinegar (5% acidity)",
+        "¼ cup (60 ml) water",
+        "3 tablespoons (40 g) sugar",
+        "1 teaspoon salt",
+        "2 thin slices of raw beet, for the color"
+      ],
+      "pasos": [
+        "Scrape off the skin with a teaspoon and shave thin slices with a vegetable peeler.",
+        "Boil them in water for 2 minutes and drain: this takes the edge off the heat.",
+        "Put them with the beet in a clean glass jar rinsed with boiling water.",
+        "Boil the vinegar with the water, sugar and salt for 1 minute. Pour over the ginger until covered.",
+        "Let it cool, close and refrigerate. It's good the next day and better on the third. It keeps for 1 month."
+      ],
+      "truco": "Don't pour out the vinegar from the jar: 1 tablespoon dresses a whole salad or revives yesterday's rice.",
+      "cuidado": "Always in the fridge, and always with a clean fork. Count 5 thin slices as 1 teaspoon of ginger."
+    },
+    {
+      "id": "cubitos-jengibre-limon",
+      "nombre": "Ginger Lemon Cubes for the Freezer",
+      "gancho": "No more dried-out ginger at the bottom of the drawer: each cube is 1 teaspoon, already measured.",
+      "momento": "For the freezer",
+      "minutos": 15,
+      "porciones": "about 25 cubes",
+      "ingredientes": [
+        "4½ oz (125 g) fresh ginger (about 8 thumbs)",
+        "Juice of 4 limes or 3 lemons (½ cup / 125 ml)",
+        "½ cup (125 ml) water"
+      ],
+      "pasos": [
+        "Scrape the skin off the ginger with a teaspoon and slice it thin.",
+        "Blend it with the juice and water for 1 minute, until it looks like a purée.",
+        "Put 1 tablespoon (15 ml) in each slot of an ice cube tray.",
+        "Freeze for 4 hours. Move the cubes to a sealed bag and write the date on it. Use them within 3 months."
+      ],
+      "truco": "One cube in a cup of hot water is tea in 10 seconds. It also goes straight into soup, a stir-fry or lemonade.",
+      "cuidado": "At 3 cubes you've reached the day's limit."
+    }
+  ],
+  "cantidad": {
+    "titulo": "The Day's Limit, in Kitchen Measures",
+    "texto": "Experts talk about 3 or 4 grams a day, counted as dried ginger. Fresh ginger weighs more because it's almost 80% water: a piece like your thumb (½ oz / 15 g) gives you 1 grated tablespoon and equals about 3 grams of powder. That's why the thumb helps: nobody weighs ginger at home. Count everything from the day: the tea, the smoothie, the soup and even the dessert.",
+    "filas": [
+      ["Fresh, grated", "1 tablespoon (a piece like your thumb)"],
+      ["Powder", "1½ teaspoons"],
+      ["Lemon cubes", "3"],
+      ["Homemade ginger ale", "2 glasses"],
+      ["During pregnancy", "Only with your doctor, and no more than 1 teaspoon grated"],
+      ["Capsules", "Not without your doctor"]
+    ]
+  },
+  "evita": [
+    "If you take blood thinners (warfarin, dabigatran), or aspirin or ibuprofen every day: no strong tea, shots or capsules without permission. An 80-year-old man on a blood thinner died of a bleed that began 3 days after he took ginger with cinnamon.",
+    "If you're having surgery: supplements are stopped 2 weeks before, and mention daily ginger tea, too. If you take tacrolimus or cyclosporine for a transplant: ask first, because ginger might change its level in your blood.",
+    "If you use insulin or diabetes pills: large amounts could lower your sugar further. Tell your doctor and check your levels.",
+    "If you have gallstones: avoid capsules, because they may increase the flow of bile, and ask about daily use.",
+    "If you're pregnant or breastfeeding: experts don't agree on how safe it is every day. Let your doctor decide.",
+    "If you have reflux or gastritis: it may burn. And this guide doesn't replace your doctor."
+  ],
+  "errores": [
+    "Counting only the tea: the smoothie, the soup, the dessert and the capsules add up too.",
+    "Taking it concentrated so it \"does more\": past your limit, what grows is the heartburn.",
+    "Swapping fresh for powder in the same amount: powder is more concentrated. Use half, or less.",
+    "Buying it wrinkled: good ginger is firm, heavy and smooth-skinned. If it bends, it has lost its juice.",
+    "Storing it peeled and loose in the fridge: it dries out. Better whole, unpeeled and in a closed bag, or grated and in the freezer."
+  ],
+  "mito": {
+    "mito": "It's natural, so I can have as much as I want.",
+    "verdad": "Natural things have a limit too. Above 6 grams a day, about 2 tablespoons of grated ginger, reflux, heartburn and diarrhea tend to show up. And if you take blood thinners, the risk is far more serious than heartburn. One thumb a day is enough to flavor everything you cook."
+  },
+  "fuentes": [
+    { "nombre": "UCLA Health – Why you should consider adding ginger to your diet (daily amount, 2022)", "url": "https://www.uclahealth.org/news/article/why-you-should-consider-adding-ginger-to-your-diet" },
+    { "nombre": "Iowa State University Extension – Storing Fresh Ginger", "url": "https://blogs.extension.iastate.edu/answerline/2019/03/25/how-to-store-fresh-ginger/" },
+    { "nombre": "NCCIH, National Institutes of Health – Ginger: Usefulness and Safety", "url": "https://www.nccih.nih.gov/health/ginger" },
+    { "nombre": "Memorial Sloan Kettering – Ginger: medicines it interacts with", "url": "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/ginger" },
+    { "nombre": "PMC – Ginger after a fast and stomach emptying (World J Gastroenterol, 2011)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3016669/" },
+    { "nombre": "PubMed – Compounds in ginger peel and flesh (2021)", "url": "https://pubmed.ncbi.nlm.nih.gov/33326132/" }
+  ],
+  "relacionadas": ["curcuma", "digestion", "limon"]
+}

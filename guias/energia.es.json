@@ -1,0 +1,309 @@
+{
+  "id": "energia",
+  "slug": "caminar",
+  "chip": "Caminar 1 hora",
+  "emoji": "🚶",
+  "titulo": "Caminar 1 hora: ¿en ayunas o desayunado? 9 recetas para antes y después",
+  "entrada": "No hacen falta 10 mil pasos ni bebida deportiva. Mira qué comer antes de salir, qué tomar al volver y 9 recetas baratas y rápidas; varias caben en el bolsillo.",
+  "descripcion": "¿Caminar en ayunas o desayunado? Qué tomar al volver, qué hacer con diabetes, si de verdad son 10 mil pasos y 9 recetas rápidas para antes y después.",
+  "portada": ["¿EN AYUNAS O NO?", "9 RECETAS RÁPIDAS"],
+  "fotoPortada": "Real appetizing food photography, a golden toasted tortilla roll filled with banana and peanut butter, cut in half to show the banana inside, on a small dark wooden board, a glass water bottle with condensation and a clean pair of walking shoes softly out of focus behind, warm early morning light from the side, dark navy blue background, shallow depth of field, clean empty space above, no text, no logos, no people, no hands",
+  "respuestas": [
+    {
+      "p": "¿En ayunas o desayunado?",
+      "r": "Las dos valen: en ayunas si vas suave y te sientes bien; con algo ligero si te mareas, caminas rápido o usas medicinas para la diabetes. ¿Qué comer? Medio plátano (banano) 10 minutos antes, o un desayuno pequeño 1 o 2 horas antes."
+    },
+    {
+      "p": "¿Qué tomo al volver?",
+      "r": "Agua. Para una hora de caminata no hace falta bebida deportiva, que suele traer mucha azúcar. Si sudaste mucho, la fruta, el yogur o un caldo reponen sales. Después, proteína con carbohidrato: huevo con tortilla, arroz con frijoles o yogur con fruta."
+    },
+    {
+      "p": "¿Qué hago si tengo diabetes?",
+      "r": "Si usas insulina o pastillas que pueden bajar de más el azúcar, mídete antes. Con 100 mg/dL o menos, toma ½ vaso (120 ml) de jugo, espera 15 minutos y mide otra vez; sal cuando pases de 100. Lleva jugo o caramelos, y mídete al volver: puede bajar incluso horas después."
+    },
+    {
+      "p": "¿De verdad son 10 mil pasos?",
+      "r": "No. Ese número nació en 1965 como nombre de un podómetro japonés, no de un estudio. Desde los 60 años, el beneficio crece hasta unos 6 u 8 mil pasos al día; en menores de 60, hasta unos 8 o 10 mil. Una hora a buen paso ya suma cerca de 6 mil."
+    },
+    {
+      "p": "¿Por la mañana o por la tarde?",
+      "r": "A la hora que puedas repetir: la constancia pesa más que el reloj. Por la mañana hay menos excusas. Si sales después de comer, el azúcar sube menos: con 2 a 5 minutos ya ayuda. Si hace calor, evita el mediodía."
+    },
+    {
+      "p": "¿Se baja de peso caminando una hora?",
+      "r": "Ayuda, pero sola mueve poco la balanza. A buen paso gastas unas 280 calorías si pesas 70 kilos: casi lo que traen 3 bolitas de avena y maní. Para bajar pesa más lo que comes; para no volver a subir, seguir moviéndote."
+    }
+  ],
+  "recetas": [
+    {
+      "id": "rollito-platano-mani",
+      "nombre": "Rollito dorado de plátano y crema de maní",
+      "gancho": "Una mitad antes de salir; la otra, envuelta, para el camino.",
+      "momento": "1 hora antes",
+      "minutos": 5,
+      "porciones": "1 rollito (2 mitades)",
+      "ingredientes": [
+        "1 tortilla de harina integral mediana (o pan árabe)",
+        "1 cucharada de crema de maní (cacahuate) sin azúcar",
+        "1 plátano (banano, guineo) pequeño",
+        "1 pizca de canela"
+      ],
+      "pasos": [
+        "Unta la crema de maní en toda la tortilla y espolvorea la canela.",
+        "Pon el plátano pelado en una orilla y enrolla apretado.",
+        "Dora el rollito en una sartén seca, 1 minuto por lado.",
+        "Córtalo en dos y envuelve en papel la mitad que te llevas."
+      ],
+      "truco": "Dorarlo no es adorno: la crema de maní se ablanda, pega la tortilla y el rollito no se abre en el camino.",
+      "cuidado": "Entero trae cerca de 50 g de carbohidratos: si usas insulina, cuéntalos. Con alergia al maní, usa crema de semillas de girasol.",
+      "foto": "Real food photography, close-up of a golden toasted whole wheat tortilla roll cut in half showing a whole banana and melted peanut butter inside, dusting of cinnamon, one half wrapped in brown paper, warm morning side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "cafe-frio-platano",
+      "nombre": "Café frío con plátano y avena",
+      "gancho": "El café de siempre con el desayuno adentro, para quien no tiene hambre temprano.",
+      "momento": "Al levantarte",
+      "minutos": 5,
+      "porciones": "1 vaso grande",
+      "ingredientes": [
+        "½ taza (120 ml) de café cargado, ya frío",
+        "½ taza (120 ml) de leche",
+        "1 cucharada de avena en hojuelas",
+        "1 plátano (banano) maduro, congelado en rodajas",
+        "1 pizca de canela"
+      ],
+      "pasos": [
+        "Licúa la avena con la leche 20 segundos: así no quedan grumos.",
+        "Agrega el café, el plátano y la canela.",
+        "Licúa 40 segundos, hasta que quede espumoso.",
+        "Tómalo despacio, de 30 a 60 minutos antes de salir."
+      ],
+      "truco": "Congela en la bandeja de hielo el café que sobra: esos cubos enfrían el licuado sin aguarlo.",
+      "cuidado": "Con presión alta sin controlar, palpitaciones o embarazo, usa café descafeinado. Si el café te da reflujo, cámbialo por más leche.",
+      "foto": "Real food photography, close-up of a tall glass of frothy iced coffee banana smoothie, light brown creamy color, thick foam with a dusting of cinnamon, a few banana slices and coffee beans beside it, soft early morning side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "camote-yogur-canela",
+      "nombre": "Camote relleno de yogur, canela y maní",
+      "gancho": "Barato, llenador y tibio: para quien sale a caminar por la tarde.",
+      "momento": "Tarde, antes de salir",
+      "minutos": 10,
+      "porciones": "1 persona",
+      "ingredientes": [
+        "1 camote (batata, boniato) mediano, de unos 200 g",
+        "3 cucharadas de yogur natural sin azúcar",
+        "1 cucharada de maní o nueces, picado",
+        "1 pizca de canela"
+      ],
+      "pasos": [
+        "Lava el camote y pínchalo 8 veces con un tenedor.",
+        "Envuélvelo en papel de cocina húmedo y mételo 5 a 7 minutos al microondas, a potencia máxima. Dale la vuelta a la mitad.",
+        "Espera 2 minutos y ábrelo a lo largo.",
+        "Rellena con el yogur, la canela y el maní."
+      ],
+      "truco": "¿Sin microondas? Hierve 4 camotes con cáscara, 30 minutos. Duran 4 días en el refrigerador (nevera) y se comen fríos en el camino, como una fruta.",
+      "foto": "Real food photography, close-up of a split baked sweet potato with bright orange flesh, topped with a spoonful of thick white yogurt, cinnamon and chopped peanuts, light steam, small dark ceramic plate, warm afternoon light, dark green background, no text, no people"
+    },
+    {
+      "id": "bolitas-avena-mani",
+      "nombre": "Bolitas de avena, maní y pasas, sin horno",
+      "gancho": "Un frasco el domingo y ya tienes qué llevar toda la semana.",
+      "momento": "Para llevar",
+      "minutos": 20,
+      "porciones": "14 bolitas",
+      "ingredientes": [
+        "1 taza (80 g) de avena en hojuelas",
+        "½ taza (75 g) de pasas sin semilla",
+        "½ taza (125 g) de crema de maní (cacahuate) sin azúcar",
+        "1 cucharadita de canela",
+        "1 pizca de sal",
+        "2 cucharadas de ajonjolí (sésamo) o coco rallado"
+      ],
+      "pasos": [
+        "Remoja las pasas 10 minutos en agua caliente. Escúrrelas y guarda un poco de esa agua.",
+        "Tuesta la avena en una sartén seca, 4 minutos, sin dejar de mover. Deja que se enfríe.",
+        "Pica las pasas bien finas, hasta que parezcan una pasta.",
+        "Mezcla todo menos el ajonjolí. Si se desarma, agrega de a una cucharada del agua de las pasas.",
+        "Forma 14 bolitas del tamaño de una nuez y pásalas por el ajonjolí.",
+        "Enfría 30 minutos. En un frasco, en el refrigerador, duran 1 semana."
+      ],
+      "truco": "No te saltes el tostado: 4 minutos en la sartén y la avena sabe a galleta en vez de cruda.",
+      "cuidado": "Cada una trae unas 100 calorías: con 1 o 2 basta. No sirven para una baja de azúcar, porque la grasa del maní las hace lentas; para eso, jugo.",
+      "foto": "Real food photography, close-up of a glass jar filled with small oat and peanut butter energy balls coated in toasted sesame seeds, three of them in front, one bitten to show raisins and oats inside, warm side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "garbanzos-crujientes",
+      "nombre": "Garbanzos crujientes de sartén",
+      "gancho": "Lo salado que cabe en una bolsita y no son papas fritas.",
+      "momento": "Para el bolsillo",
+      "minutos": 20,
+      "porciones": "3 puñados grandes",
+      "ingredientes": [
+        "1½ tazas (240 g) de garbanzos cocidos o de lata, escurridos",
+        "1 cucharada de aceite",
+        "1 cucharadita de pimentón o chile en polvo",
+        "½ cucharadita de comino",
+        "1 pizca de sal",
+        "Ralladura de ½ limón"
+      ],
+      "pasos": [
+        "Enjuaga los garbanzos, escúrrelos y sécalos muy bien con un paño.",
+        "Calienta el aceite en una sartén ancha, a fuego medio-alto, y ponlos en una sola capa.",
+        "Tuéstalos 15 minutos. Mueve la sartén cada 2 minutos, hasta que doren y suenen secos.",
+        "Apaga y mezcla con el pimentón, el comino, la sal y la ralladura.",
+        "Deja que se enfríen destapados y guárdalos en una bolsita de papel."
+      ],
+      "truco": "Las especias van al final: si entran al principio, se queman y amargan. Cómelos el mismo día, que es cuando crujen.",
+      "foto": "Real food photography, close-up of golden crispy pan-roasted chickpeas dusted with paprika and lemon zest spilling out of a small brown paper bag, visible crunchy texture, warm side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "omelette-en-taza",
+      "nombre": "Omelette en taza con espinaca y queso",
+      "gancho": "Llegas con hambre y en 5 minutos estás desayunando caliente, con una sola taza sucia.",
+      "momento": "Desayuno, al volver",
+      "minutos": 5,
+      "porciones": "1 persona",
+      "ingredientes": [
+        "2 huevos",
+        "2 cucharadas de leche",
+        "¼ de taza de espinaca (o acelga) picada",
+        "2 cucharadas de queso fresco desmenuzado",
+        "1 cucharadita de aceite",
+        "1 pizca de sal y pimienta",
+        "2 tortillas de maíz calientes (o 1 rebanada de pan)"
+      ],
+      "pasos": [
+        "Engrasa con el aceite una taza grande, apta para microondas.",
+        "Bate ahí mismo los huevos con la leche, la sal y la pimienta. Agrega la espinaca y el queso.",
+        "Cocina 45 segundos a potencia máxima y revuelve.",
+        "Cocina otros 45 segundos. Si queda huevo líquido, sigue de 15 en 15 segundos: cada microondas es distinto.",
+        "Espera 1 minuto y cómelo con las tortillas."
+      ],
+      "truco": "Llena la taza solo hasta la mitad, porque el huevo sube. ¿Sin microondas? Sartén pequeña y tapada, 4 minutos a fuego bajo.",
+      "cuidado": "El huevo debe quedar firme, sobre todo desde los 65 años, en el embarazo, con diabetes o con las defensas bajas.",
+      "foto": "Real food photography, close-up of a large ceramic mug with a fluffy golden egg omelette rising above the rim, flecks of green spinach and crumbled white fresh cheese, warm corn tortillas beside it, soft morning light, dark green background, no text, no people"
+    },
+    {
+      "id": "licuado-fresa-yogur-avena",
+      "nombre": "Licuado de regreso: fresa, yogur y avena",
+      "gancho": "Líquido, proteína y carbohidrato en un solo vaso: justo lo que toca al volver.",
+      "momento": "Al volver, con calor",
+      "minutos": 5,
+      "porciones": "2 vasos",
+      "ingredientes": [
+        "1 taza (150 g) de fresas (frutillas), frescas o congeladas",
+        "¾ de taza (180 g) de yogur natural sin azúcar",
+        "½ taza (120 ml) de agua fría",
+        "2 cucharadas de avena en hojuelas",
+        "½ plátano (banano) maduro"
+      ],
+      "pasos": [
+        "Lava las fresas y quítales las hojas.",
+        "Licúa la avena con el agua, 20 segundos.",
+        "Agrega las fresas, el yogur y el plátano. Licúa 40 segundos.",
+        "Sirve enseguida, antes de que la avena lo espese."
+      ],
+      "truco": "Lava y congela las fresas cuando estén baratas: entran directo a la licuadora y no necesitas hielo.",
+      "cuidado": "Si lo llevas en termo, sal con él bien frío y tómalo antes de 2 horas.",
+      "foto": "Real food photography, close-up of two glasses of thick pink strawberry yogurt smoothie, a sprinkle of rolled oats on top, fresh strawberries beside them, light condensation, bright summer side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "ensalada-arroz-frijoles",
+      "nombre": "Ensalada de arroz y frijoles negros con limón",
+      "gancho": "Con el arroz de ayer: un almuerzo frío que viaja en táper y no lleva lechuga.",
+      "momento": "Almuerzo",
+      "minutos": 15,
+      "porciones": "2 platos",
+      "ingredientes": [
+        "1½ tazas de arroz cocido y frío",
+        "1 taza de frijoles negros (porotos, caraotas) cocidos",
+        "½ taza de maíz (elote, choclo) cocido",
+        "1 tomate (jitomate) en cubitos",
+        "2 cucharadas de cebolla morada picada",
+        "¼ de taza de cilantro o perejil picado",
+        "2 cucharadas de jugo de limón",
+        "1 cucharada de aceite de oliva",
+        "½ cucharadita de comino",
+        "1 pizca de sal"
+      ],
+      "pasos": [
+        "Enjuaga los frijoles hasta que el agua salga clara y escúrrelos bien.",
+        "Agita en un frasco el limón, el aceite, el comino y la sal.",
+        "Suelta el arroz con un tenedor y báñalo con ese aderezo.",
+        "Agrega los frijoles, el maíz, el tomate, la cebolla y el cilantro. Mezcla.",
+        "Cómela enseguida o guárdala tapada en el refrigerador, hasta 2 días."
+      ],
+      "truco": "Aliña primero el arroz, solo. El grano absorbe el limón y la ensalada no queda seca al día siguiente.",
+      "cuidado": "Usa arroz que guardaste en el refrigerador, no el que pasó la noche en la olla: ese puede enfermarte aunque lo recalientes. Si la llevas al camino, que vaya con hielo.",
+      "foto": "Real food photography, close-up of a bowl of cold white rice salad with shiny black beans, yellow corn, diced tomato, red onion and cilantro, lime wedge on the side, fresh glossy dressing, bright natural light, dark green background, no text, no people"
+    },
+    {
+      "id": "caldo-fideos-huevo",
+      "nombre": "Caldo de fideos con huevo y espinaca",
+      "gancho": "Para quien camina de noche: cena caliente en 15 minutos y una sola olla.",
+      "momento": "Cena, al volver",
+      "minutos": 15,
+      "porciones": "2 platos hondos",
+      "ingredientes": [
+        "1 cucharadita de aceite",
+        "1 diente de ajo picado",
+        "1 zanahoria rallada",
+        "4 tazas (1 litro) de caldo casero o bajo en sal",
+        "80 g de fideos finos (cabello de ángel)",
+        "2 tazas de espinaca (o acelga) picada",
+        "2 huevos batidos",
+        "½ limón"
+      ],
+      "pasos": [
+        "Dora el ajo en el aceite 30 segundos. Suma la zanahoria y el caldo, y espera a que hierva.",
+        "Echa los fideos y cocina 4 minutos.",
+        "Agrega la espinaca y cocina 1 minuto más.",
+        "Baja el fuego, mueve la sopa en círculos y vierte el huevo en hilo.",
+        "Espera 1 minuto, apaga y sirve con el jugo del limón."
+      ],
+      "truco": "Mueve la sopa antes de echar el huevo, no después: salen hilos finos en lugar de grumos.",
+      "cuidado": "El caldo en cubo trae mucha sal. Si tienes la presión alta, usa la mitad del cubo o hazlo casero. Con enfermedad renal, no lo cambies por sal de potasio sin permiso.",
+      "foto": "Real food photography, close-up of a deep bowl of clear golden broth with thin angel hair noodles, silky egg ribbons, bright green spinach and grated carrot, lemon wedge on the rim, gentle steam, cozy evening light, dark navy background, no text, no people"
+    }
+  ],
+  "cantidad": {
+    "titulo": "¿Qué comer y cuándo?",
+    "texto": "Caminar una hora no pide comer más, pide repartir mejor: algo ligero antes, agua durante y proteína con carbohidrato después. Si tu próxima comida cae dentro de esa hora, ya es tu comida de después; no hace falta sumar otra.",
+    "filas": [
+      ["1 o 2 horas antes", "Desayuno ligero: pan, avena o tortilla con poca grasa"],
+      ["10 minutos antes", "½ plátano u otra fruta"],
+      ["Durante", "Sorbos de agua; en 1 hora no hace falta comer"],
+      ["En la hora siguiente", "Agua, y proteína con carbohidrato"],
+      ["Pasos al día, desde los 60", "De 6 a 8 mil"],
+      ["Pasos al día, antes de los 60", "De 8 a 10 mil"]
+    ]
+  },
+  "evita": [
+    "Dolor o presión en el pecho, falta de aire que no se calma, mareo fuerte o un brazo dormido: para y llama a emergencias. No es cansancio ni se arregla comiendo.",
+    "Si usas insulina o pastillas como glibenclamida o glimepirida: mídete antes y después. Con más de 300 mg/dL, o con azúcar alta y malestar, quédate en casa y llama a tu médico. Si caminas casi a diario, pregunta por la dosis; no la cambies por tu cuenta.",
+    "Si tienes diabetes y una herida, una ampolla o poca sensibilidad en los pies: consulta antes de caminar una hora, y revísalos al volver.",
+    "Si tienes enfermedad renal o insuficiencia cardíaca: el agua tiene límite, y el plátano, el camote y los frijoles suman potasio. La cantidad la pone tu médico.",
+    "Si tienes la presión sin controlar, estás embarazada, te operaron hace poco o llevas años sin moverte: habla con tu médico y empieza con 10 minutos.",
+    "Esta guía no reemplaza a tu médico. Con celiaquía, usa avena certificada sin gluten."
+  ],
+  "errores": [
+    "Empezar con la hora completa: tres caminatas de 10 minutos también cuentan. Ve sumando minutos cada semana.",
+    "Premiarte con un refresco (gaseosa): una lata puede traer de 7 a 10 cucharaditas de azúcar.",
+    "Salir a paso rápido con el estómago lleno: después de una comida grande, camina suave y deja la prisa para más tarde.",
+    "Llevar huevo, yogur o atún más de 2 horas sin frío (1 hora si el día pasa de 32 °C): crecen bacterias aunque huela bien.",
+    "Salir al mediodía en época de calor: mejor temprano o al caer la tarde, y siempre con agua."
+  ],
+  "mito": {
+    "mito": "Caminar en ayunas quema el doble de grasa.",
+    "verdad": "En un estudio pequeño, con 20 mujeres jóvenes, la mitad hizo una hora de ejercicio en ayunas y la otra después de comer algo, todas con una dieta baja en calorías. A las 4 semanas los dos grupos bajaron de peso, sin diferencia entre ellos. Lo que cuenta es caminar seguido y lo que comes en todo el día."
+  },
+  "fuentes": [
+    { "nombre": "American Diabetes Association – Understanding Blood Glucose and Exercise (en inglés)", "url": "https://diabetes.org/health-wellness/fitness/blood-glucose-and-exercise" },
+    { "nombre": "American Heart Association – Food as Fuel Before, During and After Workouts (en inglés)", "url": "https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/nutrition-basics/food-as-fuel-before-during-and-after-workouts" },
+    { "nombre": "PubMed – Pasos diarios y mortalidad: 15 estudios, 47 mil adultos (Lancet Public Health, 2022, en inglés)", "url": "https://pubmed.ncbi.nlm.nih.gov/35247352/" },
+    { "nombre": "Cleveland Clinic – How Walking After Eating Impacts Your Blood Sugar (en inglés)", "url": "https://health.clevelandclinic.org/walking-after-eating" },
+    { "nombre": "CDC – Physical Activity and Your Weight and Health (en inglés)", "url": "https://www.cdc.gov/healthy-weight-growth/physical-activity/index.html" },
+    { "nombre": "PubMed – Ejercicio en ayunas o después de comer (J Int Soc Sports Nutr, 2014, en inglés)", "url": "https://pubmed.ncbi.nlm.nih.gov/25429252/" }
+  ],
+  "relacionadas": ["agua", "avena", "corazon"]
+}

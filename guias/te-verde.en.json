@@ -1,0 +1,279 @@
+{
+  "id": "te-verde",
+  "slug": "green-tea",
+  "chip": "Green tea",
+  "emoji": "🍵",
+  "titulo": "Green Tea: 8 Recipes and the 2 Times You're Better Off Skipping It",
+  "entrada": "One takes iron out of your meal and the other takes away your sleep. Here's the best time for it, the trick that keeps it from turning bitter, and 8 recipes, from iced to chicken.",
+  "descripcion": "When not to drink green tea, how many cups a day, if it keeps you up, why it turns bitter, and 8 recipes: iced with grapes, latte, smoothie, chicken.",
+  "portada": ["WHEN TO SKIP IT", "8 RECIPES"],
+  "respuestas": [
+    {
+      "p": "When is it better not to drink it?",
+      "r": "With meals, and in the 6 hours before bed. With food it takes away part of the iron in beans, lentils and vegetables; at night, the caffeine can keep you awake. Its best spot is between meals: mid-morning and mid-afternoon, before 4 o'clock."
+    },
+    {
+      "p": "How many cups a day?",
+      "r": "Two or three cups suit most adults. Each 8-ounce cup has about 25 mg of caffeine, and the general limit is 400 mg a day, counting coffee, sodas and energy drinks too. If you're pregnant or breastfeeding, let your doctor tell you how many."
+    },
+    {
+      "p": "Why not with food?",
+      "r": "Because it has substances that grab onto iron. In a study of 12 women, drinking tea (black tea, in this case) with a meal cut the iron they absorbed by 37%; an hour later, by 18%. Wait at least 1 hour, even more so if you're anemic. Squeezing lemon on your plate helps make up for it."
+    },
+    {
+      "p": "Does it keep you up at night?",
+      "r": "It can, because of the caffeine, though it has much less than coffee. To be safe, have your last cup about 6 hours before bed: if you go to sleep at 10, that's before 4 in the afternoon. You notice it more with age. If you have trouble sleeping, save it for the morning."
+    },
+    {
+      "p": "Why does mine turn out bitter?",
+      "r": "Boiling water or too many minutes. Use water at about 175 °F (80 °C) and time 3 minutes. No thermometer? Mix ¾ cup of just-boiled water with ¼ cup of room-temperature water. Take the bag out on time and don't squeeze it."
+    },
+    {
+      "p": "Does milk ruin it?",
+      "r": "Maybe a little. In some tests milk lowered part of its antioxidant power, skim more than whole; others didn't see that. Harvard says that tea with a splash of milk can still be a healthful drink. Watch the sugar more than the milk."
+    }
+  ],
+  "recetas": [
+    {
+      "id": "te-verde-sin-amargor",
+      "nombre": "Green Tea That Isn't Bitter, No Thermometer",
+      "gancho": "The fix is a splash of room-temperature water. That makes it smooth enough to skip the sugar.",
+      "momento": "Mid-morning",
+      "minutos": 10,
+      "porciones": "1 cup",
+      "ingredientes": [
+        "¼ cup (60 ml) drinking water, at room temperature",
+        "¾ cup (180 ml) just-boiled water",
+        "1 green tea bag (2 g), or 1 teaspoon loose leaves",
+        "1 strip of lemon peel, without the white part"
+      ],
+      "pasos": [
+        "Pour the room-temperature water into the cup, then the just-boiled water: the mix lands near 175 °F (80 °C).",
+        "Add the tea bag and lemon peel. Time 3 minutes on the clock.",
+        "Take the bag out without squeezing it.",
+        "Let it cool for a few minutes and take your time drinking it."
+      ],
+      "truco": "Live up high, like in Denver, Bogotá, Quito or Mexico City? Water boils cooler there, near 195 to 203 °F (90 to 95 °C), so just a small splash is enough.",
+      "cuidado": "Don't drink it scalding: drinks above 149 °F (65 °C), taken often, are linked to cancer of the esophagus."
+    },
+    {
+      "id": "te-verde-frio-uvas",
+      "nombre": "Cold-Brew Green Tea with Frozen Grapes",
+      "gancho": "The grapes are the ice: they chill it, don't water it down, and at the end you eat them.",
+      "momento": "Hot afternoon",
+      "minutos": 5,
+      "porciones": "4 glasses",
+      "ingredientes": [
+        "4 green tea bags (8 g)",
+        "4 cups (1 liter) cold drinking water",
+        "1 cup (150 g) seedless grapes",
+        "8 mint leaves",
+        "½ lemon, sliced"
+      ],
+      "pasos": [
+        "The night before, wash the grapes, dry them and put them in the freezer.",
+        "Put the tea bags, mint and water in a pitcher. Cover and leave in the fridge for 6 to 8 hours.",
+        "Take out the bags and add the lemon.",
+        "Serve with a handful of frozen grapes in each glass. The pitcher keeps for 2 days in the fridge."
+      ],
+      "truco": "In cold water, tea releases less bitterness and less caffeine too. That's why it comes out so smooth it doesn't need sugar.",
+      "cuidado": "Always inside the fridge, never in the sun: lukewarm water is a good home for bacteria. For small children, just the grapes, no tea, cut lengthwise: whole ones are a choking hazard."
+    },
+    {
+      "id": "pollo-en-te-verde",
+      "nombre": "Juicy Chicken Breast Poached in Green Tea",
+      "gancho": "The chicken breast that doesn't dry out, not even cold the next day.",
+      "momento": "Lunch",
+      "minutos": 45,
+      "porciones": "4 servings",
+      "ingredientes": [
+        "2 boneless chicken breasts (1 lb / 500 g)",
+        "4 cups (1 liter) water",
+        "3 green tea bags",
+        "3 slices of fresh ginger",
+        "2 garlic cloves, smashed",
+        "1 scallion",
+        "1½ teaspoons salt",
+        "1 tablespoon low-sodium soy sauce",
+        "1 tablespoon olive oil",
+        "½ lemon"
+      ],
+      "pasos": [
+        "Boil the water with the ginger, garlic, scallion and salt for 5 minutes. Turn off the heat and wait 2 minutes.",
+        "Steep the tea bags for 3 minutes and take them out.",
+        "Put the chicken in that broth, fully covered. Cover the pot and cook over low heat for 15 to 18 minutes: the water should tremble, not boil hard.",
+        "Turn off the heat, keep the lid on and wait 10 minutes: the chicken finishes cooking in the broth.",
+        "Cut into the thickest part: no pink, and clear juices (165 °F / 74 °C if you have a thermometer). If it isn't there yet, give it 3 more minutes on the heat.",
+        "Slice it and spoon over the soy sauce, oil and lemon juice, mixed together."
+      ],
+      "truco": "That rest in the broth is what keeps it juicy. Shredded, it lasts 3 days in the fridge, ready for salads, tacos or sandwiches.",
+      "cuidado": "Don't drink the broth. That way the tea gives flavor, barely reaches the plate and doesn't clash with the iron in your lunch."
+    },
+    {
+      "id": "latte-te-verde-canela",
+      "nombre": "Foamy Cinnamon Green Tea Latte",
+      "gancho": "The foam comes from shaking a jar. You don't need a machine.",
+      "momento": "Before 4 p.m.",
+      "minutos": 10,
+      "porciones": "1 large cup",
+      "ingredientes": [
+        "2 green tea bags",
+        "½ cup (120 ml) hot water, not boiling (175 °F / 80 °C)",
+        "¾ cup (180 ml) whole milk or oat milk",
+        "¼ teaspoon cinnamon",
+        "1 teaspoon sugar, if you need it"
+      ],
+      "pasos": [
+        "Leave the tea bags in the hot water for 4 minutes and take them out. You get a strong tea that the milk won't drown.",
+        "Warm the milk with the cinnamon and sugar without letting it boil.",
+        "Pour it into a large jar with a lid: half the jar should stay empty. Close it tightly, wrap it in a towel and shake for 30 seconds.",
+        "Pour the milk over the tea and spoon the foam on top."
+      ],
+      "truco": "Take the lid off the jar and microwave it for 20 seconds: the foam firms up and doesn't collapse.",
+      "cuidado": "Shake the milk warm, never boiling: steam can blow off the lid. Use a thick glass jar. It takes 2 tea bags, so count it as 2 of your cups for the day."
+    },
+    {
+      "id": "ensalada-manzana-te-verde",
+      "nombre": "Apple Salad That Doesn't Turn Brown",
+      "gancho": "Tea and lemon coat the apple, and that same liquid becomes the dressing.",
+      "momento": "To go",
+      "minutos": 15,
+      "porciones": "4 servings",
+      "ingredientes": [
+        "1 green tea bag",
+        "¼ cup (60 ml) hot water",
+        "2 tablespoons (30 ml) lemon juice",
+        "2 green apples, skin on",
+        "1 small head of lettuce, torn",
+        "1 cucumber, in half moons",
+        "3 tablespoons (45 ml) olive oil",
+        "1 teaspoon mustard",
+        "¼ teaspoon salt",
+        "3 tablespoons chopped peanuts or walnuts"
+      ],
+      "pasos": [
+        "Leave the tea bag in the hot water for 4 minutes. Take it out and wait for the tea to cool.",
+        "Mix the tea with the lemon juice in a bowl. Slice the apples thin and coat them right there.",
+        "Move 3 tablespoons of that liquid to a jar. Add the oil, mustard and salt, and shake until it thickens.",
+        "Drain the apple and combine it with the lettuce and cucumber.",
+        "Add the dressing and the nuts just before eating."
+      ],
+      "truco": "Use the two together. In a test with cut apples, vitamin C plus green tea extract kept them light for more days than vitamin C alone. Tea by itself stains them.",
+      "cuidado": "It's very little tea, 1 bag for 4 plates. If you're anemic, swap it for water and more lemon."
+    },
+    {
+      "id": "batido-pina-te-verde",
+      "nombre": "Icy Pineapple Cucumber Smoothie with Green Tea",
+      "gancho": "Tea goes in instead of water, and nobody guesses what's in it.",
+      "momento": "Afternoon snack",
+      "minutos": 5,
+      "porciones": "2 glasses",
+      "ingredientes": [
+        "1 cup (240 ml) green tea, already cold",
+        "½ cucumber, skin on, well washed",
+        "1½ cups (225 g) pineapple chunks, frozen",
+        "½ ripe banana",
+        "½ lime"
+      ],
+      "pasos": [
+        "Blend the tea with the cucumber for 30 seconds.",
+        "Add the pineapple and banana. Blend for 40 seconds, until creamy.",
+        "Squeeze in the lime, stir and serve right away."
+      ],
+      "truco": "Freeze leftover tea in an ice cube tray. With 8 cubes instead of the cup of tea, the smoothie turns into a slush."
+    },
+    {
+      "id": "huevos-te-verde-marmoleados",
+      "nombre": "Marbled Tea Eggs",
+      "gancho": "Leave them in their broth overnight and they wake up marbled, with flavor all through the white.",
+      "momento": "Make ahead",
+      "minutos": 35,
+      "porciones": "6 eggs",
+      "ingredientes": [
+        "6 eggs",
+        "2½ cups (600 ml) water",
+        "4 green tea bags",
+        "¼ cup (60 ml) soy sauce",
+        "1 cinnamon stick",
+        "2 strips of orange peel",
+        "1 teaspoon sugar"
+      ],
+      "pasos": [
+        "Cover the eggs with water. Once it boils, lower the heat and time 10 minutes.",
+        "Move them to cold water for 5 minutes. Tap the shells with a spoon until they crack all over, without peeling them.",
+        "In the same pot, now empty, boil the 2½ cups of water with the tea, soy sauce, cinnamon, orange peel and sugar.",
+        "Add the eggs and cook for 10 minutes over low heat. Turn off the heat and wait until they're lukewarm, less than 1 hour.",
+        "Put them in the fridge in their broth, for 8 hours or overnight.",
+        "Peel them just before eating. They keep for 3 days in the fridge."
+      ],
+      "truco": "The finer the cracks, the prettier the pattern: give them lots of little taps instead of two hard ones.",
+      "cuidado": "Soy sauce has a lot of sodium. If you have high blood pressure, use the low-sodium kind and don't drink the broth."
+    },
+    {
+      "id": "gelatina-te-verde-fresas",
+      "nombre": "Green Tea Gelatin with Strawberries",
+      "gancho": "A cool, clear dessert with just over 2 teaspoons of sugar per glass.",
+      "momento": "Afternoon dessert",
+      "minutos": 15,
+      "porciones": "4 dessert glasses",
+      "ingredientes": [
+        "1 tablespoon (10 g) unflavored gelatin",
+        "¼ cup (60 ml) cold water",
+        "1¾ cups (420 ml) hot water, not boiling",
+        "3 green tea bags",
+        "3 tablespoons (40 g) sugar",
+        "Juice of ½ lemon",
+        "1 cup (150 g) sliced strawberries"
+      ],
+      "pasos": [
+        "Sprinkle the gelatin over the cold water and wait 5 minutes, until it swells.",
+        "Leave the tea bags in the hot water for 3 minutes and take them out.",
+        "While the tea is still hot, add the sugar and the gelatin. Stir until you can't see any grains, then add the lemon juice.",
+        "Divide the strawberries among 4 glasses and pour the gelatin over them.",
+        "Refrigerate for 4 hours, until set."
+      ],
+      "truco": "With raw pineapple, papaya, kiwi or mango it may not set, because their enzymes break down gelatin. Use strawberries, grapes, orange or canned fruit.",
+      "cuidado": "It has caffeine. If it's for children or for after dinner, make it with decaf green tea."
+    }
+  ],
+  "cantidad": {
+    "titulo": "Your Day with Green Tea, Hour by Hour",
+    "texto": "Two or three cups, always between meals: one mid-morning, one mid-afternoon and that's it. That way it doesn't take iron from your plate or sleep from your night. Each 8-ounce cup has about 25 mg of caffeine; a cup of coffee the same size has 75 to 165.",
+    "filas": [
+      ["With breakfast, lunch or dinner", "Better not: wait 1 hour"],
+      ["Mid-morning and mid-afternoon", "Its best time: 1 cup each"],
+      ["Last cup", "6 hours before bed"],
+      ["Total for the day", "2 or 3 cups (8 oz each)"],
+      ["Water and time", "175 °F (80 °C), 3 minutes"],
+      ["Extract in capsules", "Not without your doctor"]
+    ]
+  },
+  "evita": [
+    "If you're anemic, have very heavy periods or take iron: keep it away from meals and ask how long to wait around your pills.",
+    "If you have insomnia, anxiety, palpitations or an irregular heartbeat: caffeine can make them worse. Ask first or use decaf.",
+    "If you're pregnant or breastfeeding: caffeine has a limit. Your doctor will tell you how many cups.",
+    "If you take warfarin (blood thinner), nadolol (blood pressure and heart), atorvastatin (cholesterol) or raloxifene (bones): green tea or its extract may weaken their effect. Ask before drinking it daily, and don't suddenly change how many cups you have.",
+    "If you have liver disease: no green tea extracts or weight-loss pills. Nearly all the cases of liver injury come from those, and very few from the cup.",
+    "This guide doesn't replace your doctor. If you take extracts and notice yellow skin or eyes, dark urine or belly pain, stop and get medical care."
+  ],
+  "errores": [
+    "Forgetting the bag in the cup: at 3 minutes it has given its best; after that it mostly releases bitterness.",
+    "Having tea alongside beans or lentils: with meals, water with lemon is the better choice.",
+    "Making \"sun tea\": the water gets lukewarm, doesn't kill bacteria and gives them hours to grow. Iced tea belongs in the fridge.",
+    "Storing it open next to the coffee or the spices: tea soaks up smells. Keep it in a closed jar, away from light and heat.",
+    "Switching to capsules to \"get there faster\": they pack several cups into one pill, and that's where the risk is."
+  ],
+  "mito": {
+    "mito": "A cup of green tea after a meal \"burns\" the fat you just ate.",
+    "verdad": "It doesn't. Its effect on weight is very small, even in the studies that used extracts. What it does do, right next to a meal, is take away part of your iron. If you want the meal to sit better, walk for 10 minutes and save the tea for an hour later."
+  },
+  "fuentes": [
+    { "nombre": "NCCIH, National Institutes of Health – Green Tea: Usefulness and Safety", "url": "https://www.nccih.nih.gov/health/green-tea" },
+    { "nombre": "FDA – Spilling the Beans: How Much Caffeine Is Too Much?", "url": "https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much" },
+    { "nombre": "Harvard, The Nutrition Source – Tea", "url": "https://nutritionsource.hsph.harvard.edu/food-features/tea/" },
+    { "nombre": "PubMed – Tea with a meal or 1 hour later, and iron (Am J Clin Nutr, 2017)", "url": "https://pubmed.ncbi.nlm.nih.gov/29046302/" },
+    { "nombre": "PMC – How much caffeine, and at what hour, affects sleep (Sleep, 2025)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11985402/" },
+    { "nombre": "PMC – Temperature and minutes for brewing green tea (J Food Sci Technol, 2015)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4573099/" }
+  ],
+  "relacionadas": ["dormir", "sin-azucar", "limon"]
+}

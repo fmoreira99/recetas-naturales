@@ -1,0 +1,321 @@
+{
+  "id": "remolacha",
+  "slug": "remolacha",
+  "chip": "Remolacha",
+  "emoji": "🔴",
+  "titulo": "Remolacha o betabel: ¿cruda o cocida? La respuesta y 9 recetas",
+  "entrada": "Una conserva más nutrientes; la otra es más prudente si tuviste cálculos de riñón. Mira cuál te toca a ti, cuánto jugo basta y 9 recetas, del desayuno al postre.",
+  "descripcion": "Remolacha (betabel, betarraga): cuándo cruda y cuándo cocida, cuánto jugo tomar, riñones, diabetes y 9 recetas con cantidades exactas.",
+  "portada": ["¿CRUDA O COCIDA?", "9 RECETAS"],
+  "fotoPortada": "Real food photography of one fresh red beet cut in half, bright magenta rings facing the camera, tiny drops of juice on the cut face, resting on dark navy slate, soft dramatic side light, crisp detail, appetizing, one clear hero subject, deep navy background with empty space around it, no text, no people",
+  "respuestas": [
+    {
+      "p": "¿Es mejor cruda o cocida?",
+      "r": "Cruda conserva más nutrientes; hervida es más prudente si tuviste cálculos de riñón. Cruda trae más folato (109 microgramos por 100 g contra 80) y más nitratos. Hervida, si botas el agua, pierde parte de los oxalatos que forman cálculos. ¿Al horno? No pierde sabor, pero tampoco oxalatos."
+    },
+    {
+      "p": "¿Qué es la remolacha? ¿Es lo mismo que el betabel?",
+      "r": "Sí, es la misma raíz roja: remolacha en gran parte de América, betabel en México y betarraga en Perú, Chile y Bolivia. Elígela pequeña o mediana, firme y de piel lisa. Las de más de 8 cm de ancho pueden salir duras y fibrosas."
+    },
+    {
+      "p": "¿Cómo se prepara para tomar y por cuánto tiempo?",
+      "r": "Licúa 1 remolacha pequeña cruda (100 g), 1 zanahoria pequeña, el jugo de 2 naranjas y ½ taza de agua: salen 2 vasos. Toma uno, recién hecho. No hay un plazo exacto: en los estudios con personas con presión alta la tomaron de 3 a 60 días, y el efecto empezó a irse al dejarla."
+    },
+    {
+      "p": "¿Es mala para los riñones?",
+      "r": "Para la mayoría, no. El cuidado es con los cálculos: si los tuyos son de oxalato de calcio, está en la lista de alimentos que quizá debas limitar. Y si tienes enfermedad renal, cuenta su potasio: unos 305 mg por 100 g cocida. Que la cantidad la ponga tu médico o nutricionista."
+    },
+    {
+      "p": "¿Los diabéticos pueden comer remolacha?",
+      "r": "Sí, entera y con medida. La Asociación Americana de la Diabetes la cuenta entre las verduras sin almidón: una porción es ½ taza cocida o 1 cruda. El jugo es distinto: sin fibra, su azúcar llega más rápido. Medio vaso, con comida, y mide tu glucosa. Si usas insulina o pastillas, avisa antes a tu médico."
+    },
+    {
+      "p": "¿Puedo tomarla si uso anticoagulantes?",
+      "r": "Consulta antes de tomarla a diario. Lo que se sabe: con la warfarina importa la vitamina K, y la raíz casi no tiene (menos de 1 microgramo por 100 g). Las hojas sí, y mucha: 400. Un cambio brusco puede alterar el efecto de la medicina, así que no empieces de golpe con las hojas."
+    }
+  ],
+  "recetas": [
+    {
+      "id": "jugo-remolacha-zanahoria-naranja",
+      "nombre": "Jugo de remolacha, zanahoria y naranja",
+      "gancho": "El favorito de los comentarios: dulce sin agregarle azúcar y listo en 10 minutos.",
+      "momento": "Desayuno",
+      "minutos": 10,
+      "porciones": "2 vasos (220 ml cada uno)",
+      "ingredientes": [
+        "1 remolacha (betabel) pequeña, cruda y pelada (100 g)",
+        "1 zanahoria pequeña (60 g)",
+        "El jugo de 2 naranjas (unos 170 ml)",
+        "½ taza (120 ml) de agua fría",
+        "4 cubos de hielo"
+      ],
+      "pasos": [
+        "Corta la remolacha y la zanahoria en cubos de 1 cm: así la licuadora no se traba.",
+        "Licúa todo, menos el hielo, 2 minutos a máxima velocidad.",
+        "Pruébalo. Si te molesta la pulpa, cuélalo; si no, déjala: ahí está la fibra.",
+        "Sirve con hielo y tómalo enseguida."
+      ],
+      "truco": "Lo ácido apaga el sabor a tierra. Si todavía lo notas, agrega el jugo de ½ limón, revuelve y espera 5 minutos.",
+      "cuidado": "Si tomas pastillas para la presión o la diabetes, consulta antes de tomarlo a diario.",
+      "foto": "Real food photography, tall clear glass of bright magenta beet, carrot and orange juice with ice cubes, half an orange and a small raw beet beside it, rustic wooden table, soft morning window light, close-up, fresh and appetizing, no text, no people"
+    },
+    {
+      "id": "jugo-remolacha-limon-jengibre",
+      "nombre": "Jugo de remolacha cocida, limón y jengibre",
+      "gancho": "¿Licuadora floja? Con la remolacha ya cocida queda liso sin colarlo, y el jengibre pica un poquito.",
+      "momento": "Media mañana",
+      "minutos": 10,
+      "porciones": "2 vasos",
+      "ingredientes": [
+        "1 remolacha pequeña, ya cocida y pelada (100 g)",
+        "1 manzana verde con cáscara, sin semillas (150 g)",
+        "1 trozo de jengibre fresco de 1 cm, pelado (5 g)",
+        "El jugo de 1 limón (2 cucharadas)",
+        "1¼ tazas (300 ml) de agua fría"
+      ],
+      "pasos": [
+        "Corta la remolacha y la manzana en cubos pequeños.",
+        "Licúalas con el jengibre y el agua 2 minutos, hasta que quede liso.",
+        "Cuela si lo quieres ligero.",
+        "Agrega el limón al final, revuelve y sirve bien frío."
+      ],
+      "truco": "Cuece varias el domingo, con cáscara: 25 a 30 minutos hervidas, o 45 a 60 al horno (200 °C) envueltas en papel aluminio. Duran 4 días en el refrigerador y este jugo sale en 10 minutos.",
+      "cuidado": "El limón y el jengibre pueden molestar si tienes reflujo. Si tomas anticoagulantes, consulta antes.",
+      "foto": "Real food photography, short glass of deep ruby beet juice with a lemon slice on the rim, fresh ginger root and green apple wedges around it, condensation on the glass, dark slate surface, soft side light, close-up, no text, no people"
+    },
+    {
+      "id": "ensalada-remolacha-manzana-mani",
+      "nombre": "Ensalada cruda de remolacha, manzana y maní",
+      "gancho": "Diez minutos en limón y sal, y la remolacha cruda casi deja de saber a tierra.",
+      "momento": "Almuerzo",
+      "minutos": 20,
+      "porciones": "4 porciones",
+      "ingredientes": [
+        "1 remolacha mediana, cruda y pelada (150 g)",
+        "1 zanahoria grande (100 g)",
+        "1 manzana verde (150 g)",
+        "El jugo de 1 limón grande (3 cucharadas)",
+        "1 cucharada de aceite de oliva",
+        "¼ de cucharadita de sal",
+        "¼ de taza de maní (cacahuate) tostado y picado",
+        "2 cucharadas de cilantro o perejil picado"
+      ],
+      "pasos": [
+        "Ralla la remolacha por el lado grueso. Mézclala con la sal y la mitad del limón, y déjala 10 minutos: se ablanda y pierde casi todo el sabor a tierra.",
+        "Ralla la zanahoria y corta la manzana en bastones finos. Báñalas con el resto del limón.",
+        "Junta todo justo antes de servir, con el aceite y el cilantro.",
+        "Termina con el maní, para que llegue crocante a la mesa."
+      ],
+      "truco": "Frótate las manos con una gota de aceite antes de rallar: la remolacha mancha mucho menos. Y mézclala al final, o todo saldrá rosado.",
+      "foto": "Real food photography, colorful raw salad of shredded magenta beet, orange carrot and thin green apple matchsticks, topped with toasted chopped peanuts and cilantro, white ceramic bowl, overhead close-up, bright natural light, no text, no people"
+    },
+    {
+      "id": "crema-remolacha-papa",
+      "nombre": "Crema caliente de remolacha y papa",
+      "gancho": "Color de restaurante, precio de mercado y una sola olla.",
+      "momento": "Cena",
+      "minutos": 40,
+      "porciones": "4 platos",
+      "ingredientes": [
+        "2 remolachas medianas, peladas y en cubos de 1 cm (300 g)",
+        "1 papa grande, pelada y en cubos (200 g)",
+        "½ cebolla picada",
+        "2 dientes de ajo",
+        "1 cucharada de aceite",
+        "4 tazas (960 ml) de agua o caldo sin sal",
+        "½ cucharadita de sal",
+        "1 cucharada de jugo de limón",
+        "4 cucharadas de yogur natural"
+      ],
+      "pasos": [
+        "Cocina la cebolla y el ajo en el aceite 4 minutos, a fuego medio.",
+        "Agrega la remolacha, la papa, el agua y la sal. Tapa y hierve suave 25 minutos, hasta que la remolacha se parta con una cuchara.",
+        "Deja entibiar 5 minutos. Licúa en dos tandas, con la tapa entreabierta y un paño encima para que salga el vapor.",
+        "Devuelve a la olla, calienta sin que hierva y agrega el limón. Prueba la sal.",
+        "Sirve con 1 cucharada de yogur en cada plato."
+      ],
+      "truco": "El limón va al final: aviva el rojo. Si lo pones al principio, la papa y la remolacha tardan más en ablandarse.",
+      "cuidado": "Aquí te tomas el agua de cocción. Si tuviste cálculos de oxalato, hierve antes la remolacha, bota esa agua y sigue con agua nueva.",
+      "foto": "Real food photography, bowl of velvety hot beet and potato soup in deep magenta, swirl of plain white yogurt, cracked black pepper, gentle steam rising, slice of crusty bread on the side, dark background, warm light, close-up, no text, no people"
+    },
+    {
+      "id": "huevos-hojas-remolacha",
+      "nombre": "Huevos revueltos con hojas de remolacha",
+      "gancho": "La parte que casi siempre se bota sabe a acelga y sale gratis.",
+      "momento": "Desayuno",
+      "minutos": 12,
+      "porciones": "2 personas",
+      "ingredientes": [
+        "2 tazas de hojas de remolacha picadas (unas 8 hojas)",
+        "Los tallos de esas hojas, en trocitos",
+        "4 huevos",
+        "¼ de cebolla picada",
+        "1 diente de ajo picado",
+        "1 cucharada de aceite de oliva",
+        "1 pizca de sal y otra de pimienta"
+      ],
+      "pasos": [
+        "Lava las hojas dos veces: suelen traer tierra.",
+        "Calienta el aceite a fuego medio. Cocina la cebolla y los tallos 3 minutos.",
+        "Agrega el ajo y las hojas. Revuelve 2 minutos, hasta que se ablanden y se seque el agua que sueltan.",
+        "Baja el fuego, echa los huevos batidos con la sal y la pimienta, y mueve despacio 2 o 3 minutos, hasta que cuajen y no quede huevo líquido."
+      ],
+      "truco": "¿Las compraste sin hojas? Usa acelga: es la pariente más cercana de la remolacha y se cocina igual.",
+      "cuidado": "Las hojas tienen mucha vitamina K: si tomas warfarina, consulta antes de comerlas seguido. También si tuviste cálculos de oxalato: la remolacha y la acelga son verduras altas en oxalatos.",
+      "foto": "Real food photography, soft scrambled eggs with wilted dark green beet leaves and tiny chopped magenta stems in a small cast-iron skillet, rustic breakfast table, soft morning light, close-up, no text, no people"
+    },
+    {
+      "id": "tostadas-tinga-remolacha",
+      "nombre": "Tostadas de tinga de betabel (remolacha)",
+      "gancho": "Parece tinga de pollo, pero es remolacha con tomate y chipotle.",
+      "momento": "Almuerzo",
+      "minutos": 35,
+      "porciones": "8 tostadas (4 personas)",
+      "ingredientes": [
+        "2 remolachas medianas, crudas y peladas (300 g)",
+        "3 tomates (jitomates) maduros (350 g)",
+        "1 chile chipotle en adobo (o ½ cucharadita de pimentón ahumado)",
+        "1 cebolla en tiras finas",
+        "1 diente de ajo",
+        "1 cucharada de aceite",
+        "½ cucharadita de sal",
+        "½ cucharadita de orégano",
+        "8 tostadas de maíz (o arepas, o arroz blanco)",
+        "1 aguacate (palta) maduro",
+        "½ taza de queso fresco desmoronado"
+      ],
+      "pasos": [
+        "Ralla la remolacha por el lado grueso. Licúa los tomates con el ajo y el chipotle.",
+        "Cocina la cebolla en el aceite a fuego medio 5 minutos, hasta que esté transparente.",
+        "Agrega la remolacha y revuelve 3 minutos.",
+        "Vierte la salsa, la sal y el orégano. Tapa y cocina a fuego bajo 15 minutos, hasta que la remolacha esté tierna.",
+        "Destapa y deja 3 minutos más, para que se seque.",
+        "Unta el aguacate en las tostadas, cubre con la tinga y termina con el queso."
+      ],
+      "truco": "El aguacate va debajo, no encima: hace de barrera y la tostada no se ablanda.",
+      "foto": "Real food photography, two crispy corn tostadas spread with mashed avocado and piled with shredded red beet tinga in tomato chipotle sauce, crumbled white fresh cheese on top, rustic clay plate, warm light, close-up, no text, no people"
+    },
+    {
+      "id": "salsa-rosada-remolacha-yogur",
+      "nombre": "Salsa rosada de remolacha y yogur",
+      "gancho": "Dos cucharadas y unas papas hervidas parecen de fiesta.",
+      "momento": "Para acompañar",
+      "minutos": 45,
+      "porciones": "1¼ tazas",
+      "ingredientes": [
+        "1 remolacha pequeña con cáscara (100 g)",
+        "¾ de taza (180 g) de yogur natural espeso",
+        "1 diente de ajo pequeño, rallado",
+        "1 cucharada de jugo de limón",
+        "1 cucharada de aceite de oliva",
+        "¼ de cucharadita de sal"
+      ],
+      "pasos": [
+        "Hierve la remolacha entera y con cáscara 25 a 30 minutos, hasta que el cuchillo entre fácil.",
+        "Enfríala bajo el chorro y frótala: la piel sale sola.",
+        "Rállala por el lado fino.",
+        "Mézclala con cuchara con el yogur, el ajo, el limón, el aceite y la sal.",
+        "Déjala 10 minutos en el refrigerador: el color se empareja y el ajo se suaviza."
+      ],
+      "truco": "No la licúes: el yogur se vuelve líquido. ¿Tienes prisa? Usa remolacha en vinagre, la de la receta siguiente, y quita el limón.",
+      "cuidado": "Guárdala tapada en el refrigerador y úsala en 3 días.",
+      "foto": "Real food photography, small bowl of thick hot-pink beet and yogurt sauce with a thread of olive oil, boiled baby potatoes and cucumber sticks around it, light stone surface, bright natural light, close-up, no text, no people"
+    },
+    {
+      "id": "remolacha-encurtida-frasco",
+      "nombre": "Remolacha en vinagre para tener en frasco",
+      "gancho": "Cocinas un domingo y tienes ensalada lista para dos semanas.",
+      "momento": "Para guardar",
+      "minutos": 70,
+      "porciones": "1 frasco de 1 litro",
+      "ingredientes": [
+        "3 remolachas medianas con cáscara (450 g)",
+        "1 taza (240 ml) de vinagre blanco o de manzana, al 5 % de acidez",
+        "½ taza (120 ml) de agua",
+        "2 cucharadas de azúcar",
+        "½ cucharadita de sal",
+        "½ cebolla morada en tiras finas",
+        "1 hoja de laurel",
+        "4 granos de pimienta"
+      ],
+      "pasos": [
+        "Lava las remolachas sin pelarlas y déjales 2 cm de tallo. Hiérvelas cubiertas de agua 35 a 45 minutos, hasta que entre el cuchillo.",
+        "Bota esa agua. Enfríalas, frota la piel para quitarla y córtalas en rodajas de ½ cm.",
+        "Hierve el vinagre con la ½ taza de agua, el azúcar, la sal, el laurel y la pimienta.",
+        "Agrega la remolacha y la cebolla, y cocina 3 minutos.",
+        "Enjuaga un frasco de vidrio limpio con agua caliente, para que no se raje, y pasa todo. El líquido debe cubrir las rodajas.",
+        "Deja entibiar, tapa y refrigera. Está mejor desde el día siguiente."
+      ],
+      "truco": "Escoge remolachas del mismo tamaño para que se cuezan parejas. En olla a presión bastan 15 a 20 minutos.",
+      "cuidado": "No es conserva de despensa: va siempre en el refrigerador y se come en 2 semanas.",
+      "foto": "Real food photography, glass jar packed with sliced pickled beets and red onion in clear ruby brine, bay leaf and peppercorns visible, a fork resting beside it with one glossy slice, dark wooden table, side light, close-up, no text, no people"
+    },
+    {
+      "id": "torta-chocolate-remolacha",
+      "nombre": "Torta (pastel) de chocolate y remolacha en licuadora",
+      "gancho": "La remolacha la deja húmeda; al probarla, solo se siente el chocolate.",
+      "momento": "Postre",
+      "minutos": 75,
+      "porciones": "12 porciones",
+      "ingredientes": [
+        "1 remolacha grande, cruda, pelada y en cubos (200 g)",
+        "3 huevos",
+        "½ taza (120 ml) de aceite",
+        "¾ de taza (150 g) de azúcar",
+        "1½ tazas (190 g) de harina de trigo",
+        "½ taza (50 g) de cacao en polvo sin azúcar",
+        "2 cucharaditas rasas de polvo de hornear",
+        "1 pizca de sal"
+      ],
+      "pasos": [
+        "Calienta el horno a 180 °C. Engrasa y enharina un molde de 22 cm.",
+        "Licúa la remolacha con los huevos, el aceite y el azúcar 2 minutos, hasta que quede lisa.",
+        "Mezcla en un tazón la harina, el cacao, el polvo de hornear y la sal.",
+        "Vierte el licuado sobre los secos y mezcla con cuchara solo hasta que no veas harina.",
+        "Hornea 35 a 45 minutos, hasta que un palillo salga limpio. Espera 15 minutos antes de desmoldar."
+      ],
+      "truco": "Agrega 2 cucharadas de café frío al licuado: no sabe a café, pero el chocolate se nota más.",
+      "cuidado": "Es postre: cada porción lleva unas 3 cucharaditas de azúcar. Si tienes diabetes, corta un trozo chico y no a diario.",
+      "foto": "Real food photography, thick slice of dark moist chocolate beet cake on a small plate, tender crumb with a faint ruby tint, light dusting of cocoa, the whole cake blurred behind it, dark background, soft side light, close-up, no text, no people"
+    }
+  ],
+  "cantidad": {
+    "titulo": "¿Cuánta remolacha es buena medida?",
+    "texto": "No hace falta tomarla a diario. En siete estudios con 218 personas con presión alta, entre 70 y 250 ml diarios de jugo de remolacha sola, a veces concentrado, bajaron la presión máxima unos 5 puntos en promedio; la mínima casi no cambió. Ayuda, pero no reemplaza tu pastilla. En casa, piensa en porciones:",
+    "filas": [
+      ["Cocida", "½ taza en rodajas"],
+      ["Cruda, rallada", "1 taza"],
+      ["En jugo", "1 vaso (unos 200 ml), recién hecho"],
+      ["Con diabetes", "Mejor entera; si es jugo, ½ vaso con comida"],
+      ["Si tomas pastillas para la presión", "Consulta antes del jugo diario"]
+    ]
+  },
+  "evita": [
+    "Esta guía no reemplaza a tu médico. Si estás en tratamiento, embarazada o tienes una enfermedad crónica, consulta antes de tomar jugo de remolacha a diario.",
+    "Cálculos de oxalato de calcio o enfermedad renal: suma oxalatos y potasio, y MedlinePlus la pone entre las verduras que quizá debas limitar. La cantidad la fija tu médico o nutricionista; nada de sal sustituta de potasio sin permiso.",
+    "Bebés de 6 meses o menos: nada de jugo ni puré casero de remolacha. Sus nitratos pueden impedir que la sangre lleve oxígeno (MedlinePlus, «Metahemoglobinemia»). Después de esa edad, pregunta al pediatra.",
+    "Presión baja o pastillas para la presión: el jugo puede bajarla un poco más. Si te mareas al levantarte, déjalo y consulta.",
+    "Warfarina: las hojas tienen mucha vitamina K. No las agregues de golpe; habla con quien controla tu dosis.",
+    "Orina o heces rojas: suele ser el color de la remolacha, es inofensivo y pasa solo. Si sigue después de 48 horas, o no comiste remolacha, ve al médico."
+  ],
+  "errores": [
+    "Pelarla o cortarla antes de hervirla: el color y el sabor se van al agua. Cuécela entera, con cáscara y 2 cm de tallo; después la piel sale sola.",
+    "Aprovechar el agua de cocción si tuviste cálculos: ahí quedan los oxalatos que soltó la verdura. En ese caso, bótala.",
+    "Hacer jugo para toda la semana: pierde color y frescura. Prepáralo del día; tapado en el refrigerador, 24 horas como máximo.",
+    "Creer que más es mejor: medio litro de jugo junta el azúcar de varias remolachas y naranjas y, si lo cuelas, deja la fibra en el colador.",
+    "Esperar lo mismo del jugo si usas a diario un enjuague antiséptico con clorhexidina: mata las bacterias de la lengua que activan sus nitratos. Si te lo recetó el dentista, termina el tratamiento."
+  ],
+  "mito": {
+    "mito": "«El jugo de remolacha quita la anemia porque es rojo como la sangre».",
+    "verdad": "El rojo viene de un pigmento, la betanina, no del hierro. 100 g de remolacha traen menos de 1 mg de hierro; 100 g de lentejas cocidas, más de 3 mg. Aporta folato, que el cuerpo usa para formar glóbulos rojos, pero la anemia se confirma con un análisis y la trata el médico."
+  },
+  "fuentes": [
+    { "nombre": "Cleveland Clinic – The Health Benefits of Beets (en inglés)", "url": "https://health.clevelandclinic.org/the-health-benefits-of-beets" },
+    { "nombre": "MedlinePlus – Cálculos renales: cuidados personales", "url": "https://medlineplus.gov/spanish/ency/patientinstructions/000135.htm" },
+    { "nombre": "Asociación Americana de la Diabetes – Verduras sin almidón", "url": "https://diabetes.org/es/alimentos-nutricion/leer-etiquetas-de-alimentos/verduras-sin-almidon" },
+    { "nombre": "PubMed – Jugo de remolacha y presión arterial: revisión de 7 ensayos, 2022 (en inglés)", "url": "https://pubmed.ncbi.nlm.nih.gov/35369064/" },
+    { "nombre": "PubMed – Efecto de hervir las verduras en sus oxalatos, 2005 (en inglés)", "url": "https://pubmed.ncbi.nlm.nih.gov/15826055/" },
+    { "nombre": "USDA FoodData Central – Remolacha cruda, hervida y hojas: nutrientes (en inglés)", "url": "https://fdc.nal.usda.gov/food-search/?type=SR%20Legacy&query=beets" }
+  ],
+  "relacionadas": ["corazon", "rinones", "jengibre"]
+}

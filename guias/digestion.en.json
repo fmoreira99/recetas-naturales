@@ -1,0 +1,278 @@
+{
+  "id": "digestion",
+  "slug": "digestion",
+  "chip": "Digestion",
+  "emoji": "🌿",
+  "titulo": "Ate too much? Skip the baking soda and the couch: 8 teas and light dishes",
+  "entrada": "Two hours after a meal, half of it can still be in your stomach. Here is what helps, what gets in the way, and 8 gentle recipes for tonight and the day after.",
+  "descripcion": "What to drink after a heavy meal, why baking soda and a full stomach don't mix, and 8 teas and light dishes with exact amounts.",
+  "portada": ["ATE TOO MUCH?", "8 LIGHT RECIPES"],
+  "respuestas": [
+    {
+      "p": "What should I drink after eating too much?",
+      "r": "A cup of warm herbal tea or plain water, always in sips, then a slow 10 to 15 minute walk. Nothing empties your stomach in a snap: after a greasy dinner it takes several hours. Save the liquor, the soda and the heavy dessert for another day."
+    },
+    {
+      "p": "Do papaya and pineapple help?",
+      "r": "They sit well, but nobody has proven that they “move” a meal along. They are fresh and almost fat free, and their enzymes (papain and bromelain) cut up protein, though it isn't clear that one serving is enough to notice. Eat them ripe and raw: heat switches those enzymes off. With reflux, pick papaya over pineapple."
+    },
+    {
+      "p": "Can I take baking soda?",
+      "r": "Not on a very full stomach: it releases gas fast and, in rare cases, has ruptured the stomach. Half a teaspoon also carries about 650 mg of sodium. Skip it if you have high blood pressure or heart or kidney problems, and keep it 2 hours apart from your medicines."
+    },
+    {
+      "p": "Is it bad to lie down after eating?",
+      "r": "Right after a meal, yes: when you lie flat, acid climbs more easily. Wait at least 3 hours before bed, especially if you have reflux. Can't keep your eyes open? Rest sitting up, with your back high and nothing tight around your waist."
+    },
+    {
+      "p": "How long does a meal take to go down?",
+      "r": "Longer than you think. In one study, 2 hours after a plate of ravioli half of it was still in the stomach. A lot of fat slows it even more. That is why a big dinner feels heavy for hours, and why the feeling almost always passes on its own."
+    },
+    {
+      "p": "When should I see a doctor?",
+      "r": "Call 911 for pain in the chest, jaw or arm, or trouble breathing. Go to the ER if you vomit blood, your stools turn black, your skin turns yellow or you have severe belly pain that won't ease. Make an appointment if swallowing is hard, you lose weight without trying or the heaviness lasts more than 2 weeks."
+    }
+  ],
+  "recetas": [
+    {
+      "id": "infusion-manzanilla-anis-jengibre",
+      "nombre": "Chamomile, Anise and Ginger Tea",
+      "gancho": "Anise makes it taste sweet without a grain of sugar. This one is for sipping, not gulping.",
+      "momento": "After dinner",
+      "minutos": 15,
+      "porciones": "2 cups",
+      "ingredientes": [
+        "2½ cups water (600 ml)",
+        "3 thin slices fresh ginger (about 4 g)",
+        "½ teaspoon anise seeds (regular anise, not star anise)",
+        "1 tablespoon dried chamomile flowers, or 2 tea bags",
+        "1 strip orange peel, well washed"
+      ],
+      "pasos": [
+        "Simmer the water with the ginger and anise for 5 minutes over low heat.",
+        "Turn off the heat. Add the chamomile and orange peel, and cover.",
+        "Wait 5 minutes, strain and drink one warm cup in small sips."
+      ],
+      "truco": "The chamomile goes in off the heat, and only for 5 minutes. If it boils or sits longer it turns bitter, and then you reach for sugar.",
+      "cuidado": "Skip it if you are allergic to ragweed or daisies. Ask first if you take blood thinners or are pregnant. Not for babies."
+    },
+    {
+      "id": "barquitos-papaya-yogur",
+      "nombre": "Papaya Boats with Yogurt and Toasted Coconut",
+      "gancho": "Breakfast for the day after: cool, fresh, eaten with a spoon and ready in 10 minutes.",
+      "momento": "Breakfast",
+      "minutos": 10,
+      "porciones": "2 boats",
+      "ingredientes": [
+        "1 small ripe papaya, about 1 lb (500 g)",
+        "¾ cup plain unsweetened yogurt (180 g)",
+        "2 tablespoons unsweetened shredded coconut",
+        "1 tablespoon pumpkin seeds (pepitas) or chopped walnuts",
+        "Juice of 1 lime",
+        "1 pinch of cinnamon"
+      ],
+      "pasos": [
+        "Toast the pumpkin seeds in a dry skillet over medium-low heat for 2 minutes. Add the coconut and keep going 1 minute more, stirring the whole time: it burns the moment you look away.",
+        "Cut the papaya lengthwise, scoop out the black seeds and bathe each half in lime juice.",
+        "Spoon the yogurt into the hollows.",
+        "Finish with the coconut, toasted seeds and cinnamon. Eat right away."
+      ],
+      "truco": "Add the yogurt last, never the night before: raw papaya has papain, an enzyme that cuts milk protein and turns the yogurt watery and bitter.",
+      "cuidado": "If you have a latex allergy, papaya can set it off. During pregnancy, eat it only fully ripe."
+    },
+    {
+      "id": "caldo-quinua-pavo-jengibre",
+      "nombre": "Quinoa Soup with Leftover Turkey or Chicken",
+      "gancho": "What's left from the party becomes a warm, light supper with a touch of ginger.",
+      "momento": "Light supper",
+      "minutos": 35,
+      "porciones": "4 bowls",
+      "ingredientes": [
+        "1 tablespoon oil",
+        "½ onion, chopped",
+        "2 carrots, thinly sliced",
+        "4 thick slices fresh ginger (about 10 g)",
+        "6 cups water or fat-free homemade broth (1.5 liters)",
+        "½ cup quinoa, well rinsed, or rice (90 g)",
+        "¾ teaspoon salt",
+        "1 zucchini, cubed",
+        "2 cups cooked turkey or chicken, skinless and shredded (250 g)",
+        "1 handful cilantro or parsley, chopped",
+        "1 lime, cut into wedges"
+      ],
+      "pasos": [
+        "Cook the onion, carrot and ginger in the oil for 4 minutes over medium heat.",
+        "Add the water, quinoa and salt. Once it boils, lower the heat and cook for 12 minutes.",
+        "Add the zucchini and turkey and cook 8 minutes more, until everything is very hot.",
+        "Take out the ginger. Serve with cilantro and a few drops of lime."
+      ],
+      "truco": "Using the broth the turkey cooked in? Chill it in the fridge first: the fat rises, firms up and lifts off with a spoon.",
+      "cuidado": "Use meat that has been in the fridge for less than 4 days. Refrigerate leftovers within 2 hours and bring the soup back to a boil when you reheat it."
+    },
+    {
+      "id": "agua-arroz-tostado-canela",
+      "nombre": "Iced Toasted Rice Water with Cinnamon",
+      "gancho": "It smells like rice pudding, but there is no milk, no sugar and nothing acidic in it.",
+      "momento": "Mid-afternoon",
+      "minutos": 35,
+      "porciones": "6 glasses",
+      "ingredientes": [
+        "½ cup white rice (100 g)",
+        "8 cups water (2 liters)",
+        "1 cinnamon stick",
+        "1 strip orange peel, well washed",
+        "1 pinch of salt",
+        "1 teaspoon vanilla",
+        "Ice and ground cinnamon to taste"
+      ],
+      "pasos": [
+        "Toast the rice in a dry pot over medium heat for 6 minutes, stirring the whole time, until golden and smelling like popcorn.",
+        "Take the pot off the heat and pour in the water slowly, because it will steam up. Add the cinnamon stick, orange peel and salt.",
+        "Simmer for 20 minutes over low heat. Strain without pressing the rice, then add the vanilla.",
+        "As soon as it is lukewarm, move it to the fridge: it keeps 2 days. Serve over ice with a touch of ground cinnamon."
+      ],
+      "truco": "Don't press the rice when you strain it: it releases starch and the drink turns gluey. The soft rice left over is great for thickening a soup.",
+      "cuidado": "Some of the rice starch ends up in the water: if you have diabetes, have one glass, not the pitcher."
+    },
+    {
+      "id": "salsa-fresca-pina",
+      "nombre": "Fresh Pineapple Salsa for Meat and Leftovers",
+      "gancho": "Tart, crunchy and cold: try it where the creamy gravy used to go.",
+      "momento": "With lunch",
+      "minutos": 15,
+      "porciones": "3 cups",
+      "ingredientes": [
+        "1½ cups ripe pineapple, finely diced (250 g)",
+        "½ cucumber, unpeeled, seeded and diced",
+        "½ red bell pepper, diced",
+        "¼ red onion, very finely chopped",
+        "¼ cup chopped cilantro or mint",
+        "Juice of 1 lime",
+        "1 pinch of salt"
+      ],
+      "pasos": [
+        "Soak the chopped onion in cold water for 5 minutes and drain: it loses its bite and comes back on you less.",
+        "Mix the pineapple, cucumber, bell pepper, onion and cilantro.",
+        "Add the lime and salt, and let it rest for 5 minutes.",
+        "Spoon ¼ cup per plate over pork, turkey, chicken or fish. Covered, it keeps 2 days in the fridge."
+      ],
+      "truco": "Put it on the plate, not on the platter: raw pineapple breaks down protein, and meat that spends the night with it wakes up mushy.",
+      "cuidado": "Got reflux? Swap the pineapple for ripe mango and use half the lime."
+    },
+    {
+      "id": "ensalada-papa-yogur",
+      "nombre": "No-Mayo Potato Salad with Yogurt and Mustard",
+      "gancho": "The one from every party, just as creamy: yogurt takes the place of the mayo.",
+      "momento": "Lunch",
+      "minutos": 30,
+      "porciones": "4 servings",
+      "ingredientes": [
+        "3 medium potatoes (about 1 lb / 500 g), washed, in ¾-inch cubes",
+        "2 whole eggs, with clean shells",
+        "1 carrot, diced",
+        "1 cup green beans, in pieces (120 g)",
+        "½ cup thick plain unsweetened yogurt (120 g)",
+        "1 tablespoon mustard",
+        "1 tablespoon olive oil",
+        "1 tablespoon lemon juice",
+        "½ teaspoon salt",
+        "2 tablespoons chopped parsley"
+      ],
+      "pasos": [
+        "Put the potatoes and the whole eggs in a pot, cover with cold water and bring to a boil.",
+        "Once it boils, add the carrot. After 5 minutes add the green beans and cook 5 minutes more.",
+        "Drain everything. Cool the eggs in water, peel and chop them.",
+        "Stir together the yogurt, mustard, oil, lemon juice and salt.",
+        "Fold the dressing into the still-warm vegetables and the egg. Finish with parsley."
+      ],
+      "truco": "Dress the potatoes warm, not steaming: they soak up the flavor and the yogurt doesn't curdle.",
+      "cuidado": "Refrigerate it within 2 hours and eat it within 3 days. If milk makes you bloat, use lactose-free yogurt."
+    },
+    {
+      "id": "compota-pera-manzana",
+      "nombre": "Warm Pear and Apple Compote with Cinnamon",
+      "gancho": "A stovetop dessert with no oven and no added sugar, for when there's no room for cake.",
+      "momento": "Dessert",
+      "minutos": 25,
+      "porciones": "4 small bowls",
+      "ingredientes": [
+        "2 red apples (about 10 oz / 300 g)",
+        "2 ripe pears (about 12 oz / 350 g)",
+        "½ cup water (120 ml)",
+        "1 cinnamon stick",
+        "1 strip lemon peel",
+        "1 teaspoon vanilla",
+        "1 pinch of salt"
+      ],
+      "pasos": [
+        "Peel the fruit and cut it into ¾-inch cubes.",
+        "Put the apple in a pot with the water, cinnamon, lemon peel and salt. Cover and cook 8 minutes over low heat.",
+        "Add the pear and cook 7 minutes more, covered.",
+        "Take out the cinnamon and peel. Mash half with a fork and stir in the vanilla.",
+        "Serve warm. In a jar in the fridge it keeps 4 days."
+      ],
+      "truco": "The apple goes in first because it takes twice as long. Cook them together and the pear falls apart while the apple stays hard."
+    },
+    {
+      "id": "frasco-hierbas-diez-tazas",
+      "nombre": "Herbal Tea Jar for 10 Cups",
+      "gancho": "Lemon verbena, mint and toasted fennel: it smells like a garden and covers ten after-dinner cups.",
+      "momento": "Make ahead",
+      "minutos": 10,
+      "porciones": "1 jar (10 cups)",
+      "ingredientes": [
+        "½ cup dried lemon verbena or lemongrass",
+        "¼ cup dried spearmint or peppermint",
+        "2 tablespoons fennel seeds",
+        "1 tablespoon dried orange peel, in thin strips",
+        "1 glass jar (10 oz / 300 ml), clean and very dry"
+      ],
+      "pasos": [
+        "Toast the fennel in a dry skillet for 2 minutes over low heat, until fragrant. Let it cool.",
+        "Crumble the herbs with your fingers and pick out the stems.",
+        "Mix everything in the jar, close it and write the date. It keeps 3 months away from sunlight.",
+        "For one cup: 1 tablespoon in freshly boiled water, covered, for 7 minutes. Strain."
+      ],
+      "truco": "Shake the jar before you scoop: the seeds sink, and the last cup ends up being nothing but fennel.",
+      "cuidado": "Mint can cause heartburn: with reflux, use chamomile instead. If you are pregnant, ask first. Not for babies."
+    }
+  ],
+  "cantidad": {
+    "titulo": "How much to drink and how long to wait",
+    "texto": "No tea erases a huge dinner; what changes the night is the plate. Serve yourself half, eat slowly and wait a while before seconds. Then move: in a 4-week trial of 94 people who got bloated, walking 10 to 15 minutes after each meal eased that stuffed feeling more than the pills it was compared with.",
+    "filas": [
+      ["Warm herbal tea", "1 cup after eating; 1 or 2 a day"],
+      ["Easy walk", "10 to 15 minutes"],
+      ["Before lying down", "At least 3 hours"],
+      ["Papaya or pineapple", "1 cup, ripe and raw"],
+      ["Ginger", "Up to 1 thumb-size piece a day (about 15 g fresh)"]
+    ]
+  },
+  "evita": [
+    "Pain in the chest, jaw, neck or arm, or trouble breathing: don't wait for the meal to “go down.” Call 911.",
+    "Baking soda: don't take it on a full stomach, or if you have high blood pressure, heart failure, kidney disease or a low-salt diet.",
+    "Reflux or gastritis: mint, pineapple and citrus can give you heartburn. Stick with the chamomile, the rice water and the compote.",
+    "Gallbladder: if fatty meals bring pain in your upper right belly that lasts for hours, make an appointment. With fever or yellow skin, go to the ER.",
+    "If you take blood thinners or other daily medicines, are pregnant or breastfeeding, ask before having ginger, chamomile or fennel every day.",
+    "This guide is home cooking: it does not replace your doctor. If the heaviness comes back every week, bring it up."
+  ],
+  "errores": [
+    "Drinking soda to make yourself burp: you add more gas to a stomach that is already stretched.",
+    "Chugging a quart of water to “push it down”: it only takes up more room. Sips sit better.",
+    "Eating nothing the next day to make up for it: you reach dinner starving and the story repeats itself.",
+    "Loosening your belt and lying down: the first one helps, the second doesn't. Stay upright or go for a walk."
+  ],
+  "mito": {
+    "mito": "A little liqueur or a strong coffee “settles” the meal.",
+    "verdad": "In a study of 10 healthy men, brandy, herbal liqueur and espresso did not empty the stomach any sooner than a sip of water. Walking the whole time did, by about 15 minutes. A short stroll is no magic trick, but it is free, and in another trial it eased that stuffed feeling."
+  },
+  "fuentes": [
+    { "nombre": "MedlinePlus (NIH) – Indigestion", "url": "https://medlineplus.gov/indigestion.html" },
+    { "nombre": "MedlinePlus (NIH) – Sodium bicarbonate", "url": "https://medlineplus.gov/druginfo/meds/a682001.html" },
+    { "nombre": "DailyMed (NIH) – Baking soda label: sodium per dose and full-stomach warning", "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=643fe204-4a7b-00e4-e053-2a91aa0aef06" },
+    { "nombre": "MedlinePlus (NIH) – Reflux: how long to wait before lying down", "url": "https://medlineplus.gov/ency/patientinstructions/000197.htm" },
+    { "nombre": "Clinical trial, 2021 – Walking after meals and bloating", "url": "https://pubmed.ncbi.nlm.nih.gov/33868611/" },
+    { "nombre": "J Gastrointestin Liver Dis, 2008 – Walking, liqueurs and espresso after a meal", "url": "https://www.jgld.ro/jgld/index.php/jgld/article/view/2008.1.4" }
+  ],
+  "relacionadas": ["jengibre", "agua", "dormir"]
+}

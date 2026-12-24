@@ -1,0 +1,308 @@
+{
+  "id": "limon",
+  "slug": "limon",
+  "chip": "Limón",
+  "emoji": "🍋",
+  "titulo": "¿3 limones en ayunas? Hay un momento mejor, 3 errores y 9 recetas",
+  "entrada": "Tres limones no derriten grasa ni completan la vitamina C del día. Mira cuándo conviene tomarlo, qué 3 cosas es mejor no hacer y 9 recetas para aprovecharlo.",
+  "descripcion": "¿El limón en ayunas adelgaza? ¿Daña los dientes? ¿Cuántos al día? Respuestas con fuentes, 3 errores que conviene evitar y 9 recetas con limón.",
+  "portada": ["¿3 EN AYUNAS?", "9 RECETAS CON LIMÓN"],
+  "fotoPortada": "Hero shot of one juicy halved lemon with water droplets beside a clear glass of water with a lemon slice, two whole lemons and a green lime behind, crisp bright yellow against a deep navy background, dramatic side light, real appetizing food photography, no text, no people",
+  "respuestas": [
+    {
+      "p": "¿El agua con limón en ayunas adelgaza?",
+      "r": "Por sí sola, no. Ayuda si la tomas en lugar de refresco (gaseosa) o jugo, porque quitas azúcar y calorías. No encontramos pruebas de que en ayunas funcione mejor que a otra hora. Si le pones azúcar, pierdes la ventaja."
+    },
+    {
+      "p": "Entonces, ¿cuál es el mejor momento?",
+      "r": "Con la comida. La Asociación Dental Americana aconseja comer los cítricos como parte de una comida, no solos, para cuidar el esmalte. Además, su vitamina C te ayuda a aprovechar el hierro de las lentejas, los frijoles (porotos) y las verduras."
+    },
+    {
+      "p": "¿Daña los dientes?",
+      "r": "Puede: el ácido desgasta el esmalte, y el esmalte no vuelve a crecer. Tómalo diluido, con popote (sorbete, pitillo) y de una vez, no a sorbos toda la mañana. Después enjuágate con agua y espera 1 hora para cepillarte."
+    },
+    {
+      "p": "¿Agua tibia o fría?",
+      "r": "Como más te guste. Tibia se siente suave por la mañana; fría refresca más. No encontramos pruebas de que la temperatura cambie lo que aporta el limón. Solo evita el agua hirviendo: quema y le quita aroma y vitamina C."
+    },
+    {
+      "p": "¿Cuántos limones al día?",
+      "r": "No hay una cifra oficial. Una medida prudente es el jugo de 1 limón amarillo, o de 1 o 2 verdes, diluido y con comida. Más no suma tanto: 3 limones amarillos dan unos 56 mg de vitamina C; una sola naranja, unos 83 mg."
+    },
+    {
+      "p": "¿Sirve para los cálculos de riñón?",
+      "r": "Puede ayudar a prevenir algunos, porque sube el citrato en la orina. La National Kidney Foundation habla de ½ taza de jugo (120 ml) al día, en agua. En un ensayo con 203 personas hubo menos recaídas, pero no fue concluyente y dio más molestias de estómago. Pregunta antes a tu médico: no es para todos."
+    }
+  ],
+  "recetas": [
+    {
+      "id": "agua-con-limon-medida",
+      "nombre": "Agua con limón bien medida",
+      "gancho": "Medio limón basta. Así se toma rica, sin azúcar y sin fruncir la cara.",
+      "momento": "Con el desayuno",
+      "minutos": 5,
+      "porciones": "1 vaso",
+      "ingredientes": [
+        "1 vaso de agua tibia o fresca (300 ml)",
+        "½ limón amarillo o 1 limón verde",
+        "3 hojas de menta o 1 rodaja de jengibre (opcional)"
+      ],
+      "pasos": [
+        "Rueda el limón sobre la mesa con la palma, apretando 10 segundos. Así suelta más jugo.",
+        "Exprímelo en el vaso y quita las semillas.",
+        "Agrega el agua y, si quieres, la menta o el jengibre.",
+        "Tómala con el desayuno y con popote (sorbete, pitillo). Al final, un trago de agua sola para enjuagar la boca."
+      ],
+      "truco": "¿Muy ácida? Súmale más agua, no azúcar. Con medio litro todavía sabe a limón y cuida más tus dientes.",
+      "cuidado": "Con reflujo, gastritis o úlcera puede arder. Si te cae mal, déjala: el agua sola hidrata igual.",
+      "foto": "Clear glass of water with fresh lemon juice, a thin lemon slice and three mint leaves, a squeezed lemon half beside it, soft morning light on a pale stone counter, real food photography, close-up, no text, no people"
+    },
+    {
+      "id": "ceviche-de-champinones",
+      "nombre": "Ceviche de champiñones",
+      "gancho": "Todo el sabor del ceviche, sin pescado crudo y por mucho menos dinero.",
+      "momento": "Entrada",
+      "minutos": 25,
+      "porciones": "4 personas",
+      "ingredientes": [
+        "400 g de champiñones",
+        "½ taza de jugo de limón verde (120 ml)",
+        "½ cebolla morada, en plumas finas",
+        "1 chile o ají, sin semillas y picado",
+        "3 cucharadas de cilantro picado",
+        "¾ de cucharadita de sal",
+        "2 cubos de hielo",
+        "1 camote (batata) ya cocido, o tostadas de maíz"
+      ],
+      "pasos": [
+        "Limpia los champiñones y córtalos en láminas. Hiérvelos 2 minutos, enfríalos bajo el chorro y escúrrelos bien.",
+        "Deja la cebolla 5 minutos en agua fría. Escúrrela.",
+        "Mezcla el jugo de limón, la sal, el chile y el hielo. Revuelve 1 minuto y saca el hielo que quede.",
+        "Agrega los champiñones, la cebolla y el cilantro. Deja 10 minutos en el refrigerador (nevera, heladera).",
+        "Sirve frío, con rodajas de camote o tostadas."
+      ],
+      "truco": "El hielo es truco de cevichería: enfría el limón y le baja la acidez. Y exprime sin apretar hasta el final, porque la cáscara amarga.",
+      "cuidado": "¿Prefieres usar pescado? El limón no lo cocina ni mata todos los microbios. Embarazadas, niños, adultos mayores y personas con defensas bajas deben comerlo cocido.",
+      "foto": "Mushroom ceviche in a shallow bowl with sliced mushrooms, purple onion strips, cilantro and red chili in cloudy lime juice, orange sweet potato slices on the side, real food photography, close-up, no text, no people"
+    },
+    {
+      "id": "panqueques-avena-limon",
+      "nombre": "Panqueques de avena y limón en licuadora",
+      "gancho": "Sin harina de trigo: la licuadora hace el trabajo y la ralladura perfuma la cocina.",
+      "momento": "Desayuno de domingo",
+      "minutos": 25,
+      "porciones": "8 pequeños (2 o 3 personas)",
+      "ingredientes": [
+        "1 taza de avena en hojuelas (90 g)",
+        "2 huevos",
+        "½ taza de leche (120 ml)",
+        "1 limón: la ralladura y 1 cucharada de jugo",
+        "1 cucharada de azúcar",
+        "1 cucharadita de polvo de hornear",
+        "1 pizca de sal",
+        "1 cucharadita de aceite para la sartén"
+      ],
+      "pasos": [
+        "Licúa la avena, los huevos, la leche, el azúcar y la sal durante 1 minuto.",
+        "Deja reposar 5 minutos, hasta que la mezcla espese.",
+        "Agrega la ralladura, el jugo de limón y el polvo de hornear. Licúa 5 segundos.",
+        "Engrasa una sartén y ponla a fuego medio-bajo. Vierte porciones de 3 cucharadas.",
+        "Cuando salgan burbujas, a los 2 minutos, dales la vuelta. Cocina 1 minuto más. Sirve con fruta o yogur."
+      ],
+      "truco": "El limón y el polvo de hornear van al final: al juntarse hacen burbujas. Si la mezcla espera, se pierden y salen planos.",
+      "cuidado": "Si eres celíaco, usa solo avena certificada sin gluten.",
+      "foto": "Stack of small golden oat pancakes with fresh lemon zest, a few berries and a spoon of yogurt, half a lemon beside the plate, bright morning light, real food photography, close-up, no text, no people"
+    },
+    {
+      "id": "pescado-al-limon",
+      "nombre": "Pescado al limón en 20 minutos",
+      "gancho": "Cuatro filetes, una sartén y una salsa brillante que se hace en 2 minutos.",
+      "momento": "Almuerzo",
+      "minutos": 20,
+      "porciones": "4 personas",
+      "ingredientes": [
+        "4 filetes delgados de pescado blanco (600 g)",
+        "3 cucharadas de harina de trigo",
+        "½ cucharadita de sal",
+        "¼ de cucharadita de pimienta",
+        "2 cucharadas de aceite",
+        "1 cucharada de mantequilla",
+        "¼ de taza de agua o caldo (60 ml)",
+        "3 cucharadas de jugo de limón (45 ml)",
+        "2 cucharadas de perejil picado"
+      ],
+      "pasos": [
+        "Seca los filetes con papel. Ponles la sal y la pimienta, pásalos por la harina y sacude lo que sobre.",
+        "Calienta el aceite a fuego medio-alto y dora el pescado, 3 minutos por lado. Si no cabe, hazlo en 2 tandas. Pásalo a un plato.",
+        "En la misma sartén pon la mantequilla y el agua. Raspa el fondo y deja hervir 1 minuto.",
+        "Apaga el fuego, agrega el limón y el perejil, y baña el pescado."
+      ],
+      "truco": "El limón entra con el fuego apagado: así conserva el aroma. La harina del fondo espesa la salsa sola.",
+      "cuidado": "Está listo cuando se ve blanco y se separa fácil con el tenedor (63 °C o 145 °F en el centro).",
+      "foto": "Golden pan-seared white fish fillet with glossy lemon butter sauce, chopped parsley and lemon slices on a dark plate, real food photography, close-up, no text, no people"
+    },
+    {
+      "id": "jarra-limon-naranja",
+      "nombre": "Jarra de limón y naranja, sin azúcar",
+      "gancho": "Limonada suave para toda la mesa: la naranja redondea lo ácido, sin una sola cucharada de azúcar.",
+      "momento": "Con las comidas",
+      "minutos": 10,
+      "porciones": "8 vasos, para compartir",
+      "ingredientes": [
+        "2 litros de agua fría",
+        "½ taza de jugo de limón (120 ml)",
+        "1 naranja",
+        "10 hojas de menta o hierbabuena"
+      ],
+      "pasos": [
+        "Lava bien la naranja, porque la cáscara también va al agua. Córtala en rodajas finas.",
+        "Exprime los limones: 3 amarillos o 4 verdes grandes dan ½ taza.",
+        "Machaca la mitad de las rodajas en la jarra, para que suelten su jugo.",
+        "Agrega el limón, la menta, el agua y el resto de la naranja. Enfría 1 hora en el refrigerador.",
+        "Sirve con las comidas y termínala en el día."
+      ],
+      "truco": "Saca las rodajas a las 4 horas: la parte blanca de la cáscara amarga el agua.",
+      "cuidado": "Repártela: con 2 o 3 vasos por persona ya tienes el limón del día. Con enfermedad del riñón, insuficiencia cardíaca o líquidos limitados, pregunta antes a tu médico cuánto puedes tomar.",
+      "foto": "Tall glass pitcher of water with lemon juice, thin orange slices and mint leaves, condensation droplets, two filled glasses beside it on a wooden table, real food photography, close-up, no text, no people"
+    },
+    {
+      "id": "vinagreta-de-limon",
+      "nombre": "Vinagreta de limón en frasco",
+      "gancho": "Un minuto de agitar el frasco y tienes aderezo para toda la semana.",
+      "momento": "Para acompañar",
+      "minutos": 5,
+      "porciones": "12 cucharadas",
+      "ingredientes": [
+        "¼ de taza de jugo de limón (60 ml)",
+        "La ralladura de 1 limón",
+        "½ taza de aceite de oliva u otro suave (120 ml)",
+        "1 cucharada de mostaza",
+        "1 cucharadita de azúcar",
+        "½ cucharadita de sal",
+        "¼ de cucharadita de pimienta"
+      ],
+      "pasos": [
+        "Ralla la cáscara antes de exprimir el limón. Solo la parte de color: lo blanco amarga.",
+        "Pon todo, menos el aceite, en un frasco con tapa. Agita 10 segundos.",
+        "Agrega el aceite, tapa y agita 30 segundos, hasta que se vea cremosa.",
+        "Pruébala con una hoja de lechuga, no con la cuchara: así sabes cómo quedará en la ensalada."
+      ],
+      "truco": "La mostaza une el aceite con el limón. Si se separa en el refrigerador, agita otra vez y listo. También va con papas, pollo y lentejas.",
+      "cuidado": "Dura 1 semana en el refrigerador. Si le pones ajo fresco, solo 4 días.",
+      "foto": "Small glass jar of creamy pale yellow lemon vinaigrette with visible lemon zest, a spoon pouring it over fresh green lettuce leaves, real food photography, close-up, no text, no people"
+    },
+    {
+      "id": "sopa-pollo-arroz-limon",
+      "nombre": "Sopa de pollo, arroz y limón, cremosa sin crema",
+      "gancho": "El truco griego: huevo batido con limón. La sopa queda como terciopelo.",
+      "momento": "Cena",
+      "minutos": 35,
+      "porciones": "4 platos",
+      "ingredientes": [
+        "6 tazas de caldo de pollo bajo en sal (1.4 litros)",
+        "½ taza de arroz (100 g)",
+        "1 zanahoria, en cubitos",
+        "½ cucharadita de sal",
+        "2 tazas de pollo cocido y desmenuzado (250 g)",
+        "2 huevos",
+        "¼ de taza de jugo de limón (60 ml)",
+        "2 cucharadas de perejil picado"
+      ],
+      "pasos": [
+        "Hierve el caldo con el arroz, la zanahoria y la sal, 18 minutos a fuego medio-bajo.",
+        "Agrega el pollo y baja el fuego al mínimo.",
+        "Bate los huevos con el limón hasta que hagan espuma. Sin dejar de batir, échales 1 taza de caldo caliente en un hilo fino.",
+        "Vierte esa mezcla en la olla y revuelve unos 3 minutos, hasta que espese. Debe humear, no hervir.",
+        "Apaga y sirve enseguida, con el perejil."
+      ],
+      "truco": "El caldo va al huevo, poco a poco, y no al revés. Así se vuelve crema y no huevo revuelto.",
+      "cuidado": "Para embarazadas, adultos mayores o personas con defensas bajas, usa un termómetro: debe llegar a 71 °C (160 °F) para que el huevo quede bien cocido.",
+      "foto": "Creamy pale yellow chicken and rice soup with shredded chicken, tiny carrot cubes, parsley and a lemon slice in a deep ceramic bowl, gentle steam, real food photography, close-up, no text, no people"
+    },
+    {
+      "id": "carlota-de-limon",
+      "nombre": "Carlota de limón sin horno",
+      "gancho": "El postre mexicano de 4 ingredientes: el limón espesa la crema solo.",
+      "momento": "Postre",
+      "minutos": 20,
+      "porciones": "10 porciones pequeñas",
+      "ingredientes": [
+        "1 lata de leche condensada (unos 395 g)",
+        "1 lata de leche evaporada, bien fría (unos 360 ml)",
+        "½ taza de jugo de limón verde (120 ml)",
+        "300 g de galletas María",
+        "La ralladura de 1 limón"
+      ],
+      "pasos": [
+        "Licúa la leche condensada con la evaporada, 30 segundos.",
+        "Con la licuadora encendida, agrega el jugo de limón poco a poco. En segundos se pone espesa.",
+        "En un molde, pon una capa de crema y una de galletas. Repite hasta terminar, con crema arriba.",
+        "Enfría 4 horas en el refrigerador, o toda la noche.",
+        "Decora con la ralladura y corta con un cuchillo mojado."
+      ],
+      "truco": "¿No espesó? Le faltó ácido: suma 1 cucharada de limón y licúa otra vez. Con la leche bien fría queda mejor.",
+      "cuidado": "Lleva mucha azúcar: es para un gusto y en porción chica. Si tienes diabetes, mejor elige otra receta de esta guía.",
+      "foto": "Slice of no-bake Mexican lime icebox cake with visible layers of cookies and pale cream, green lime zest on top, on a small dessert plate, real food photography, close-up, no text, no people"
+    },
+    {
+      "id": "cubitos-de-limon",
+      "nombre": "Cubitos de limón para cuando suba de precio",
+      "gancho": "Compra 1 kilo cuando esté barato: cabe en una bolsita y dura 4 meses en el congelador.",
+      "momento": "Para guardar",
+      "minutos": 20,
+      "porciones": "unos 25 cubitos",
+      "ingredientes": [
+        "1 kg de limones",
+        "2 bandejas para hielo (cubeteras, charolas)",
+        "1 bolsa para congelar"
+      ],
+      "pasos": [
+        "Lava los limones. Ralla la cáscara de 2 o 3 y guárdala en un frasquito en el congelador.",
+        "Exprímelos y cuela el jugo.",
+        "Pon 1 cucharada de jugo (15 ml) en cada hueco. Congela 6 horas.",
+        "Pasa los cubitos a la bolsa, sácale el aire y escribe la fecha.",
+        "Úsalos directo del congelador en agua, sopas, guisos o aderezos."
+      ],
+      "truco": "La cuenta es fácil: 1 cubito es 1 cucharada de jugo. Dos equivalen a un limón verde grande; tres, a uno amarillo.",
+      "foto": "Frozen lemon juice ice cubes spilling from an ice cube tray, frosty pale yellow, with fresh halved lemons and limes around, dark slate surface, real food photography, close-up, no text, no people"
+    }
+  ],
+  "cantidad": {
+    "titulo": "¿Cuánto limón al día?",
+    "texto": "Primero, el nombre: en México, Perú, Ecuador y Colombia, «limón» suele ser el verde, que en otros países llaman lima. En Argentina, Chile y España es el amarillo. Los dos sirven: mide el jugo, no la fruta. No hay una dosis oficial.",
+    "filas": [
+      ["1 limón amarillo grande", "3 cucharadas de jugo (45 ml)"],
+      ["1 limón verde sin semilla (persa, Tahití)", "2 cucharadas (30 ml)"],
+      ["1 limón verde chico (sutil, colima)", "1 cucharada escasa (10 a 15 ml)"],
+      ["Para un vaso de 300 ml", "½ amarillo o 1 verde"],
+      ["Al día, para la mayoría", "2 o 3 cucharadas, con comida"],
+      ["Si has tenido cálculos", "½ taza (120 ml) en 2 litros de agua, si tu médico lo aprueba"]
+    ]
+  },
+  "evita": [
+    "Si tienes reflujo, gastritis o úlcera: el ácido puede arder. Prueba poco, diluido y con comida, o déjalo.",
+    "Si tienes dientes sensibles, esmalte gastado o llagas en la boca: habla con tu dentista antes de tomarlo todos los días.",
+    "Si has tenido cálculos o tienes enfermedad renal: a algunos les ayuda; a otros, con la orina ya poco ácida, puede empeorarles. Lo dice un análisis de orina de 24 horas: pregunta a tu médico.",
+    "Si tienes insuficiencia cardíaca o renal: tu médico decide cuánto líquido puedes tomar. No empieces la jarra de 2 litros sin su permiso.",
+    "Si eres alérgico a los cítricos: no lo uses, tampoco en la piel.",
+    "Sigue con tus medicinas y tus controles. El limón es un alimento, y esta guía no reemplaza a tu médico."
+  ],
+  "errores": [
+    "Tomarlo puro o chuparlo todos los días: el ácido toca directo los dientes y el estómago. Siempre con agua y, mejor, con comida.",
+    "Cepillarte enseguida: el ácido ablanda el esmalte y el cepillo lo gasta más. Enjuágate con agua y espera 1 hora.",
+    "Salir al sol con jugo en la piel: puede causar ampollas y manchas que duran meses. Lávate manos y brazos con agua y jabón antes de salir, y no lo uses en la cara para aclararla."
+  ],
+  "mito": {
+    "mito": "El limón en ayunas alcaliniza la sangre y limpia el hígado.",
+    "verdad": "La acidez de tu sangre la controlan los pulmones y los riñones, no el desayuno. El limón, a lo sumo, cambia la de la orina. Y el hígado hace solo su trabajo: le ayudas más con menos alcohol, menos azúcar y una caminata diaria."
+  },
+  "fuentes": [
+    { "nombre": "Cleveland Clinic – Agua con limón: qué aporta y qué no (en inglés)", "url": "https://health.clevelandclinic.org/benefits-of-lemon-water" },
+    { "nombre": "Asociación Dental Americana – Alimentos ácidos y tus dientes (en inglés)", "url": "https://www.mouthhealthy.org/all-topics-a-z/dietary-acids-and-your-teeth" },
+    { "nombre": "National Kidney Foundation – Seis formas sencillas de prevenir los cálculos renales (en español)", "url": "https://www.kidney.org/es/temas-del-rinon/seis-formas-sencillas-prevenir-calculos-renales" },
+    { "nombre": "eClinicalMedicine – Jugo de limón y recaída de cálculos, ensayo con 203 personas (en inglés)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8683665/" },
+    { "nombre": "Instituto Linus Pauling – Hierro: cómo ayuda la vitamina C a absorberlo (en español)", "url": "https://lpi.oregonstate.edu/es/mic/minerales/hierro" },
+    { "nombre": "Cleveland Clinic – Quemadura por limón y sol en la piel (en inglés)", "url": "https://health.clevelandclinic.org/margarita-burn" }
+  ],
+  "relacionadas": ["agua", "rinones", "jengibre"]
+}

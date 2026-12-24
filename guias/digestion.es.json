@@ -1,0 +1,287 @@
+{
+  "id": "digestion",
+  "slug": "digestion",
+  "chip": "Digestión",
+  "emoji": "🌿",
+  "titulo": "¿Comiste de más? Ni bicarbonato ni sofá: 8 infusiones y platos ligeros",
+  "entrada": "Dos horas después de comer, la mitad de la comida puede seguir en tu estómago. Aquí está lo que ayuda, lo que estorba y 8 recetas suaves para esa noche y el día siguiente.",
+  "descripcion": "Qué tomar después de una comida pesada, por qué el bicarbonato no va con el estómago lleno y 8 infusiones y platos ligeros con cantidades exactas.",
+  "portada": ["¿COMISTE DE MÁS?", "8 RECETAS LIGERAS"],
+  "fotoPortada": "Real appetizing food photography, one clear glass cup of golden chamomile and ginger tea with gentle steam as the single hero, two thin slices of fresh ginger and a strip of orange peel resting beside it, dark navy blue background, soft warm side light, shallow depth of field, clean empty space above the cup, no text, no logo, no people, no hands",
+  "respuestas": [
+    {
+      "p": "¿Qué tomo después de comer mucho?",
+      "r": "Una taza de infusión tibia o agua, siempre a sorbos, y camina de 10 a 15 minutos a paso tranquilo. Nada vacía el estómago de golpe: con una cena grasosa tarda varias horas. El licor, la gaseosa y el postre pesado, para otro día."
+    },
+    {
+      "p": "¿La papaya y la piña ayudan?",
+      "r": "Caen bien, pero no está probado que «bajen» la comida. Son frescas y casi sin grasa; sus enzimas (papaína y bromelina) cortan proteínas, pero no se sabe si una porción alcanza para notarlo. Cómelas maduras y crudas: el calor apaga esas enzimas. Con reflujo, mejor papaya que piña."
+    },
+    {
+      "p": "¿Puedo tomar bicarbonato?",
+      "r": "Con el estómago muy lleno, no: suelta gas de golpe y, en casos raros, ha llegado a romper el estómago. Además, media cucharadita trae unos 650 mg de sodio. Evítalo si tienes presión alta o problemas del corazón o del riñón, y sepáralo 2 horas de tus medicinas."
+    },
+    {
+      "p": "¿Es malo acostarse después de comer?",
+      "r": "Recién comido, sí: acostado, el ácido sube con más facilidad. Espera al menos 3 horas antes de ir a la cama, sobre todo si tienes reflujo. ¿Te gana el sueño? Descansa sentado, con la espalda alta y sin nada que te apriete la cintura."
+    },
+    {
+      "p": "¿Cuánto tarda en bajar la comida?",
+      "r": "Más de lo que parece. En un estudio, 2 horas después de un plato de ravioles todavía quedaba la mitad en el estómago. Con mucha grasa tarda más. Por eso la pesadez de una cena grande dura horas y casi siempre se pasa sola."
+    },
+    {
+      "p": "¿Cuándo tengo que ir al médico?",
+      "r": "Llama a emergencias si te duele el pecho, la mandíbula o el brazo, o te falta el aire. Ve a urgencias si vomitas sangre, las heces salen negras, la piel se pone amarilla o el dolor de vientre es fuerte y no cede. Pide cita si te cuesta tragar, bajas de peso sin querer o la pesadez dura más de 2 semanas."
+    }
+  ],
+  "recetas": [
+    {
+      "id": "infusion-manzanilla-anis-jengibre",
+      "nombre": "Infusión de manzanilla, anís y jengibre",
+      "gancho": "El anís la endulza sin una pizca de azúcar. Tómala a sorbos, no de un trago.",
+      "momento": "Después de la cena",
+      "minutos": 15,
+      "porciones": "2 tazas",
+      "ingredientes": [
+        "2½ tazas de agua (600 ml)",
+        "3 rodajas finas de jengibre fresco (unos 4 g)",
+        "½ cucharadita de semillas de anís común (no anís estrellado)",
+        "1 cucharada de flores secas de manzanilla, o 2 sobres",
+        "1 tira de cáscara de naranja bien lavada"
+      ],
+      "pasos": [
+        "Hierve el agua con el jengibre y el anís 5 minutos, a fuego bajo.",
+        "Apaga el fuego. Agrega la manzanilla y la cáscara de naranja, y tapa.",
+        "Espera 5 minutos, cuela y toma una taza tibia, a sorbos."
+      ],
+      "truco": "La manzanilla va fuera del fuego y solo 5 minutos. Si hierve o se queda más tiempo, amarga, y entonces te pide azúcar.",
+      "cuidado": "No la tomes si tienes alergia a la ambrosía o a las margaritas. Consulta si usas anticoagulantes o estás embarazada. No es para bebés.",
+      "foto": "Real food photography, close-up of a clear glass cup of pale golden chamomile tea with steam, loose dried chamomile flowers, thin fresh ginger slices and a few anise seeds on a dark wooden table, soft evening light, no text, no people"
+    },
+    {
+      "id": "barquitos-papaya-yogur",
+      "nombre": "Barquitos de papaya con yogur y coco tostado",
+      "gancho": "El desayuno del día siguiente: fresco, con cuchara y listo en 10 minutos.",
+      "momento": "Desayuno",
+      "minutos": 10,
+      "porciones": "2 barquitos",
+      "ingredientes": [
+        "1 papaya (lechosa) pequeña y madura, de unos 500 g",
+        "¾ taza de yogur natural sin azúcar (180 g)",
+        "2 cucharadas de coco rallado sin azúcar",
+        "1 cucharada de semillas de calabaza (pepitas) o nueces picadas",
+        "El jugo de 1 limón verde (lima)",
+        "1 pizca de canela"
+      ],
+      "pasos": [
+        "Tuesta las semillas de calabaza en una sartén seca a fuego medio-bajo, 2 minutos. Suma el coco y sigue 1 minuto más, sin dejar de mover: se quema en un descuido.",
+        "Corta la papaya a lo largo, saca las semillas negras y baña cada mitad con limón.",
+        "Reparte el yogur en los huecos.",
+        "Termina con el coco, las semillas tostadas y la canela. Come enseguida."
+      ],
+      "truco": "Pon el yogur al final, nunca la noche antes: la papaya cruda tiene papaína, una enzima que corta la proteína de la leche y lo deja aguado y amargo.",
+      "cuidado": "Si tienes alergia al látex, la papaya puede darte reacción. En el embarazo, cómela solo bien madura.",
+      "foto": "Real food photography, close-up of two ripe papaya halves shaped like boats, filled with thick white plain yogurt and topped with golden toasted coconut flakes and green pumpkin seeds, lime wedge on the side, light ceramic plate, bright morning light, no text, no people"
+    },
+    {
+      "id": "caldo-quinua-pavo-jengibre",
+      "nombre": "Caldo de quinua con las sobras de pavo o pollo",
+      "gancho": "Lo que quedó de la fiesta se vuelve una cena tibia y ligera, con un toque de jengibre.",
+      "momento": "Cena ligera",
+      "minutos": 35,
+      "porciones": "4 platos",
+      "ingredientes": [
+        "1 cucharada de aceite",
+        "½ cebolla picada",
+        "2 zanahorias en rodajas finas",
+        "4 rodajas gruesas de jengibre fresco (unos 10 g)",
+        "6 tazas de agua o de caldo casero sin grasa (1,5 litros)",
+        "½ taza de quinua bien lavada, o de arroz (90 g)",
+        "¾ cucharadita de sal",
+        "1 calabacín (calabacita, zapallito) en cubos",
+        "2 tazas de pavo o pollo cocido, sin piel y deshebrado (250 g)",
+        "1 puñado de cilantro o perejil picado",
+        "1 limón en cuartos"
+      ],
+      "pasos": [
+        "Sofríe la cebolla, la zanahoria y el jengibre en el aceite, 4 minutos a fuego medio.",
+        "Agrega el agua, la quinua y la sal. Cuando hierva, baja el fuego y cocina 12 minutos.",
+        "Suma el calabacín y el pavo, y cocina 8 minutos más, hasta que todo esté bien caliente.",
+        "Retira el jengibre. Sirve con cilantro y unas gotas de limón."
+      ],
+      "truco": "¿Usas el caldo donde se cocinó el pavo? Enfríalo antes en el refrigerador: la grasa sube, se pone firme y la sacas con una cuchara.",
+      "cuidado": "Usa carne que lleve menos de 4 días en el refrigerador. Guarda las sobras antes de 2 horas y, al recalentar, haz que el caldo hierva.",
+      "foto": "Real food photography, close-up of a deep bowl of clear turkey and quinoa soup with shredded meat, carrot slices, zucchini cubes and fresh cilantro, lime wedge on the rim, light steam, dark green linen, soft window light, no text, no people"
+    },
+    {
+      "id": "agua-arroz-tostado-canela",
+      "nombre": "Agua fría de arroz tostado y canela",
+      "gancho": "Huele a arroz con leche, pero no lleva leche, ni azúcar, ni nada ácido.",
+      "momento": "Media tarde",
+      "minutos": 35,
+      "porciones": "6 vasos",
+      "ingredientes": [
+        "½ taza de arroz blanco (100 g)",
+        "8 tazas de agua (2 litros)",
+        "1 rama de canela",
+        "1 tira de cáscara de naranja bien lavada",
+        "1 pizca de sal",
+        "1 cucharadita de vainilla",
+        "Hielo y canela en polvo al gusto"
+      ],
+      "pasos": [
+        "Tuesta el arroz en una olla seca a fuego medio, 6 minutos, sin dejar de mover, hasta que esté dorado y huela a palomitas (canguil, pochoclo).",
+        "Aparta la olla del fuego y echa el agua despacio, porque salta vapor. Agrega la canela, la cáscara y la sal.",
+        "Cocina 20 minutos a fuego bajo. Cuela sin aplastar el arroz y agrega la vainilla.",
+        "Apenas esté tibia, llévala al refrigerador: dura 2 días. Sirve con hielo y un toque de canela en polvo."
+      ],
+      "truco": "No aplastes el arroz al colar: suelta almidón y la bebida queda como engrudo. El arroz que sobra, ya blando, sirve para espesar una sopa.",
+      "cuidado": "Parte del almidón del arroz pasa al agua: si tienes diabetes, toma un vaso, no la jarra.",
+      "foto": "Real food photography, close-up of a tall glass of pale golden toasted rice water over ice, lightly dusted with ground cinnamon, a cinnamon stick and a small bowl of golden toasted rice grains beside it, dark navy background, natural side light, no text, no people"
+    },
+    {
+      "id": "salsa-fresca-pina",
+      "nombre": "Salsa fresca de piña para carnes y sobras",
+      "gancho": "Ácida, crujiente y fría: pruébala en lugar de la salsa de crema.",
+      "momento": "Con el almuerzo",
+      "minutos": 15,
+      "porciones": "3 tazas",
+      "ingredientes": [
+        "1½ tazas de piña madura en cubitos (250 g)",
+        "½ pepino con cáscara, sin semillas, en cubitos",
+        "½ pimiento rojo (morrón, pimentón) en cubitos",
+        "¼ de cebolla morada muy picada",
+        "¼ taza de cilantro o hierbabuena picada",
+        "El jugo de 1 limón",
+        "1 pizca de sal"
+      ],
+      "pasos": [
+        "Deja la cebolla picada 5 minutos en agua fría y escúrrela: pierde lo fuerte y repite menos.",
+        "Mezcla la piña, el pepino, el pimiento, la cebolla y el cilantro.",
+        "Agrega el limón y la sal, y deja reposar 5 minutos.",
+        "Sirve ¼ de taza por plato, sobre cerdo, pavo, pollo o pescado. Tapada, dura 2 días en el refrigerador."
+      ],
+      "truco": "Ponla en el plato, no en la fuente: la piña cruda ablanda la proteína, y la carne que pasa la noche con ella amanece deshecha.",
+      "cuidado": "¿Tienes reflujo? Cambia la piña por mango maduro y usa la mitad del limón.",
+      "foto": "Real food photography, close-up of fresh chunky pineapple salsa with diced red bell pepper, cucumber, red onion and cilantro in a small dark ceramic bowl, sliced roast pork on a plate beside it, bright natural light, no text, no people"
+    },
+    {
+      "id": "ensalada-papa-yogur",
+      "nombre": "Ensalada de papa sin mayonesa, con yogur y mostaza",
+      "gancho": "La de todas las fiestas, igual de cremosa: el yogur ocupa el lugar de la mayonesa.",
+      "momento": "Almuerzo",
+      "minutos": 30,
+      "porciones": "4 porciones",
+      "ingredientes": [
+        "3 papas medianas (500 g), lavadas y en cubos de 2 cm",
+        "2 huevos enteros, con la cáscara limpia",
+        "1 zanahoria en cubitos",
+        "1 taza de ejotes (vainitas, chauchas) en trozos (120 g)",
+        "½ taza de yogur natural sin azúcar, espeso (120 g)",
+        "1 cucharada de mostaza",
+        "1 cucharada de aceite de oliva",
+        "1 cucharada de jugo de limón",
+        "½ cucharadita de sal",
+        "2 cucharadas de perejil picado"
+      ],
+      "pasos": [
+        "Pon las papas y los huevos enteros en una olla, cubre con agua fría y lleva a hervor.",
+        "Cuando hierva, agrega la zanahoria. A los 5 minutos suma los ejotes y cocina 5 minutos más.",
+        "Escurre todo. Enfría los huevos en agua, pélalos y pícalos.",
+        "Mezcla el yogur, la mostaza, el aceite, el limón y la sal.",
+        "Une la salsa con las verduras todavía tibias y el huevo. Termina con el perejil."
+      ],
+      "truco": "Aliña con la papa tibia, no hirviendo: así absorbe el sabor y el yogur no se corta.",
+      "cuidado": "Refrigérala antes de 2 horas y cómela en 3 días. Si la leche te infla, usa yogur sin lactosa.",
+      "foto": "Real food photography, close-up of a creamy potato salad with yogurt and mustard dressing, potato cubes, orange carrot, green beans, chopped boiled egg and parsley in a wide ceramic bowl, natural window light, no text, no people"
+    },
+    {
+      "id": "compota-pera-manzana",
+      "nombre": "Compota tibia de pera y manzana con canela",
+      "gancho": "Postre de olla, sin horno y sin azúcar añadida, para cuando ya no cabe un pastel.",
+      "momento": "Postre",
+      "minutos": 25,
+      "porciones": "4 tazones pequeños",
+      "ingredientes": [
+        "2 manzanas rojas (unos 300 g)",
+        "2 peras maduras (unos 350 g)",
+        "½ taza de agua (120 ml)",
+        "1 rama de canela",
+        "1 tira de cáscara de limón",
+        "1 cucharadita de vainilla",
+        "1 pizca de sal"
+      ],
+      "pasos": [
+        "Pela la fruta y córtala en cubos de 2 cm.",
+        "Pon la manzana en la olla con el agua, la canela, la cáscara de limón y la sal. Tapa y cocina 8 minutos a fuego bajo.",
+        "Agrega la pera y cocina 7 minutos más, con tapa.",
+        "Retira la canela y la cáscara. Aplasta la mitad con un tenedor y agrega la vainilla.",
+        "Sirve tibia. En frasco y en el refrigerador dura 4 días."
+      ],
+      "truco": "La manzana entra primero porque tarda el doble. Si pones todo junto, la pera se deshace y la manzana queda dura.",
+      "foto": "Real food photography, close-up of a small bowl of warm pear and apple compote with soft fruit chunks, a cinnamon stick and light steam, spoon on the side, dark wooden table, cozy warm light, no text, no people"
+    },
+    {
+      "id": "frasco-hierbas-diez-tazas",
+      "nombre": "Frasco de hierbas para 10 tazas",
+      "gancho": "Cedrón, hierbabuena e hinojo tostado: huele a jardín y alcanza para 10 sobremesas.",
+      "momento": "Para guardar",
+      "minutos": 10,
+      "porciones": "1 frasco (10 tazas)",
+      "ingredientes": [
+        "½ taza de cedrón seco, o de hierba luisa (té limón)",
+        "¼ taza de hierbabuena o menta seca",
+        "2 cucharadas de semillas de hinojo",
+        "1 cucharada de cáscara de naranja seca, en tiritas",
+        "1 frasco de vidrio de 300 ml, limpio y bien seco"
+      ],
+      "pasos": [
+        "Tuesta el hinojo en una sartén seca, 2 minutos a fuego bajo, hasta que huela. Déjalo enfriar.",
+        "Desmenuza las hierbas con los dedos y saca los palitos.",
+        "Mezcla todo en el frasco, tapa y escribe la fecha. Dura 3 meses lejos del sol.",
+        "Para una taza: 1 cucharada en agua recién hervida, tapada 7 minutos. Cuela."
+      ],
+      "truco": "Agita el frasco antes de servirte: las semillas se van al fondo y la última taza termina siendo puro hinojo.",
+      "cuidado": "La menta puede dar acidez: con reflujo, cámbiala por manzanilla. En el embarazo, consulta antes. No es para bebés.",
+      "foto": "Real food photography, close-up of an open glass jar filled with dried lemon verbena leaves, dried mint, fennel seeds and dried orange peel strips, a small wooden spoon beside it, dark green background, soft side light, no text, no people"
+    }
+  ],
+  "cantidad": {
+    "titulo": "Cuánto tomar y cuánto esperar",
+    "texto": "Ninguna infusión borra una cena enorme; lo que cambia la noche es el plato. Sírvete la mitad, come despacio y espera un rato antes de repetir. Y muévete: en un ensayo de 4 semanas con 94 personas que se hinchaban, caminar de 10 a 15 minutos después de cada comida alivió la llenura más que las pastillas con que se comparó.",
+    "filas": [
+      ["Infusión tibia", "1 taza después de comer; 1 o 2 al día"],
+      ["Caminata suave", "10 a 15 minutos"],
+      ["Antes de acostarte", "Al menos 3 horas"],
+      ["Papaya o piña", "1 taza, madura y cruda"],
+      ["Jengibre", "Hasta 1 trozo como tu pulgar al día (unos 15 g fresco)"]
+    ]
+  },
+  "evita": [
+    "Dolor en el pecho, la mandíbula, el cuello o el brazo, o falta de aire: no esperes a que «baje la comida». Llama a emergencias.",
+    "Bicarbonato: no lo tomes con el estómago lleno, ni si tienes presión alta, insuficiencia cardíaca, enfermedad del riñón o una dieta baja en sal.",
+    "Reflujo o gastritis: la menta, la piña y el limón pueden darte acidez. Quédate con la manzanilla, el agua de arroz y la compota.",
+    "Vesícula: si después de comer grasa te duele arriba a la derecha durante horas, pide cita. Con fiebre o piel amarilla, ve a urgencias.",
+    "Si tomas anticoagulantes u otras medicinas a diario, estás embarazada o amamantas, consulta antes de usar jengibre, manzanilla o hinojo todos los días.",
+    "Esta guía es cocina de casa: no reemplaza a tu médico. Si la pesadez se repite cada semana, cuéntaselo."
+  ],
+  "errores": [
+    "Tomar gaseosa para eructar: le metes más gas a un estómago que ya está estirado.",
+    "Beber un litro de agua de golpe para «empujar»: ocupa más sitio. A sorbos cae mejor.",
+    "No comer nada al día siguiente para compensar: llegas a la cena con hambre atrasada y se repite la historia.",
+    "Aflojarte el cinturón y acostarte: lo primero ayuda, lo segundo no. Quédate sentado o sal a caminar."
+  ],
+  "mito": {
+    "mito": "Un licorcito o un café cargado «bajan» la comida.",
+    "verdad": "En un estudio con 10 hombres sanos, ni el brandy, ni el licor de hierbas, ni el espresso vaciaron el estómago antes que un sorbo de agua. Caminar todo el rato sí lo adelantó, unos 15 minutos. Una vuelta corta no hace magia, pero es gratis y en otro ensayo alivió la llenura."
+  },
+  "fuentes": [
+    { "nombre": "MedlinePlus (NIH) – Indigestión", "url": "https://medlineplus.gov/spanish/indigestion.html" },
+    { "nombre": "MedlinePlus (NIH) – Bicarbonato de sodio", "url": "https://medlineplus.gov/spanish/druginfo/meds/a682001-es.html" },
+    { "nombre": "DailyMed (NIH) – Etiqueta del bicarbonato: sodio por dosis y aviso de estómago lleno (en inglés)", "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=643fe204-4a7b-00e4-e053-2a91aa0aef06" },
+    { "nombre": "MedlinePlus (NIH) – Reflujo: cuánto esperar antes de acostarse", "url": "https://medlineplus.gov/spanish/ency/patientinstructions/000197.htm" },
+    { "nombre": "Ensayo clínico, 2021 – Caminar después de comer y la hinchazón (en inglés)", "url": "https://pubmed.ncbi.nlm.nih.gov/33868611/" },
+    { "nombre": "J Gastrointestin Liver Dis, 2008 – Caminata, licores y espresso después de comer (en inglés)", "url": "https://www.jgld.ro/jgld/index.php/jgld/article/view/2008.1.4" }
+  ],
+  "relacionadas": ["jengibre", "agua", "dormir"]
+}

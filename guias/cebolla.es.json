@@ -1,0 +1,305 @@
+{
+  "id": "cebolla",
+  "slug": "cebolla",
+  "chip": "Cebolla",
+  "emoji": "🧅",
+  "titulo": "Cebolla sin llorar: ¿la enfrías o afilas el cuchillo? 9 recetas",
+  "entrada": "¿Cruda o cocida? ¿Morada o blanca? ¿Por qué te cae pesada? Respuestas cortas, lo que sí funciona para no llorar y 9 recetas baratas, del desayuno a la cena.",
+  "descripcion": "Cómo picar cebolla sin llorar según un estudio de 2025, si conviene cruda o cocida, cómo quitarle lo fuerte, el jarabe con miel y 9 recetas fáciles.",
+  "portada": ["CEBOLLA SIN LLORAR", "9 RECETAS"],
+  "fotoPortada": "Halved red onion showing glossy purple rings next to a sharp chef's knife and a few paper-thin slices on a dark wooden board, crisp fresh texture, dramatic side light, deep green background, real appetizing food photography, no text, no people",
+  "respuestas": [
+    {
+      "p": "¿Cómo la pico sin llorar?",
+      "r": "Afila el cuchillo y corta despacio. En un estudio de 2025, un filo gastado soltó hasta 40 veces más gotitas, y cortar rápido, unas 4 veces más. Enfriarla no ayudó: la cebolla fría soltó más líquido. (Midieron gotas, no lágrimas.) Abre una ventana y deja la raíz para el final."
+    },
+    {
+      "p": "¿Es mejor cruda o cocida?",
+      "r": "Las dos sirven; manda tu estómago. Cruda pica más y puede dar acidez. Cocida es más suave y conserva buena parte de sus flavonoides, los antioxidantes de la cebolla: al horno no perdió nada, hervida entre 14 y 20 % y frita 33 %. Si la hierves, tómate el caldo."
+    },
+    {
+      "p": "¿Morada o blanca?",
+      "r": "En antioxidantes ganan la amarilla y la morada: en un estudio, la amarilla tenía 11 veces más flavonoides que la blanca. En la cocina: morada para ensaladas y encurtidos, blanca para tacos y salsas, amarilla para dorar."
+    },
+    {
+      "p": "¿Cómo le quito lo fuerte?",
+      "r": "Córtala, frótala con sal, cúbrela 10 minutos con agua fría, enjuaga y escurre. ¿Tienes prisa? Un minuto bajo el chorro de agua. Otra opción: 15 minutos en jugo de limón o vinagre; la morada queda suave y rosada."
+    },
+    {
+      "p": "¿Por qué me cae pesada?",
+      "r": "Por sus fructanos, una fibra que fermenta en el intestino y da gases. Cocerla no los quita: come menos, usa lo verde del cebollín (cebolla de verdeo, cebollita china) o dora un trozo grande en aceite y sácalo: queda el sabor. Si lo tuyo es acidez, la cruda puede empeorarla."
+    },
+    {
+      "p": "¿Sirve el jarabe de cebolla con miel para la tos?",
+      "r": "La parte con respaldo es la miel: en niños alivió la tos mejor que no dar nada, sobre todo los primeros 3 días. De la cebolla no encontramos ensayos buenos. Nunca se lo des a menores de 1 año. Si falta el aire, ve a urgencias."
+    }
+  ],
+  "recetas": [
+    {
+      "id": "huevos-pericos",
+      "nombre": "Huevos pericos con cebolla y tomate",
+      "gancho": "El revuelto colombiano de 15 minutos: cremoso y sin una gota de agua en el plato.",
+      "momento": "Desayuno",
+      "minutos": 15,
+      "porciones": "2 personas",
+      "ingredientes": [
+        "4 huevos",
+        "½ cebolla blanca mediana (75 g)",
+        "1 tomate (jitomate) mediano y firme",
+        "1 cucharada de mantequilla o aceite",
+        "¼ de cucharadita de sal"
+      ],
+      "pasos": [
+        "Pica la cebolla en cubitos. Quítale las semillas al tomate y pícalo igual.",
+        "Cocina la cebolla en la mantequilla a fuego medio, 4 minutos, hasta que se vea transparente.",
+        "Agrega el tomate y la sal. Cocina 3 minutos, hasta que no quede jugo.",
+        "Baja el fuego y vierte los huevos batidos. Mueve despacio 2 o 3 minutos, hasta que cuajen sin secarse."
+      ],
+      "truco": "El secreto es secar el tomate antes de echar el huevo. Si queda jugo, el revuelto sale aguado. Sírvelo con arepa, tortilla o pan.",
+      "foto": "Creamy scrambled eggs with diced white onion and red tomato in a small black skillet, a golden corn arepa beside it, soft morning light, real food photography, close-up, no text, no people"
+    },
+    {
+      "id": "cebolla-morada-encurtida",
+      "nombre": "Cebolla morada encurtida, rosada y crujiente",
+      "gancho": "Un frasco en el refrigerador y cualquier taco, arepa o arroz sabe a domingo.",
+      "momento": "Para guardar",
+      "minutos": 45,
+      "porciones": "1 frasco de 500 ml",
+      "ingredientes": [
+        "1 cebolla morada grande (250 g)",
+        "½ taza de vinagre blanco o de manzana (120 ml)",
+        "½ taza de agua (120 ml)",
+        "1 cucharada de azúcar",
+        "1 cucharadita de sal",
+        "5 granos de pimienta",
+        "½ cucharadita de orégano seco"
+      ],
+      "pasos": [
+        "Lava bien un frasco de vidrio con tapa y enjuágalo con agua caliente, para que no se quiebre. Corta la cebolla en plumas finas y mételas en él.",
+        "Hierve 2 minutos el vinagre con el agua, el azúcar, la sal, la pimienta y el orégano.",
+        "Vierte el líquido caliente sobre la cebolla. Aplástala con una cuchara hasta que quede cubierta.",
+        "Espera 30 minutos y ya se puede comer. Tapa y guarda en el refrigerador (nevera, heladera)."
+      ],
+      "truco": "El líquido caliente hace dos trabajos: le baja lo fuerte y le saca el color. Al día siguiente está todavía mejor.",
+      "cuidado": "Es de refrigerador, no de alacena: úsala en 2 semanas y sácala siempre con un tenedor limpio.",
+      "foto": "Bright pink pickled red onion slices in a clear glass jar with peppercorns, a fork lifting a few glossy strands, tacos blurred behind, real food photography, close-up, no text, no people"
+    },
+    {
+      "id": "bistec-encebollado",
+      "nombre": "Bistec encebollado jugoso",
+      "gancho": "Una sartén, 25 minutos y una salsa que pide arroz, tortillas o pan.",
+      "momento": "Almuerzo",
+      "minutos": 25,
+      "porciones": "4 personas",
+      "ingredientes": [
+        "500 g de bistec de res delgado (bife, churrasco)",
+        "2 cebollas medianas (300 g), en aros",
+        "2 cucharadas de aceite",
+        "1 cucharada de vinagre o salsa inglesa",
+        "½ taza de caldo o agua (120 ml)",
+        "½ cucharadita de comino molido",
+        "¾ de cucharadita de sal",
+        "¼ de cucharadita de pimienta"
+      ],
+      "pasos": [
+        "Seca la carne con papel y ponle la sal, la pimienta y el comino.",
+        "Calienta mucho la sartén con la mitad del aceite. Sella la carne en 2 tandas, 1 o 2 minutos por lado. Resérvala.",
+        "En la misma sartén pon el resto del aceite y la cebolla. Cocina 7 minutos, hasta que se doren los bordes.",
+        "Agrega el vinagre y el caldo. Raspa el fondo con una cuchara y deja hervir 2 minutos.",
+        "Regresa la carne con su jugo, cuenta 1 minuto y sirve."
+      ],
+      "truco": "Carne seca, sartén muy caliente y pocas piezas a la vez. Si la amontonas, suelta agua, se cuece y queda dura.",
+      "foto": "Thin seared beef steaks smothered in golden browned onion rings and glossy pan sauce in a skillet, white rice on the side, real food photography, close-up, no text, no people"
+    },
+    {
+      "id": "ensalada-tomate-cebolla-suave",
+      "nombre": "Ensalada chilena con cebolla que no pica",
+      "gancho": "Tomate, cebolla y cilantro. El secreto toma 10 minutos y lo hace la sal.",
+      "momento": "Ensalada",
+      "minutos": 20,
+      "porciones": "4 personas",
+      "ingredientes": [
+        "1 cebolla blanca mediana (150 g)",
+        "4 tomates (jitomates) firmes, unos 500 g",
+        "1 cucharadita de sal",
+        "4 cucharadas de cilantro picado",
+        "2 cucharadas de aceite",
+        "1 cucharada de jugo de limón o vinagre",
+        "1 chile o ají verde, sin semillas (opcional)"
+      ],
+      "pasos": [
+        "Corta la cebolla en plumas muy finas. Frótala con la sal, con las manos, 1 minuto.",
+        "Cúbrela con agua fría y espera 10 minutos. Enjuaga, escurre y sécala con un paño limpio.",
+        "Corta los tomates en gajos delgados.",
+        "Mezcla todo con el cilantro, el chile, el aceite y el limón. Prueba la sal y sirve enseguida."
+      ],
+      "truco": "En Chile le dicen «amortiguar» la cebolla: la sal le saca el jugo picante y el agua se lo lleva. Sirve también para tacos y ceviches.",
+      "foto": "Fresh Chilean salad of thin tomato wedges, translucent feathered white onion and chopped cilantro shining with oil in a rustic bowl, real food photography, close-up, no text, no people"
+    },
+    {
+      "id": "fugazzeta-de-sarten",
+      "nombre": "Fugazzeta de sartén: pizza de cebolla y queso",
+      "gancho": "La pizza más porteña, sin horno y sin levadura. La masa está lista en 12 minutos.",
+      "momento": "Antojo de la tarde",
+      "minutos": 40,
+      "porciones": "2 pizzas (4 personas)",
+      "ingredientes": [
+        "1½ tazas de harina de trigo (190 g)",
+        "2 cucharaditas de polvo de hornear",
+        "½ cucharadita de sal",
+        "⅔ de taza de yogur natural espeso (160 g)",
+        "1 cebolla grande (250 g)",
+        "2 cucharadas de aceite",
+        "150 g de queso que funda (mozzarella, quesillo)",
+        "1 cucharadita de orégano seco"
+      ],
+      "pasos": [
+        "Corta la cebolla en plumas finas y cocínala con la mitad del aceite, 8 minutos, hasta que esté blanda y apenas dorada.",
+        "Mezcla la harina, el polvo de hornear, la sal y el yogur. Amasa 2 minutos y deja reposar 10. Si se pega, suma 1 cucharada de harina; si se agrieta, 1 de agua.",
+        "Divide la masa en 2 y estira discos de unos 22 cm.",
+        "Cocina un disco en la sartén con unas gotas de aceite, tapado, a fuego medio-bajo, 4 minutos.",
+        "Dale la vuelta. Reparte la mitad del queso, la cebolla y el orégano. Tapa 5 minutos, hasta que el queso se funda. Repite con el otro."
+      ],
+      "truco": "La tapa hace de horno: el vapor funde el queso mientras la base se dora. No la levantes antes de tiempo.",
+      "foto": "Skillet onion and cheese pizza with stretchy melted mozzarella and golden soft onion strands, oregano on top, one slice being pulled away, real food photography, close-up, no text, no people"
+    },
+    {
+      "id": "sopa-de-cebolla",
+      "nombre": "Sopa de cebolla con pan y queso",
+      "gancho": "Cuatro cebollas se vuelven dulces y oscuras. Solo piden paciencia y fuego bajo.",
+      "momento": "Cena",
+      "minutos": 65,
+      "porciones": "4 platos",
+      "ingredientes": [
+        "4 cebollas medianas (700 g)",
+        "2 cucharadas de mantequilla",
+        "1 cucharada de aceite",
+        "1 cucharada de harina de trigo",
+        "5 tazas de caldo bajo en sal (1.2 litros)",
+        "1 hoja de laurel",
+        "4 rebanadas gruesas de pan tostado",
+        "1 taza de queso rallado que funda (100 g)"
+      ],
+      "pasos": [
+        "Corta la cebolla en plumas. Cocínala con la mantequilla y el aceite, tapada, 10 minutos a fuego medio.",
+        "Destapa, baja un poco el fuego y sigue 25 minutos. Revuelve seguido, hasta que tenga color caramelo.",
+        "Espolvorea la harina y mezcla 1 minuto.",
+        "Vierte el caldo, agrega el laurel y hierve suave 15 minutos. Prueba la sal.",
+        "Funde el queso sobre el pan, en el horno o en una sartén tapada. Pon una tostada en cada plato."
+      ],
+      "truco": "Si la cebolla se pega, agrega 2 cucharadas de agua y raspa. Eso dorado del fondo es el sabor de la sopa.",
+      "foto": "Deep bowl of dark golden onion soup topped with a thick toast covered in bubbling melted cheese, strands of caramelized onion, gentle steam, real food photography, close-up, no text, no people"
+    },
+    {
+      "id": "arroz-lentejas-cebolla-dorada",
+      "nombre": "Arroz con lentejas y cebolla dorada",
+      "gancho": "Medio kilo de cebolla convierte dos granos baratos en comida para 6.",
+      "momento": "Almuerzo económico",
+      "minutos": 65,
+      "porciones": "6 personas",
+      "ingredientes": [
+        "3 cebollas medianas (500 g)",
+        "4 cucharadas de aceite",
+        "1½ tazas de lentejas (300 g)",
+        "1½ tazas de arroz de grano largo (300 g)",
+        "6 tazas de agua (1.4 litros)",
+        "1½ cucharaditas de comino molido",
+        "1½ cucharaditas de sal"
+      ],
+      "pasos": [
+        "Corta la cebolla en plumas. Cocínala con el aceite a fuego medio, 25 a 30 minutos, revolviendo seguido, hasta que esté bien dorada.",
+        "Mientras, hierve las lentejas en el agua 15 minutos. Deben quedar todavía firmes. No tires el agua.",
+        "Agrega a las lentejas el arroz, el comino, la sal y la mitad de la cebolla.",
+        "Tapa y cocina a fuego bajo 18 minutos. Apaga y deja reposar 10 minutos sin destapar.",
+        "Suelta con un tenedor y corona con el resto de la cebolla."
+      ],
+      "truco": "Guarda para el final la cebolla más oscura y crujiente: es la que da el sabor. Con yogur natural o gotas de limón queda perfecto.",
+      "foto": "Generous plate of rice and brown lentils topped with a mound of dark golden crispy onions, a spoon of plain yogurt on the side, real food photography, close-up, no text, no people"
+    },
+    {
+      "id": "mermelada-de-cebolla",
+      "nombre": "Mermelada de cebolla, dulce y salada",
+      "gancho": "Medio kilo de cebolla cabe en un frasquito. Una cucharada cambia un pan con queso.",
+      "momento": "Para untar",
+      "minutos": 50,
+      "porciones": "1 frasco de 250 ml",
+      "ingredientes": [
+        "500 g de cebolla morada (3 medianas)",
+        "2 cucharadas de aceite",
+        "¼ de taza de azúcar morena, panela o piloncillo rallado (50 g)",
+        "¼ de taza de vinagre (60 ml)",
+        "½ cucharadita de sal",
+        "¼ de cucharadita de pimienta"
+      ],
+      "pasos": [
+        "Corta la cebolla en plumas finas.",
+        "Cocínala con el aceite y la sal, tapada y a fuego bajo, 20 minutos. Revuelve de vez en cuando.",
+        "Agrega el azúcar y la pimienta. Cocina 5 minutos sin tapa.",
+        "Suma el vinagre y sigue 15 minutos a fuego bajo, hasta que espese y brille.",
+        "Deja enfriar y pásala a un frasco limpio."
+      ],
+      "truco": "Está lista cuando pasas la cuchara y el fondo de la olla queda a la vista 2 segundos.",
+      "cuidado": "No es conserva de alacena: va al refrigerador y dura 1 semana. Lleva azúcar; con diabetes, una cucharadita.",
+      "foto": "Glossy dark purple onion jam in a small glass jar and spread on toasted bread with melted white cheese, a spoon beside it, real food photography, close-up, no text, no people"
+    },
+    {
+      "id": "jarabe-cebolla-miel",
+      "nombre": "Jarabe de cebolla y miel para esta noche",
+      "gancho": "El de la abuela, en porción chica: se hace hoy, se toma hoy y mañana, y no se guarda más.",
+      "momento": "Antes de dormir",
+      "minutos": 10,
+      "porciones": "unas 8 cucharaditas",
+      "ingredientes": [
+        "½ cebolla mediana (75 g)",
+        "2 cucharadas de miel (40 g)",
+        "1 cucharadita de jugo de limón"
+      ],
+      "pasos": [
+        "Pica la cebolla fina y ponla en un frasco limpio.",
+        "Cúbrela con la miel y el limón. Revuelve y tapa.",
+        "Déjala 4 horas en el refrigerador, no en la mesa: la cebolla suelta su jugo y se forma el jarabe.",
+        "Cuela. Adultos: 1 cucharadita, hasta 3 veces al día. Niños mayores de 1 año: ½ cucharadita antes de dormir."
+      ],
+      "truco": "¿No soportas el sabor? Lo que se ha estudiado es la miel: 1 cucharadita sola, antes de dormir, también sirve.",
+      "cuidado": "Nunca a menores de 1 año, por la miel. En refrigerador, 2 días. Con diabetes, cuenta como azúcar. Si la tos pasa de 10 días, trae sangre o falta el aire, ve al médico.",
+      "foto": "Small glass jar with golden honey syrup and finely chopped onion, a teaspoon with amber syrup in front, half an onion and a lemon slice on a dark table, warm light, real food photography, close-up, no text, no people"
+    }
+  ],
+  "cantidad": {
+    "titulo": "¿Cuánta cebolla al día?",
+    "texto": "No hay una dosis oficial: cuenta como verdura. La OMS recomienda al menos 400 g de frutas y verduras al día, y media cebolla mediana suma unos 75 g. Cruda, empieza con poca y mira cómo te cae.",
+    "filas": [
+      ["Cruda", "2 o 3 cucharadas por comida"],
+      ["Cocida", "½ a 1 cebolla mediana"],
+      ["Encurtida", "2 cucharadas (lleva sal y azúcar)"],
+      ["Jarabe con miel, adultos", "1 cucharadita, hasta 3 veces al día"],
+      ["Ya picada, en el refrigerador", "Tapada, hasta 7 días"]
+    ]
+  },
+  "evita": [
+    "Si tienes acidez o reflujo: la cruda puede empeorarlo. Pruébala cocida o déjala.",
+    "Si tienes colon irritable: los fructanos de la cebolla dan gases y dolor. Usa lo verde del cebollín y pide ayuda a un nutricionista.",
+    "Bebés menores de 1 año: nada de jarabe con miel, ni una gota.",
+    "Tos de más de 10 días, con sangre, fiebre o silbidos: ve al médico. Si falta el aire, es una emergencia.",
+    "Si tomas medicinas, estás embarazada o tienes una enfermedad crónica, consulta antes de usar la cebolla como remedio. Esta guía no reemplaza a tu médico."
+  ],
+  "errores": [
+    "Quitarle capas de más: las de afuera son las que más flavonoides tienen. Retira solo la cáscara seca.",
+    "Dorarla con prisa a fuego alto: se quema por fuera y queda cruda por dentro. Para que endulce necesita unos 30 minutos a fuego medio-bajo.",
+    "Dejarla picada sobre la mesa: tápala y guárdala en el refrigerador, hasta 7 días.",
+    "Darle sobras con cebolla al perro o al gato: la FDA la incluye entre los alimentos peligrosos para mascotas."
+  ],
+  "mito": {
+    "mito": "Una cebolla cortada en el cuarto atrapa los virus, y la picada de ayer es venenosa.",
+    "verdad": "Ninguna de las dos. No hay pruebas de que una cebolla absorba microbios del aire: la gripe pasa de persona a persona. Y la cebolla picada, tapada y en frío, se usa sin problema hasta 7 días. Lo que sí puede enfermarte es dejar comida cortada durante horas a temperatura ambiente."
+  },
+  "fuentes": [
+    { "nombre": "Universidad de Cornell – Las gotas que saltan al cortar cebolla, estudio de 2025 (arXiv, en inglés)", "url": "https://arxiv.org/abs/2505.06016" },
+    { "nombre": "PubMed – Cuánto pierde la cebolla al freírla, hervirla u hornearla (J Agric Food Chem, 2008, en inglés)", "url": "https://pubmed.ncbi.nlm.nih.gov/18759442/" },
+    { "nombre": "PubMed – Diferencias entre cebolla amarilla, roja y blanca (J Agric Food Chem, 2004, en inglés)", "url": "https://pubmed.ncbi.nlm.nih.gov/15506817/" },
+    { "nombre": "Cochrane – Miel para la tos aguda en niños (en español)", "url": "https://www.cochrane.org/es/evidence/CD007094_honey-acute-cough-children" },
+    { "nombre": "Universidad de Monash – Cocinar con cebolla y ajo si tienes colon irritable (en inglés)", "url": "https://www.monashfodmap.com/blog/cooking-with-onion-and-garlic-myths-and/" },
+    { "nombre": "PubMed – Cebolla cruda y reflujo (Am J Gastroenterol, 1990, en inglés)", "url": "https://pubmed.ncbi.nlm.nih.gov/2327378/" }
+  ],
+  "relacionadas": ["ajo", "digestion", "limon"]
+}

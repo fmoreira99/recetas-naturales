@@ -1,0 +1,298 @@
+{
+  "id": "limon",
+  "slug": "lemon",
+  "chip": "Lemon",
+  "emoji": "🍋",
+  "titulo": "3 Lemons on an Empty Stomach? A Better Time, 3 Mistakes, 9 Recipes",
+  "entrada": "Three lemons won't melt fat or even cover your vitamin C for the day. Here's the better time to have them, 3 things to skip, and 9 recipes that put them to work.",
+  "descripcion": "Does lemon water before breakfast help you lose weight? Does it harm teeth? How many a day? Sourced answers, 3 mistakes to avoid, and 9 lemon recipes.",
+  "portada": ["3 BEFORE BREAKFAST?", "9 LEMON RECIPES"],
+  "respuestas": [
+    {
+      "p": "Does lemon water on an empty stomach help you lose weight?",
+      "r": "Not by itself. It helps if it takes the place of soda or juice, because you cut sugar and calories. We found no evidence that it works better before breakfast than at any other time. Add sugar and you lose the advantage."
+    },
+    {
+      "p": "So when is the best time?",
+      "r": "With a meal. The American Dental Association advises eating citrus as part of a meal, not by itself, to protect your enamel. Plus, its vitamin C helps you absorb more of the iron in lentils, beans, and vegetables."
+    },
+    {
+      "p": "Does it damage your teeth?",
+      "r": "It can: acid wears down enamel, and enamel doesn't grow back. Drink it diluted, through a straw, and in one go, not sipped all morning. Then rinse with water and wait 1 hour to brush."
+    },
+    {
+      "p": "Warm or cold water?",
+      "r": "Whichever you like. Warm feels gentle in the morning; cold is more refreshing. We found no evidence that temperature changes what the lemon gives you. Just skip boiling water: it burns, and it costs you aroma and vitamin C."
+    },
+    {
+      "p": "How many lemons a day?",
+      "r": "There's no official number. A sensible amount is the juice of 1 lemon, or 1 to 2 limes, diluted and with food. More doesn't add much: 3 lemons give you about 56 mg of vitamin C, while a single orange has about 83 mg."
+    },
+    {
+      "p": "Does it help with kidney stones?",
+      "r": "It may help prevent some, because it raises citrate in the urine. The National Kidney Foundation mentions ½ cup (4 fl oz / 120 ml) of juice a day, in water. In a trial of 203 people there were fewer repeat stones, but it wasn't conclusive and it upset more stomachs. Ask your doctor first: it's not for everyone."
+    }
+  ],
+  "recetas": [
+    {
+      "id": "agua-con-limon-medida",
+      "nombre": "Lemon Water, Measured Right",
+      "gancho": "Half a lemon is plenty. This way it tastes good, with no sugar and no puckered face.",
+      "momento": "With breakfast",
+      "minutos": 5,
+      "porciones": "1 glass",
+      "ingredientes": [
+        "1 glass of warm or cool water (10 fl oz / 300 ml)",
+        "½ lemon or 1 lime",
+        "3 mint leaves or 1 slice of ginger (optional)"
+      ],
+      "pasos": [
+        "Roll the lemon on the counter under your palm, pressing for 10 seconds. It gives up more juice.",
+        "Squeeze it into the glass and take out the seeds.",
+        "Add the water and, if you like, the mint or ginger.",
+        "Drink it with breakfast, through a straw. Finish with a sip of plain water to rinse your mouth."
+      ],
+      "truco": "Too sour? Add more water, not sugar. With 2 cups (500 ml) it still tastes like lemon, and it's kinder to your teeth.",
+      "cuidado": "With reflux, gastritis, or an ulcer, it may burn. If it doesn't sit well, skip it: plain water hydrates you just the same."
+    },
+    {
+      "id": "ceviche-de-champinones",
+      "nombre": "Mushroom Ceviche",
+      "gancho": "All the flavor of ceviche, with no raw fish and for a lot less money.",
+      "momento": "Appetizer",
+      "minutos": 25,
+      "porciones": "4 people",
+      "ingredientes": [
+        "14 oz mushrooms (400 g)",
+        "½ cup lime juice (120 ml)",
+        "½ red onion, in thin strips",
+        "1 chili, seeded and chopped",
+        "3 tablespoons chopped cilantro",
+        "¾ teaspoon salt",
+        "2 ice cubes",
+        "1 cooked sweet potato, or corn tostadas"
+      ],
+      "pasos": [
+        "Clean and slice the mushrooms. Boil them for 2 minutes, cool them under running water, and drain well.",
+        "Leave the onion in cold water for 5 minutes. Drain it.",
+        "Mix the lime juice, salt, chili, and ice. Stir for 1 minute and take out what's left of the ice.",
+        "Add the mushrooms, onion, and cilantro. Give it 10 minutes in the fridge.",
+        "Serve cold, with sliced sweet potato or tostadas."
+      ],
+      "truco": "The ice is a trick from Peru's cevicherías: it chills the lime and softens the acid. And don't squeeze limes to the last drop; the peel is bitter.",
+      "cuidado": "Rather use fish? Lime doesn't cook it or kill every germ. Pregnant women, children, older adults, and anyone with a weak immune system should eat it cooked."
+    },
+    {
+      "id": "panqueques-avena-limon",
+      "nombre": "Blender Lemon Oat Pancakes",
+      "gancho": "No wheat flour: the blender does the work, and the lemon zest perfumes the whole kitchen.",
+      "momento": "Sunday breakfast",
+      "minutos": 25,
+      "porciones": "8 small (2 or 3 people)",
+      "ingredientes": [
+        "1 cup rolled oats (90 g)",
+        "2 eggs",
+        "½ cup milk (120 ml)",
+        "1 lemon: the zest and 1 tablespoon of juice",
+        "1 tablespoon sugar",
+        "1 teaspoon baking powder",
+        "1 pinch of salt",
+        "1 teaspoon oil for the skillet"
+      ],
+      "pasos": [
+        "Blend the oats, eggs, milk, sugar, and salt for 1 minute.",
+        "Let it rest for 5 minutes, until the batter thickens.",
+        "Add the zest, lemon juice, and baking powder. Blend for 5 seconds.",
+        "Grease a skillet and set it over medium-low heat. Pour in 3 tablespoons of batter per pancake.",
+        "When bubbles appear, after about 2 minutes, flip them. Cook 1 minute more. Serve with fruit or yogurt."
+      ],
+      "truco": "The lemon and baking powder go in last: together they make bubbles. If the batter sits, the bubbles are gone and the pancakes turn out flat.",
+      "cuidado": "If you have celiac disease, use only certified gluten-free oats."
+    },
+    {
+      "id": "pescado-al-limon",
+      "nombre": "20-Minute Lemon Fish",
+      "gancho": "Four fillets, one skillet, and a shiny sauce that comes together in 2 minutes.",
+      "momento": "Lunch",
+      "minutos": 20,
+      "porciones": "4 people",
+      "ingredientes": [
+        "4 thin white fish fillets (1⅓ lb / 600 g)",
+        "3 tablespoons all-purpose flour",
+        "½ teaspoon salt",
+        "¼ teaspoon pepper",
+        "2 tablespoons oil",
+        "1 tablespoon butter",
+        "¼ cup water or broth (60 ml)",
+        "3 tablespoons lemon juice (45 ml)",
+        "2 tablespoons chopped parsley"
+      ],
+      "pasos": [
+        "Pat the fillets dry with paper towels. Add the salt and pepper, coat them in the flour, and shake off the extra.",
+        "Heat the oil over medium-high and brown the fish, 3 minutes per side. If it doesn't fit, work in 2 batches. Move it to a plate.",
+        "In the same skillet, add the butter and water. Scrape the bottom and let it boil for 1 minute.",
+        "Turn off the heat, stir in the lemon juice and parsley, and pour it over the fish."
+      ],
+      "truco": "The lemon goes in with the heat off, so it keeps its aroma. The flour left in the pan thickens the sauce for you.",
+      "cuidado": "It's done when it turns opaque and flakes easily with a fork (145 °F / 63 °C in the center)."
+    },
+    {
+      "id": "jarra-limon-naranja",
+      "nombre": "Lemon-Orange Pitcher, No Added Sugar",
+      "gancho": "A light lemonade for the whole table: the orange softens the tartness without a spoonful of sugar.",
+      "momento": "With meals",
+      "minutos": 10,
+      "porciones": "8 glasses, to share",
+      "ingredientes": [
+        "2 quarts cold water (2 liters)",
+        "½ cup lemon juice (120 ml)",
+        "1 orange",
+        "10 mint leaves"
+      ],
+      "pasos": [
+        "Wash the orange well, because the peel goes in the water too. Cut it into thin slices.",
+        "Squeeze the lemons: 3 lemons or 4 large limes give you ½ cup.",
+        "Mash half of the slices in the pitcher so they release their juice.",
+        "Add the lemon juice, mint, water, and the rest of the orange. Chill for 1 hour in the fridge.",
+        "Serve with meals and finish it the same day."
+      ],
+      "truco": "Take out the slices after 4 hours: the white part of the peel turns the water bitter.",
+      "cuidado": "Share it: 2 or 3 glasses per person already hold the day's lemon. With kidney disease, heart failure, or a fluid limit, ask your doctor first how much you can have."
+    },
+    {
+      "id": "vinagreta-de-limon",
+      "nombre": "Lemon Vinaigrette in a Jar",
+      "gancho": "Shake a jar for one minute and you have dressing for the whole week.",
+      "momento": "On the side",
+      "minutos": 5,
+      "porciones": "12 tablespoons",
+      "ingredientes": [
+        "¼ cup lemon juice (60 ml)",
+        "Zest of 1 lemon",
+        "½ cup olive oil or another mild oil (120 ml)",
+        "1 tablespoon mustard",
+        "1 teaspoon sugar",
+        "½ teaspoon salt",
+        "¼ teaspoon pepper"
+      ],
+      "pasos": [
+        "Grate the peel before you squeeze the lemon. Only the colored part: the white is bitter.",
+        "Put everything except the oil in a jar with a lid. Shake for 10 seconds.",
+        "Add the oil, close it, and shake for 30 seconds, until it looks creamy.",
+        "Taste it on a lettuce leaf, not off the spoon: that's how it will taste in your salad."
+      ],
+      "truco": "Mustard holds the oil and lemon together. If it separates in the fridge, just shake it again. It's also great on potatoes, chicken, and lentils.",
+      "cuidado": "Keeps 1 week in the fridge. If you add fresh garlic, only 4 days."
+    },
+    {
+      "id": "sopa-pollo-arroz-limon",
+      "nombre": "Lemon Chicken and Rice Soup, Creamy with No Cream",
+      "gancho": "The Greek trick: egg beaten with lemon. The soup turns out like velvet.",
+      "momento": "Dinner",
+      "minutos": 35,
+      "porciones": "4 bowls",
+      "ingredientes": [
+        "6 cups low-sodium chicken broth (1.4 liters)",
+        "½ cup rice (3½ oz / 100 g)",
+        "1 carrot, diced small",
+        "½ teaspoon salt",
+        "2 cups shredded cooked chicken (9 oz / 250 g)",
+        "2 eggs",
+        "¼ cup lemon juice (60 ml)",
+        "2 tablespoons chopped parsley"
+      ],
+      "pasos": [
+        "Boil the broth with the rice, carrot, and salt for 18 minutes over medium-low heat.",
+        "Add the chicken and turn the heat down to the minimum.",
+        "Beat the eggs with the lemon juice until foamy. Without stopping, add 1 cup of hot broth in a thin stream.",
+        "Pour that mixture into the pot and stir for about 3 minutes, until it thickens. It should steam, not boil.",
+        "Turn off the heat and serve right away, with the parsley."
+      ],
+      "truco": "The broth goes into the egg, little by little, not the other way around. That's how you get cream instead of scrambled eggs.",
+      "cuidado": "For pregnant women, older adults, or anyone with a weak immune system, use a thermometer: it should reach 160 °F (71 °C) so the egg is fully cooked."
+    },
+    {
+      "id": "carlota-de-limon",
+      "nombre": "No-Bake Mexican Lime Icebox Cake (Carlota)",
+      "gancho": "Mexico's 4-ingredient dessert: the lime thickens the cream all by itself.",
+      "momento": "Dessert",
+      "minutos": 20,
+      "porciones": "10 small servings",
+      "ingredientes": [
+        "1 can sweetened condensed milk (14 oz / 397 g)",
+        "1 can evaporated milk, very cold (12 fl oz / 354 ml)",
+        "½ cup lime juice (120 ml)",
+        "10½ oz Maria cookies (300 g)",
+        "Zest of 1 lime"
+      ],
+      "pasos": [
+        "Blend the condensed milk with the evaporated milk for 30 seconds.",
+        "With the blender running, add the lime juice little by little. It thickens in seconds.",
+        "In a dish, make a layer of cream and a layer of cookies. Repeat until you run out, ending with cream.",
+        "Chill for 4 hours in the fridge, or overnight.",
+        "Top with the zest and cut with a wet knife."
+      ],
+      "truco": "Didn't thicken? It needs more acid: add 1 tablespoon of lime juice and blend again. Very cold milk gives the best result.",
+      "cuidado": "It's high in sugar: a treat, in small portions. If you have diabetes, pick another recipe from this guide."
+    },
+    {
+      "id": "cubitos-de-limon",
+      "nombre": "Lemon Cubes for When Prices Go Up",
+      "gancho": "Buy 2 pounds when they're cheap: the juice fits in one small bag and keeps for 4 months in the freezer.",
+      "momento": "Make ahead",
+      "minutos": 20,
+      "porciones": "about 25 cubes",
+      "ingredientes": [
+        "2¼ lb lemons or limes (1 kg)",
+        "2 ice cube trays",
+        "1 freezer bag"
+      ],
+      "pasos": [
+        "Wash the lemons. Grate the peel of 2 or 3 and keep the zest in a small jar in the freezer.",
+        "Squeeze them and strain the juice.",
+        "Put 1 tablespoon of juice (15 ml) in each slot. Freeze for 6 hours.",
+        "Move the cubes to the bag, press out the air, and write the date.",
+        "Use them straight from the freezer in water, soups, stews, or dressings."
+      ],
+      "truco": "The math is easy: 1 cube is 1 tablespoon of juice. Two equal a large lime; three equal a lemon."
+    }
+  ],
+  "cantidad": {
+    "titulo": "How much lemon a day?",
+    "texto": "First, the name: in Mexico, Peru, Ecuador, and Colombia, \"limón\" usually means the green lime. In Argentina, Chile, and Spain, it's the yellow lemon. Both work here: measure the juice, not the fruit. There's no official dose.",
+    "filas": [
+      ["1 large lemon", "3 tablespoons of juice (45 ml)"],
+      ["1 seedless lime (Persian)", "2 tablespoons (30 ml)"],
+      ["1 small Key lime", "1 scant tablespoon (10 to 15 ml)"],
+      ["For a 10 fl oz glass (300 ml)", "½ lemon or 1 lime"],
+      ["Per day, for most people", "2 or 3 tablespoons, with food"],
+      ["If you've had kidney stones", "½ cup (120 ml) in 2 quarts of water, if your doctor agrees"]
+    ]
+  },
+  "evita": [
+    "If you have reflux, gastritis, or an ulcer: the acid may burn. Try a little, diluted and with food, or leave it out.",
+    "If you have sensitive teeth, worn enamel, or mouth sores: talk to your dentist before drinking it every day.",
+    "If you've had stones or have kidney disease: it helps some people; for others, whose urine is already low in acid, it can make things worse. A 24-hour urine test tells you which: ask your doctor.",
+    "If you have heart or kidney failure: your doctor decides how much fluid you can have. Don't start the 2-quart pitcher without an okay.",
+    "If you're allergic to citrus: don't use it, not even on your skin.",
+    "Keep taking your medicine and going to your checkups. Lemon is a food, and this guide doesn't replace your doctor."
+  ],
+  "errores": [
+    "Drinking it straight or sucking on lemons every day: the acid goes right to your teeth and stomach. Always add water and, better yet, have it with food.",
+    "Brushing right away: acid softens enamel and the brush wears it down more. Rinse with water and wait 1 hour.",
+    "Going out in the sun with juice on your skin: it can cause blisters and dark spots that last for months. Wash your hands and arms with soap and water first, and don't use it on your face to lighten it."
+  ],
+  "mito": {
+    "mito": "Lemon on an empty stomach makes your blood alkaline and cleanses your liver.",
+    "verdad": "Your lungs and kidneys control how acidic your blood is, not your breakfast. At most, lemon changes the acidity of your urine. And your liver does its job on its own: you help it more with less alcohol, less sugar, and a daily walk."
+  },
+  "fuentes": [
+    { "nombre": "Cleveland Clinic – Lemon water: what it does and doesn't do", "url": "https://health.clevelandclinic.org/benefits-of-lemon-water" },
+    { "nombre": "American Dental Association – Dietary acids and your teeth", "url": "https://www.mouthhealthy.org/all-topics-a-z/dietary-acids-and-your-teeth" },
+    { "nombre": "National Kidney Foundation – Six Easy Ways to Prevent Kidney Stones", "url": "https://www.kidney.org/kidney-topics/six-easy-ways-to-prevent-kidney-stones" },
+    { "nombre": "eClinicalMedicine – Lemon juice and repeat kidney stones, trial of 203 people", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8683665/" },
+    { "nombre": "Linus Pauling Institute – Iron: how vitamin C helps you absorb it", "url": "https://lpi.oregonstate.edu/mic/minerals/iron" },
+    { "nombre": "Cleveland Clinic – Margarita burn: citrus, sun, and your skin", "url": "https://health.clevelandclinic.org/margarita-burn" }
+  ],
+  "relacionadas": ["agua", "rinones", "jengibre"]
+}

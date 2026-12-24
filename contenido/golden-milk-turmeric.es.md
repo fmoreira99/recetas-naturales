@@ -17,5 +17,5 @@ pasos:
   - "Revuelve durante 5 minutos sin dejar que hierva."
   - "Apaga el fuego y añade la miel."
   - "Sirve en tu taza favorita."
-consejo: "La pizca de pimienta negra es el secreto. No te la saltes."
+consejo: "La pizca de pimienta puede ayudar a que la cúrcuma se absorba mejor, aunque los estudios no se ponen de acuerdo. Lo que sí conviene es la grasa de la leche. La miel no es para menores de 1 año."
 ---

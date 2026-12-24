@@ -1,0 +1,296 @@
+{
+  "id": "higado",
+  "slug": "higado",
+  "chip": "Hígado",
+  "emoji": "🥗",
+  "titulo": "¿El hígado graso mejora? Empieza por lo que bebes: 5 cambios y 8 recetas",
+  "entrada": "En muchos casos, sí: si te sobra peso, perder de 3 a 5 % ya puede bajar la grasa del hígado. Aquí va un cambio rico para embutidos, frituras, alcohol, pan blanco y refrescos.",
+  "descripcion": "Qué comer en lugar de embutidos, frituras, alcohol, pan blanco y bebidas azucaradas si te preocupa el hígado graso: 5 cambios y 8 recetas con medidas.",
+  "portada": ["¿HÍGADO GRASO?", "5 CAMBIOS RICOS"],
+  "fotoPortada": "Real appetizing food photography, one generous white ceramic bowl of fresh spinach salad with bright red strawberries, sliced paprika-crusted chicken breast and toasted walnuts as the single hero, dark navy blue background, soft warm side light, shallow depth of field, clean empty space above the bowl, no text, no logo, no people, no hands",
+  "respuestas": [
+    {
+      "p": "¿El hígado graso mejora?",
+      "r": "En muchos casos, sí. Si tienes sobrepeso, perder de 3 a 5 % de tu peso puede bajar la grasa del hígado; si ya hay inflamación, puede hacer falta de 7 a 10 %. Para alguien de 80 kg, la primera meta es bajar de 2,5 a 4 kg, poco a poco: adelgazar a toda prisa puede empeorarlo."
+    },
+    {
+      "p": "¿Por cuál de los 5 cambios empiezo?",
+      "r": "Por lo que bebes. En un estudio con más de 2600 personas, quienes tomaban al menos una bebida azucarada al día tenían cerca de 60 % más posibilidades de tener hígado graso (es una asociación, no una prueba). Cambia un refresco (gaseosa) al día por agua con gas y fruta, y sigue desde ahí."
+    },
+    {
+      "p": "¿El café es bueno para el hígado?",
+      "r": "Parece que sí, sin azúcar. En un estudio con casi 495 mil personas, quienes tomaban café tuvieron 21 % menos riesgo de enfermedad crónica del hígado, también con descafeinado. Es una asociación, no una prueba. Hasta 3 o 4 tazas al día es moderado para un adulto sano."
+    },
+    {
+      "p": "¿Sirven los jugos verdes?",
+      "r": "No como los venden. Tu hígado filtra la sangre todo el día y ningún jugo hace ese trabajo por él. Al colarlo pierdes casi toda la fibra y, con mucha espinaca o acelga cruda, sumas oxalatos: mala idea si haces cálculos de riñón. Mejor la verdura en el plato."
+    },
+    {
+      "p": "¿Qué dulce puedo comer?",
+      "r": "Fruta entera, yogur natural con fresas, o 1 o 2 cuadritos de chocolate amargo (70 % o más). Lo que más conviene bajar es el azúcar que se bebe y la repostería de todos los días. Más abajo tienes una corteza helada de yogur sin azúcar añadida."
+    },
+    {
+      "p": "¿Puedo tomar una copa de vez en cuando?",
+      "r": "Con hígado graso, lo más seguro es nada, salvo que tu médico diga otra cosa: el alcohol suma daño. Si bebes a diario, no lo cortes de golpe por tu cuenta, porque la abstinencia puede ser peligrosa. Pide ayuda para bajarlo con control."
+    }
+  ],
+  "recetas": [
+    {
+      "id": "pan-avena-sarten",
+      "nombre": "Pan de avena en sartén con aguacate",
+      "gancho": "En lugar de pan blanco: sin horno, sin amasar y dorado por fuera.",
+      "momento": "Desayuno",
+      "minutos": 25,
+      "porciones": "2 personas",
+      "ingredientes": [
+        "1 taza de avena en hojuelas (90 g)",
+        "1 huevo",
+        "½ taza de yogur natural sin azúcar (120 g)",
+        "1 cucharadita de polvo de hornear",
+        "¼ cucharadita de sal",
+        "1 cucharadita de aceite de oliva",
+        "1 cucharada de ajonjolí (sésamo)",
+        "½ aguacate (palta) y 1 tomate, en rodajas"
+      ],
+      "pasos": [
+        "Licúa la avena en seco hasta que parezca harina.",
+        "Mézclala con el huevo, el yogur, el polvo de hornear y la sal. Espera 5 minutos: la masa espesa.",
+        "Engrasa con el aceite una sartén antiadherente de 20 cm, reparte el ajonjolí y extiende la masa encima.",
+        "Tapa y cocina 6 minutos a fuego bajo. Dale la vuelta con ayuda de un plato y dora 4 minutos más, sin tapa.",
+        "Espera 5 minutos, corta en triángulos y sirve con el aguacate y el tomate."
+      ],
+      "truco": "Respeta los 5 minutos de reposo: la avena se hincha y el pan sube parejo. Lo que sobre, tuéstalo al día siguiente; queda todavía más crujiente.",
+      "cuidado": "Si eres celíaco, usa solo avena certificada sin gluten.",
+      "foto": "Real food photography, close-up of golden skillet oat flatbread cut into triangles with sesame seeds on the crust, topped with sliced avocado and tomato, dark wooden board, soft morning light, no text, no people"
+    },
+    {
+      "id": "cafe-olla-sin-piloncillo",
+      "nombre": "Café de olla con canela y naranja, sin azúcar",
+      "gancho": "La canela, el clavo y la naranja lo hacen oler dulce: el piloncillo (panela) casi no se extraña.",
+      "momento": "Media mañana",
+      "minutos": 15,
+      "porciones": "4 tazas",
+      "ingredientes": [
+        "4 tazas de agua (1 litro)",
+        "1 rama de canela",
+        "2 clavos de olor",
+        "1 tira de cáscara de naranja bien lavada",
+        "6 cucharadas de café molido (unos 35 g)",
+        "1 filtro de papel para café"
+      ],
+      "pasos": [
+        "Hierve el agua con la canela, los clavos y la cáscara de naranja, 8 minutos a fuego bajo.",
+        "Apaga el fuego, agrega el café, remueve una sola vez y tapa 5 minutos.",
+        "Pásalo por el filtro de papel, despacio, y sírvelo sin azúcar."
+      ],
+      "truco": "Usa filtro de papel, no solo colador: retiene unas grasas del café (diterpenos) que suben el colesterol malo.",
+      "cuidado": "Con arritmia, reflujo o insomnio, hazlo con descafeinado. En el embarazo, menos de 200 mg de cafeína al día: no más de 2 tazas pequeñas.",
+      "foto": "Real food photography, close-up of a rustic clay mug of black spiced coffee with steam, a cinnamon stick, two cloves and a curl of orange peel beside it, dark wooden table, warm morning side light, no text, no people"
+    },
+    {
+      "id": "coliflor-crujiente-horno",
+      "nombre": "Coliflor apanada (empanizada) al horno",
+      "gancho": "En lugar de frituras: bocados dorados que crujen, con salsa fría de yogur.",
+      "momento": "Almuerzo",
+      "minutos": 45,
+      "porciones": "4 personas",
+      "ingredientes": [
+        "1 coliflor mediana (unos 600 g en ramitos)",
+        "4 rebanadas de pan integral (120 g), bien tostadas",
+        "¼ taza de queso parmesano u otro queso seco, rallado (25 g)",
+        "1 cucharadita de pimentón dulce (paprika)",
+        "½ cucharadita de ajo en polvo",
+        "2 cucharadas de aceite de oliva",
+        "2 huevos",
+        "1 cucharada de mostaza",
+        "½ taza de yogur natural sin azúcar (120 g)",
+        "El jugo de ½ limón",
+        "2 cucharadas de perejil o cilantro picado",
+        "¼ cucharadita de sal"
+      ],
+      "pasos": [
+        "Calienta el horno a 220 °C (425 °F) con la bandeja adentro. Lava la coliflor, córtala en ramitos y sécalos muy bien.",
+        "Licúa el pan tostado hasta hacerlo migas. Mézclalas con el queso, el pimentón, el ajo y el aceite.",
+        "Bate los huevos con la mostaza. Pasa los ramitos por el huevo y después por las migas.",
+        "Pon papel de hornear en la bandeja caliente, reparte los ramitos y hornea 25 minutos. Dales la vuelta a la mitad del tiempo.",
+        "Mezcla el yogur con el limón, el perejil y la sal. Sirve la coliflor recién salida, con la salsa aparte."
+      ],
+      "truco": "Seca los ramitos y no los amontones: el agua se vuelve vapor, y el vapor ablanda la costra. Esa es la diferencia entre crujiente y aguado.",
+      "cuidado": "La coliflor puede dar gases: si te pasa, empieza con una porción pequeña.",
+      "foto": "Real food photography, close-up of golden crispy breaded cauliflower florets baked in the oven, piled on a dark ceramic plate, a small bowl of white yogurt and herb sauce beside them, lemon wedge, warm side light, no text, no people"
+    },
+    {
+      "id": "refresco-mango-limon-chile",
+      "nombre": "Refresco de mango con gas, limón y chile",
+      "gancho": "En lugar de gaseosa: burbujas, color y poco más de 1 cucharadita de azúcar por vaso, la de la fruta.",
+      "momento": "Con la comida",
+      "minutos": 5,
+      "porciones": "2 vasos",
+      "ingredientes": [
+        "½ taza de mango muy maduro en cubos (80 g), fresco o congelado",
+        "El jugo de 1 limón verde (lima)",
+        "2 tazas de agua con gas sin azúcar, bien fría (500 ml)",
+        "1 pizca de chile (ají) en polvo",
+        "Hielo al gusto"
+      ],
+      "pasos": [
+        "Licúa el mango con el limón y ¼ de taza de agua natural, hasta que quede un puré liso.",
+        "Reparte el puré en 2 vasos altos con hielo.",
+        "Completa con el agua con gas, despacio, y mezcla de abajo hacia arriba con una cuchara larga.",
+        "Termina con el chile en polvo y toma enseguida."
+      ],
+      "truco": "No metas el agua con gas en la licuadora: pierde las burbujas y puede levantar la tapa. Congela mango en cubos y tendrás refresco todo el año.",
+      "cuidado": "Si tienes reflujo, el gas y el limón pueden molestarte: hazlo con agua natural y la mitad del limón.",
+      "foto": "Real food photography, close-up of a tall glass of sparkling mango drink with bright orange pulp at the bottom, bubbles, ice cubes, a light sprinkle of chili powder and a lime wheel on the rim, dark navy background, crisp side light, no text, no people"
+    },
+    {
+      "id": "pechuga-lonchas",
+      "nombre": "Pechuga en lonchas, el jamón que haces tú",
+      "gancho": "En lugar de embutidos: pollo de verdad, con la sal que decides tú.",
+      "momento": "Para guardar",
+      "minutos": 40,
+      "porciones": "8 sándwiches",
+      "ingredientes": [
+        "2 pechugas de pollo sin piel ni hueso (500 a 600 g)",
+        "4 tazas de agua fría (1 litro)",
+        "1 cucharadita de sal",
+        "2 dientes de ajo aplastados",
+        "1 hoja de laurel",
+        "1 cucharada de aceite de oliva",
+        "1 cucharadita de pimentón dulce (paprika)",
+        "1 cucharadita de orégano seco",
+        "½ cucharadita de pimienta negra"
+      ],
+      "pasos": [
+        "Pon las pechugas en una olla con el agua fría, la sal, el ajo y el laurel.",
+        "Calienta a fuego medio. Cuando empiece a hervir, baja el fuego al mínimo y cocina 12 minutos.",
+        "Apaga, tapa y espera 10 minutos. Corta la parte más gruesa: no debe quedar nada rosado (74 °C o 165 °F por dentro). ¿Ves rosado? Hierve 5 minutos más.",
+        "Escúrrelas, sécalas y úntalas con el aceite, el pimentón, el orégano y la pimienta.",
+        "Refrigera 2 horas y corta en lonchas finas, en contra de la fibra."
+      ],
+      "truco": "Córtala bien fría y con cuchillo largo: caliente se deshace. Y no tires el caldo: con un puñado de fideos y una zanahoria ya es la cena.",
+      "cuidado": "Dura de 3 a 4 días en el refrigerador. Lo que no vayas a comer en ese tiempo, congélalo en porciones.",
+      "foto": "Real food photography, close-up of thinly sliced cold poached chicken breast with a paprika and oregano crust fanned out on a wooden board, a whole grain sandwich with lettuce and tomato beside it, dark green background, soft natural light, no text, no people"
+    },
+    {
+      "id": "ensalada-espinaca-fresas",
+      "nombre": "Ensalada de espinaca, fresas y pechuga",
+      "gancho": "Dulce, salada y crujiente: la cena que sale de la pechuga que ya tienes lista.",
+      "momento": "Cena",
+      "minutos": 15,
+      "porciones": "2 platos",
+      "ingredientes": [
+        "4 tazas de espinaca tierna, lavada y bien seca (120 g)",
+        "1 taza de fresas (frutillas) en cuartos (150 g)",
+        "1 taza de pechuga cocida, en tiras (150 g)",
+        "½ pepino en medias lunas",
+        "¼ taza de nueces o maní (cacahuate) sin sal (30 g)",
+        "2 cucharadas de aceite de oliva",
+        "1 cucharada de vinagre o jugo de limón",
+        "1 cucharadita de mostaza",
+        "1 pizca de sal y otra de pimienta"
+      ],
+      "pasos": [
+        "Tuesta las nueces en una sartén seca, 3 minutos, moviendo. Déjalas enfriar.",
+        "Aplasta 4 trozos de fresa con un tenedor y bátelos con el aceite, el vinagre, la mostaza, la sal y la pimienta.",
+        "Mezcla la espinaca y el pepino con la mitad de ese aderezo.",
+        "Pon encima las fresas, la pechuga y las nueces. Termina con el resto del aderezo y sirve enseguida."
+      ],
+      "truco": "La fresa aplastada es el secreto del aderezo: pone lo dulce y liga el aceite. Muchos aderezos de botella llevan azúcar; este, no.",
+      "cuidado": "Si tomas warfarina, no cambies de golpe cuánta espinaca comes: su vitamina K afecta la medicina.",
+      "foto": "Real food photography, close-up of a fresh baby spinach salad with bright red strawberry quarters, sliced chicken breast with paprika crust, cucumber half-moons and toasted walnuts, light glossy dressing, wide white ceramic bowl, dark navy background, natural side light, no text, no people"
+    },
+    {
+      "id": "corteza-yogur-fresas",
+      "nombre": "Corteza helada de yogur, fresas y nueces",
+      "gancho": "En lugar de pastel o helado: 10 minutos de trabajo, 3 horas de congelador y se parte con la mano.",
+      "momento": "Postre",
+      "minutos": 10,
+      "porciones": "12 trozos",
+      "ingredientes": [
+        "2 tazas de yogur griego natural sin azúcar (500 g)",
+        "1 plátano (banano) muy maduro, hecho puré",
+        "1 cucharadita de vainilla",
+        "1 taza de fresas (frutillas) picadas (150 g)",
+        "¼ taza de nueces picadas (30 g)",
+        "1 cucharada de cacao puro en polvo"
+      ],
+      "pasos": [
+        "Mezcla el yogur con el plátano y la vainilla.",
+        "Extiende la mezcla en una bandeja con papel de hornear, de 1 cm de alto (un rectángulo de unos 20 × 30 cm).",
+        "Reparte encima las fresas y las nueces, y espolvorea el cacao con un colador.",
+        "Congela 3 horas, hasta que esté dura. Rompe en 12 trozos y guárdalos en una bolsa, en el congelador, hasta 1 mes."
+      ],
+      "truco": "Seca las fresas con papel antes de ponerlas: el agua que sueltan se vuelve escarcha y la corteza pierde lo cremoso.",
+      "cuidado": "Sale muy dura del congelador: espera 5 minutos antes de morder, sobre todo si usas prótesis dental.",
+      "foto": "Real food photography, close-up of broken pieces of frozen yogurt bark with red strawberry bits, chopped walnuts and a light cocoa dusting, stacked on dark slate with a touch of frost, cool side light, no text, no people"
+    },
+    {
+      "id": "michelada-sin-cerveza",
+      "nombre": "Michelada sin cerveza, bien fría",
+      "gancho": "En lugar de la cerveza: tomate, limón, picante y burbujas en vaso escarchado.",
+      "momento": "Para brindar",
+      "minutos": 10,
+      "porciones": "2 vasos grandes",
+      "ingredientes": [
+        "3 tomates (jitomates) rojos muy maduros (unos 400 g)",
+        "El jugo de 2 limones verdes (limas)",
+        "1 cucharadita de salsa inglesa",
+        "Unas gotas de salsa picante (ají)",
+        "¼ cucharadita de pimienta negra",
+        "1 taza de agua con gas sin azúcar, bien fría (240 ml)",
+        "2 ramas de apio",
+        "1 cucharadita de chile (ají) en polvo, para el borde",
+        "Hielo al gusto"
+      ],
+      "pasos": [
+        "Licúa los tomates con el jugo de limón y cuela.",
+        "Agrega la salsa inglesa, la picante y la pimienta. Pruébala antes de ponerle sal: casi nunca hace falta.",
+        "Humedece con limón el borde de 2 vasos y pásalo por el chile en polvo.",
+        "Llena los vasos con hielo, sirve la mezcla hasta la mitad y completa con el agua con gas.",
+        "Revuelve con la rama de apio y déjala adentro: también se come."
+      ],
+      "truco": "Enfría los vasos 10 minutos en el congelador y usa tomate de verdad: el jugo de tomate de caja suele traer mucha sal.",
+      "cuidado": "Puede dar acidez si tienes reflujo. Y si estás dejando el alcohol y este sabor te antoja una cerveza, mejor el refresco de mango.",
+      "foto": "Real food photography, close-up of a tall frosty glass of red tomato and lime mocktail over ice with a chili powder rim, a celery stick and a lime wheel, water droplets on the glass, dark green background, crisp side light, no text, no people"
+    }
+  ],
+  "cantidad": {
+    "titulo": "Los 5 cambios, uno por uno",
+    "texto": "Empieza por uno y suma otro cada semana. Hasta el pan cuenta: en un ensayo de 12 semanas con 50 adultos con sobrepeso, quienes comieron trigo refinado terminaron con más grasa en el hígado que quienes comieron la misma cantidad de trigo integral.",
+    "filas": [
+      ["Embutidos", "Pechuga en lonchas, atún o huevo duro"],
+      ["Frituras", "Horno muy caliente y 2 cucharadas de aceite"],
+      ["Alcohol", "Michelada sin cerveza, o agua con gas y naranja"],
+      ["Pan blanco y dulces", "Pan de avena; fruta con yogur natural"],
+      ["Bebidas azucaradas", "Agua con gas y fruta; café sin azúcar"]
+    ]
+  },
+  "evita": [
+    "Esta guía es cocina de casa: no reemplaza a tu médico. Con hepatitis, cirrosis u otra enfermedad del hígado necesitas un plan propio, también para la sal y la proteína, y nada de ostras ni mariscos crudos: pueden darte una infección grave.",
+    "Si usas insulina o pastillas para la diabetes, avisa a tu médico antes de bajar el azúcar y las harinas: quizá tenga que ajustarte la dosis.",
+    "Cápsulas «para el hígado», cúrcuma concentrada y extracto de té verde: algunos suplementos se han asociado a daño del hígado. No los tomes sin consultarlo.",
+    "Si bebes alcohol todos los días, no lo dejes de golpe por tu cuenta. Temblores fuertes, confusión o convulsiones son una emergencia.",
+    "El hígado graso suele dar pocos síntomas o ninguno. Si tienes sobrepeso, diabetes o los triglicéridos altos, pregunta a tu médico si conviene revisarlo.",
+    "Piel u ojos amarillos, orina muy oscura, barriga hinchada, vómito con sangre o confusión: ve a urgencias. No esperes a ver si la dieta ayuda."
+  ],
+  "errores": [
+    "Bajar de peso a toda prisa: una dieta relámpago puede empeorar el hígado. Mejor alrededor de medio kilo por semana.",
+    "Cambiar el refresco por jugo de naranja: un vaso grande lleva el azúcar de 3 o 4 naranjas, pero no su fibra.",
+    "Comprar pan «integral» por el color: algunos solo van teñidos. Busca «harina integral» como primer ingrediente.",
+    "Freír en aceite de oliva y pensar que ya no cuenta: 1 cucharada tiene unas 120 calorías, igual que cualquier otro aceite."
+  ],
+  "mito": {
+    "mito": "Un jugo verde en ayunas limpia el hígado.",
+    "verdad": "Una revisión de 2015 no encontró estudios convincentes de que las dietas «detox» saquen toxinas del cuerpo: ese trabajo ya lo hace tu hígado. Lo que sí tiene respaldo suena menos bonito: menos alcohol, menos azúcar y bajar de peso poco a poco."
+  },
+  "fuentes": [
+    { "nombre": "NIDDK (NIH) – Tratamiento del hígado graso: cuánto peso ayuda", "url": "https://www.niddk.nih.gov/health-information/informacion-de-la-salud/enfermedades-higado/esteatohepatitis-no-alcoholica/tratamiento" },
+    { "nombre": "NIDDK (NIH) – Alimentación y nutrición para el hígado graso", "url": "https://www.niddk.nih.gov/health-information/informacion-de-la-salud/enfermedades-higado/esteatohepatitis-no-alcoholica/alimentos-dietas-nutricion" },
+    { "nombre": "Ensayo clínico, 2018 – Trigo integral o refinado y grasa en el hígado (en inglés)", "url": "https://pubmed.ncbi.nlm.nih.gov/30541093/" },
+    { "nombre": "Estudio de Framingham, 2015 – Bebidas azucaradas e hígado graso (en inglés)", "url": "https://pubmed.ncbi.nlm.nih.gov/26055949/" },
+    { "nombre": "Estudio del Biobanco del Reino Unido, 2021 – Café y enfermedad del hígado (en inglés)", "url": "https://pubmed.ncbi.nlm.nih.gov/34154561/" },
+    { "nombre": "NCCIH (NIH) – Dietas «detox» y limpiezas: qué se sabe (en inglés)", "url": "https://www.nccih.nih.gov/health/detoxes-and-cleanses-what-you-need-to-know" }
+  ],
+  "relacionadas": ["sin-azucar", "avena", "agua"]
+}

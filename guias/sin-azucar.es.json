@@ -1,0 +1,320 @@
+{
+  "id": "sin-azucar",
+  "slug": "sin-azucar",
+  "chip": "Sin azúcar",
+  "emoji": "🍓",
+  "titulo": "30 días sin azúcar (ni miel): 9 postres que endulza la fruta",
+  "entrada": "La miel y la panela también cuentan como azúcar; la fruta entera, no. Por eso estos 9 postres llevan mango, dátil y plátano maduro. Mira qué esperar y cómo pasar el antojo de la noche.",
+  "descripcion": "Qué pasa los primeros días sin azúcar, por qué la miel y la panela también cuentan, y 9 postres sin azúcar añadida, endulzados solo con fruta.",
+  "portada": ["30 DÍAS SIN AZÚCAR", "9 POSTRES CON FRUTA"],
+  "fotoPortada": "Real appetizing food photography, one glass bowl with creamy bright orange mango ice cream scoops as the single hero, a few fresh mango cubes and two strawberries beside it, light frost on the glass, dark navy blue background, soft side light, shallow depth of field, clean empty space above the bowl, no text, no logo, no people, no hands",
+  "respuestas": [
+    {
+      "p": "¿Qué pasa si dejo el azúcar 30 días?",
+      "r": "Los primeros días puede haber más antojo, dolor de cabeza y desgano, sobre todo si tomabas refrescos de cola, que además traen cafeína: así pasó en un estudio pequeño con jóvenes. El premio tarda: si sigues, hacia el tercer mes lo dulce puede saberte más dulce. ¿Te cuesta mucho? Baja poco a poco."
+    },
+    {
+      "p": "¿Puedo comer fruta?",
+      "r": "Sí, entera. La OMS no cuenta como azúcar libre la de la fruta fresca; la del jugo sí, aunque lo exprimas en casa. En estudios que siguieron a más de 187 mil personas, la fruta entera se asoció con menos diabetes tipo 2, y el jugo, con más."
+    },
+    {
+      "p": "¿La miel y la panela cuentan como azúcar?",
+      "r": "Sí. Para la OMS, la miel, los jarabes y el jugo son azúcares libres, y la panela (piloncillo, papelón, chancaca) es casi toda azúcar. El tope para un adulto es de 50 g al día en total, y mejor 25 g: unas 6 cucharaditas. Un solo refresco puede traer 10."
+    },
+    {
+      "p": "¿Qué hago con el antojo de la noche?",
+      "r": "Primero, cena de verdad: huevo, pescado o frijoles con verdura. Muchas veces el antojo es hambre. Después sírvete una porción y guarda el resto: 1 taza de chocolate espeso o 2 trufas de ciruela. Y acuéstate a tu hora: dormir poco da más ganas de dulce."
+    },
+    {
+      "p": "¿Y si tengo diabetes?",
+      "r": "Avisa a tu médico antes de empezar, sobre todo si usas insulina o pastillas: al comer menos azúcar, la glucosa puede bajar demasiado. Y ojo: «sin azúcar añadida» no es «sin carbohidratos». Más abajo tienes cuánto trae cada porción."
+    },
+    {
+      "p": "¿Necesito stevia u otro edulcorante?",
+      "r": "No para estas recetas. La OMS aconseja no usarlos para controlar el peso: es mejor que el gusto se acostumbre a menos dulce. Ese consejo no incluye a quien ya tiene diabetes; si es tu caso, decídelo con tu médico."
+    }
+  ],
+  "recetas": [
+    {
+      "id": "helado-mango-yogur",
+      "nombre": "Helado de mango y yogur, sin máquina",
+      "gancho": "Cremoso como de heladería, con mango, yogur y licuadora. El secreto es parar a tiempo.",
+      "momento": "Tarde de calor",
+      "minutos": 10,
+      "porciones": "4 copas",
+      "ingredientes": [
+        "3 tazas de mango muy maduro en cubos, congelado (450 g)",
+        "½ taza de yogur natural sin azúcar (120 g)",
+        "1 cucharada de jugo de limón",
+        "1 cucharadita de vainilla",
+        "1 pizca de sal"
+      ],
+      "pasos": [
+        "Saca el mango del congelador y espera 5 minutos.",
+        "Licúalo con el yogur, el limón, la vainilla y la sal, a golpes cortos. Entre golpe y golpe, apaga y baja la mezcla con una cuchara.",
+        "Apaga en cuanto esté cremoso y sirve enseguida. Si lo quieres en bolas, congélalo 1 hora más."
+      ],
+      "truco": "Congela los cubos separados, en una bandeja: en bloque traban la licuadora. Si se atora, agrega leche de a 1 cucharada; con más, te queda un batido.",
+      "foto": "Real food photography, close-up of scoops of creamy bright orange mango frozen yogurt in a small glass bowl, fresh mango cubes beside it, light frost, dark navy background, cool side light, no text, no people"
+    },
+    {
+      "id": "panque-zanahoria-platano",
+      "nombre": "Panqué (queque) de zanahoria y plátano",
+      "gancho": "Húmedo y sin una cucharada de azúcar: lo endulzan 2 plátanos y un puñado de pasas.",
+      "momento": "Desayuno",
+      "minutos": 65,
+      "porciones": "10 rebanadas",
+      "ingredientes": [
+        "2 plátanos (bananos) muy maduros (240 g sin cáscara)",
+        "½ taza de pasas (75 g), remojadas 10 minutos en agua caliente",
+        "2 huevos",
+        "⅓ taza de aceite suave (80 ml)",
+        "1 cucharadita de vainilla",
+        "1¾ tazas de harina integral (210 g)",
+        "2 cucharaditas de polvo de hornear",
+        "1 cucharadita de canela",
+        "¼ cucharadita de sal",
+        "1 taza de zanahoria rallada fina (110 g)",
+        "½ taza de nueces picadas (50 g)"
+      ],
+      "pasos": [
+        "Calienta el horno a 180 °C (350 °F) y forra con papel un molde de pan (unos 23 × 13 cm).",
+        "Escurre las pasas y licúalas con los plátanos, los huevos, el aceite y la vainilla.",
+        "Mezcla la harina, el polvo de hornear, la canela y la sal. Vierte el licuado y une con una cuchara, solo hasta que no veas harina.",
+        "Agrega la zanahoria y las nueces, y pasa la masa al molde.",
+        "Hornea de 45 a 50 minutos, hasta que un palillo salga limpio; si sale húmedo, dale 5 minutos más. Espera 20 minutos antes de sacarlo del molde."
+      ],
+      "truco": "Exprime la zanahoria rallada con la mano: el agua que suelta es la que deja crudo el centro. Congélalo en rebanadas y tuesta una cada mañana.",
+      "foto": "Real food photography, close-up of thick slices of moist carrot banana loaf with visible orange carrot shreds and walnuts, cinnamon stick beside it, wooden board, soft morning light, no text, no people"
+    },
+    {
+      "id": "chocolate-caliente-espeso",
+      "nombre": "Chocolate caliente espeso, sin azúcar añadida",
+      "gancho": "Medio plátano por taza lo endulza y lo espesa a la vez.",
+      "momento": "Antojo de la noche",
+      "minutos": 10,
+      "porciones": "2 tazas",
+      "ingredientes": [
+        "2 tazas de leche (480 ml)",
+        "1 plátano (banano) pequeño muy maduro (85 g sin cáscara)",
+        "2 cucharadas de cacao puro en polvo, sin azúcar (11 g)",
+        "1 rama de canela",
+        "½ cucharadita de vainilla",
+        "1 pizca de sal"
+      ],
+      "pasos": [
+        "Calienta la leche con la canela, 5 minutos a fuego bajo, sin que hierva.",
+        "Saca la canela y licúa la leche con el plátano, el cacao, la vainilla y la sal. Deja la tapa entreabierta y cúbrela con un paño: el vapor empuja.",
+        "Devuélvelo a la olla y calienta 2 minutos más, batiendo, hasta que haga espuma."
+      ],
+      "truco": "No te saltes la pizca de sal: baja lo amargo del cacao y hace que el plátano se sienta más dulce.",
+      "cuidado": "El cacao lleva algo de cafeína y puede dar acidez. Si duermes mal o tienes reflujo, tómalo por la tarde.",
+      "foto": "Real food photography, close-up of a ceramic mug of thick hot chocolate with foam on top, a cinnamon stick and a few banana slices beside it, dark wooden table, cozy warm evening light, no text, no people"
+    },
+    {
+      "id": "arroz-con-leche-pasas",
+      "nombre": "Arroz con leche endulzado con pasas",
+      "gancho": "La mitad de las pasas se licúa: ahí está escondido todo el dulce.",
+      "momento": "Merienda",
+      "minutos": 45,
+      "porciones": "6 tazones pequeños",
+      "ingredientes": [
+        "½ taza de pasas (75 g)",
+        "1½ tazas de agua (360 ml)",
+        "½ taza de arroz blanco (100 g)",
+        "1 rama de canela",
+        "1 tira de cáscara de limón",
+        "1 pizca de sal",
+        "4 tazas de leche (1 litro)",
+        "1 cucharadita de vainilla",
+        "Canela en polvo al gusto"
+      ],
+      "pasos": [
+        "Calienta ½ taza del agua y deja ahí las pasas en remojo.",
+        "Cocina el arroz en el resto del agua con la rama de canela, la cáscara de limón y la sal, 10 minutos a fuego bajo.",
+        "Agrega la leche y cocina 25 minutos a fuego bajo; remueve cada 3 o 4 minutos para que no se pegue. Queda caldoso: ¿lo quieres más espeso? Dale 15 minutos más.",
+        "Apaga y espera 5 minutos. Mientras, licúa la mitad de las pasas con toda su agua.",
+        "Mezcla ese puré, las pasas enteras y la vainilla. Saca la rama y la cáscara. Sirve tibio o frío, con canela en polvo. En el refrigerador dura 3 días."
+      ],
+      "truco": "Las pasas licuadas entran con el fuego apagado: son algo ácidas y, si hierven, pueden cortar la leche. Al enfriarse espesa más.",
+      "foto": "Real food photography, close-up of a small clay bowl of creamy rice pudding with plump raisins and ground cinnamon on top, a cinnamon stick beside it, dark wooden table, soft warm light, no text, no people"
+    },
+    {
+      "id": "brownies-frijol-datil",
+      "nombre": "Brownies de frijol negro y dátil",
+      "gancho": "Sírvelos primero y di el ingrediente después: casi nadie adivina el frijol.",
+      "momento": "Para invitar",
+      "minutos": 45,
+      "porciones": "12 cuadritos",
+      "ingredientes": [
+        "1¼ tazas de dátiles sin hueso (180 g), o de pasas",
+        "1½ tazas de frijoles negros (porotos, caraotas) cocidos sin sal y enjuagados (250 g)",
+        "2 huevos",
+        "3 cucharadas de aceite suave",
+        "1 cucharadita de vainilla",
+        "⅓ taza de cacao puro en polvo (30 g)",
+        "1 cucharadita de polvo de hornear",
+        "¼ cucharadita de sal",
+        "⅓ taza de nueces picadas (35 g)"
+      ],
+      "pasos": [
+        "Calienta el horno a 180 °C (350 °F). Cubre los dátiles con agua hirviendo 10 minutos; escúrrelos y guarda 3 cucharadas de esa agua.",
+        "Licúa los dátiles con el agua guardada, los huevos, el aceite y la vainilla. Agrega los frijoles y sigue hasta que no quede ni una piel.",
+        "Suma el cacao, el polvo de hornear y la sal, y licúa 10 segundos más.",
+        "Vierte en un molde de 20 × 20 cm con papel de hornear y reparte las nueces.",
+        "Hornea de 25 a 28 minutos, hasta que el centro ya no tiemble. Enfría 1 hora antes de cortar. En el refrigerador duran 4 días."
+      ],
+      "truco": "Enjuaga los frijoles hasta que el agua salga clara y no los juzgues calientes: el sabor a frijol se va al enfriarse. Al día siguiente están en su punto.",
+      "foto": "Real food photography, close-up of a stack of fudgy dark chocolate brownies with walnut pieces, moist crumb visible, two dates and a dusting of cocoa beside them, dark navy background, warm side light, no text, no people"
+    },
+    {
+      "id": "pan-frances-platano-fresas",
+      "nombre": "Pan francés de plátano con jarabe de fresas",
+      "gancho": "El jarabe sale solo: fresas, una sartén caliente y 3 minutos.",
+      "momento": "Cena dulce",
+      "minutos": 20,
+      "porciones": "4 rebanadas",
+      "ingredientes": [
+        "1 plátano (banano) muy maduro (100 g sin cáscara)",
+        "2 huevos",
+        "¼ taza de leche (60 ml)",
+        "½ cucharadita de canela",
+        "1 cucharadita de vainilla",
+        "4 rebanadas de pan integral del día anterior (120 g)",
+        "2 cucharaditas de mantequilla o aceite",
+        "1½ tazas de fresas (frutillas) en rodajas (225 g)"
+      ],
+      "pasos": [
+        "Licúa el plátano con los huevos, la leche, la canela y la vainilla.",
+        "Pon el pan en una fuente, báñalo con la mezcla y espera 2 minutos por lado, para que la absorba.",
+        "Derrite la mantequilla en una sartén y dora el pan a fuego medio-bajo, 4 minutos por lado.",
+        "Saca el pan. En la misma sartén cocina las fresas con 1 cucharada de agua, 3 minutos, aplastando unas cuantas, hasta que suelten un jarabe rojo.",
+        "Sirve el pan con las fresas y su jarabe encima."
+      ],
+      "truco": "No subas el fuego: el plátano dora muy rápido, y el pan se quema por fuera antes de cocinarse por dentro.",
+      "cuidado": "Muchos panes integrales llevan azúcar, jarabe o miel. Lee la etiqueta y elige uno que no los tenga.",
+      "foto": "Real food photography, close-up of golden banana French toast slices topped with warm sliced strawberries and glossy natural red strawberry syrup dripping down the side, dark plate, soft warm light, no text, no people"
+    },
+    {
+      "id": "gelatina-fresa-platano",
+      "nombre": "Gelatina cremosa de fresa, plátano y yogur",
+      "gancho": "Rosada de verdad, sin sobre de colores: la endulza el plátano. Hazla temprano: pide 4 horas de frío.",
+      "momento": "Para los nietos",
+      "minutos": 20,
+      "porciones": "4 copas",
+      "ingredientes": [
+        "1 sobre de gelatina sin sabor (grenetina) de 7 g",
+        "¼ taza de agua fría (60 ml)",
+        "1½ tazas de fresas (frutillas) muy maduras (225 g)",
+        "1 plátano (banano) maduro (100 g sin cáscara)",
+        "¾ taza de yogur natural sin azúcar (180 g)",
+        "1 cucharadita de vainilla"
+      ],
+      "pasos": [
+        "Espolvorea la gelatina sobre el agua fría y espera 5 minutos, hasta que parezca una esponja.",
+        "Caliéntala a baño maría 1 o 2 minutos, moviendo, hasta que quede líquida. No debe hervir.",
+        "Licúa las fresas, el plátano, el yogur y la vainilla. Sin parar la licuadora, agrega la gelatina en un hilo.",
+        "Reparte en 4 copas, tapa y refrigera 4 horas. Dura 2 días."
+      ],
+      "truco": "Usa la fruta y el yogur a temperatura ambiente: si están helados, la gelatina se hace hilos. Y nunca con piña, papaya ni kiwi crudos: su enzima no la deja cuajar.",
+      "foto": "Real food photography, close-up of a clear glass cup of creamy natural pink strawberry gelatin dessert with sliced strawberries on top, smooth texture, light background with soft shadows, bright daylight, no text, no people"
+    },
+    {
+      "id": "crocante-manzana-avena",
+      "nombre": "Crocante de manzana con avena y nuez",
+      "gancho": "Cubierta dorada sin harina ni azúcar: el plátano maduro pega la avena.",
+      "momento": "Postre del domingo",
+      "minutos": 55,
+      "porciones": "6 tazones pequeños",
+      "ingredientes": [
+        "4 manzanas rojas en láminas, con cáscara (650 g)",
+        "2 cucharadas de pasas (20 g)",
+        "1 cucharada de jugo de limón",
+        "1 cucharadita de canela",
+        "¼ taza de agua (60 ml)",
+        "1 taza de avena en hojuelas (90 g)",
+        "½ taza de nueces picadas (50 g)",
+        "½ plátano (banano) muy maduro, hecho puré (60 g)",
+        "2 cucharadas de mantequilla derretida o aceite",
+        "1 pizca de sal"
+      ],
+      "pasos": [
+        "Calienta el horno a 190 °C (375 °F).",
+        "Mezcla la manzana, las pasas, el limón, la mitad de la canela y el agua en una fuente mediana. Tapa con papel aluminio y hornea 20 minutos.",
+        "Une con los dedos la avena, las nueces, el plátano, la mantequilla, la sal y el resto de la canela, hasta formar grumos.",
+        "Destapa la manzana, reparte los grumos encima y hornea 20 minutos más, hasta que se doren.",
+        "Espera 10 minutos: el jugo espesa y la cubierta termina de endurecer. En el refrigerador dura 3 días."
+      ],
+      "truco": "Tapa la manzana al principio: suelta su jugo y forma almíbar sola. Si pones la cubierta desde el inicio, se quema antes de que la fruta esté blanda.",
+      "cuidado": "Lleva nueces. Si eres celíaco, usa solo avena certificada sin gluten.",
+      "foto": "Real food photography, close-up of a baked apple crisp in a dark ceramic dish, golden oat and walnut clusters on top, soft apple slices with syrupy juices, a spoon lifting a portion, warm side light, no text, no people"
+    },
+    {
+      "id": "trufas-ciruela-cacao",
+      "nombre": "Trufas de ciruela pasa y cacao",
+      "gancho": "Sin horno: por dentro quedan suaves como el relleno de un bombón.",
+      "momento": "Para guardar",
+      "minutos": 35,
+      "porciones": "16 trufas",
+      "ingredientes": [
+        "1 taza de ciruelas pasas sin hueso (170 g)",
+        "½ taza de maní (cacahuate) tostado sin sal (70 g)",
+        "¼ taza de avena en hojuelas (25 g)",
+        "4 cucharadas de cacao puro en polvo (22 g)",
+        "1 cucharadita de vainilla",
+        "1 cucharadita de ralladura de naranja",
+        "1 pizca de sal"
+      ],
+      "pasos": [
+        "Remoja las ciruelas en agua caliente 5 minutos y sécalas muy bien con papel.",
+        "Licúa el maní con la avena hasta que parezca arena gruesa.",
+        "Pica las ciruelas hasta hacerlas pasta. Amásala con el maní, 3 cucharadas del cacao, la vainilla, la ralladura y la sal.",
+        "Refrigera 15 minutos. Forma 16 bolitas y pásalas por el cacao que quedó.",
+        "Guárdalas en un frasco, en el refrigerador, hasta 10 días."
+      ],
+      "truco": "Mójate las manos para formar las bolitas y no se pegarán. Si la masa queda blanda, agrega avena de a 1 cucharada; con más cacao amarga.",
+      "cuidado": "Con 2 al día basta: la ciruela ayuda a ir al baño y, en exceso, suelta el estómago. Llevan maní.",
+      "foto": "Real food photography, close-up of round dark chocolate prune truffles dusted with cocoa powder in an open glass jar, one cut in half showing a fudgy center, dark green background, soft side light, no text, no people"
+    }
+  ],
+  "cantidad": {
+    "titulo": "Cuánto es una porción y qué trae",
+    "texto": "Sin azúcar añadida no quiere decir sin límite: licuada o seca, la fruta concentra su dulce. Quédate en una porción al día. Estos son los carbohidratos totales aproximados de cada una, calculados con las tablas del USDA; cambian un poco con el tamaño de tu fruta.",
+    "filas": [
+      ["Gelatina", "1 copa: 12 g"],
+      ["Helado o brownie", "1 copa o 1 cuadrito: 18 g"],
+      ["Trufas", "2 piezas: 19 g"],
+      ["Pan francés o chocolate espeso", "1 rebanada o 1 taza: 24 g"],
+      ["Panqué de zanahoria", "1 rebanada: 29 g"],
+      ["Arroz con leche o crocante", "1 tazón pequeño: 31 g"]
+    ]
+  },
+  "evita": [
+    "Si usas insulina o pastillas para la diabetes, habla con tu médico antes de empezar: quizá haya que ajustar la dosis. No la cambies por tu cuenta.",
+    "Si tu glucosa baja de 70 mg/dL, el reto se suspende: toma ½ taza de jugo o 1 cucharada de azúcar, espera 15 minutos y mide otra vez. Si la persona se desmaya o no puede tragar, no le des nada por la boca: llama a emergencias.",
+    "Enfermedad del riñón: el plátano, el dátil, la ciruela, el cacao y el frijol traen potasio. Tu médico o nutricionista te dice cuáles puedes y cuánto.",
+    "Embarazo, niños o personas mayores con bajo peso: nada de dietas estrictas. Aquí se quita el azúcar añadida, no la comida.",
+    "Si has tenido un trastorno de la alimentación, un reto de 30 días puede hacerte daño. Háblalo antes con quien te trata.",
+    "Esta guía es cocina de casa: no reemplaza a tu médico ni a tu nutricionista."
+  ],
+  "errores": [
+    "Cambiar el azúcar por miel, panela o jugo: para tu cuerpo sigue siendo azúcar.",
+    "Buscar solo la palabra «azúcar» en la etiqueta: también se llama jarabe de maíz, dextrosa, maltosa, agave o jugo concentrado.",
+    "Usar fruta verde y culpar a la receta: endulzan el plátano con manchas negras y el mango que ya huele a mango.",
+    "Saltarte comidas para «ahorrar»: a las 9 de la noche el antojo gana.",
+    "Comer el doble porque es «sin azúcar»: 2 rebanadas de panqué ya suman más de 50 g de carbohidratos."
+  ],
+  "mito": {
+    "mito": "En 30 días se te quitan las ganas de dulce.",
+    "verdad": "No hay fecha fija. En un estudio pequeño con adultos sanos que bajaron el azúcar, el primer mes no hubo diferencia; al tercero, el mismo pudín les sabía cerca de 40 % más dulce que a los demás. Treinta días son un buen arranque: lo que cambia el gusto es seguir."
+  },
+  "fuentes": [
+    { "nombre": "OMS – Alimentación sana: azúcares libres, fruta y edulcorantes", "url": "https://www.who.int/es/news-room/fact-sheets/detail/healthy-diet" },
+    { "nombre": "Asociación Americana de la Diabetes – Fruta y carbohidratos", "url": "https://diabetes.org/es/alimentos-nutricion/leer-etiquetas-de-alimentos/fruta" },
+    { "nombre": "CDC – Qué hacer si baja el azúcar en la sangre", "url": "https://www.cdc.gov/diabetes/es/treatment/tratamiento-de-los-niveles-bajos-de-azucar-en-la-sangre-hipoglucemia.html" },
+    { "nombre": "Appetite, 2019 – Tres días sin bebidas azucaradas (en inglés)", "url": "https://pubmed.ncbi.nlm.nih.gov/30385262/" },
+    { "nombre": "Am J Clin Nutr, 2016 – Menos azúcar y cómo cambia el gusto (en inglés)", "url": "https://pubmed.ncbi.nlm.nih.gov/26607941/" },
+    { "nombre": "BMJ, 2013 – Fruta entera, jugo y diabetes tipo 2 (en inglés)", "url": "https://pubmed.ncbi.nlm.nih.gov/23990623/" }
+  ],
+  "relacionadas": ["avena", "higado", "energia"]
+}

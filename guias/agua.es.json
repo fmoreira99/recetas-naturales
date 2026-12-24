@@ -1,0 +1,265 @@
+{
+  "id": "agua",
+  "slug": "agua",
+  "chip": "Agua con fruta",
+  "emoji": "💧",
+  "titulo": "¿Agua tibia o fría al levantarte? 8 aguas de fruta sin azúcar añadida",
+  "entrada": "La temperatura importa menos de lo que te dijeron. Aquí está lo que sí cuenta, cuántos vasos tomar y 8 aguas de fruta para la mañana, el almuerzo y la tarde.",
+  "descripcion": "Agua tibia o fría en ayunas, cuántos vasos al día, cuánto dura el agua con fruta y 8 recetas sin azúcar añadida: pepino, jamaica, melón, sandía y más.",
+  "portada": ["¿TIBIA O FRÍA?", "8 AGUAS DE FRUTA"],
+  "fotoPortada": "Real appetizing food photography, one tall clear glass pitcher of cold water filled with thin slices of orange, lemon and cucumber, fresh mint leaves and ice cubes, fine condensation on the glass, soft morning light from the side making the water glow, dark navy blue background, crisp bright natural colors, shallow depth of field, clean empty space above, no text, no labels, no people, no hands",
+  "respuestas": [
+    {
+      "p": "¿Es mejor tibia o fría?",
+      "r": "La que más te guste. Para hidratarte da igual, y hay muy poca evidencia a favor de una o de otra. La tibia se siente más suave con el estómago vacío y a algunas personas las ayuda a ir al baño. La fría refresca más cuando hace calor."
+    },
+    {
+      "p": "¿Tomarla en ayunas hace algo especial?",
+      "r": "No hay pruebas de un efecto especial por la hora. Lo que ganas es el hábito: pasaste la noche sin beber y empiezas el día con uno o dos vasos ya tomados. Tampoco hace falta esperar para desayunar."
+    },
+    {
+      "p": "¿Cuántos vasos al día?",
+      "r": "Como guía, unos 9 vasos de 240 ml para las mujeres y 13 para los hombres, contando todas las bebidas, no solo el agua. Con calor o ejercicio, más. Después de los 60 la sed avisa menos: no la esperes para tomar."
+    },
+    {
+      "p": "¿Cuánto dura el agua con fruta en el refrigerador?",
+      "r": "Hasta 3 días en jarra limpia y tapada, si sacas la fruta antes de las 24 horas. Fuera del refrigerador (nevera, heladera), 4 horas como máximo. Si hace burbujas, huele a fermento o cambió de sabor, tírala."
+    },
+    {
+      "p": "¿Se puede tomar demasiada agua?",
+      "r": "Sí, aunque es raro. Más de un litro en una hora ya es mucho: puede bajar el sodio de la sangre y dar náusea, dolor de cabeza y confusión. Repártela en el día. Con insuficiencia cardíaca, cirrosis o enfermedad renal, el límite lo pone tu médico."
+    },
+    {
+      "p": "¿Puedo tomar mis pastillas con agua de fruta?",
+      "r": "Mejor con agua sola. La de la tiroides (levotiroxina) se toma en ayunas, con un vaso de agua, de 30 a 60 minutos antes del desayuno. Y la toronja (pomelo) cambia el efecto de varias medicinas para el colesterol y la presión."
+    }
+  ],
+  "recetas": [
+    {
+      "id": "agua-tibia-naranja-jengibre",
+      "nombre": "Agua tibia de naranja y jengibre",
+      "gancho": "Para quien no puede con el agua fría recién levantado: suave, con aroma y nada empalagosa.",
+      "momento": "Al levantarte",
+      "minutos": 10,
+      "porciones": "2 tazas",
+      "ingredientes": [
+        "2 tazas (480 ml) de agua potable",
+        "1 naranja",
+        "4 rodajas finas de jengibre (kion) fresco"
+      ],
+      "pasos": [
+        "Lava la naranja, saca 2 tiras de cáscara sin la parte blanca y exprime el jugo.",
+        "Hierve 1 taza del agua con el jengibre y la cáscara, 5 minutos a fuego bajo, y cuela.",
+        "Agrega la otra taza, a temperatura ambiente: queda tibia al instante y no te quemas.",
+        "Suma el jugo de naranja y tómala a sorbos."
+      ],
+      "truco": "El jugo va al final, fuera del fuego. Hervido pierde lo fresco y amarga; así sabe a naranja recién cortada.",
+      "cuidado": "Tibia, nunca hirviendo. Si tomas anticoagulantes o estás embarazada, pregunta antes por el jengibre.",
+      "foto": "Real food photography, close-up of a clear glass mug of pale golden warm water with a curl of orange peel and thin ginger slices, gentle steam, half an orange beside it, soft early morning light, dark navy background, no text, no people"
+    },
+    {
+      "id": "agua-ciruelas-pasas",
+      "nombre": "Agua de ciruelas pasas para ir al baño",
+      "gancho": "La dejas lista de noche. En un estudio, las ciruelas pasas ayudaron más que la fibra en polvo.",
+      "momento": "De noche a mañana",
+      "minutos": 5,
+      "porciones": "1 vaso",
+      "ingredientes": [
+        "5 ciruelas pasas sin semilla (unos 45 g)",
+        "1 vaso (240 ml) de agua",
+        "1 rodaja de naranja con cáscara, bien lavada"
+      ],
+      "pasos": [
+        "Enjuaga las ciruelas y ponlas en un vaso con el agua y la naranja.",
+        "Tapa y deja toda la noche en el refrigerador (nevera).",
+        "Por la mañana saca la naranja, tómate el agua y cómete las ciruelas."
+      ],
+      "truco": "No tires la fruta: la fibra está en la ciruela, no en el agua. En el estudio comían 50 g dos veces al día, el doble que aquí.",
+      "cuidado": "La primera semana, usa solo 2 o 3: muchas de golpe dan gases o diarrea. Con diabetes o enfermedad renal, consulta la cantidad.",
+      "foto": "Real food photography, close-up of a short clear glass with plump soaked prunes in amber tinted water and one orange slice, a small dish of dried prunes beside it, soft morning side light, dark green background, no text, no people"
+    },
+    {
+      "id": "agua-pepino-limon-hierbabuena",
+      "nombre": "Agua de pepino, limón y hierbabuena",
+      "gancho": "La clásica, con el detalle que casi nadie cuida: sacar el limón a tiempo.",
+      "momento": "Media mañana",
+      "minutos": 5,
+      "porciones": "4 vasos",
+      "ingredientes": [
+        "1 litro de agua fría",
+        "½ pepino en rodajas finas",
+        "1 limón en rodajas finas",
+        "10 hojas de hierbabuena (menta)"
+      ],
+      "pasos": [
+        "Frota el pepino y el limón bajo el chorro de agua antes de cortarlos: la cáscara va adentro.",
+        "Aplasta la hierbabuena entre las manos, solo hasta que suelte olor.",
+        "Junta todo en una jarra con tapa y cubre con el agua.",
+        "Enfría 2 horas en el refrigerador.",
+        "Saca el limón a las 4 horas y el resto antes de las 24."
+      ],
+      "truco": "Lo blanco de la cáscara del limón es lo que amarga. Si la quieres para todo el día, pon las rodajas ya peladas.",
+      "foto": "Real food photography, close-up of a tall glass of ice water with thin translucent cucumber ribbons, lemon slices and fresh mint leaves, condensation droplets, bright clean daylight, deep green background, no text, no people"
+    },
+    {
+      "id": "agua-manzana-canela-fria",
+      "nombre": "Agua fría de manzana y canela",
+      "gancho": "Se hace sola mientras duermes: la manzana deja un dulzor suave y la canela, olor a postre.",
+      "momento": "Con el desayuno",
+      "minutos": 15,
+      "porciones": "4 vasos",
+      "ingredientes": [
+        "1 manzana roja",
+        "1 rama de canela",
+        "4 tazas (1 litro) de agua",
+        "1 cucharadita de jugo de limón"
+      ],
+      "pasos": [
+        "Parte la canela en dos, cúbrela con 1 taza de agua caliente y espera 10 minutos.",
+        "Lava la manzana, quítale las semillas y córtala en láminas finas.",
+        "Junta en una jarra la canela con su agua, la manzana, el limón y 3 tazas de agua fría.",
+        "Tapa y deja toda la noche en el refrigerador.",
+        "Cuela y sirve bien fría."
+      ],
+      "truco": "Pica las láminas de manzana que quedan y échalas en la avena del desayuno: ya vienen perfumadas de canela.",
+      "cuidado": "Con una rama basta. Si tienes enfermedad del hígado, no tomes canela a diario sin preguntar: la más común trae cumarina.",
+      "foto": "Real food photography, close-up of a glass jar of cold water with thin red apple slices and a cinnamon stick floating, pale rosy amber color, condensation on the glass, a whole red apple beside it, soft side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "agua-melon-semillas",
+      "nombre": "Agua de melón con sus semillas, tipo horchata",
+      "gancho": "Con las semillas que siempre tiras sale una bebida cremosa, sin leche ni azúcar añadida.",
+      "momento": "Merienda",
+      "minutos": 10,
+      "porciones": "4 vasos",
+      "ingredientes": [
+        "Las semillas y hebras de 1 melón maduro",
+        "2 tazas (300 g) de ese melón, en cubos",
+        "3 tazas (720 ml) de agua fría",
+        "1 cucharada de jugo de limón",
+        "½ cucharadita de vainilla"
+      ],
+      "pasos": [
+        "Cepilla el melón entero bajo el chorro de agua, antes de cortarlo.",
+        "Saca las semillas con sus hebras y licúalas con 2 tazas de agua, 1 minuto.",
+        "Cuela con un colador fino y aprieta bien con una cuchara.",
+        "Devuelve ese líquido a la licuadora. Agrega el melón, el limón y la vainilla, y licúa 30 segundos.",
+        "Suma la última taza de agua y sirve con hielo."
+      ],
+      "truco": "Cuela las semillas antes de poner la pulpa, no después: así queda cremosa y no arenosa. Con un melón bien maduro no pide azúcar.",
+      "cuidado": "El melón cortado se daña rápido: tómala el mismo día y no la dejes más de 2 horas fuera del refrigerador. Con enfermedad renal, pregunta antes: trae bastante potasio.",
+      "foto": "Real food photography, close-up of a tall glass of creamy pale orange cantaloupe seed horchata with ice, a halved ripe cantaloupe showing its seeds beside it, light condensation, soft warm side light, dark green background, no text, no people"
+    },
+    {
+      "id": "agua-jamaica-naranja",
+      "nombre": "Agua de jamaica con naranja, sin azúcar añadida",
+      "gancho": "El secreto para no echarle azúcar: poca flor, reposo corto y jugo de naranja.",
+      "momento": "Con el almuerzo",
+      "minutos": 20,
+      "porciones": "5 vasos",
+      "ingredientes": [
+        "¼ de taza (10 g) de flor de jamaica seca (hibisco)",
+        "4 tazas (1 litro) de agua",
+        "Jugo de 2 naranjas",
+        "10 cubos de hielo"
+      ],
+      "pasos": [
+        "Enjuaga la flor en un colador.",
+        "Hierve 2 tazas de agua, apaga el fuego y agrega la flor.",
+        "Tapa, deja reposar 8 minutos y cuela.",
+        "Suma 2 tazas de agua fría y el jugo de naranja.",
+        "Sirve con hielo."
+      ],
+      "truco": "No hiervas la flor: suelta más ácido y entonces sí te pide azúcar. Con agua recién hervida y reposo, basta.",
+      "cuidado": "La jamaica puede bajar la presión. Si tomas medicina para la presión o diuréticos, consulta antes. En el embarazo, mejor evítala: falta información sobre su seguridad.",
+      "foto": "Real food photography, close-up of a tall glass of deep ruby red hibiscus water with ice and an orange slice on the rim, dried hibiscus flowers scattered beside it, light shining through the red drink, dark navy background, no text, no people"
+    },
+    {
+      "id": "agua-sandia-albahaca",
+      "nombre": "Agua de sandía, limón y albahaca",
+      "gancho": "Ni una cucharadita de azúcar añadida: lo dulce ya viene en la sandía.",
+      "momento": "Tarde de calor",
+      "minutos": 10,
+      "porciones": "4 vasos",
+      "ingredientes": [
+        "3 tazas (450 g) de sandía (patilla) en cubos",
+        "2 tazas (480 ml) de agua fría",
+        "2 cucharadas de jugo de limón",
+        "6 hojas de albahaca"
+      ],
+      "pasos": [
+        "Lava la sandía por fuera antes de cortarla y quita las semillas.",
+        "Licúa la sandía con 1 taza de agua, 20 segundos.",
+        "Cuélala solo si te molesta la pulpa.",
+        "Mezcla con la otra taza de agua, el limón y la albahaca partida con las manos.",
+        "Sirve con hielo y tómala el mismo día."
+      ],
+      "truco": "Congela unos cubos de sandía desde la noche anterior y úsalos como hielo: enfrían sin aguar el sabor.",
+      "cuidado": "Trae el azúcar natural de la fruta. Con diabetes, un vaso pequeño, con comida, y mira cómo responde tu glucosa.",
+      "foto": "Real food photography, close-up of a glass of bright pink watermelon water with frozen watermelon cubes as ice and a small basil leaf on top, lime wedge beside it, fresh summer side light, dark green background, no text, no people"
+    },
+    {
+      "id": "agua-gas-cubitos-fresa",
+      "nombre": "Agua con gas y cubitos de fresa",
+      "gancho": "Para cuando se antoja un refresco (gaseosa, soda): tres cubitos, burbujas y nada de azúcar añadida.",
+      "momento": "Para el congelador",
+      "minutos": 10,
+      "porciones": "14 cubitos",
+      "ingredientes": [
+        "1 taza (150 g) de fresas (frutillas)",
+        "½ taza (120 ml) de agua",
+        "1 cucharada de jugo de limón",
+        "1 vaso de agua con gas bien fría por cada 3 cubitos"
+      ],
+      "pasos": [
+        "Lava las fresas y quítales las hojas.",
+        "Licúalas con el agua y el limón, 30 segundos.",
+        "Reparte en una bandeja de hielo y congela toda la noche.",
+        "Pasa los cubitos a una bolsa sin aire. Úsalos antes de 3 meses.",
+        "Pon 3 en un vaso, llena con agua con gas y espera 3 minutos."
+      ],
+      "truco": "Sirve igual con mango o maracuyá (parchita) bien maduros: usa la fruta que esté barata esa semana.",
+      "foto": "Real food photography, close-up of a clear glass of sparkling water with three frosty red strawberry ice cubes melting pink swirls, tiny bubbles, a few fresh strawberries beside it, crisp side light, dark navy background, no text, no people"
+    }
+  ],
+  "cantidad": {
+    "titulo": "¿Cuánta agua al día?",
+    "texto": "Uno o dos vasos al levantarte son un buen comienzo, pero lo que cuenta es la suma del día. Cerca de una quinta parte del agua te llega en la comida, sobre todo en frutas y verduras. Las cifras son una guía, no una meta: tu tamaño, el calor y lo que te mueves las cambian.",
+    "filas": [
+      ["Al levantarte", "1 o 2 vasos, a sorbos"],
+      ["Mujeres, en todo el día", "Unos 9 vasos de 240 ml, con todas las bebidas"],
+      ["Hombres, en todo el día", "Unos 13 vasos de 240 ml, con todas las bebidas"],
+      ["Máximo en una hora", "1 litro"],
+      ["Las licuadas (melón y sandía)", "1 o 2 vasos: cada uno trae de 6 a 7 g de azúcar de la fruta"],
+      ["Con corazón, hígado o riñón enfermo", "La cantidad que te dio tu médico"]
+    ]
+  },
+  "evita": [
+    "Si tienes insuficiencia cardíaca, cirrosis o enfermedad renal: el agua también tiene límite, aunque sea solo agua con fruta. Respeta el que te dieron.",
+    "Si tomas medicina para la presión, diuréticos o anticoagulantes: pregunta antes de tomar jamaica o jengibre seguido. En el embarazo, deja la jamaica y consulta por el jengibre.",
+    "Si tomas medicinas para el colesterol, la presión o el ritmo del corazón: no le pongas toronja (pomelo) al agua sin consultar. La FDA avisa que choca con varias.",
+    "Si tienes reflujo o gastritis: el limón y la naranja en ayunas pueden arder, y la hierbabuena también da reflujo a algunas personas. Empieza con la de manzana sin limón, o con agua de pepino solo.",
+    "Si tienes los dientes sensibles: el ácido gasta el esmalte. Usa popote (sorbete, pitillo), enjuágate con agua y espera una hora para cepillarte.",
+    "Esta guía no reemplaza a tu médico. Y si tienes sed todo el día y orinas mucho más de lo normal, no lo tapes con agua: pide un examen de azúcar."
+  ],
+  "errores": [
+    "Dejar la fruta varios días en la jarra: amarga y se echa a perder. Sácala antes de las 24 horas.",
+    "Rellenar la jarra con agua nueva sobre la fruta vieja: lava todo y empieza de cero.",
+    "No lavar la cáscara porque «no se come»: va dentro del agua y suelta lo que traiga encima.",
+    "Esperar a tener sed cuando ya pasaste los 60: con la edad, la sed avisa tarde. Deja un vaso a la vista.",
+    "Tomarte un litro de golpe para cumplir: repártelo en la mañana."
+  ],
+  "mito": {
+    "mito": "El agua tibia en ayunas desintoxica el cuerpo y derrite la grasa.",
+    "verdad": "Ninguna temperatura hace eso. De filtrar la sangre se encargan el hígado y los riñones, a toda hora. Lo que sí hace el agua es ayudar contra el estreñimiento. Y si la tomas en lugar del refresco, te ahorras de 7 a 10 cucharaditas de azúcar por lata."
+  },
+  "fuentes": [
+    { "nombre": "Harvard T.H. Chan, The Nutrition Source – Water (en inglés)", "url": "https://nutritionsource.hsph.harvard.edu/water/" },
+    { "nombre": "UVA Health – Warm Water in the Morning: Is It Healthier? (en inglés)", "url": "https://uvahealth.com/healthy-balance/warm-water-healthier-myths-facts/" },
+    { "nombre": "Cleveland Clinic – Water Intoxication (en inglés)", "url": "https://my.clevelandclinic.org/health/diseases/water-intoxication" },
+    { "nombre": "Iowa State University Extension – Is Your Fruit-Infused Water Safe? (en inglés)", "url": "https://blogs.extension.iastate.edu/wellness/2019/01/15/is-your-fruit-infused-water-safe/" },
+    { "nombre": "FDA – Grapefruit Juice and Some Drugs Don't Mix (en inglés)", "url": "https://www.fda.gov/consumers/consumer-updates/grapefruit-juice-and-some-drugs-dont-mix" },
+    { "nombre": "PubMed – Ciruelas pasas y psyllium contra el estreñimiento, ensayo clínico (2011, en inglés)", "url": "https://pubmed.ncbi.nlm.nih.gov/21323688/" }
+  ],
+  "relacionadas": ["limon", "digestion", "energia"]
+}

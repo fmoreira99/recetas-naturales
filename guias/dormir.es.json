@@ -1,0 +1,288 @@
+{
+  "id": "dormir",
+  "slug": "dormir",
+  "chip": "Dormir",
+  "emoji": "🌙",
+  "titulo": "¿Magnesio o melatonina? La respuesta, y 8 bebidas y cenas para dormir mejor",
+  "entrada": "Ninguno de los dos hace todo lo que promete la caja. Mira qué encontró la ciencia, a qué hora cenar, y elige entre 8 bebidas y cenas ligeras para probar esta noche.",
+  "descripcion": "Magnesio o melatonina, manzanilla, leche tibia, vino, café y hora de la cena: qué ayuda a dormir y qué no, con 8 bebidas y cenas ligeras fáciles.",
+  "portada": ["¿MAGNESIO O", "MELATONINA?"],
+  "fotoPortada": "Real appetizing food photography, a steaming cup of golden chamomile tea with dried chamomile flowers scattered around it and a small bowl of oats with banana slices beside it, calm night mood, soft blue moonlight from one side and a warm lamp glow from the other, dark navy blue background, shallow depth of field, clean empty space above, no text, no labels, no people, no hands",
+  "respuestas": [
+    {
+      "p": "¿Magnesio o melatonina?",
+      "r": "Ninguno es apuesta segura. La melatonina puede ayudar con el cambio de horario de un viaje, pero dos guías médicas de EE. UU. no la recomiendan para el insomnio crónico. El magnesio en pastilla tiene pocos estudios, pequeños y de baja calidad. Empieza por la cena, el horario y el magnesio de la comida."
+    },
+    {
+      "p": "¿La manzanilla funciona?",
+      "r": "Quizá un poco. Una revisión de 10 estudios con 772 personas encontró mejor calidad del sueño y menos despertares, pero no más horas dormidas. Una taza una hora antes es segura para la mayoría. No la tomes si eres alérgico a la ambrosía o a las margaritas."
+    },
+    {
+      "p": "¿A qué hora conviene cenar?",
+      "r": "Unas 3 horas antes de acostarte, sobre todo si tienes reflujo. Si duermes a las 10, cena a las 7. ¿Te da hambre después? Algo pequeño: medio plátano (banana), un yogur o una taza de leche. Acostarte con hambre tampoco ayuda."
+    },
+    {
+      "p": "¿Una copa de vino ayuda a dormir?",
+      "r": "No. Te duerme más rápido, pero rompe la segunda mitad de la noche: te despiertas más y descansas peor. Los estudios lo vieron con cualquier cantidad. Y nunca la juntes con pastillas para dormir o para la ansiedad: la mezcla puede frenar la respiración."
+    },
+    {
+      "p": "Leche tibia: ¿verdad o costumbre?",
+      "r": "Algo de las dos. Una revisión de 14 estudios encontró que los lácteos, dentro de una dieta equilibrada, podrían ayudar a dormir mejor, aunque los resultados son mezclados. El resto lo hace la rutina: algo tibio, sin pantalla y a la misma hora."
+    },
+    {
+      "p": "¿Hasta qué hora puedo tomar café?",
+      "r": "Hasta unas 9 horas antes de dormir, según una revisión de 24 estudios. Si te acuestas a las 10 de la noche, el último café va a la 1 de la tarde. El té negro, el té verde, el mate, la cola y el chocolate oscuro también traen cafeína."
+    }
+  ],
+  "recetas": [
+    {
+      "id": "horchata-pepitas",
+      "nombre": "Horchata de pepitas de calabaza",
+      "gancho": "Más de 100 mg de magnesio por vaso, sin pastilla. El secreto es no colarla.",
+      "momento": "Merienda",
+      "minutos": 25,
+      "porciones": "3 vasos",
+      "ingredientes": [
+        "½ taza (65 g) de pepitas de calabaza (zapallo) peladas, sin sal",
+        "2 cucharadas de pasas",
+        "1 raja (rama) de canela",
+        "1 taza (240 ml) de agua caliente",
+        "2 tazas (480 ml) de agua fría",
+        "½ cucharadita de vainilla",
+        "1 taza de hielo"
+      ],
+      "pasos": [
+        "Tuesta las pepitas en una sartén seca, a fuego medio, unos 3 minutos, hasta que empiecen a saltar.",
+        "Ponlas con las pasas y la canela en el agua caliente. Tapa y espera 15 minutos.",
+        "Saca la canela y licúa lo demás, con su agua, 1 minuto a máxima velocidad. Sujeta la tapa con un paño: el vapor empuja.",
+        "Agrega el agua fría y la vainilla y licúa 20 segundos más.",
+        "Sirve con hielo, sin colar. En el refrigerador dura 2 días."
+      ],
+      "truco": "Se asienta, y es normal: agítala antes de servir. Si te molesta la textura, licúa más tiempo en vez de colar.",
+      "cuidado": "Con enfermedad renal, consulta antes: el riñón débil no saca bien el magnesio ni el potasio.",
+      "foto": "Real food photography, close-up of a tall glass of creamy pale green pumpkin seed horchata with ice and a dusting of cinnamon, a small bowl of toasted green pumpkin seeds beside it, soft evening side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "crema-calabaza-dorada",
+      "nombre": "Crema de calabaza dorada, sin crema",
+      "gancho": "Dorar la calabaza antes de echar el agua la vuelve dulce. Lo cremoso lo pone el yogur.",
+      "momento": "Cena",
+      "minutos": 35,
+      "porciones": "4 platos",
+      "ingredientes": [
+        "600 g de calabaza (zapallo, ahuyama) pelada, en cubos",
+        "1 cebolla picada",
+        "1 cucharada de aceite",
+        "2½ tazas (600 ml) de agua caliente",
+        "¼ cucharadita de sal",
+        "1 pizca de nuez moscada",
+        "4 cucharadas de yogur natural",
+        "2 cucharadas de pepitas de calabaza tostadas, sin sal (opcional)"
+      ],
+      "pasos": [
+        "Calienta el aceite en una olla ancha y dora la calabaza 8 minutos a fuego medio-alto, casi sin moverla.",
+        "Baja el fuego, agrega la cebolla y cocina 4 minutos.",
+        "Echa el agua, la sal y la nuez moscada. Tapa y cocina 15 minutos, hasta que la calabaza se deshaga.",
+        "Deja entibiar 5 minutos. Licúa por partes, con el vaso a la mitad, la tapa entreabierta y un paño encima. ¿Muy espesa? Suma un poco de agua caliente.",
+        "Sirve tibia, con 1 cucharada de yogur y unas pepitas en cada plato."
+      ],
+      "truco": "No raspes la calabaza apenas se pegue: deja que tome color. Lo dorado del fondo se suelta con el agua y es puro sabor.",
+      "cuidado": "Guárdala sin el yogur: dura 3 días en el refrigerador, o congélala en porciones.",
+      "foto": "Real food photography, close-up of a bowl of thick golden-orange pumpkin soup with a swirl of white yogurt and toasted pumpkin seeds, gentle steam, warm lamp light, dark navy night background, no text, no people"
+    },
+    {
+      "id": "manzanilla-manzana-copa",
+      "nombre": "Manzanilla con manzana, en taza o en copa",
+      "gancho": "Servida fría parece vino blanco, pero esta copa no te parte la noche en dos.",
+      "momento": "En lugar del vino",
+      "minutos": 25,
+      "porciones": "3 tazas",
+      "ingredientes": [
+        "3½ tazas (840 ml) de agua",
+        "1 manzana en láminas finas, con cáscara",
+        "1 tira de cáscara de limón, sin lo blanco",
+        "3 cucharadas de flores secas de manzanilla, o 3 sobres",
+        "1 cucharada de jugo de limón",
+        "1 taza (240 ml) de agua con gas, solo para la copa fría"
+      ],
+      "pasos": [
+        "Pon a hervir el agua con la manzana y la cáscara de limón. Baja el fuego, tapa y cocina 10 minutos.",
+        "Apaga, agrega la manzanilla, tapa y espera 6 minutos.",
+        "Cuela y agrega el jugo de limón.",
+        "En taza: tómala caliente, una hora antes de acostarte.",
+        "En copa: enfríala 1 hora en el refrigerador (dura 2 días). Sirve media copa con hielo y láminas de manzana, y completa con el agua con gas."
+      ],
+      "truco": "La flor entra con el fuego apagado y sale a los 6 minutos. Hervida o con más tiempo amarga, y entonces sí te pide azúcar.",
+      "cuidado": "No es para alérgicos a la ambrosía o las margaritas. Con warfarina, sedantes, embarazo o lactancia, pregunta antes.",
+      "foto": "Real food photography, close-up of a steaming glass cup of golden chamomile tea with thin apple slices and a few dried chamomile flowers, a stemmed glass of the same drink served cold with ice behind it, warm lamp light, dark navy night background, no text, no people"
+    },
+    {
+      "id": "revuelto-calabacin-huevo",
+      "nombre": "Revuelto de calabacín con huevo",
+      "gancho": "El revuelto de zapallitos de las casas argentinas: 15 minutos, una sartén y nada pesado.",
+      "momento": "Cena rápida",
+      "minutos": 15,
+      "porciones": "2 personas",
+      "ingredientes": [
+        "2 calabacines (calabacitas, zapallitos) medianos, en cubitos",
+        "½ cebolla picada",
+        "1 cucharada de aceite",
+        "3 huevos",
+        "½ cucharadita de orégano seco",
+        "1 pizca de nuez moscada",
+        "2 cucharadas de queso fresco pasteurizado, desmenuzado",
+        "2 tortillas de maíz o rebanadas de pan"
+      ],
+      "pasos": [
+        "Cocina la cebolla en el aceite 3 minutos, a fuego medio.",
+        "Sube el fuego, agrega el calabacín y cocina de 6 a 7 minutos, sin tapar, hasta que se dore y la sartén quede seca.",
+        "Baja el fuego y echa los huevos batidos con el orégano y la nuez moscada.",
+        "Mueve despacio unos 2 minutos, hasta que cuajen. Suma el queso y déjalo 1 minuto más, hasta que todo humee.",
+        "Sírvelo con la tortilla o el pan bien tostados."
+      ],
+      "truco": "No tapes la sartén ni le pongas sal al calabacín: suelta agua y el huevo queda nadando. La sal ya la trae el queso.",
+      "cuidado": "Si estás embarazada, tienes más de 65 años o las defensas bajas, come el queso fresco siempre bien caliente: frío puede traer listeria.",
+      "foto": "Real food photography, close-up of soft scrambled eggs with golden zucchini cubes, onion and crumbled white cheese in a small black skillet, toasted bread beside it, warm lamp light, dark navy night background, no text, no people"
+    },
+    {
+      "id": "leche-tibia-canela-naranja",
+      "nombre": "Leche tibia con canela, naranja y vainilla",
+      "gancho": "Sabe a arroz con leche, pero se toma en taza y no lleva azúcar.",
+      "momento": "Antes de dormir",
+      "minutos": 10,
+      "porciones": "1 taza",
+      "ingredientes": [
+        "1 taza (240 ml) de leche",
+        "1 raja (rama) pequeña de canela",
+        "1 tira de cáscara de naranja, sin la parte blanca",
+        "¼ cucharadita de vainilla"
+      ],
+      "pasos": [
+        "Pon la leche, la canela y la naranja en una olla pequeña, a fuego bajo.",
+        "Caliéntala de 6 a 7 minutos sin que hierva, moviendo de vez en cuando.",
+        "Apaga, tapa y espera 3 minutos.",
+        "Cuela, agrega la vainilla y tómala a sorbos, de media hora a una hora antes de acostarte."
+      ],
+      "truco": "Apaga cuando salga vapor y veas burbujitas en la orilla. Si hierve, hace nata y se pierde el perfume de la naranja.",
+      "cuidado": "¿La leche te inflama? Usa deslactosada: además sabe más dulce. Si tienes reflujo, tómala con la cena, no al acostarte.",
+      "foto": "Real food photography, close-up of a ceramic mug of warm milk with a small cinnamon stick, a curl of orange peel and gentle steam, warm lamp glow and soft blue night light, dark navy background, no text, no people"
+    },
+    {
+      "id": "frasco-avena-cenas",
+      "nombre": "Frasco de avena lista para 6 cenas",
+      "gancho": "Tu propia avena instantánea, sin azúcar: de noche solo calientas la leche y esperas 3 minutos.",
+      "momento": "Para guardar",
+      "minutos": 15,
+      "porciones": "1 frasco (6 tazones)",
+      "ingredientes": [
+        "3 tazas (270 g) de avena en hojuelas",
+        "⅓ taza (45 g) de pepitas de calabaza (zapallo), sin sal",
+        "⅓ taza (50 g) de pasas",
+        "2 cucharaditas de canela",
+        "1 taza (240 ml) de leche por tazón",
+        "½ plátano (banana, guineo) maduro por tazón"
+      ],
+      "pasos": [
+        "Tuesta la avena y las pepitas en una sartén grande, a fuego medio, de 5 a 6 minutos, removiendo, hasta que huelan a galleta. Deja enfriar.",
+        "Muele la mitad en la licuadora hasta que parezca harina gruesa. Eso es lo que la hace instantánea.",
+        "Mezcla todo con las pasas y la canela y guárdalo en un frasco seco con tapa. Dura 1 mes.",
+        "Para cenar: pon ½ taza de la mezcla en un tazón, agrega la leche muy caliente, revuelve, tapa y espera 3 minutos.",
+        "Aplasta adentro un trozo del plátano y pon el resto encima, en rodajas."
+      ],
+      "truco": "Agita el frasco antes de servirte: la parte molida se va al fondo. Y el plátano aplastado en caliente hace el trabajo del azúcar.",
+      "cuidado": "Si eres celíaco, usa avena certificada sin gluten. Con diabetes, mide la ½ taza: a ojo es fácil servirse el doble.",
+      "foto": "Real food photography, close-up of a small bowl of creamy warm oatmeal with banana slices, pumpkin seeds and cinnamon, a glass jar of dry toasted oat mix behind it, gentle steam, warm lamp glow and soft blue night light, dark navy background, no text, no labels, no people"
+    },
+    {
+      "id": "ensalada-tibia-lechuga-pollo",
+      "nombre": "Ensalada tibia de lechuga, papa y pollo",
+      "gancho": "El té de lechuga promete mucho y demuestra poco. En el plato sí cumple: cena ligera en 15 minutos.",
+      "momento": "Cena ligera",
+      "minutos": 15,
+      "porciones": "2 personas",
+      "ingredientes": [
+        "4 tazas de lechuga en trozos",
+        "1 papa mediana ya cocida, en cubos",
+        "1 taza de pollo ya cocido, desmenuzado",
+        "½ aguacate (palta) en cubos",
+        "½ pepino en rodajas",
+        "2 cucharadas de aceite",
+        "1 cucharada de jugo de limón",
+        "½ cucharadita de orégano seco",
+        "1 pizca de sal"
+      ],
+      "pasos": [
+        "Lava la lechuga y sécala muy bien: si queda mojada, el aderezo resbala.",
+        "Dora la papa 5 minutos en una sartén con la mitad del aceite. Agrega el pollo y caliéntalo 2 minutos.",
+        "Mezcla el resto del aceite con el limón, el orégano y la sal.",
+        "Revuelve la lechuga y el pepino con el aderezo. Pon encima la papa y el pollo tibios y el aguacate."
+      ],
+      "truco": "Cocina papa y pollo de más al mediodía y guárdalos en el refrigerador. En la noche solo armas el plato, y por fin cenas temprano.",
+      "cuidado": "Si tomas warfarina, no cambies de golpe la cantidad de lechuga y aguacate: tienen vitamina K. Con enfermedad renal, el aguacate suma potasio.",
+      "foto": "Real food photography, close-up of a warm salad with crisp green lettuce, golden potato cubes, shredded chicken, avocado and cucumber, light dressing, warm lamp light, dark navy night background, no text, no people"
+    },
+    {
+      "id": "kiwi-yogur-avena",
+      "nombre": "Kiwi con yogur y avena tostada",
+      "gancho": "24 personas comieron 2 kiwis cada noche y durmieron mejor. Estudio pequeño, prueba fácil.",
+      "momento": "Una hora antes",
+      "minutos": 8,
+      "porciones": "1 copa",
+      "ingredientes": [
+        "2 kiwis maduros",
+        "½ taza (120 g) de yogur natural sin azúcar",
+        "2 cucharadas de avena en hojuelas",
+        "¼ cucharadita de canela"
+      ],
+      "pasos": [
+        "Tuesta la avena con la canela en una sartén seca, de 3 a 4 minutos, hasta que huela a galleta. Deja enfriar.",
+        "Pela los kiwis y córtalos en cubos.",
+        "Pon el yogur en un vaso, encima el kiwi y al final la avena.",
+        "Cómelo enseguida, más o menos una hora antes de acostarte."
+      ],
+      "truco": "Arma la copa justo antes de comer. El kiwi crudo tiene una enzima que amarga el yogur si lo dejas esperando.",
+      "cuidado": "No es para alérgicos al kiwi o al látex. Si eres celíaco, usa avena certificada sin gluten.",
+      "foto": "Real food photography, close-up of a small glass with thick white yogurt, bright green kiwi cubes and golden toasted oats with cinnamon, half a kiwi beside it, warm lamp light, dark navy night background, no text, no people"
+    }
+  ],
+  "cantidad": {
+    "titulo": "¿Cuánto y a qué hora?",
+    "texto": "El magnesio se cuenta en todo el día: de 310 a 320 mg para mujeres y de 400 a 420 mg para hombres, y la comida sola puede cubrirlo. Un puñado de pepitas (30 g) ya da unos 150 mg. En las bebidas, una taza basta: tres te levantan al baño.",
+    "filas": [
+      ["Último café", "Unas 9 horas antes de dormir"],
+      ["Cena", "Unas 3 horas antes"],
+      ["Infusión o leche tibia", "1 taza, una hora antes"],
+      ["Magnesio en pastilla", "No más de 350 mg al día, salvo que tu médico indique otra cosa"],
+      ["Vino y otro alcohol", "Nada, si lo tomas para dormir"],
+      ["Sueño de un adulto", "De 7 a 9 horas"]
+    ]
+  },
+  "evita": [
+    "Si tomas sedantes o pastillas para dormir, la ansiedad o las convulsiones: no sumes melatonina, valeriana, toronjil ni mucha manzanilla sin preguntar. Se puede juntar demasiado sueño.",
+    "Embarazo y lactancia: no hay datos suficientes sobre la melatonina, y de la manzanilla se sabe poco. Consulta antes de tomarlas.",
+    "Con enfermedad renal: nada de pastillas de magnesio sin permiso. El riñón débil no lo saca bien y se acumula.",
+    "Si tomas warfarina u otro anticoagulante, o tienes epilepsia: habla con tu médico antes de usar melatonina o tomar manzanilla a diario.",
+    "Si usas insulina o pastillas para la diabetes: cenar menos o más temprano puede bajarte el azúcar en la noche. Avisa a tu médico antes de cambiar.",
+    "Esta guía no reemplaza a tu médico. Pide cita si roncas y te falta el aire, o si duermes mal 3 noches por semana desde hace más de 3 meses. Y no dejes de golpe tus pastillas para dormir."
+  ],
+  "errores": [
+    "Confiar en el número de la caja. Un análisis de 2017 revisó 31 suplementos de melatonina y la mayoría no traía la cantidad que decía la etiqueta.",
+    "Cenar pesado y acostarte enseguida. Si hoy cenas a las 9, adelanta media hora cada semana.",
+    "Tomarte tres tazas de té en la cama. El líquido te despierta de madrugada: una taza, una hora antes.",
+    "Culpar solo al café y seguir con mate, té verde o cola por la tarde.",
+    "Quedarte dando vueltas. Si en 20 minutos no te duermes, levántate, haz algo tranquilo con poca luz y vuelve cuando tengas sueño."
+  ],
+  "mito": {
+    "mito": "El agua de lechuga te hace dormir.",
+    "verdad": "No está probado. Los ensayos pequeños que salieron bien usaron semilla de lechuga, en cápsulas o jarabe, no las hojas hervidas. El agua no hace daño, pero rinde más comerte la lechuga en la cena. Para el insomnio largo, lo primero que recomiendan las guías no se toma: es una terapia para cambiar hábitos y pensamientos (TCC-I)."
+  },
+  "fuentes": [
+    { "nombre": "NCCIH (NIH) – Sleep Disorders and Complementary Health Approaches (en inglés)", "url": "https://www.nccih.nih.gov/health/sleep-disorders-and-complementary-health-approaches" },
+    { "nombre": "Harvard T.H. Chan, The Nutrition Source – Magnesium (en inglés)", "url": "https://nutritionsource.hsph.harvard.edu/magnesium/" },
+    { "nombre": "NIDDK (NIH) – Alimentación, dieta y nutrición para el RGE y la ERGE (reflujo)", "url": "https://www.niddk.nih.gov/health-information/informacion-de-la-salud/enfermedades-digestivas/reflujo-gastrico-rge-enfermedad-por-reflujo-gastroesofagico-erge-adultos/alimentacion-dieta-nutricion" },
+    { "nombre": "PubMed – Manzanilla y sueño, revisión de 10 estudios (2024, en inglés)", "url": "https://pubmed.ncbi.nlm.nih.gov/39106912/" },
+    { "nombre": "PubMed – El alcohol y el sueño, revisión (2013, en inglés)", "url": "https://pubmed.ncbi.nlm.nih.gov/23347102/" },
+    { "nombre": "PubMed – Cafeína y sueño, revisión de 24 estudios (2023, en inglés)", "url": "https://pubmed.ncbi.nlm.nih.gov/36870101/" }
+  ],
+  "relacionadas": ["avena", "digestion", "manzanilla"]
+}

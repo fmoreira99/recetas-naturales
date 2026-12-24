@@ -1,0 +1,288 @@
+{
+  "id": "te-verde",
+  "slug": "te-verde",
+  "chip": "Té verde",
+  "emoji": "🍵",
+  "titulo": "Té verde: 8 recetas y los 2 momentos en que es mejor no tomarlo",
+  "entrada": "Uno le quita hierro a tu comida y el otro te quita el sueño. Aquí están su mejor hora, el truco para que no amargue y 8 recetas, del té frío con uvas al pollo.",
+  "descripcion": "Cuándo no tomar té verde, cuántas tazas al día, si quita el sueño, por qué sale amargo y 8 recetas: frío con uvas, latte, batido, pollo y postre.",
+  "portada": ["¿CUÁNDO MEJOR NO?", "8 RECETAS"],
+  "fotoPortada": "Real appetizing food photography, one clear glass cup of pale golden green tea with a thin strip of lemon peel floating in it, light rising steam, a few dried green tea leaves on a dark wooden surface, soft side light making the tea glow, deep dark green background, shallow depth of field, clean empty space above, crisp natural colors, no text, no labels, no people, no hands",
+  "respuestas": [
+    {
+      "p": "¿En qué momentos es mejor no tomarlo?",
+      "r": "Con la comida y en las 6 horas antes de dormir. Con la comida le quita parte del hierro a los frijoles (porotos), las lentejas y las verduras; de noche, su cafeína puede quitarte el sueño. Su mejor lugar está entre comidas: a media mañana y a media tarde, antes de las 4."
+    },
+    {
+      "p": "¿Cuántas tazas al día?",
+      "r": "De 2 a 3 van bien para la mayoría de los adultos. Cada taza de 240 ml trae unos 25 mg de cafeína, y el límite general es de 400 mg al día, sumando también café, gaseosas (refrescos) y bebidas energéticas. En el embarazo o la lactancia, que tu médico te diga cuántas."
+    },
+    {
+      "p": "¿Por qué no con la comida?",
+      "r": "Porque tiene sustancias que atrapan el hierro. En un estudio con 12 mujeres, tomar té (era negro) con la comida redujo 37 % el hierro que absorbieron; una hora después, 18 %. Espera al menos 1 hora, y con más razón si tienes anemia. Exprimir limón en el plato ayuda a compensar."
+    },
+    {
+      "p": "¿Quita el sueño?",
+      "r": "Puede, por la cafeína, aunque trae mucha menos que el café. Lo prudente es tomar la última taza unas 6 horas antes de acostarte: si duermes a las 10, antes de las 4 de la tarde. Con los años se nota más. Si te cuesta dormir, déjalo solo para la mañana."
+    },
+    {
+      "p": "¿Por qué me sale amargo?",
+      "r": "Por agua hirviendo o por demasiados minutos. Usa agua a unos 80 °C y cuenta 3 minutos. ¿Sin termómetro? Mezcla ¾ de taza de agua recién hervida con ¼ de taza de agua sin calentar. Saca la bolsita cuando toque y no la exprimas."
+    },
+    {
+      "p": "¿Con leche pierde?",
+      "r": "Quizá un poco. En algunas pruebas la leche le bajó parte de la fuerza antioxidante, y la descremada más que la entera; otras no lo vieron. Harvard dice que, con un chorrito de leche, puede seguir siendo una bebida saludable. Cuida más el azúcar que la leche."
+    }
+  ],
+  "recetas": [
+    {
+      "id": "te-verde-sin-amargor",
+      "nombre": "Té verde que no amarga, sin termómetro",
+      "gancho": "El arreglo es un chorro de agua sin calentar. Con eso sale suave y no pide azúcar.",
+      "momento": "Media mañana",
+      "minutos": 10,
+      "porciones": "1 taza",
+      "ingredientes": [
+        "¼ de taza (60 ml) de agua potable sin calentar",
+        "¾ de taza (180 ml) de agua recién hervida",
+        "1 bolsita de té verde (2 g), o 1 cucharadita en hojas",
+        "1 tira de cáscara de limón, sin la parte blanca"
+      ],
+      "pasos": [
+        "Pon en la taza el agua sin calentar y después la recién hervida: la mezcla queda cerca de 80 °C.",
+        "Mete la bolsita y la cáscara de limón. Cuenta 3 minutos con el reloj.",
+        "Saca la bolsita sin exprimirla.",
+        "Deja que se entibie unos minutos y tómalo sin prisa."
+      ],
+      "truco": "¿Vives en altura, como en Bogotá, Quito, La Paz o Ciudad de México? Ahí el agua hierve cerca de los 90 °C: te basta un chorrito de agua sin calentar.",
+      "cuidado": "No lo tomes casi hirviendo: las bebidas a más de 65 °C, tomadas seguido, se asocian con cáncer de esófago.",
+      "foto": "Real food photography, close-up of a clear glass cup of pale golden green tea with a strip of lemon peel, a tea bag resting on a small saucer beside it, soft steam, calm morning side light, dark green background, no text, no people"
+    },
+    {
+      "id": "te-verde-frio-uvas",
+      "nombre": "Té verde en frío con uvas congeladas",
+      "gancho": "Las uvas hacen de hielo: enfrían, no aguan nada y al final te las comes.",
+      "momento": "Tarde de calor",
+      "minutos": 5,
+      "porciones": "4 vasos",
+      "ingredientes": [
+        "4 bolsitas de té verde (8 g)",
+        "4 tazas (1 litro) de agua potable fría",
+        "1 taza (150 g) de uvas sin semilla",
+        "8 hojas de hierbabuena o menta",
+        "½ limón en rodajas"
+      ],
+      "pasos": [
+        "La noche anterior, lava las uvas, sécalas y ponlas en el congelador.",
+        "Pon las bolsitas, la hierbabuena y el agua en una jarra. Tapa y deja en el refrigerador (nevera, heladera) de 6 a 8 horas.",
+        "Saca las bolsitas y agrega el limón.",
+        "Sirve con un puñado de uvas congeladas en cada vaso. La jarra dura 2 días en frío."
+      ],
+      "truco": "En agua fría el té suelta menos amargor y también menos cafeína. Por eso sale tan suave que no necesita azúcar.",
+      "cuidado": "Siempre dentro del refrigerador, nunca al sol: el agua tibia es buen lugar para las bacterias. Si hay niños pequeños, dales solo las uvas, sin té y partidas a lo largo: enteras pueden atragantarlos.",
+      "foto": "Real food photography, close-up of a tall clear glass of pale green iced tea filled with frosted frozen green and red grapes, mint leaves and a lemon slice, heavy condensation, bright summer side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "pollo-en-te-verde",
+      "nombre": "Pechuga jugosa cocida en té verde",
+      "gancho": "La pechuga que no queda seca, ni siquiera fría al día siguiente.",
+      "momento": "Almuerzo",
+      "minutos": 45,
+      "porciones": "4 porciones",
+      "ingredientes": [
+        "2 pechugas de pollo sin hueso (500 g)",
+        "4 tazas (1 litro) de agua",
+        "3 bolsitas de té verde",
+        "3 rodajas de jengibre (kion)",
+        "2 dientes de ajo aplastados",
+        "1 tallo de cebollín (cebolla de verdeo)",
+        "1½ cucharaditas de sal",
+        "1 cucharada de salsa de soya (sillao) baja en sal",
+        "1 cucharada de aceite de oliva",
+        "½ limón"
+      ],
+      "pasos": [
+        "Hierve el agua con el jengibre, el ajo, el cebollín y la sal, 5 minutos. Apaga y espera 2 minutos.",
+        "Mete las bolsitas de té 3 minutos y sácalas.",
+        "Pon las pechugas en ese caldo, bien cubiertas. Tapa y cocina a fuego bajo de 15 a 18 minutos: el agua debe temblar, no hervir fuerte.",
+        "Apaga, deja la tapa puesta y espera 10 minutos: el pollo termina de hacerse dentro del caldo.",
+        "Corta la parte más gruesa: sin rosado y con el jugo claro (74 °C si tienes termómetro). Si le falta, vuelve al fuego 3 minutos.",
+        "Rebana y baña con la soya, el aceite y el jugo de limón mezclados."
+      ],
+      "truco": "Ese descanso dentro del caldo es lo que la deja jugosa. Desmenuzada dura 3 días en el refrigerador, lista para ensaladas, tacos o arepas.",
+      "cuidado": "El caldo no se toma. Así el té da sabor, casi no llega al plato y no choca con el hierro de tu almuerzo.",
+      "foto": "Real food photography, close-up of thick juicy slices of poached chicken breast on a dark plate, glossy light soy lemon dressing, chopped green scallion and thin ginger shreds on top, a cup of pale green tea blurred behind, soft side light, dark green background, no text, no people"
+    },
+    {
+      "id": "latte-te-verde-canela",
+      "nombre": "Latte de té verde con canela y espuma",
+      "gancho": "La espuma sale de agitar un frasco. No hace falta ninguna máquina.",
+      "momento": "Antes de las 4 p. m.",
+      "minutos": 10,
+      "porciones": "1 taza grande",
+      "ingredientes": [
+        "2 bolsitas de té verde",
+        "½ taza (120 ml) de agua caliente, sin que hierva (80 °C)",
+        "¾ de taza (180 ml) de leche entera o de avena",
+        "¼ de cucharadita de canela",
+        "1 cucharadita de azúcar o panela (piloncillo), si la necesitas"
+      ],
+      "pasos": [
+        "Deja las bolsitas en el agua caliente 4 minutos y sácalas. Queda un té cargado, para que la leche no lo tape.",
+        "Entibia la leche con la canela y el azúcar, sin que hierva.",
+        "Échala en un frasco grande con tapa: debe quedar vacía la mitad. Cierra bien, envuélvelo en un paño y agita 30 segundos.",
+        "Vierte la leche sobre el té y corona con la espuma, ayudándote con una cuchara."
+      ],
+      "truco": "Quítale la tapa al frasco y dale 20 segundos de microondas: la espuma se pone firme y no se baja.",
+      "cuidado": "La leche va tibia, nunca hirviendo: el vapor puede hacer saltar la tapa. Usa un frasco de vidrio grueso. Lleva 2 bolsitas: cuenta como 2 de tus tazas del día.",
+      "foto": "Real food photography, close-up of a large glass mug of creamy pale green tea latte with a thick layer of white milk foam dusted with cinnamon, a cinnamon stick beside it, warm afternoon side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "ensalada-manzana-te-verde",
+      "nombre": "Ensalada de manzana que no se pone negra",
+      "gancho": "El té y el limón bañan la manzana, y con ese mismo líquido haces el aderezo.",
+      "momento": "Para llevar",
+      "minutos": 15,
+      "porciones": "4 porciones",
+      "ingredientes": [
+        "1 bolsita de té verde",
+        "¼ de taza (60 ml) de agua caliente",
+        "2 cucharadas (30 ml) de jugo de limón",
+        "2 manzanas verdes con cáscara",
+        "1 lechuga pequeña, en trozos",
+        "1 pepino en medias lunas",
+        "3 cucharadas (45 ml) de aceite de oliva",
+        "1 cucharadita de mostaza",
+        "¼ de cucharadita de sal",
+        "3 cucharadas de maní (cacahuate) o nueces, picado"
+      ],
+      "pasos": [
+        "Deja la bolsita en el agua caliente 4 minutos. Sácala y espera a que el té se enfríe.",
+        "Mezcla el té con el limón en un tazón. Corta las manzanas en láminas y báñalas ahí mismo.",
+        "Pasa 3 cucharadas de ese líquido a un frasco. Agrega el aceite, la mostaza y la sal, y agita hasta que espese.",
+        "Escurre la manzana y júntala con la lechuga y el pepino.",
+        "Pon el aderezo y el maní justo antes de comer."
+      ],
+      "truco": "Van los dos juntos. En una prueba con manzana cortada, la vitamina C con extracto de té verde la mantuvo clara más días que la vitamina C sola. El té solo, en cambio, la mancha.",
+      "cuidado": "Es poco té, 1 bolsita para 4 platos. Si tienes anemia, cámbialo por agua y más limón.",
+      "foto": "Real food photography, close-up of a fresh salad with crisp pale green apple slices, lettuce, cucumber half moons and chopped peanuts, a small jar of light golden dressing beside it, bright natural side light, dark green background, no text, no people"
+    },
+    {
+      "id": "batido-pina-te-verde",
+      "nombre": "Batido helado de piña, pepino y té verde",
+      "gancho": "El té entra en lugar del agua, y nadie adivina qué lleva.",
+      "momento": "Merienda",
+      "minutos": 5,
+      "porciones": "2 vasos",
+      "ingredientes": [
+        "1 taza (240 ml) de té verde ya frío",
+        "½ pepino con cáscara, bien lavado",
+        "1½ tazas (225 g) de piña (ananá) en cubos, congelada",
+        "½ plátano (banano, guineo) maduro",
+        "½ limón"
+      ],
+      "pasos": [
+        "Licúa el té con el pepino, 30 segundos.",
+        "Agrega la piña y el plátano. Licúa 40 segundos, hasta que quede cremoso.",
+        "Exprime el limón, mezcla y sirve enseguida."
+      ],
+      "truco": "Congela en la bandeja de hielo el té que te sobre. Con 8 cubos en lugar de la taza de té, el batido queda como un granizado.",
+      "foto": "Real food photography, close-up of two glasses of frosty pale yellow green pineapple cucumber smoothie, a small pineapple wedge and a cucumber ribbon on the rim, light condensation, bright side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "huevos-te-verde-marmoleados",
+      "nombre": "Huevos de té, con dibujo de mármol",
+      "gancho": "Los dejas de noche en su caldo y amanecen con vetas y con sabor en toda la clara.",
+      "momento": "Para guardar",
+      "minutos": 35,
+      "porciones": "6 huevos",
+      "ingredientes": [
+        "6 huevos",
+        "2½ tazas (600 ml) de agua",
+        "4 bolsitas de té verde",
+        "¼ de taza (60 ml) de salsa de soya (sillao)",
+        "1 rama de canela",
+        "2 tiras de cáscara de naranja",
+        "1 cucharadita de azúcar"
+      ],
+      "pasos": [
+        "Cubre los huevos con agua. Cuando hierva, baja el fuego y cuenta 10 minutos.",
+        "Pásalos a agua fría 5 minutos. Golpea la cáscara con una cuchara hasta que se cuartee toda, sin pelarlos.",
+        "En la misma olla, ya vacía, hierve las 2½ tazas de agua con el té, la soya, la canela, la naranja y el azúcar.",
+        "Mete los huevos y cocina 10 minutos a fuego bajo. Apaga y espera a que se entibien, menos de 1 hora.",
+        "Llévalos al refrigerador dentro de su caldo, de 8 horas a toda la noche.",
+        "Pélalos al momento de comer. Duran 3 días en frío."
+      ],
+      "truco": "Mientras más finas las grietas, más bonito el dibujo: dales muchos golpecitos en vez de dos golpes fuertes.",
+      "cuidado": "La soya trae mucho sodio. Si tienes la presión alta, usa la baja en sal y no te tomes el caldo.",
+      "foto": "Real food photography, close-up of peeled hard-boiled eggs with a delicate brown marbled crackle pattern, one cut in half showing a firm golden yolk, a cinnamon stick and orange peel beside them on a dark plate, warm side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "gelatina-te-verde-fresas",
+      "nombre": "Gelatina de té verde con fresas",
+      "gancho": "Un postre fresco y transparente, con poco más de 2 cucharaditas de azúcar por copa.",
+      "momento": "Postre de la tarde",
+      "minutos": 15,
+      "porciones": "4 copas",
+      "ingredientes": [
+        "1 cucharada (10 g) de gelatina sin sabor (grenetina)",
+        "¼ de taza (60 ml) de agua fría",
+        "1¾ tazas (420 ml) de agua caliente, sin que hierva",
+        "3 bolsitas de té verde",
+        "3 cucharadas (40 g) de azúcar",
+        "Jugo de ½ limón",
+        "1 taza (150 g) de fresas (frutillas) en láminas"
+      ],
+      "pasos": [
+        "Espolvorea la gelatina sobre el agua fría y espera 5 minutos, hasta que se hinche.",
+        "Deja las bolsitas en el agua caliente 3 minutos y sácalas.",
+        "Con el té todavía caliente, agrega el azúcar y la gelatina. Revuelve hasta que no se vean granitos y suma el limón.",
+        "Reparte las fresas en 4 copas y vierte la gelatina encima.",
+        "Refrigera 4 horas, hasta que cuaje."
+      ],
+      "truco": "Con piña, papaya, kiwi o mango crudos puede no cuajar, porque sus enzimas deshacen la gelatina. Usa fresas, uvas, naranja o fruta en lata.",
+      "cuidado": "Tiene cafeína. Si es para niños o para después de la cena, hazla con té verde descafeinado.",
+      "foto": "Real food photography, close-up of a clear dessert glass with translucent pale golden green tea jelly and bright red strawberry slices suspended inside, a small mint leaf on top, light passing through the jelly, dark green background, no text, no people"
+    }
+  ],
+  "cantidad": {
+    "titulo": "Tu día con té verde, hora por hora",
+    "texto": "Dos o tres tazas, siempre entre comidas: una a media mañana, otra a media tarde y ya. Así no le quita hierro al plato ni sueño a la noche. Cada taza de 240 ml trae unos 25 mg de cafeína; la misma taza de café trae entre 75 y 165.",
+    "filas": [
+      ["Con el desayuno, el almuerzo o la cena", "Mejor no: espera 1 hora"],
+      ["Media mañana y media tarde", "Su mejor hora: 1 taza cada vez"],
+      ["Última taza", "6 horas antes de dormir"],
+      ["Total del día", "2 o 3 tazas de 240 ml"],
+      ["Agua y tiempo", "80 °C, 3 minutos"],
+      ["Extracto en cápsulas", "No, sin tu médico"]
+    ]
+  },
+  "evita": [
+    "Si tienes anemia, reglas muy abundantes o tomas hierro: sepáralo de la comida y pregunta cuánto esperar con las pastillas.",
+    "Si tienes insomnio, ansiedad, palpitaciones o arritmia: la cafeína puede empeorarlos. Pregunta antes o usa descafeinado.",
+    "Si estás embarazada o amamantas: la cafeína se limita. Tu médico te dirá cuántas tazas.",
+    "Si tomas warfarina (anticoagulante), nadolol (presión y corazón), atorvastatina (colesterol) o raloxifeno (huesos): el té verde o su extracto pueden bajar su efecto. Pregunta antes de tomarlo a diario y no cambies de golpe cuántas tazas tomas.",
+    "Si tienes una enfermedad del hígado: nada de extractos ni pastillas de té verde para adelgazar. De ahí vienen casi todos los casos de daño al hígado, muy pocos de la taza.",
+    "Esta guía no reemplaza a tu médico. Si tomas extractos y notas piel u ojos amarillos, orina oscura o dolor de barriga, déjalos y busca atención."
+  ],
+  "errores": [
+    "Olvidar la bolsita en la taza: a los 3 minutos ya dio lo mejor; después suelta sobre todo amargor.",
+    "Acompañar con té los frijoles o las lentejas: con la comida, mejor agua con limón.",
+    "Hacer «té al sol»: el agua queda tibia, no mata las bacterias y les da horas para crecer. El té frío se hace en el refrigerador.",
+    "Guardarlo abierto junto al café o las especias: el té se traga los olores. Va en un frasco cerrado, lejos de la luz y del calor.",
+    "Pasarte a las cápsulas para «avanzar más rápido»: concentran en una pastilla lo de varias tazas, y ahí está el riesgo."
+  ],
+  "mito": {
+    "mito": "Una taza de té verde después de comer «quema» la grasa de la comida.",
+    "verdad": "No pasa eso. Su efecto en el peso es muy pequeño, incluso en los estudios que usaron extractos. Lo que sí hace, pegado a la comida, es quitarte parte del hierro. Si quieres que la comida te caiga mejor, camina 10 minutos y deja el té para una hora después."
+  },
+  "fuentes": [
+    { "nombre": "NCCIH (Institutos Nacionales de Salud de EE. UU.) – Green Tea: Usefulness and Safety (en inglés)", "url": "https://www.nccih.nih.gov/health/green-tea" },
+    { "nombre": "FDA – Al grano: ¿cuánta cafeína es demasiada?", "url": "https://www.fda.gov/consumers/articulos-en-espanol/al-grano-cuanta-cafeina-es-demasiada" },
+    { "nombre": "Harvard, The Nutrition Source – Tea (en inglés)", "url": "https://nutritionsource.hsph.harvard.edu/food-features/tea/" },
+    { "nombre": "PubMed – Té con la comida o 1 hora después, y el hierro (Am J Clin Nutr, 2017, en inglés)", "url": "https://pubmed.ncbi.nlm.nih.gov/29046302/" },
+    { "nombre": "PMC – Cuánta cafeína y a qué hora afecta el sueño (Sleep, 2025, en inglés)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11985402/" },
+    { "nombre": "PMC – Temperatura y minutos para preparar té verde (J Food Sci Technol, 2015, en inglés)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4573099/" }
+  ],
+  "relacionadas": ["dormir", "sin-azucar", "limon"]
+}

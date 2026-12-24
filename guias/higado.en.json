@@ -1,0 +1,287 @@
+{
+  "id": "higado",
+  "slug": "liver",
+  "chip": "Liver",
+  "emoji": "🥗",
+  "titulo": "Can a fatty liver get better? Start with what you drink: 5 swaps, 8 recipes",
+  "entrada": "Often, yes: if you carry extra weight, losing 3 to 5% can already bring liver fat down. Here is a tasty swap for deli meats, fried food, alcohol, white bread and soda.",
+  "descripcion": "What to eat instead of deli meats, fried food, alcohol, white bread and sugary drinks if you worry about a fatty liver: 5 swaps and 8 easy recipes.",
+  "portada": ["FATTY LIVER?", "5 TASTY SWAPS"],
+  "respuestas": [
+    {
+      "p": "Can a fatty liver get better?",
+      "r": "Often, yes. If you are overweight, losing 3 to 5% of your weight can bring liver fat down; if there is already inflammation, it may take 7 to 10%. For someone who weighs 180 lb (80 kg), the first goal is 5 to 9 lb (2.5 to 4 kg), little by little: crash dieting can make it worse."
+    },
+    {
+      "p": "Which of the 5 swaps should I start with?",
+      "r": "What you drink. In a study of more than 2,600 people, those who had at least one sugary drink a day had about 60% higher odds of having a fatty liver (a link, not proof). Trade one soda a day for sparkling water with fruit, and keep going from there."
+    },
+    {
+      "p": "Is coffee good for the liver?",
+      "r": "It looks that way, without sugar. In a study of almost 495,000 people, coffee drinkers had a 21% lower risk of chronic liver disease, and decaf counted too. That is a link, not proof. Up to 3 or 4 cups a day is moderate for a healthy adult."
+    },
+    {
+      "p": "Do green juices help?",
+      "r": "Not the way they are sold. Your liver filters your blood all day long, and no juice does that job for it. Straining removes almost all the fiber, and lots of raw spinach or chard adds oxalates: a bad idea if you get kidney stones. Better to put the greens on your plate."
+    },
+    {
+      "p": "What sweets can I eat?",
+      "r": "Whole fruit, plain yogurt with strawberries, or 1 or 2 small squares of dark chocolate (70% or more). What matters most is cutting the sugar you drink and the everyday pastries. Further down there is a frozen yogurt bark with no added sugar."
+    },
+    {
+      "p": "Can I have a drink now and then?",
+      "r": "With a fatty liver, the safest amount is none, unless your doctor says otherwise: alcohol adds damage. If you drink every day, don't stop suddenly on your own, because withdrawal can be dangerous. Get help to cut down safely."
+    }
+  ],
+  "recetas": [
+    {
+      "id": "pan-avena-sarten",
+      "nombre": "Skillet Oat Bread with Avocado",
+      "gancho": "Instead of white bread: no oven, no kneading, and golden on the outside.",
+      "momento": "Breakfast",
+      "minutos": 25,
+      "porciones": "2 people",
+      "ingredientes": [
+        "1 cup rolled oats (90 g)",
+        "1 egg",
+        "½ cup plain unsweetened yogurt (120 g)",
+        "1 teaspoon baking powder",
+        "¼ teaspoon salt",
+        "1 teaspoon olive oil",
+        "1 tablespoon sesame seeds",
+        "½ avocado and 1 tomato, sliced"
+      ],
+      "pasos": [
+        "Blend the dry oats until they look like flour.",
+        "Mix them with the egg, yogurt, baking powder and salt. Wait 5 minutes: the batter thickens.",
+        "Grease an 8-inch (20 cm) nonstick skillet with the oil, scatter in the sesame seeds and spread the batter on top.",
+        "Cover and cook 6 minutes over low heat. Flip it with the help of a plate and brown 4 minutes more, uncovered.",
+        "Wait 5 minutes, cut into triangles and serve with the avocado and tomato."
+      ],
+      "truco": "Don't skip the 5-minute rest: the oats swell and the bread rises evenly. Toast the leftovers the next day; they come out even crispier.",
+      "cuidado": "If you have celiac disease, use only certified gluten-free oats."
+    },
+    {
+      "id": "cafe-olla-sin-piloncillo",
+      "nombre": "Café de Olla (Mexican Spiced Coffee), No Sugar",
+      "gancho": "Cinnamon, clove and orange make it smell sweet: you will hardly miss the brown sugar.",
+      "momento": "Mid-morning",
+      "minutos": 15,
+      "porciones": "4 cups",
+      "ingredientes": [
+        "4 cups water (1 liter)",
+        "1 cinnamon stick",
+        "2 whole cloves",
+        "1 strip orange peel, well washed",
+        "6 tablespoons ground coffee (about 35 g)",
+        "1 paper coffee filter"
+      ],
+      "pasos": [
+        "Simmer the water with the cinnamon, cloves and orange peel for 8 minutes over low heat.",
+        "Turn off the heat, add the coffee, stir just once and cover for 5 minutes.",
+        "Pour it slowly through the paper filter and serve it without sugar."
+      ],
+      "truco": "Use a paper filter, not just a strainer: it holds back certain coffee fats (diterpenes) that raise bad cholesterol.",
+      "cuidado": "With an irregular heartbeat, reflux or insomnia, make it with decaf. During pregnancy, stay under 200 mg of caffeine a day: no more than 2 small cups."
+    },
+    {
+      "id": "coliflor-crujiente-horno",
+      "nombre": "Crispy Baked Cauliflower with Yogurt Sauce",
+      "gancho": "Instead of fried food: golden bites with real crunch and a cold yogurt sauce.",
+      "momento": "Lunch",
+      "minutos": 45,
+      "porciones": "4 people",
+      "ingredientes": [
+        "1 medium cauliflower (about 1¼ lb / 600 g of florets)",
+        "4 slices whole wheat bread (120 g), well toasted",
+        "¼ cup grated Parmesan or another dry cheese (25 g)",
+        "1 teaspoon sweet paprika",
+        "½ teaspoon garlic powder",
+        "2 tablespoons olive oil",
+        "2 eggs",
+        "1 tablespoon mustard",
+        "½ cup plain unsweetened yogurt (120 g)",
+        "Juice of ½ lemon",
+        "2 tablespoons chopped parsley or cilantro",
+        "¼ teaspoon salt"
+      ],
+      "pasos": [
+        "Heat the oven to 425 °F (220 °C) with the baking sheet inside. Wash the cauliflower, cut it into florets and dry them very well.",
+        "Blend the toast into crumbs. Mix them with the cheese, paprika, garlic and oil.",
+        "Beat the eggs with the mustard. Dip the florets in the egg and then in the crumbs.",
+        "Lay parchment paper on the hot sheet, spread out the florets and bake for 25 minutes. Flip them halfway through.",
+        "Mix the yogurt with the lemon juice, parsley and salt. Serve the cauliflower straight from the oven, with the sauce on the side."
+      ],
+      "truco": "Dry the florets and don't crowd them: water turns to steam, and steam softens the crust. That is the difference between crunchy and soggy.",
+      "cuidado": "Cauliflower can give you gas: if it does, start with a small portion."
+    },
+    {
+      "id": "refresco-mango-limon-chile",
+      "nombre": "Homemade Mango Soda with Lime and Chili",
+      "gancho": "Instead of canned soda: bubbles, color and just over 1 teaspoon of sugar per glass, all from the fruit.",
+      "momento": "With your meal",
+      "minutos": 5,
+      "porciones": "2 glasses",
+      "ingredientes": [
+        "½ cup very ripe mango cubes (80 g), fresh or frozen",
+        "Juice of 1 lime",
+        "2 cups very cold unsweetened sparkling water (500 ml)",
+        "1 pinch of chili powder",
+        "Ice to taste"
+      ],
+      "pasos": [
+        "Blend the mango with the lime juice and ¼ cup of still water until smooth.",
+        "Divide the purée between 2 tall glasses filled with ice.",
+        "Top up slowly with the sparkling water and stir from the bottom with a long spoon.",
+        "Finish with the chili powder and drink right away."
+      ],
+      "truco": "Keep the sparkling water out of the blender: it goes flat and can pop the lid off. Freeze mango cubes and you'll have soda all year.",
+      "cuidado": "If you have reflux, the bubbles and lime may bother you: make it with still water and half the lime."
+    },
+    {
+      "id": "pechuga-lonchas",
+      "nombre": "Sliced Chicken Breast, the Lunch Meat You Make Yourself",
+      "gancho": "Instead of deli meats: real chicken, with as much salt as you decide.",
+      "momento": "Make ahead",
+      "minutos": 40,
+      "porciones": "8 sandwiches",
+      "ingredientes": [
+        "2 boneless, skinless chicken breasts (1 to 1¼ lb / 500 to 600 g)",
+        "4 cups cold water (1 liter)",
+        "1 teaspoon salt",
+        "2 garlic cloves, crushed",
+        "1 bay leaf",
+        "1 tablespoon olive oil",
+        "1 teaspoon sweet paprika",
+        "1 teaspoon dried oregano",
+        "½ teaspoon black pepper"
+      ],
+      "pasos": [
+        "Put the chicken in a pot with the cold water, salt, garlic and bay leaf.",
+        "Heat over medium. When it starts to boil, turn the heat to its lowest and cook for 12 minutes.",
+        "Turn it off, cover and wait 10 minutes. Cut into the thickest part: there should be no pink left (165 °F / 74 °C inside). Still pink? Simmer 5 minutes more.",
+        "Drain, pat dry and rub with the oil, paprika, oregano and pepper.",
+        "Refrigerate for 2 hours, then slice thinly against the grain."
+      ],
+      "truco": "Slice it very cold with a long knife: warm chicken falls apart. And keep the broth: with a handful of noodles and a carrot, that is dinner.",
+      "cuidado": "It keeps 3 to 4 days in the fridge. Freeze in portions whatever you won't eat by then."
+    },
+    {
+      "id": "ensalada-espinaca-fresas",
+      "nombre": "Spinach, Strawberry and Chicken Salad",
+      "gancho": "Sweet, salty and crunchy: dinner from the chicken you already have sliced.",
+      "momento": "Dinner",
+      "minutos": 15,
+      "porciones": "2 plates",
+      "ingredientes": [
+        "4 cups baby spinach, washed and very dry (120 g)",
+        "1 cup strawberries, quartered (150 g)",
+        "1 cup cooked chicken breast, in strips (150 g)",
+        "½ cucumber, in half-moons",
+        "¼ cup walnuts or unsalted peanuts (30 g)",
+        "2 tablespoons olive oil",
+        "1 tablespoon vinegar or lemon juice",
+        "1 teaspoon mustard",
+        "1 pinch each of salt and pepper"
+      ],
+      "pasos": [
+        "Toast the walnuts in a dry skillet for 3 minutes, stirring. Let them cool.",
+        "Mash 4 pieces of strawberry with a fork and whisk them with the oil, vinegar, mustard, salt and pepper.",
+        "Toss the spinach and cucumber with half of that dressing.",
+        "Top with the strawberries, chicken and walnuts. Finish with the rest of the dressing and serve right away."
+      ],
+      "truco": "The mashed strawberry is the secret of the dressing: it brings sweetness and holds the oil together. Many bottled dressings have added sugar; this one doesn't.",
+      "cuidado": "If you take warfarin, don't suddenly change how much spinach you eat: its vitamin K affects the medicine."
+    },
+    {
+      "id": "corteza-yogur-fresas",
+      "nombre": "Frozen Yogurt Bark with Strawberries and Walnuts",
+      "gancho": "Instead of cake or ice cream: 10 minutes of work, 3 hours in the freezer, and you snap it with your hands.",
+      "momento": "Dessert",
+      "minutos": 10,
+      "porciones": "12 pieces",
+      "ingredientes": [
+        "2 cups plain unsweetened Greek yogurt (500 g)",
+        "1 very ripe banana, mashed",
+        "1 teaspoon vanilla",
+        "1 cup chopped strawberries (150 g)",
+        "¼ cup chopped walnuts (30 g)",
+        "1 tablespoon unsweetened cocoa powder"
+      ],
+      "pasos": [
+        "Mix the yogurt with the banana and vanilla.",
+        "Spread it about ⅜ inch (1 cm) thick on a baking sheet lined with parchment paper, in a rectangle of roughly 8 × 12 inches.",
+        "Scatter the strawberries and walnuts on top and dust with the cocoa through a strainer.",
+        "Freeze for 3 hours, until hard. Break into 12 pieces and store them in a bag in the freezer for up to 1 month."
+      ],
+      "truco": "Pat the strawberries dry with a paper towel first: the water they release turns to frost and the bark loses its creaminess.",
+      "cuidado": "It is very hard straight from the freezer: wait 5 minutes before biting, especially if you wear dentures."
+    },
+    {
+      "id": "michelada-sin-cerveza",
+      "nombre": "Beer-Free Michelada, Ice Cold",
+      "gancho": "Instead of a beer: tomato, lime, heat and bubbles in a chili-rimmed glass.",
+      "momento": "For a toast",
+      "minutos": 10,
+      "porciones": "2 tall glasses",
+      "ingredientes": [
+        "3 very ripe red tomatoes (about 14 oz / 400 g)",
+        "Juice of 2 limes",
+        "1 teaspoon Worcestershire sauce",
+        "A few drops of hot sauce",
+        "¼ teaspoon black pepper",
+        "1 cup very cold unsweetened sparkling water (240 ml)",
+        "2 celery sticks",
+        "1 teaspoon chili powder, for the rim",
+        "Ice to taste"
+      ],
+      "pasos": [
+        "Blend the tomatoes with the lime juice and strain.",
+        "Add the Worcestershire, hot sauce and pepper. Taste it before you reach for the salt: you will hardly ever need any.",
+        "Wet the rims of 2 glasses with lime and dip them in the chili powder.",
+        "Fill the glasses with ice, pour the mix halfway up and top with the sparkling water.",
+        "Stir with the celery stick and leave it in: you get to eat it too."
+      ],
+      "truco": "Chill the glasses in the freezer for 10 minutes and use real tomatoes: boxed tomato juice tends to carry a lot of salt.",
+      "cuidado": "It can cause heartburn if you have reflux. And if you are quitting alcohol and the flavor makes you want a beer, go for the mango soda instead."
+    }
+  ],
+  "cantidad": {
+    "titulo": "The 5 swaps, one by one",
+    "texto": "Start with one and add another each week. Even bread counts: in a 12-week trial of 50 overweight adults, those who ate refined wheat ended up with more fat in their liver than those who ate the same amount of whole wheat.",
+    "filas": [
+      ["Deli meats", "Sliced chicken breast, tuna or hard-boiled egg"],
+      ["Fried food", "A very hot oven and 2 tablespoons of oil"],
+      ["Alcohol", "Beer-free michelada, or sparkling water with orange"],
+      ["White bread and sweets", "Oat bread; fruit with plain yogurt"],
+      ["Sugary drinks", "Sparkling water with fruit; coffee without sugar"]
+    ]
+  },
+  "evita": [
+    "This guide is home cooking: it does not replace your doctor. With hepatitis, cirrhosis or another liver disease you need your own plan, for salt and protein too, and no raw oysters or shellfish: they can give you a serious infection.",
+    "If you use insulin or diabetes pills, tell your doctor before you cut sugar and starches: your dose may need to change.",
+    "“Liver support” capsules, concentrated turmeric and green tea extract: some supplements have been linked to liver injury. Don't take them without asking.",
+    "If you drink alcohol every day, don't quit suddenly on your own. Bad shaking, confusion or seizures are an emergency.",
+    "Fatty liver usually has few or no symptoms. If you are overweight or have diabetes or high triglycerides, ask your doctor whether you should get checked.",
+    "Yellow skin or eyes, very dark urine, a swollen belly, vomiting blood or confusion: go to the ER. Don't wait to see if the diet helps."
+  ],
+  "errores": [
+    "Losing weight in a rush: a crash diet can make your liver worse. About 1 lb (half a kilo) a week is better.",
+    "Trading soda for orange juice: a tall glass carries the sugar of 3 or 4 oranges, but not their fiber.",
+    "Buying “wheat” bread for its color: some loaves are just tinted. Look for “whole wheat flour” as the first ingredient.",
+    "Frying in olive oil and thinking it doesn't count: 1 tablespoon has about 120 calories, like any other oil."
+  ],
+  "mito": {
+    "mito": "A green juice on an empty stomach cleanses your liver.",
+    "verdad": "A 2015 review found no convincing studies showing that “detox” diets remove toxins from the body: your liver already does that job. What does have support sounds less exciting: less alcohol, less sugar and losing weight little by little."
+  },
+  "fuentes": [
+    { "nombre": "NIDDK (NIH) – Treatment for fatty liver: how much weight loss helps", "url": "https://www.niddk.nih.gov/health-information/liver-disease/nafld-nash/treatment" },
+    { "nombre": "NIDDK (NIH) – Eating, diet and nutrition for fatty liver", "url": "https://www.niddk.nih.gov/health-information/liver-disease/nafld-nash/eating-diet-nutrition" },
+    { "nombre": "Clinical trial, 2018 – Whole or refined wheat and liver fat", "url": "https://pubmed.ncbi.nlm.nih.gov/30541093/" },
+    { "nombre": "Framingham study, 2015 – Sugary drinks and fatty liver", "url": "https://pubmed.ncbi.nlm.nih.gov/26055949/" },
+    { "nombre": "UK Biobank study, 2021 – Coffee and liver disease", "url": "https://pubmed.ncbi.nlm.nih.gov/34154561/" },
+    { "nombre": "NCCIH (NIH) – “Detoxes” and “cleanses”: what you need to know", "url": "https://www.nccih.nih.gov/health/detoxes-and-cleanses-what-you-need-to-know" }
+  ],
+  "relacionadas": ["sin-azucar", "avena", "agua"]
+}

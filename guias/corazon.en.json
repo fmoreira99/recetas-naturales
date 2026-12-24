@@ -1,0 +1,297 @@
+{
+  "id": "corazon",
+  "slug": "heart",
+  "chip": "Heart",
+  "emoji": "❤️",
+  "titulo": "Heart attack signs, even without chest pain, plus 8 recipes for your heart",
+  "entrada": "First, the urgent part: when to call 911. Then 8 recipes that taste like real food: lentils that smell like chorizo, juicy burgers, and even chocolate.",
+  "descripcion": "Heart attack signs and what to do, whether red wine helps, the best oils to cook with, eggs or no eggs, how much salt a day, and 8 easy, low-cost recipes.",
+  "portada": ["HEART ATTACK SIGNS", "+ 8 RECIPES"],
+  "respuestas": [
+    {
+      "p": "What does it feel like before a heart attack?",
+      "r": "Chest pressure or pain that lasts more than a few minutes, or that comes and goes for hours. Also shortness of breath, a cold sweat, nausea, dizziness, or pain in the arms, back, neck or jaw. Even if you're not sure, call 911 or your local emergency number right away."
+    },
+    {
+      "p": "What if my chest doesn't hurt?",
+      "r": "It can still be a heart attack. Women, older adults and people with diabetes sometimes have only shortness of breath, nausea or unusual tiredness, even for days. Don't wait for it to pass and don't drive yourself: call, sit down, loosen tight clothing, and don't stay alone."
+    },
+    {
+      "p": "Does red wine help your heart?",
+      "r": "No, not enough to start drinking it. No study has proven that alcohol protects the heart, and in some people just 1 or 2 drinks a day raise blood pressure. What's good in wine is also in the grape, mostly in the skin, and there it comes without the alcohol."
+    },
+    {
+      "p": "What fat should I cook with?",
+      "r": "A liquid oil: canola, sunflower, corn, soybean, peanut or olive. The one you can afford is fine. Save butter, lard, coconut oil and palm oil for once in a while. Measure with a spoon instead of pouring, and don't reuse it."
+    },
+    {
+      "p": "Eggs: yes or no?",
+      "r": "Yes, for most people. In two large studies of healthy adults, eating up to one a day was not linked to more heart disease. If you have diabetes or high cholesterol, or have already had a heart attack, ask your doctor how many. And watch the company they keep: bacon, sausage and butter add saturated fat and salt."
+    },
+    {
+      "p": "How much salt a day?",
+      "r": "Less than 5 g, just under a level teaspoon, counting the whole day (WHO). The shaker is only part of it: in the US, more than 70% of sodium comes from packaged and restaurant food. Check bread, cheese, deli meats, instant soup and bouillon cubes, and season with lemon, garlic and spices."
+    }
+  ],
+  "recetas": [
+    {
+      "id": "lentejas-sabor-a-chorizo",
+      "nombre": "Chorizo-Style Lentils, No Chorizo",
+      "gancho": "Chorizo doesn't get its flavor from the fat. It's the smoked paprika, the garlic and the vinegar.",
+      "momento": "Lunch",
+      "minutos": 50,
+      "porciones": "4 bowls",
+      "ingredientes": [
+        "1½ cups (300 g) lentils, rinsed",
+        "2 tablespoons oil",
+        "1 onion, chopped",
+        "2 carrots, diced small",
+        "3 garlic cloves, chopped",
+        "1 tablespoon smoked paprika",
+        "1 teaspoon dried oregano",
+        "½ teaspoon ground cumin",
+        "2 tomatoes, grated",
+        "5 cups (1.2 liters) hot water",
+        "1 tablespoon vinegar",
+        "½ teaspoon salt, for the whole pot"
+      ],
+      "pasos": [
+        "Cook the onion and carrot in the oil over medium heat for about 8 minutes, until the onion browns at the edges.",
+        "Lower the heat. Add the garlic, paprika, oregano and cumin and stir for 30 seconds. If the paprika burns, it turns bitter.",
+        "Add the tomato and cook 3 minutes.",
+        "Add the lentils and water. Once it boils, partly cover and cook over low heat for 25 to 30 minutes, until tender.",
+        "Add the salt and vinegar. Mash a ladleful of lentils against the side of the pot to thicken it, stir, and let it rest 5 minutes."
+      ],
+      "truco": "No smoked paprika? Use sweet paprika and one whole dried chipotle, and take it out before serving. A tablespoon of ají panca paste, from a Latin market, does the same job.",
+      "cuidado": "Put leftovers in the fridge within 2 hours: they keep 3 days, or freeze them in portions."
+    },
+    {
+      "id": "huevos-rancheros-sin-freir",
+      "nombre": "Huevos Rancheros Without the Frying",
+      "gancho": "The eggs set right in the salsa: Sunday flavor with 2 teaspoons of oil.",
+      "momento": "Breakfast",
+      "minutos": 20,
+      "porciones": "Serves 2",
+      "ingredientes": [
+        "2 eggs",
+        "2 corn tortillas (or 2 thin arepas)",
+        "1 cup cooked black beans, rinsed",
+        "2 ripe tomatoes, about 9 oz (250 g)",
+        "¼ onion",
+        "1 garlic clove",
+        "½ jalapeño, or to taste",
+        "2 teaspoons oil",
+        "2 tablespoons chopped cilantro",
+        "½ lime"
+      ],
+      "pasos": [
+        "Blend the tomatoes, onion, garlic and jalapeño, with no water.",
+        "Heat the oil in a small skillet with a lid (about 8 inches) and cook the salsa over medium heat for 6 minutes, until it darkens and thickens.",
+        "Meanwhile, mash the beans with a fork and warm them up. Toast the tortillas in a dry skillet.",
+        "Make two wells in the salsa, crack an egg into each one, cover, and cook over low heat for 5 to 6 minutes, until the yolks are firm.",
+        "Spread the beans on the tortillas, top with the eggs and their salsa, and finish with cilantro and lime."
+      ],
+      "truco": "Let the salsa darken before the eggs go in. Concentrated tomato and lime do the salt's job, which is why there isn't any here."
+    },
+    {
+      "id": "copa-uva-sin-alcohol",
+      "nombre": "Sparkling Grape Spritz, No Alcohol",
+      "gancho": "What's good in red grapes is in the skin, not the alcohol. Here it goes into the blender, skin and all.",
+      "momento": "For a toast",
+      "minutos": 10,
+      "porciones": "2 glasses",
+      "ingredientes": [
+        "1½ cups (225 g) red or black grapes, skin on",
+        "1 tablespoon lemon juice",
+        "1 cup (240 ml) very cold sparkling water",
+        "1 cup ice",
+        "4 mint leaves"
+      ],
+      "pasos": [
+        "Wash the grapes and pull them off the stems. If they have seeds, take them out: blended, they turn bitter.",
+        "Blend them with the lemon juice for about 40 seconds, until the skins are tiny specks.",
+        "Strain only if the pulp bothers you: that's where the skin is.",
+        "Divide between 2 glasses with the ice and top up with the sparkling water.",
+        "Press the mint between your palms to release its smell and set it on top."
+      ],
+      "truco": "Freeze a handful of grapes the night before and use them as ice: they chill the glass without watering it down.",
+      "cuidado": "It has the grapes' own sugar: with diabetes, a handful of whole grapes with your meal is the better choice. Never give whole or frozen grapes to children under 4: they can choke."
+    },
+    {
+      "id": "hamburguesa-mitad-champinon",
+      "nombre": "Juicy Burgers, Half Beef and Half Mushroom",
+      "gancho": "Half the meat and they come out juicier: mushrooms add flavor, not fat.",
+      "momento": "Saturday lunch",
+      "minutos": 35,
+      "porciones": "4 burgers",
+      "ingredientes": [
+        "9 oz (250 g) lean ground beef",
+        "9 oz (250 g) mushrooms",
+        "⅓ cup (30 g) rolled oats",
+        "1 egg",
+        "1 garlic clove, chopped",
+        "1 teaspoon ground cumin",
+        "½ teaspoon black pepper",
+        "¼ teaspoon salt",
+        "1 tablespoon oil",
+        "4 large lettuce leaves, or 4 buns",
+        "1 tomato, sliced"
+      ],
+      "pasos": [
+        "Chop the mushrooms very fine, with a knife or with short pulses in the blender.",
+        "Cook them in a skillet with no oil over medium-high heat for 6 to 8 minutes, until there's no water left. Let them cool 5 minutes.",
+        "Mix them with the beef, oats, egg, garlic, spices and salt. Shape 4 patties and let them rest 5 minutes.",
+        "Brown them in the oil over medium heat, 5 minutes per side, until there's no pink left inside (160 °F or 71 °C).",
+        "Serve with the lettuce, the tomato and 1 tablespoon of the chimichurri from recipe 5."
+      ],
+      "truco": "Don't skip drying out the mushrooms. With water inside, the burger falls apart and steams instead of browning.",
+      "cuidado": "Burger buns carry quite a bit of salt: use only the top half, or wrap it in lettuce. Celiac disease: certified gluten-free oats."
+    },
+    {
+      "id": "chimichurri-de-frasco",
+      "nombre": "Chimichurri for the Jar, Light on Salt",
+      "gancho": "Two spoonfuls and even a boiled potato tastes like a cookout. Vinegar and oregano do the work.",
+      "momento": "For the jar",
+      "minutos": 30,
+      "porciones": "1 jar (1 cup)",
+      "ingredientes": [
+        "1 cup fresh parsley leaves, washed and dried very well",
+        "3 garlic cloves, finely chopped",
+        "1 tablespoon dried oregano",
+        "½ teaspoon red pepper flakes",
+        "2 tablespoons warm water",
+        "¼ cup (60 ml) vinegar",
+        "¼ teaspoon salt",
+        "⅓ cup (80 ml) olive or sunflower oil",
+        "Black pepper to taste"
+      ],
+      "pasos": [
+        "Soak the oregano and pepper flakes in the warm water for 5 minutes, so they give up all their flavor.",
+        "Add the vinegar, salt and garlic. Wait 5 more minutes so the garlic loses its bite.",
+        "Chop the parsley with a knife and stir it in. The oil and black pepper go in last.",
+        "Let it rest 15 minutes before serving. Figure 1 or 2 tablespoons per plate."
+      ],
+      "truco": "Skip the blender: ground parsley tastes like grass and turns bitter. Chopped by hand and very dry, it stays green and fresh.",
+      "cuidado": "It has raw garlic in oil: always in the fridge, and 4 days at most. Freeze what's left in an ice cube tray."
+    },
+    {
+      "id": "pescado-empapelado",
+      "nombre": "Fish and Vegetables in a Paper Packet",
+      "gancho": "It cooks in its own steam: it won't stick, it won't dry out, and there's no pan to scrub.",
+      "momento": "Dinner",
+      "minutos": 30,
+      "porciones": "Serves 2",
+      "ingredientes": [
+        "2 white fish fillets, about 5 oz (150 g) each (tilapia, cod, catfish)",
+        "1 zucchini, thinly sliced",
+        "1 tomato, sliced",
+        "¼ red onion, thinly sliced",
+        "2 garlic cloves, sliced",
+        "1 lemon",
+        "1 tablespoon oil",
+        "1 teaspoon dried oregano",
+        "¼ teaspoon salt, for both",
+        "Black pepper to taste",
+        "2 large sheets of parchment paper"
+      ],
+      "pasos": [
+        "Heat the oven to 400 °F (200 °C). Slice half the lemon and save the other half.",
+        "In the center of each sheet, make a bed of zucchini, tomato and onion. Lay the fish on top.",
+        "Divide the garlic, oregano, salt, pepper, oil and lemon slices between the two.",
+        "Bring the edges of the paper together and fold them over several times so no steam gets out. Bake 15 to 18 minutes.",
+        "Open carefully: the steam burns. The fish should flake easily with a fork (145 °F or 63 °C). Squeeze the other lemon half on top and serve."
+      ],
+      "truco": "No oven? Put the packets in a skillet with 3 tablespoons of water underneath, cover, and cook over medium-low heat for 12 to 14 minutes. Keep the paper inside the pan: near the flame, it burns."
+    },
+    {
+      "id": "ensalada-pollo-manzana-nueces",
+      "nombre": "Chicken, Apple and Walnut Salad",
+      "gancho": "The holiday-table salad, with yogurt instead of mayo and cream: crunchy, filling and a little sweet.",
+      "momento": "Quick lunch",
+      "minutos": 15,
+      "porciones": "3 plates",
+      "ingredientes": [
+        "2 cups (280 g) cooked chicken, shredded",
+        "1 red apple, diced, skin on",
+        "2 celery stalks, thinly sliced",
+        "⅓ cup (40 g) walnuts or peanuts, unsalted",
+        "½ cup (120 g) thick plain yogurt, unsweetened",
+        "1 tablespoon lemon juice",
+        "1 teaspoon mustard",
+        "3 cups torn lettuce",
+        "Black pepper to taste"
+      ],
+      "pasos": [
+        "Toast the walnuts in a dry skillet for 3 to 4 minutes, then chop them.",
+        "Toss the apple with the lemon juice so it doesn't turn brown.",
+        "Mix the yogurt, mustard and pepper. Add the chicken, apple and celery.",
+        "Serve over the lettuce and add the walnuts last, so they stay crunchy."
+      ],
+      "truco": "Did yesterday's chicken come out dry? Leave it in the dressing for 10 minutes before you add the rest, and it turns juicy again.",
+      "cuidado": "Store-bought rotisserie chicken tends to be very salty: take off the skin and don't add more salt. Allergic to nuts? Use sunflower seeds. It keeps 2 days in the fridge."
+    },
+    {
+      "id": "racimos-mani-chocolate",
+      "nombre": "Peanut and Dark Chocolate Clusters",
+      "gancho": "Your daily handful of peanuts, dressed up as dessert. Two are enough to settle the craving.",
+      "momento": "Dessert",
+      "minutos": 20,
+      "porciones": "12 clusters",
+      "ingredientes": [
+        "1 cup (140 g) shelled peanuts, unsalted",
+        "3½ oz (100 g) dark chocolate, 60% cacao or more",
+        "2 tablespoons raisins",
+        "½ teaspoon cinnamon",
+        "Zest of ½ orange"
+      ],
+      "pasos": [
+        "Toast the peanuts in a dry skillet over medium-low heat for 4 to 5 minutes. Let them cool.",
+        "Boil an inch of water in a pot and turn off the heat. Set a bowl with the chopped chocolate on top, not touching the water, and stir until smooth.",
+        "Mix the chocolate with the peanuts, raisins, cinnamon and orange zest.",
+        "With a spoon, drop 12 little mounds onto parchment paper.",
+        "Chill 1 hour in the fridge. In a box with a lid they keep 2 weeks."
+      ],
+      "truco": "The bowl and the spoon must be bone dry. One drop of water is enough to make the chocolate stiff and lumpy.",
+      "cuidado": "Not for anyone allergic to peanuts, or for children under 4: they can choke on whole peanuts."
+    }
+  ],
+  "cantidad": {
+    "titulo": "How much of each?",
+    "texto": "Count the whole week, not a single plate. The WHO asks for less than 5 g of salt a day. The American Heart Association sets the maximum at 2,300 mg of sodium and says 1,500 mg would be better for most people. A bowl of the lentils above has about 300 mg.",
+    "filas": [
+      ["Salt, adding everything up", "Less than 5 g a day: just under 1 level teaspoon"],
+      ["Eggs", "Up to 1 a day, unless your doctor told you otherwise"],
+      ["Fish", "2 servings a week, about 3 oz (85 g) each, cooked"],
+      ["Beans, nuts and seeds", "4 or 5 servings a week (DASH diet). One is ½ cup of beans or ⅓ cup of nuts"],
+      ["Wine and other alcohol", "If you don't drink, don't start"]
+    ]
+  },
+  "evita": [
+    "With chest pain or pressure, shortness of breath or a numb arm, don't make anything on this page: call 911, and don't drive yourself.",
+    "If you have heart failure: your doctor sets your salt limit, and sometimes your water limit too. Respect both, even if a recipe says otherwise.",
+    "If you take losartan, enalapril or spironolactone, or have kidney disease: don't use “lite” or potassium salt without your doctor's OK. Potassium can climb too high in your blood.",
+    "If you take warfarin: don't make sudden changes in how much leafy greens, parsley or avocado you eat. Their vitamin K changes how the medicine works.",
+    "If you use insulin or diabetes pills: tell your doctor before you change what you eat. Grapes, raisins and beans count too.",
+    "This guide does not replace your doctor. Don't drop your blood pressure or cholesterol pill because you eat better now or feel fine."
+  ],
+  "errores": [
+    "Waiting to see if it passes, or coughing hard like the chain messages say: it doesn't work. On average, people take 3 hours to get help for a heart attack, and that delay costs heart muscle.",
+    "Cutting the salt and adding a bouillon cube. In some brands, half a cube has more than 1,000 mg of sodium: half of what the WHO allows for a whole day.",
+    "Looking for an aspirin before the phone. Call first: the operator will tell you whether to take one, because for some people it does harm.",
+    "Switching to coconut oil because it sounds natural. It has much more saturated fat than sunflower, corn or canola oil.",
+    "Trusting the word “light” on the front of the package. Turn it over and check the sodium: 20% or more of the daily value is a lot."
+  ],
+  "mito": {
+    "mito": "A glass of red wine a day protects your heart.",
+    "verdad": "Nobody has proven it's the wine. People who drink a little may also eat better and move more, and that muddies the studies. The same compounds are in grapes and blueberries. The American Heart Association doesn't recommend wine for your health: if you don't drink, don't start; if you do, keep it low."
+  },
+  "fuentes": [
+    { "nombre": "NHLBI (NIH) – Heart Attack: Symptoms", "url": "https://www.nhlbi.nih.gov/health/heart-attack/symptoms" },
+    { "nombre": "MedlinePlus – Heart attack first aid", "url": "https://medlineplus.gov/ency/article/000063.htm" },
+    { "nombre": "WHO – Sodium reduction", "url": "https://www.who.int/news-room/fact-sheets/detail/sodium-reduction" },
+    { "nombre": "American Heart Association – 9 key steps for a lifetime of eating well (2026)", "url": "https://newsroom.heart.org/news/following-9-key-steps-for-a-lifetime-of-eating-well-can-support-heart-health" },
+    { "nombre": "American Heart Association – Is drinking alcohol part of a healthy lifestyle?", "url": "https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/nutrition-basics/alcohol-and-heart-health" },
+    { "nombre": "Harvard T.H. Chan, The Nutrition Source – Eggs", "url": "https://nutritionsource.hsph.harvard.edu/food-features/eggs/" }
+  ],
+  "relacionadas": ["rinones", "avena", "ajo"]
+}

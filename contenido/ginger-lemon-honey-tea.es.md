@@ -16,5 +16,5 @@ pasos:
   - "Apaga el fuego y espera 2 minutos para que no esté tan caliente."
   - "Exprime medio limón y mezcla la miel."
   - "Sirve en una taza y tómalo tibio."
-consejo: "Agrega la miel cuando el té esté tibio, no hirviendo, para que conserve su sabor."
+consejo: "Agrega la miel cuando el té esté tibio, no hirviendo, para que conserve su sabor. No es para menores de 1 año."
 ---

@@ -1,0 +1,279 @@
+{
+  "id": "dormir",
+  "slug": "sleep",
+  "chip": "Sleep",
+  "emoji": "🌙",
+  "titulo": "Magnesium or melatonin? The answer, plus 8 drinks and light dinners for sleep",
+  "entrada": "Neither one does everything the box promises. See what science found, what time to have dinner, and choose from 8 drinks and light dinners to try tonight.",
+  "descripcion": "Magnesium or melatonin, chamomile, warm milk, wine, coffee and dinner time: what helps you sleep and what doesn't, with 8 easy drinks and light dinners.",
+  "portada": ["MAGNESIUM OR", "MELATONIN?"],
+  "respuestas": [
+    {
+      "p": "Magnesium or melatonin?",
+      "r": "Neither is a sure bet. Melatonin may help with jet lag, but two US medical guidelines advise against it for chronic insomnia. Magnesium pills have only a few studies behind them, small and low quality. Start with your dinner, your schedule and the magnesium in food."
+    },
+    {
+      "p": "Does chamomile work?",
+      "r": "Maybe a little. A review of 10 studies with 772 people found better sleep quality and fewer awakenings, but no extra hours of sleep. A cup one hour before bed is safe for most people. Skip it if you're allergic to ragweed or daisies."
+    },
+    {
+      "p": "What time should I have dinner?",
+      "r": "About 3 hours before bed, especially if you have reflux. If you go to sleep at 10, eat at 7. Hungry later? Something small: half a banana, a yogurt or a cup of milk. Going to bed hungry doesn't help either."
+    },
+    {
+      "p": "Does a glass of wine help you sleep?",
+      "r": "No. It puts you to sleep faster, but it breaks up the second half of the night: you wake up more and rest less. Studies saw it with any amount. And never mix it with sleeping pills or anxiety pills: the combination can slow your breathing."
+    },
+    {
+      "p": "Warm milk: real help or just a habit?",
+      "r": "A bit of both. A review of 14 studies found that dairy, as part of a balanced diet, might help you sleep better, though the results are mixed. The routine does the rest: something warm, no screen, at the same time every night."
+    },
+    {
+      "p": "How late can I drink coffee?",
+      "r": "Up to about 9 hours before bed, according to a review of 24 studies. If you go to bed at 10 p.m., the last coffee is at 1 p.m. Black tea, green tea, yerba mate, cola and dark chocolate have caffeine too."
+    }
+  ],
+  "recetas": [
+    {
+      "id": "horchata-pepitas",
+      "nombre": "Pumpkin Seed Horchata",
+      "gancho": "More than 100 mg of magnesium per glass, no pill. The secret is not to strain it.",
+      "momento": "Afternoon snack",
+      "minutos": 25,
+      "porciones": "3 glasses",
+      "ingredientes": [
+        "½ cup (65 g) shelled pumpkin seeds (pepitas), unsalted",
+        "2 tablespoons raisins",
+        "1 cinnamon stick",
+        "1 cup (240 ml) hot water",
+        "2 cups (480 ml) cold water",
+        "½ teaspoon vanilla",
+        "1 cup ice"
+      ],
+      "pasos": [
+        "Toast the pumpkin seeds in a dry skillet over medium heat for about 3 minutes, until they start to pop.",
+        "Put them in the hot water with the raisins and cinnamon. Cover and wait 15 minutes.",
+        "Take out the cinnamon and blend the rest, with its water, for 1 minute at top speed. Hold the lid down with a towel: steam pushes.",
+        "Add the cold water and vanilla and blend 20 seconds more.",
+        "Serve over ice, without straining. It keeps 2 days in the fridge."
+      ],
+      "truco": "It settles, and that's normal: shake it before serving. If the texture bothers you, blend it longer instead of straining.",
+      "cuidado": "With kidney disease, ask first: weak kidneys don't clear magnesium or potassium well."
+    },
+    {
+      "id": "crema-calabaza-dorada",
+      "nombre": "Golden Pumpkin Soup, No Cream",
+      "gancho": "Browning the pumpkin before the water goes in makes it sweet. The creaminess comes from yogurt.",
+      "momento": "Dinner",
+      "minutos": 35,
+      "porciones": "4 bowls",
+      "ingredientes": [
+        "1⅓ lb (600 g) pumpkin or butternut squash, peeled and cubed",
+        "1 onion, chopped",
+        "1 tablespoon oil",
+        "2½ cups (600 ml) hot water",
+        "¼ teaspoon salt",
+        "1 pinch of nutmeg",
+        "4 tablespoons plain yogurt",
+        "2 tablespoons toasted pumpkin seeds, unsalted (optional)"
+      ],
+      "pasos": [
+        "Heat the oil in a wide pot and brown the pumpkin over medium-high heat for 8 minutes, hardly moving it.",
+        "Lower the heat, add the onion and cook 4 minutes.",
+        "Add the water, salt and nutmeg. Cover and cook 15 minutes, until the pumpkin falls apart.",
+        "Let it cool 5 minutes. Blend in batches, with the blender half full, the lid ajar and a towel over it. Too thick? Add a little hot water.",
+        "Serve warm, with 1 tablespoon of yogurt and a few pumpkin seeds in each bowl."
+      ],
+      "truco": "Don't scrape the pumpkin as soon as it sticks: let it take on color. That brown layer on the bottom comes loose with the water, and it's pure flavor.",
+      "cuidado": "Store it without the yogurt: it keeps 3 days in the fridge, or freeze it in portions."
+    },
+    {
+      "id": "manzanilla-manzana-copa",
+      "nombre": "Chamomile Apple Tea, in a Mug or a Wine Glass",
+      "gancho": "Served cold it looks like white wine, but this glass won't split your night in two.",
+      "momento": "Instead of wine",
+      "minutos": 25,
+      "porciones": "3 cups",
+      "ingredientes": [
+        "3½ cups (840 ml) water",
+        "1 apple, thinly sliced, skin on",
+        "1 strip of lemon peel, without the white part",
+        "3 tablespoons dried chamomile flowers, or 3 tea bags",
+        "1 tablespoon lemon juice",
+        "1 cup (240 ml) sparkling water, only for the cold glass"
+      ],
+      "pasos": [
+        "Bring the water to a boil with the apple and lemon peel. Lower the heat, cover and cook 10 minutes.",
+        "Turn off the heat, add the chamomile, cover and wait 6 minutes.",
+        "Strain and add the lemon juice.",
+        "In a mug: drink it hot, one hour before bed.",
+        "In a glass: chill it 1 hour in the fridge (it keeps 2 days). Pour half a glass over ice and apple slices, and top up with the sparkling water."
+      ],
+      "truco": "The flowers go in with the heat off and come out after 6 minutes. Boiled or left longer they turn bitter, and then you'll want sugar.",
+      "cuidado": "Not for anyone allergic to ragweed or daisies. If you take warfarin or sedatives, or are pregnant or breastfeeding, ask first."
+    },
+    {
+      "id": "revuelto-calabacin-huevo",
+      "nombre": "Zucchini and Egg Scramble",
+      "gancho": "A weeknight standby in Argentine homes: 15 minutes, one skillet and nothing heavy.",
+      "momento": "Quick dinner",
+      "minutos": 15,
+      "porciones": "Serves 2",
+      "ingredientes": [
+        "2 medium zucchini, diced small",
+        "½ onion, chopped",
+        "1 tablespoon oil",
+        "3 eggs",
+        "½ teaspoon dried oregano",
+        "1 pinch of nutmeg",
+        "2 tablespoons crumbled pasteurized queso fresco or feta",
+        "2 corn tortillas or slices of bread"
+      ],
+      "pasos": [
+        "Cook the onion in the oil for 3 minutes, over medium heat.",
+        "Turn up the heat, add the zucchini and cook 6 to 7 minutes, uncovered, until it browns and the skillet is dry.",
+        "Lower the heat and pour in the eggs, beaten with the oregano and nutmeg.",
+        "Stir slowly for about 2 minutes, until they set. Add the cheese and give it 1 minute more, until everything is steaming.",
+        "Serve it with the tortillas or bread, well toasted."
+      ],
+      "truco": "Don't cover the skillet or salt the zucchini: it lets out water and the eggs end up swimming. The cheese already brings the salt.",
+      "cuidado": "If you are pregnant, over 65 or have a weak immune system, always eat fresh cheese piping hot: cold, it can carry listeria."
+    },
+    {
+      "id": "leche-tibia-canela-naranja",
+      "nombre": "Warm Milk with Cinnamon, Orange and Vanilla",
+      "gancho": "It tastes like rice pudding, but you drink it from a mug and there's no added sugar.",
+      "momento": "Before bed",
+      "minutos": 10,
+      "porciones": "1 cup",
+      "ingredientes": [
+        "1 cup (240 ml) milk",
+        "1 small cinnamon stick",
+        "1 strip of orange peel, without the white part",
+        "¼ teaspoon vanilla"
+      ],
+      "pasos": [
+        "Put the milk, cinnamon and orange peel in a small pot over low heat.",
+        "Warm it for 6 to 7 minutes without letting it boil, stirring now and then.",
+        "Turn off the heat, cover and wait 3 minutes.",
+        "Strain it, add the vanilla and sip it 30 minutes to an hour before bed."
+      ],
+      "truco": "Turn off the heat when you see steam and tiny bubbles around the edge. If it boils, it forms a skin and loses the orange aroma.",
+      "cuidado": "Does milk bloat you? Use lactose-free: it even tastes sweeter. If you have reflux, drink it with dinner, not at bedtime."
+    },
+    {
+      "id": "frasco-avena-cenas",
+      "nombre": "Instant Oat Jar for 6 Dinners",
+      "gancho": "Your own instant oatmeal, no sugar added: at night you just heat the milk and wait 3 minutes.",
+      "momento": "To keep on hand",
+      "minutos": 15,
+      "porciones": "1 jar (6 bowls)",
+      "ingredientes": [
+        "3 cups (270 g) rolled oats",
+        "⅓ cup (45 g) shelled pumpkin seeds (pepitas), unsalted",
+        "⅓ cup (50 g) raisins",
+        "2 teaspoons cinnamon",
+        "1 cup (240 ml) milk per bowl",
+        "½ ripe banana per bowl"
+      ],
+      "pasos": [
+        "Toast the oats and pumpkin seeds in a large skillet over medium heat for 5 to 6 minutes, stirring, until they smell like cookies. Let them cool.",
+        "Grind half of it in the blender until it looks like coarse flour. That's what makes it instant.",
+        "Mix everything with the raisins and cinnamon and store it in a dry jar with a lid. It keeps 1 month.",
+        "For dinner: put ½ cup of the mix in a bowl, add the milk very hot, stir, cover and wait 3 minutes.",
+        "Mash a piece of the banana into it and put the rest on top, sliced."
+      ],
+      "truco": "Shake the jar before you serve: the ground part sinks to the bottom. And banana mashed in while it's hot does the sugar's job.",
+      "cuidado": "If you have celiac disease, use certified gluten-free oats. With diabetes, measure the ½ cup: by eye it's easy to serve double."
+    },
+    {
+      "id": "ensalada-tibia-lechuga-pollo",
+      "nombre": "Warm Lettuce, Potato and Chicken Salad",
+      "gancho": "Lettuce tea promises a lot and proves little. On a plate it delivers: a light dinner in 15 minutes.",
+      "momento": "Light dinner",
+      "minutos": 15,
+      "porciones": "Serves 2",
+      "ingredientes": [
+        "4 cups torn lettuce",
+        "1 medium potato, already cooked, cubed",
+        "1 cup cooked chicken, shredded",
+        "½ avocado, cubed",
+        "½ cucumber, sliced",
+        "2 tablespoons oil",
+        "1 tablespoon lemon juice",
+        "½ teaspoon dried oregano",
+        "1 pinch of salt"
+      ],
+      "pasos": [
+        "Wash the lettuce and dry it very well: if it's wet, the dressing slides off.",
+        "Brown the potato in a skillet with half the oil for 5 minutes. Add the chicken and warm it 2 minutes.",
+        "Mix the rest of the oil with the lemon juice, oregano and salt.",
+        "Toss the lettuce and cucumber with the dressing. Top with the warm potato and chicken and the avocado."
+      ],
+      "truco": "Cook extra potato and chicken at midday and keep them in the fridge. At night you just put the plate together, and you finally get to eat early.",
+      "cuidado": "If you take warfarin, don't make sudden changes in how much lettuce and avocado you eat: they have vitamin K. With kidney disease, avocado adds potassium."
+    },
+    {
+      "id": "kiwi-yogur-avena",
+      "nombre": "Kiwi with Yogurt and Toasted Oats",
+      "gancho": "24 people ate 2 kiwis every night and slept better. Small study, easy to try.",
+      "momento": "One hour before bed",
+      "minutos": 8,
+      "porciones": "1 glass",
+      "ingredientes": [
+        "2 ripe kiwis",
+        "½ cup (120 g) plain unsweetened yogurt",
+        "2 tablespoons rolled oats",
+        "¼ teaspoon cinnamon"
+      ],
+      "pasos": [
+        "Toast the oats with the cinnamon in a dry skillet for 3 to 4 minutes, until they smell like cookies. Let them cool.",
+        "Peel the kiwis and cut them into cubes.",
+        "Put the yogurt in a glass, then the kiwi, and the oats on top.",
+        "Eat it right away, about an hour before bed."
+      ],
+      "truco": "Put it together just before you eat it. Raw kiwi has an enzyme that turns yogurt bitter if you leave it waiting.",
+      "cuidado": "Not for anyone allergic to kiwi or latex. If you have celiac disease, use certified gluten-free oats."
+    }
+  ],
+  "cantidad": {
+    "titulo": "How much, and when?",
+    "texto": "Magnesium is counted over the whole day: 310 to 320 mg for women and 400 to 420 mg for men, and food alone can cover it. A handful of pumpkin seeds, about 1 oz (30 g), already gives you some 150 mg. As for drinks, one cup is enough: three will get you up to use the bathroom.",
+    "filas": [
+      ["Last coffee", "About 9 hours before bed"],
+      ["Dinner", "About 3 hours before"],
+      ["Herbal tea or warm milk", "1 cup, one hour before"],
+      ["Magnesium pills", "No more than 350 mg a day, unless your doctor says otherwise"],
+      ["Wine and other alcohol", "None, if you drink it to fall asleep"],
+      ["Sleep an adult needs", "7 to 9 hours"]
+    ]
+  },
+  "evita": [
+    "If you take sedatives or pills for sleep, anxiety or seizures: don't add melatonin, valerian, lemon balm or a lot of chamomile without asking. The drowsiness can add up.",
+    "Pregnancy and breastfeeding: there isn't enough data on melatonin, and little is known about chamomile. Ask before you take them.",
+    "With kidney disease: no magnesium pills without your doctor's OK. Weak kidneys don't clear it well and it builds up.",
+    "If you take warfarin or another blood thinner, or have epilepsy: talk to your doctor before you use melatonin or drink chamomile every day.",
+    "If you use insulin or diabetes pills: a smaller or earlier dinner can drop your blood sugar overnight. Tell your doctor before you change.",
+    "This guide does not replace your doctor. Make an appointment if you snore and gasp for air, or if you've slept badly 3 nights a week for more than 3 months. And don't stop your sleeping pills all at once."
+  ],
+  "errores": [
+    "Trusting the number on the box. A 2017 analysis checked 31 melatonin supplements, and most didn't contain the amount on the label.",
+    "Having a heavy dinner and going straight to bed. If you eat at 9 now, move it up half an hour each week.",
+    "Drinking three cups of tea in bed. The liquid wakes you up in the middle of the night: one cup, one hour before.",
+    "Blaming only coffee and carrying on with yerba mate, green tea or cola in the afternoon.",
+    "Tossing and turning. If you're not asleep in 20 minutes, get up, do something quiet in low light and go back when you're sleepy."
+  ],
+  "mito": {
+    "mito": "Lettuce water makes you sleep.",
+    "verdad": "It isn't proven. The small trials that went well used lettuce seed, in capsules or syrup, not boiled leaves. The water does no harm, but you get more out of eating the lettuce at dinner. For long-term insomnia, the first thing guidelines recommend isn't something you drink: it's therapy to change habits and thoughts (CBT-I)."
+  },
+  "fuentes": [
+    { "nombre": "NCCIH (NIH) – Sleep Disorders and Complementary Health Approaches", "url": "https://www.nccih.nih.gov/health/sleep-disorders-and-complementary-health-approaches" },
+    { "nombre": "Harvard T.H. Chan, The Nutrition Source – Magnesium", "url": "https://nutritionsource.hsph.harvard.edu/magnesium/" },
+    { "nombre": "NIDDK (NIH) – Eating, Diet, & Nutrition for GER & GERD (reflux)", "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults/eating-diet-nutrition" },
+    { "nombre": "PubMed – Chamomile and sleep, review of 10 studies (2024)", "url": "https://pubmed.ncbi.nlm.nih.gov/39106912/" },
+    { "nombre": "PubMed – Alcohol and sleep, review (2013)", "url": "https://pubmed.ncbi.nlm.nih.gov/23347102/" },
+    { "nombre": "PubMed – Caffeine and sleep, review of 24 studies (2023)", "url": "https://pubmed.ncbi.nlm.nih.gov/36870101/" }
+  ],
+  "relacionadas": ["avena", "digestion", "manzanilla"]
+}

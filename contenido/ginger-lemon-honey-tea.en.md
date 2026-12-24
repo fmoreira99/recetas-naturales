@@ -17,5 +17,5 @@ pasos:
   - "Turn off the heat and wait 2 minutes so it is not too hot."
   - "Squeeze in half a lemon and stir in the honey."
   - "Pour into a cup and drink it warm."
-consejo: "Add the honey when the tea is warm, not boiling, so it keeps its flavor."
+consejo: "Add the honey when the tea is warm, not boiling, so it keeps its flavor. Honey is not safe for babies under 1 year."
 ---

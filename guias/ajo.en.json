@@ -1,0 +1,304 @@
+{
+  "id": "ajo",
+  "slug": "garlic",
+  "chip": "Garlic",
+  "emoji": "🧄",
+  "titulo": "Garlic: The 10-Minute Trick, How Many Cloves a Day, and 9 Recipes",
+  "entrada": "Chop garlic straight into a hot pan and you lose part of the good stuff. Wait 10 minutes first. Here's why, how much to eat, and 9 budget-friendly recipes.",
+  "descripcion": "Why to wait 10 minutes before cooking garlic, how many cloves a day, what helps with garlic breath, how to store it safely, and 9 easy recipes.",
+  "portada": ["WAIT 10 MINUTES", "9 GARLIC RECIPES"],
+  "respuestas": [
+    {
+      "p": "Why wait 10 minutes?",
+      "r": "So the allicin can form before the garlic hits the heat. It's garlic's best-studied compound, made by an enzyme that wakes up when you chop it and that heat shuts down. Wait 10 minutes and it's already there. In lab tests, that rest saved part of what was lost by heating it right away."
+    },
+    {
+      "p": "Raw, with meals, or on an empty stomach?",
+      "r": "With food. There is no proven advantage to an empty stomach, and a lot of raw garlic before breakfast can make you feel sick. Raw is stronger, but cooked counts too: chop it, wait 10 minutes, and add it at the end. In the lab it held up well to about 3 minutes of heat."
+    },
+    {
+      "p": "How many cloves a day?",
+      "r": "One to two cloves (about 4 g) is what's considered safe for a healthy adult. New to raw garlic? Start with half a clove. More isn't better: it irritates the stomach and, in large amounts, makes bleeding more likely."
+    },
+    {
+      "p": "Does garlic honey on an empty stomach work?",
+      "r": "As a treat, sure. As a remedy, it's unproven. Have one teaspoon, ideally with food. Raw garlic left in honey can cause botulism: Oregon State University only calls it safe if the honey is heated with the garlic and strained. Not for babies under 1 year, pregnant women, or anyone with a weak immune system."
+    },
+    {
+      "p": "How do I get rid of garlic breath?",
+      "r": "Right after the garlic, eat some raw apple, lettuce, or fresh mint leaves. In a test with people, they lowered every garlic odor measured. Plain yogurt trapped 99% of it in the lab, though that still has to be tested in people. Green tea didn't help."
+    },
+    {
+      "p": "Why did my garlic turn green or blue?",
+      "r": "It's a natural reaction between garlic and the acid in vinegar or lemon, more common in young garlic. It's fine to eat. Mold is a different story: if it's fuzzy, mushy, or smells off, throw it out."
+    }
+  ],
+  "recetas": [
+    {
+      "id": "tostada-tomate-ajo",
+      "nombre": "Garlic-Rubbed Tomato Toast",
+      "gancho": "No chopping: you rub the garlic on the hot bread and it melts right in.",
+      "momento": "Breakfast",
+      "minutos": 10,
+      "porciones": "2 people (4 toasts)",
+      "ingredientes": [
+        "4 slices of day-old bread",
+        "2 very ripe tomatoes (about 9 oz / 250 g)",
+        "1 large garlic clove, peeled",
+        "2 tablespoons olive oil",
+        "¼ teaspoon salt"
+      ],
+      "pasos": [
+        "Halve the tomatoes and grate them on the large holes of a box grater. Discard the skins and stir the salt into the pulp.",
+        "Toast the bread in a skillet, 3 minutes per side, until it's golden and rough.",
+        "Rub the raw garlic clove over the hot bread, 3 or 4 strokes per slice.",
+        "Spoon on the tomato, drizzle with the oil, and eat right away, before the bread softens."
+      ],
+      "truco": "Crisp toast works like a grater. Three strokes taste like garlic; ten will bite back. For a full breakfast, top it with an egg or some fresh cheese."
+    },
+    {
+      "id": "gazpacho-para-beber",
+      "nombre": "Cold Gazpacho You Can Drink",
+      "gancho": "Five glasses of fresh vegetables. A single garlic clove gives them all their character.",
+      "momento": "Hot afternoon",
+      "minutos": 15,
+      "porciones": "5 glasses",
+      "ingredientes": [
+        "2¼ lb very ripe tomatoes (1 kg)",
+        "1 medium cucumber (7 oz / 200 g), peeled",
+        "½ green bell pepper",
+        "1 small garlic clove",
+        "3 tablespoons olive oil",
+        "2 tablespoons vinegar",
+        "1 teaspoon salt",
+        "½ cup cold water (120 ml)"
+      ],
+      "pasos": [
+        "Chop the garlic and let it rest while you cut the tomatoes, cucumber, and pepper into chunks.",
+        "Blend everything except the oil for 2 minutes.",
+        "With the blender running, pour in the oil in a thin stream.",
+        "Strain it if you like it smoother, then chill for 1 hour in the fridge.",
+        "Stir and serve in glasses, plain or with tiny cucumber cubes."
+      ],
+      "truco": "The oil goes in last, in a thin stream: the gazpacho turns creamy and orange without a drop of cream.",
+      "cuidado": "Keep it cold and finish it within 2 days: raw garlic gets stronger by the hour."
+    },
+    {
+      "id": "miel-ajo-4-dias",
+      "nombre": "Garlic Honey for 4 Days, Not for Months",
+      "gancho": "Grandma's jar, made safe: the honey is heated with the garlic, strained, and kept cold.",
+      "momento": "With breakfast",
+      "minutos": 35,
+      "porciones": "about 8 teaspoons",
+      "ingredientes": [
+        "2 garlic cloves (about 8 g)",
+        "3 tablespoons honey (60 g)",
+        "1 small glass jar with a lid"
+      ],
+      "pasos": [
+        "Peel the garlic, chop it fine, and wait 10 minutes. Meanwhile, wash the jar and lid in hot, soapy water and dry them very well.",
+        "Put the garlic and honey in a metal or heatproof glass cup. Set it in a pot with about 1 inch (3 cm) of water.",
+        "Turn on the heat. When the water bubbles gently, time 15 minutes and stir now and then. The honey should go above 140 °F (60 °C) but not boil.",
+        "Strain the hot honey into the jar, close it, and write down the date. Keep it in the fridge.",
+        "Have 1 teaspoon with food: on toast, oatmeal, or yogurt. No more than 2 a day. After 4 days, throw out what's left."
+      ],
+      "truco": "Don't add more garlic: its water thins the honey and makes it less safe. Don't toss what you strained out: use it today in rice or a salad.",
+      "cuidado": "Raw garlic stored in honey can cause botulism, and you can't see or smell it: that's why you heat and strain it. Not for babies under 1 year, pregnant women, or weak immune systems. With diabetes, count it as sugar."
+    },
+    {
+      "id": "pollo-al-ajillo",
+      "nombre": "One-Pan Garlic Chicken (Pollo al Ajillo)",
+      "gancho": "A whole head of garlic and no bite: part of it browns, the rest goes in at the end.",
+      "momento": "Sunday dinner",
+      "minutos": 55,
+      "porciones": "4 people",
+      "ingredientes": [
+        "2¼ lb chicken thighs and drumsticks, skin on (1 kg)",
+        "1 head of garlic (about 12 cloves)",
+        "3 tablespoons oil",
+        "½ cup broth or water (120 ml)",
+        "3 tablespoons lemon juice or vinegar (45 ml)",
+        "1 bay leaf",
+        "1 teaspoon salt",
+        "½ teaspoon pepper",
+        "2 tablespoons chopped parsley"
+      ],
+      "pasos": [
+        "Peel and chop 4 garlic cloves and set them aside. Crush the other 8 in their skins. Pat the chicken dry and add the salt and pepper.",
+        "Brown the chicken in the hot oil, skin side down first, 6 minutes per side. Take it out.",
+        "Lower the heat and brown the 8 crushed cloves for 2 minutes, without letting them darken.",
+        "Return the chicken with the broth and bay leaf. Cover and cook for 25 minutes on low.",
+        "Uncover and let the sauce reduce for 3 minutes. Add the chopped garlic and lemon juice and give it 3 more. Finish with parsley."
+      ],
+      "truco": "Leave the skins on the crushed cloves: they shield the garlic from the heat, and it turns creamy inside, ready to spread on bread.",
+      "cuidado": "The chicken is done when the center reaches 165 °F (74 °C). No thermometer? The juices run clear and the meat pulls away from the bone."
+    },
+    {
+      "id": "pepinos-machacados-ajo",
+      "nombre": "Smashed Cucumbers with Garlic",
+      "gancho": "The salad you make by hitting it: crunchy, cooling, and it costs next to nothing.",
+      "momento": "Salad",
+      "minutos": 25,
+      "porciones": "4 people",
+      "ingredientes": [
+        "2 large cucumbers (about 1⅓ lb / 600 g)",
+        "2 garlic cloves",
+        "½ teaspoon salt",
+        "1 tablespoon soy sauce",
+        "1 tablespoon vinegar",
+        "1 teaspoon sugar",
+        "1 tablespoon oil (sesame, if you have it)",
+        "1 pinch of red pepper flakes (optional)"
+      ],
+      "pasos": [
+        "Chop the garlic fine and let it rest for 10 minutes.",
+        "Wash the cucumbers and whack them with the flat side of a knife until they split. Break them into bite-size pieces.",
+        "Toss them with the salt and leave them in a colander for 15 minutes. Drain well.",
+        "Mix the garlic, soy sauce, vinegar, sugar, oil, and pepper flakes.",
+        "Dress the cucumbers just before serving, nice and cold."
+      ],
+      "truco": "Smash, don't slice: the rough edges grab the dressing, while smooth ones let it slide off.",
+      "cuidado": "Soy sauce is very salty. If you have high blood pressure or kidney disease, use half and rinse the cucumbers after salting them."
+    },
+    {
+      "id": "salsa-ajo-yogur",
+      "nombre": "Creamy Garlic Sauce, No Raw Egg",
+      "gancho": "Like the white sauce at the food truck, but made with yogurt. For potatoes, tacos, or chicken.",
+      "momento": "On the side",
+      "minutos": 15,
+      "porciones": "1 cup (6 people)",
+      "ingredientes": [
+        "1 cup thick plain yogurt, unsweetened (240 g)",
+        "2 garlic cloves",
+        "1 tablespoon lemon juice",
+        "1 tablespoon olive oil",
+        "¼ teaspoon salt",
+        "1 tablespoon chopped parsley or cilantro"
+      ],
+      "pasos": [
+        "Grate the garlic and let it rest for 10 minutes.",
+        "Mix the yogurt with the lemon juice, oil, and salt.",
+        "Add the garlic and parsley, stir, and taste.",
+        "Serve it cold. If you can, give it 20 minutes in the fridge so the flavor spreads."
+      ],
+      "truco": "Want it mild? Do the opposite: grate the garlic straight into the lemon juice. The acid stops the bite on the spot.",
+      "cuidado": "Keep it in the fridge and finish it within 3 days."
+    },
+    {
+      "id": "sopa-de-ajo-huevo",
+      "nombre": "Garlic Soup with Eggs and Day-Old Bread",
+      "gancho": "Eight cloves, stale bread, and an egg per bowl: a hot dinner from what you already have.",
+      "momento": "Dinner",
+      "minutos": 35,
+      "porciones": "4 bowls",
+      "ingredientes": [
+        "8 garlic cloves",
+        "3 tablespoons olive oil",
+        "2 cups cubed stale bread (about 3½ oz / 100 g)",
+        "2 teaspoons sweet paprika",
+        "5 cups low-sodium broth (1.2 liters)",
+        "4 eggs",
+        "½ teaspoon salt",
+        "2 tablespoons chopped parsley"
+      ],
+      "pasos": [
+        "Slice the garlic thin and let it rest for 10 minutes.",
+        "Cook it in the oil on low, 2 to 3 minutes, until it barely takes on color.",
+        "Add the bread and stir for 2 minutes to toast it.",
+        "Take the pot off the heat, stir in the paprika, and pour in the broth right away.",
+        "Return to the heat and simmer gently for 12 minutes. Taste for salt.",
+        "Crack the eggs on top, cover, and wait 4 minutes, until they set. Serve with parsley."
+      ],
+      "truco": "Paprika burns in seconds and turns the whole soup bitter. That's why it goes in with the pot off the heat.",
+      "cuidado": "If you're pregnant, over 65, or have a weak immune system, give the eggs 3 more minutes, until the yolks are firm."
+    },
+    {
+      "id": "ajo-asado-para-untar",
+      "nombre": "Roasted Garlic You Spread Like Butter",
+      "gancho": "The oven takes away the bite, and nearly all the allicin too: this one is for pure pleasure.",
+      "momento": "Appetizer or snack",
+      "minutos": 70,
+      "porciones": "4 people",
+      "ingredientes": [
+        "2 whole heads of garlic",
+        "2 teaspoons olive oil",
+        "1 pinch of salt",
+        "1 pinch of dried oregano or thyme",
+        "8 slices of toasted bread"
+      ],
+      "pasos": [
+        "Heat the oven to 350 °F (180 °C). Cut about ½ inch (1 cm) off the top of each head so the cloves show.",
+        "Drizzle with the oil and add the salt and oregano. Wrap them in foil.",
+        "Bake for 45 to 60 minutes, until very soft.",
+        "No oven? Cook them covered in ½ inch of water for 25 minutes, then brown them cut side down for 3 minutes in an oiled skillet.",
+        "Squeeze from the base: the garlic comes out like paste. Spread it on the bread."
+      ],
+      "truco": "Mash it with 1 tablespoon of butter or half an avocado and you have instant garlic bread.",
+      "cuidado": "Refrigerate leftovers and eat them within 4 days, even if you cover them with oil. Never leave them at room temperature."
+    },
+    {
+      "id": "ajo-en-vinagre",
+      "nombre": "Garlic in Vinegar, the Jar That Really Lasts",
+      "gancho": "It keeps about 4 months in the fridge: the acid in the vinegar protects it. Oil doesn't.",
+      "momento": "Make ahead",
+      "minutos": 20,
+      "porciones": "1 jar (about 14 oz / 400 ml)",
+      "ingredientes": [
+        "3 heads of garlic (about 30 cloves, 5 oz / 150 g)",
+        "1 cup white or wine vinegar, 5% acidity, undiluted (240 ml)",
+        "½ teaspoon salt",
+        "1 dried bay leaf",
+        "6 peppercorns",
+        "½ teaspoon dried oregano",
+        "1 dried chili (optional)"
+      ],
+      "pasos": [
+        "Wash a glass jar and its lid in hot, soapy water. Dry them.",
+        "Peel the cloves. Discard any that are soft or spotted.",
+        "Put them in the jar with the salt and dried spices.",
+        "Cover completely with straight vinegar. No water, no oil.",
+        "Close it, write the date, and put it in the fridge. It's ready in 1 week."
+      ],
+      "truco": "Use the vinegar too: 1 tablespoon on a salad already has the garlic built in.",
+      "cuidado": "Always keep it in the fridge. If a clove turns blue or green, it's safe. If you see mold on the surface, throw it all out."
+    }
+  ],
+  "cantidad": {
+    "titulo": "How much garlic a day?",
+    "texto": "There's no official dose. A review written for family doctors considers 1 or 2 raw cloves a day safe for adults. Spread them over your meals: they taste better and sit better. Capsules are another matter: they're concentrated, so ask first.",
+    "filas": [
+      ["If you're new to raw garlic", "½ clove, chopped, with food"],
+      ["Healthy adult", "1 or 2 cloves a day (about 4 g)"],
+      ["Garlic honey", "1 teaspoon, 2 a day at most"],
+      ["Garlic powder", "⅛ teaspoon equals 1 clove"],
+      ["Children", "Only what's already in the food"]
+    ]
+  },
+  "evita": [
+    "If you take blood thinners (such as warfarin) or aspirin: ask before eating a lot of garlic every day or taking capsules. It can increase bleeding.",
+    "If you're having surgery or a tooth pulled: tell them how much garlic you eat. Depending on the source, the advice is to stop between 7 days and 2 weeks before.",
+    "If you take medicine for diabetes, blood pressure, HIV, or a transplant: garlic capsules can interfere. The garlic in your food rarely causes trouble.",
+    "If you have reflux, gastritis, or irritable bowel: raw garlic usually sits worse. Try a little, cooked, or skip it.",
+    "Pregnancy and breastfeeding: as a seasoning, yes. Capsules or large amounts, not without your doctor's okay.",
+    "This guide doesn't replace your doctor. Garlic can go along with your treatment, not take its place."
+  ],
+  "errores": [
+    "Keeping raw garlic in oil, or in honey, outside the fridge: the botulism toxin can form, and you can't see or smell it. In oil and in the fridge, 4 days at most. To keep it longer, freeze it.",
+    "Dropping it into very hot oil: it burns in seconds and turns the whole pot bitter. Low heat and 1 or 2 minutes are enough.",
+    "Microwaving whole cloves to peel them: in the lab, 1 minute was enough to shut down the enzyme that makes allicin. Crush them with a knife and the skin slips off.",
+    "Putting raw garlic on your skin, a toothache, or a fungus: it can cause severe irritation and chemical burns."
+  ],
+  "mito": {
+    "mito": "The more raw garlic on an empty stomach, the better: it brings down blood pressure and cholesterol by itself.",
+    "verdad": "Studies found modest drops, and almost always with supplements in measured doses, not handfuls of garlic before breakfast. Overdoing it adds heartburn and bleeding risk, not benefit. One clove with a meal is a more sensible plan, and you still take your pills."
+  },
+  "fuentes": [
+    { "nombre": "Linus Pauling Institute, Oregon State University – Garlic and the 10-minute rest", "url": "https://lpi.oregonstate.edu/mic/food-beverages/garlic" },
+    { "nombre": "American Family Physician – Health Effects of Garlic: dosage and precautions", "url": "https://www.aafp.org/pubs/afp/issues/2005/0701/p103.html" },
+    { "nombre": "Merck Manual – Garlic: side effects and drug interactions", "url": "https://www.merckmanuals.com/home/special-subjects/dietary-supplements-and-vitamins/garlic" },
+    { "nombre": "CDC – Botulism Prevention: garlic oils and honey", "url": "https://www.cdc.gov/botulism/prevention/index.html" },
+    { "nombre": "Oregon State University Extension – Infusing honey safely: garlic, herbs, and spices (2026)", "url": "https://extension.oregonstate.edu/catalog/em-9885-infusing-honey-safely" },
+    { "nombre": "University of California – Garlic: Safe Methods to Store, Preserve, and Enjoy (PDF)", "url": "https://ccfruitandnuts.ucanr.edu/sites/default/files/2020-09/335681.pdf" }
+  ],
+  "relacionadas": ["cebolla", "corazon", "limon"]
+}

@@ -1,0 +1,256 @@
+{
+  "id": "agua",
+  "slug": "water",
+  "chip": "Fruit water",
+  "emoji": "💧",
+  "titulo": "Warm or cold water in the morning? 8 fruit waters with no added sugar",
+  "entrada": "The temperature matters less than you've been told. Here is what does count, how many glasses to drink, and 8 fruit waters for your morning, lunch and afternoon.",
+  "descripcion": "Warm or cold water in the morning, how many glasses a day, how long fruit water keeps, and 8 recipes with no added sugar: hibiscus, cucumber, melon.",
+  "portada": ["WARM OR COLD?", "8 FRUIT WATERS"],
+  "respuestas": [
+    {
+      "p": "Is warm or cold water better?",
+      "r": "Whichever you like more. For hydration it makes no difference, and there is very little evidence in favor of one or the other. Warm water feels gentler on an empty stomach and helps some people stay regular. Cold water is more refreshing in the heat."
+    },
+    {
+      "p": "Does drinking it on an empty stomach do anything special?",
+      "r": "There's no proof that the hour gives it a special effect. What you gain is the habit: you went all night without drinking, and you start the day with a glass or two already down. You don't have to wait before breakfast either."
+    },
+    {
+      "p": "How many glasses a day?",
+      "r": "As a guide, about 9 cups (8 oz each) for women and 13 for men, counting every drink, not just water. More if it's hot or you exercise. After 60, thirst gives you less warning, so don't wait for it to start drinking."
+    },
+    {
+      "p": "How long does fruit water keep in the fridge?",
+      "r": "Up to 3 days in a clean, covered pitcher, if you take the fruit out within 24 hours. Outside the fridge, 4 hours at most. If it bubbles, smells fermented or tastes different, pour it out."
+    },
+    {
+      "p": "Can you drink too much water?",
+      "r": "Yes, though it's rare. More than a quart (1 liter) in an hour is already a lot: it can lower the sodium in your blood and cause nausea, headache and confusion. Spread it out. With heart failure, cirrhosis or kidney disease, your doctor sets the limit."
+    },
+    {
+      "p": "Can I take my pills with fruit water?",
+      "r": "Plain water is better. Thyroid pills (levothyroxine) are taken on an empty stomach with a glass of water, 30 to 60 minutes before breakfast. And grapefruit changes how several cholesterol and blood pressure medicines work."
+    }
+  ],
+  "recetas": [
+    {
+      "id": "agua-tibia-naranja-jengibre",
+      "nombre": "Warm Orange Ginger Water",
+      "gancho": "For anyone who can't face cold water first thing: gentle, fragrant and not too sweet.",
+      "momento": "When you wake up",
+      "minutos": 10,
+      "porciones": "2 cups",
+      "ingredientes": [
+        "2 cups drinking water",
+        "1 orange",
+        "4 thin slices of fresh ginger"
+      ],
+      "pasos": [
+        "Wash the orange, peel off 2 strips of zest without the white part, and squeeze the juice.",
+        "Simmer 1 cup of the water with the ginger and zest for 5 minutes, then strain.",
+        "Add the other cup, at room temperature: it turns warm right away and won't burn you.",
+        "Stir in the orange juice and sip slowly."
+      ],
+      "truco": "The juice goes in last, off the heat. Boiled, it loses its freshness and turns bitter; this way it tastes like an orange you just cut.",
+      "cuidado": "Warm, never boiling hot. If you take blood thinners or are pregnant, ask first about the ginger."
+    },
+    {
+      "id": "agua-ciruelas-pasas",
+      "nombre": "Overnight Prune Water to Stay Regular",
+      "gancho": "Set it up at night. In one study, prunes helped more than a powdered fiber supplement.",
+      "momento": "Overnight",
+      "minutos": 5,
+      "porciones": "1 glass",
+      "ingredientes": [
+        "5 pitted prunes (about 1½ oz)",
+        "1 cup water",
+        "1 orange slice with the peel on, well washed"
+      ],
+      "pasos": [
+        "Rinse the prunes and put them in a glass with the water and the orange.",
+        "Cover and leave it in the fridge overnight.",
+        "In the morning, take out the orange, drink the water and eat the prunes."
+      ],
+      "truco": "Don't toss the fruit: the fiber is in the prunes, not in the water. People in the study ate 50 grams twice a day, double what's here.",
+      "cuidado": "The first week, use only 2 or 3: too many at once can cause gas or diarrhea. With diabetes or kidney disease, ask how many you can have."
+    },
+    {
+      "id": "agua-pepino-limon-hierbabuena",
+      "nombre": "Cucumber, Lemon and Mint Water",
+      "gancho": "The classic, with the one detail most people miss: taking the lemon out in time.",
+      "momento": "Mid-morning",
+      "minutos": 5,
+      "porciones": "4 glasses",
+      "ingredientes": [
+        "4 cups cold water",
+        "½ cucumber, thinly sliced",
+        "1 lemon, thinly sliced",
+        "10 fresh mint leaves"
+      ],
+      "pasos": [
+        "Scrub the cucumber and lemon under running water before you slice them: the peel goes in too.",
+        "Clap the mint between your hands, just until you can smell it.",
+        "Put everything in a pitcher with a lid and pour in the water.",
+        "Chill for 2 hours in the fridge.",
+        "Take the lemon out after 4 hours and everything else within 24."
+      ],
+      "truco": "The white part of the lemon peel is what turns it bitter. If you want it to last all day, use slices with the peel already cut off."
+    },
+    {
+      "id": "agua-manzana-canela-fria",
+      "nombre": "Cold Apple Cinnamon Water",
+      "gancho": "It makes itself while you sleep: a gentle sweetness from the apple and a dessert smell from the cinnamon.",
+      "momento": "With breakfast",
+      "minutos": 15,
+      "porciones": "4 glasses",
+      "ingredientes": [
+        "1 red apple",
+        "1 cinnamon stick",
+        "4 cups water",
+        "1 teaspoon lemon juice"
+      ],
+      "pasos": [
+        "Snap the cinnamon stick in two, cover it with 1 cup of hot water and wait 10 minutes.",
+        "Wash the apple, remove the seeds and slice it thin.",
+        "In a pitcher, combine the cinnamon with its water, the apple, the lemon juice and 3 cups of cold water.",
+        "Cover and leave it in the fridge overnight.",
+        "Strain and serve ice cold."
+      ],
+      "truco": "Chop the leftover apple slices and stir them into your morning oatmeal: they already taste like cinnamon.",
+      "cuidado": "One stick is enough. If you have liver disease, don't drink cinnamon daily without asking: the most common kind contains coumarin."
+    },
+    {
+      "id": "agua-melon-semillas",
+      "nombre": "Creamy Cantaloupe Water Made with the Seeds",
+      "gancho": "The seeds you always throw out turn into a creamy horchata, with no milk and no added sugar.",
+      "momento": "Afternoon snack",
+      "minutos": 10,
+      "porciones": "4 glasses",
+      "ingredientes": [
+        "Seeds and strings from 1 ripe cantaloupe",
+        "2 cups of that melon, cubed (about 10 oz)",
+        "3 cups cold water",
+        "1 tablespoon lime juice",
+        "½ teaspoon vanilla extract"
+      ],
+      "pasos": [
+        "Scrub the whole melon under running water before you cut it.",
+        "Scoop out the seeds with their strings and blend them with 2 cups of the water for 1 minute.",
+        "Strain through a fine sieve, pressing hard with a spoon.",
+        "Pour that liquid back into the blender. Add the melon, lime juice and vanilla, and blend 30 seconds.",
+        "Stir in the last cup of water and serve over ice."
+      ],
+      "truco": "Strain the seeds before you add the fruit, not after: it comes out creamy instead of gritty. With a really ripe melon, it doesn't need sugar.",
+      "cuidado": "Cut melon spoils fast: drink it the same day and don't leave it out of the fridge for more than 2 hours. With kidney disease, ask first: it's high in potassium."
+    },
+    {
+      "id": "agua-jamaica-naranja",
+      "nombre": "Hibiscus Orange Water, No Added Sugar",
+      "gancho": "The secret to skipping the sugar: few flowers, a short steep and fresh orange juice.",
+      "momento": "With lunch",
+      "minutos": 20,
+      "porciones": "5 glasses",
+      "ingredientes": [
+        "¼ cup dried hibiscus flowers (flor de Jamaica)",
+        "4 cups water",
+        "Juice of 2 oranges",
+        "10 ice cubes"
+      ],
+      "pasos": [
+        "Rinse the flowers in a strainer.",
+        "Bring 2 cups of water to a boil, turn off the heat and add the flowers.",
+        "Cover, steep 8 minutes and strain.",
+        "Add 2 cups of cold water and the orange juice.",
+        "Serve over ice."
+      ],
+      "truco": "Don't boil the flowers: they get more sour, and then you will want sugar. Just-boiled water and a short steep are enough.",
+      "cuidado": "Hibiscus can lower blood pressure. If you take blood pressure medicine or water pills, ask first. If you're pregnant, it's better to skip it: too little is known about its safety."
+    },
+    {
+      "id": "agua-sandia-albahaca",
+      "nombre": "Watermelon Lime Water with Basil",
+      "gancho": "Not one teaspoon of added sugar: the sweetness is already in the watermelon.",
+      "momento": "Hot afternoon",
+      "minutos": 10,
+      "porciones": "4 glasses",
+      "ingredientes": [
+        "3 cups cubed watermelon (about 1 lb)",
+        "2 cups cold water",
+        "2 tablespoons lime juice",
+        "6 basil leaves"
+      ],
+      "pasos": [
+        "Wash the outside of the watermelon before you cut it, and remove the seeds.",
+        "Blend the watermelon with 1 cup of the water for 20 seconds.",
+        "Strain it only if the pulp bothers you.",
+        "Stir in the other cup of water, the lime juice and the basil, torn by hand.",
+        "Serve over ice and drink it the same day."
+      ],
+      "truco": "Freeze a few watermelon cubes the night before and use them as ice: they chill it without watering it down.",
+      "cuidado": "It has the fruit's natural sugar. With diabetes, have a small glass with food and see how your glucose responds."
+    },
+    {
+      "id": "agua-gas-cubitos-fresa",
+      "nombre": "Sparkling Water with Strawberry Ice Cubes",
+      "gancho": "For when you're craving a soda: three cubes, plenty of bubbles and no added sugar.",
+      "momento": "From the freezer",
+      "minutos": 10,
+      "porciones": "14 cubes",
+      "ingredientes": [
+        "1 cup strawberries (about 5 oz)",
+        "½ cup water",
+        "1 tablespoon lemon juice",
+        "1 glass of very cold sparkling water for every 3 cubes"
+      ],
+      "pasos": [
+        "Wash the strawberries and pull off the leaves.",
+        "Blend them with the water and lemon juice for 30 seconds.",
+        "Pour into an ice cube tray and freeze overnight.",
+        "Move the cubes to a freezer bag with the air pressed out. Use within 3 months.",
+        "Put 3 in a glass, fill with sparkling water and wait 3 minutes."
+      ],
+      "truco": "It works just as well with ripe mango or passion fruit: use whatever fruit is cheap that week."
+    }
+  ],
+  "cantidad": {
+    "titulo": "How much water a day?",
+    "texto": "A glass or two when you wake up is a good start, but the day's total is what counts. About a fifth of your water comes from food, mostly fruits and vegetables. These numbers are a guide, not a goal: your size, the heat and how much you move all change them.",
+    "filas": [
+      ["When you wake up", "1 or 2 glasses, in sips"],
+      ["Women, whole day", "About 9 cups (8 oz each), counting all drinks"],
+      ["Men, whole day", "About 13 cups (8 oz each), counting all drinks"],
+      ["Most in one hour", "1 quart (1 liter)"],
+      ["The blended ones (melon and watermelon)", "1 or 2 glasses: each has 6 to 7 g of sugar from the fruit"],
+      ["With heart, liver or kidney disease", "The amount your doctor gave you"]
+    ]
+  },
+  "evita": [
+    "If you have heart failure, cirrhosis or kidney disease: water has a limit too, even when it's just water with fruit. Stick to the one you were given.",
+    "If you take blood pressure medicine, water pills or blood thinners: ask before drinking hibiscus or ginger often. If you're pregnant, skip the hibiscus and ask about the ginger.",
+    "If you take medicine for cholesterol, blood pressure or heart rhythm: don't put grapefruit in your water without asking. The FDA warns that it clashes with several.",
+    "If you have acid reflux or gastritis: lemon and orange on an empty stomach can burn, and mint sets off reflux for some people. Start with the apple one without lemon, or plain cucumber water.",
+    "If you have sensitive teeth: acid wears down enamel. Use a straw, rinse with plain water and wait an hour before you brush.",
+    "This guide does not replace your doctor. And if you're thirsty all day and urinate much more than usual, don't cover it up with water: ask for a blood sugar test."
+  ],
+  "errores": [
+    "Leaving the fruit in the pitcher for days: it turns bitter and spoils. Take it out within 24 hours.",
+    "Topping up the pitcher with new water over old fruit: wash everything and start fresh.",
+    "Not washing the peel because \"nobody eats it\": it sits in your water and releases whatever is on it.",
+    "Waiting until you're thirsty once you're past 60: with age, thirst speaks up late. Keep a glass where you can see it.",
+    "Gulping down a whole quart to get it over with: spread it over the morning."
+  ],
+  "mito": {
+    "mito": "Warm water on an empty stomach detoxes your body and melts fat.",
+    "verdad": "No temperature does that. Your liver and kidneys filter your blood around the clock. What water really does is help with constipation. And if you drink it in place of soda, you skip 7 to 10 teaspoons of sugar per can."
+  },
+  "fuentes": [
+    { "nombre": "Harvard T.H. Chan, The Nutrition Source – Water", "url": "https://nutritionsource.hsph.harvard.edu/water/" },
+    { "nombre": "UVA Health – Warm Water in the Morning: Is It Healthier?", "url": "https://uvahealth.com/healthy-balance/warm-water-healthier-myths-facts/" },
+    { "nombre": "Cleveland Clinic – Water Intoxication", "url": "https://my.clevelandclinic.org/health/diseases/water-intoxication" },
+    { "nombre": "Iowa State University Extension – Is Your Fruit-Infused Water Safe?", "url": "https://blogs.extension.iastate.edu/wellness/2019/01/15/is-your-fruit-infused-water-safe/" },
+    { "nombre": "FDA – Grapefruit Juice and Some Drugs Don't Mix", "url": "https://www.fda.gov/consumers/consumer-updates/grapefruit-juice-and-some-drugs-dont-mix" },
+    { "nombre": "PubMed – Prunes vs. psyllium for constipation: randomized trial (2011)", "url": "https://pubmed.ncbi.nlm.nih.gov/21323688/" }
+  ],
+  "relacionadas": ["limon", "digestion", "energia"]
+}

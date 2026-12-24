@@ -1,0 +1,310 @@
+{
+  "id": "sin-azucar",
+  "slug": "no-sugar",
+  "chip": "No sugar",
+  "emoji": "🍓",
+  "titulo": "30 days without sugar (or honey): 9 desserts sweetened by fruit",
+  "entrada": "Honey and raw cane sugar count as sugar too; whole fruit doesn't. That's why these 9 desserts use mango, dates and ripe banana. See what to expect and how to beat the late-night craving.",
+  "descripcion": "What the first days without sugar feel like, why honey counts too, and 9 desserts with no added sugar, sweetened only with fruit.",
+  "portada": ["30 DAYS NO SUGAR", "9 FRUIT DESSERTS"],
+  "respuestas": [
+    {
+      "p": "What happens if I give up sugar for 30 days?",
+      "r": "The first days can bring more cravings, headaches and low energy, especially if you were drinking cola, which has caffeine too: a small study saw it in teens. The reward takes longer: if you keep going, by about the third month sweet things can taste sweeter. Too hard? Cut back little by little."
+    },
+    {
+      "p": "Can I eat fruit?",
+      "r": "Yes, whole. The WHO does not count the sugar in fresh fruit as free sugar; the sugar in juice does count, even if you squeeze it at home. In studies that followed more than 187,000 people, whole fruit was linked to less type 2 diabetes, and juice to more."
+    },
+    {
+      "p": "Do honey and raw cane sugar count as sugar?",
+      "r": "Yes. For the WHO, honey, syrups and juice are free sugars, and raw cane sugar (panela, piloncillo) is almost all sugar. The limit for an adult is 50 g a day in total, and 25 g is better: about 6 teaspoons. A single soda can have 10."
+    },
+    {
+      "p": "What do I do about late-night cravings?",
+      "r": "First, eat a real dinner: eggs, fish or beans with vegetables. Often the craving is just hunger. Then serve yourself one portion and put the rest away: 1 cup of thick hot chocolate or 2 prune truffles. And go to bed on time: short sleep makes you want more sweets."
+    },
+    {
+      "p": "What if I have diabetes?",
+      "r": "Tell your doctor before you start, especially if you use insulin or pills: when you eat less sugar, your glucose can drop too low. And remember, “no added sugar” does not mean “no carbs.” Further down you'll see how much each portion has."
+    },
+    {
+      "p": "Do I need stevia or another sweetener?",
+      "r": "Not for these recipes. The WHO advises against using them to control weight: it is better to let your taste get used to less sweetness. That advice does not cover people who already have diabetes; if that is you, decide with your doctor."
+    }
+  ],
+  "recetas": [
+    {
+      "id": "helado-mango-yogur",
+      "nombre": "Mango Frozen Yogurt, No Machine Needed",
+      "gancho": "Creamy like the ice cream shop's, with mango, yogurt and a blender. The secret is knowing when to stop.",
+      "momento": "Hot afternoon",
+      "minutos": 10,
+      "porciones": "4 dessert glasses",
+      "ingredientes": [
+        "3 cups very ripe mango cubes, frozen (1 lb / 450 g)",
+        "½ cup plain unsweetened yogurt (120 g)",
+        "1 tablespoon lime juice",
+        "1 teaspoon vanilla",
+        "1 pinch of salt"
+      ],
+      "pasos": [
+        "Take the mango out of the freezer and wait 5 minutes.",
+        "Blend it with the yogurt, lime juice, vanilla and salt in short pulses. Between pulses, turn it off and push the mixture down with a spoon.",
+        "Stop as soon as it is creamy and serve right away. For scoops, freeze it 1 hour more."
+      ],
+      "truco": "Freeze the cubes apart from each other on a tray: a solid block jams the blender. If it sticks, add milk 1 tablespoon at a time; any more and you get a smoothie."
+    },
+    {
+      "id": "panque-zanahoria-platano",
+      "nombre": "Carrot Banana Loaf",
+      "gancho": "Moist, without a spoonful of sugar: 2 bananas and a handful of raisins do the sweetening.",
+      "momento": "Breakfast",
+      "minutos": 65,
+      "porciones": "10 slices",
+      "ingredientes": [
+        "2 large, very ripe bananas (1 cup mashed / 240 g)",
+        "½ cup raisins (75 g), soaked 10 minutes in hot water",
+        "2 eggs",
+        "⅓ cup mild oil (80 ml)",
+        "1 teaspoon vanilla",
+        "1¾ cups whole wheat flour (210 g)",
+        "2 teaspoons baking powder",
+        "1 teaspoon cinnamon",
+        "¼ teaspoon salt",
+        "1 cup finely grated carrot (110 g)",
+        "½ cup chopped walnuts (50 g)"
+      ],
+      "pasos": [
+        "Heat the oven to 350 °F (180 °C) and line a 9 × 5-inch loaf pan with parchment paper.",
+        "Drain the raisins and blend them with the bananas, eggs, oil and vanilla.",
+        "Mix the flour, baking powder, cinnamon and salt. Pour in the blended mixture and stir with a spoon, only until you see no dry flour.",
+        "Fold in the carrot and walnuts, and scrape the batter into the pan.",
+        "Bake 45 to 50 minutes, until a toothpick comes out clean; if it comes out wet, give it 5 minutes more. Wait 20 minutes before taking it out of the pan."
+      ],
+      "truco": "Squeeze the grated carrot with your hand: the water it releases is what leaves the center raw. Freeze it in slices and toast one each morning."
+    },
+    {
+      "id": "chocolate-caliente-espeso",
+      "nombre": "Thick Hot Chocolate with No Added Sugar",
+      "gancho": "Half a banana per cup sweetens it and thickens it at the same time.",
+      "momento": "Late-night craving",
+      "minutos": 10,
+      "porciones": "2 cups",
+      "ingredientes": [
+        "2 cups milk (480 ml)",
+        "1 small, very ripe banana (3 oz / 85 g peeled)",
+        "2 tablespoons unsweetened cocoa powder (11 g)",
+        "1 cinnamon stick",
+        "½ teaspoon vanilla",
+        "1 pinch of salt"
+      ],
+      "pasos": [
+        "Warm the milk with the cinnamon for 5 minutes over low heat, without letting it boil.",
+        "Take out the cinnamon and blend the milk with the banana, cocoa, vanilla and salt. Leave the lid ajar and cover it with a towel: steam pushes.",
+        "Return it to the pot and heat 2 minutes more, whisking, until foamy."
+      ],
+      "truco": "Don't skip the pinch of salt: it tones down the bitterness of the cocoa and makes the banana taste sweeter.",
+      "cuidado": "Cocoa has a little caffeine and can cause heartburn. If you sleep badly or have reflux, drink it in the afternoon."
+    },
+    {
+      "id": "arroz-con-leche-pasas",
+      "nombre": "Rice Pudding Sweetened with Raisins",
+      "gancho": "Half of the raisins go into the blender: that is where all the sweetness hides.",
+      "momento": "Afternoon snack",
+      "minutos": 45,
+      "porciones": "6 small bowls",
+      "ingredientes": [
+        "½ cup raisins (75 g)",
+        "1½ cups water (360 ml)",
+        "½ cup white rice (100 g)",
+        "1 cinnamon stick",
+        "1 strip lemon peel",
+        "1 pinch of salt",
+        "4 cups milk (1 liter)",
+        "1 teaspoon vanilla",
+        "Ground cinnamon to taste"
+      ],
+      "pasos": [
+        "Heat ½ cup of the water and leave the raisins in it to soak.",
+        "Cook the rice in the rest of the water with the cinnamon stick, lemon peel and salt for 10 minutes over low heat.",
+        "Add the milk and cook for 25 minutes over low heat, stirring every 3 or 4 minutes so it doesn't stick. It comes out loose: want it thicker? Give it 15 minutes more.",
+        "Turn off the heat and wait 5 minutes. Meanwhile, blend half of the raisins with all their water.",
+        "Stir in that purée, the whole raisins and the vanilla. Remove the stick and peel. Serve warm or cold, with ground cinnamon. It keeps 3 days in the fridge."
+      ],
+      "truco": "The blended raisins go in with the heat off: they are slightly acidic and, if boiled, they can curdle the milk. It thickens more as it cools."
+    },
+    {
+      "id": "brownies-frijol-datil",
+      "nombre": "Black Bean and Date Brownies",
+      "gancho": "Serve them first and name the ingredient later: hardly anyone guesses the beans.",
+      "momento": "For guests",
+      "minutos": 45,
+      "porciones": "12 small squares",
+      "ingredientes": [
+        "1¼ cups pitted dates (180 g), or raisins",
+        "1½ cups cooked black beans, unsalted and rinsed (250 g)",
+        "2 eggs",
+        "3 tablespoons mild oil",
+        "1 teaspoon vanilla",
+        "⅓ cup unsweetened cocoa powder (30 g)",
+        "1 teaspoon baking powder",
+        "¼ teaspoon salt",
+        "⅓ cup chopped walnuts (35 g)"
+      ],
+      "pasos": [
+        "Heat the oven to 350 °F (180 °C). Cover the dates with boiling water for 10 minutes; drain them and save 3 tablespoons of that water.",
+        "Blend the dates with the saved water, eggs, oil and vanilla. Add the beans and keep going until not one bit of skin is left.",
+        "Add the cocoa, baking powder and salt, and blend 10 seconds more.",
+        "Pour into an 8 × 8-inch pan lined with parchment paper and scatter the walnuts on top.",
+        "Bake 25 to 28 minutes, until the center no longer jiggles. Cool for 1 hour before cutting. They keep 4 days in the fridge."
+      ],
+      "truco": "Rinse the beans until the water runs clear, and don't judge the brownies hot: the bean taste fades as they cool. The next day they are at their best."
+    },
+    {
+      "id": "pan-frances-platano-fresas",
+      "nombre": "Banana French Toast with Strawberry Syrup",
+      "gancho": "The syrup makes itself: strawberries, a hot skillet and 3 minutes.",
+      "momento": "Sweet supper",
+      "minutos": 20,
+      "porciones": "4 slices",
+      "ingredientes": [
+        "1 very ripe banana (100 g peeled)",
+        "2 eggs",
+        "¼ cup milk (60 ml)",
+        "½ teaspoon cinnamon",
+        "1 teaspoon vanilla",
+        "4 slices day-old whole wheat bread (120 g)",
+        "2 teaspoons butter or oil",
+        "1½ cups sliced strawberries (225 g)"
+      ],
+      "pasos": [
+        "Blend the banana with the eggs, milk, cinnamon and vanilla.",
+        "Lay the bread in a dish, pour the mixture over it and wait 2 minutes per side so it soaks in.",
+        "Melt the butter in a skillet and brown the bread over medium-low heat, 4 minutes per side.",
+        "Take out the bread. In the same skillet, cook the strawberries with 1 tablespoon of water for 3 minutes, mashing a few, until they release a red syrup.",
+        "Serve the bread with the strawberries and their syrup on top."
+      ],
+      "truco": "Don't turn up the heat: banana browns very fast, and the bread burns on the outside before the inside is cooked.",
+      "cuidado": "Many whole wheat breads have sugar, syrup or honey. Read the label and pick one without them."
+    },
+    {
+      "id": "gelatina-fresa-platano",
+      "nombre": "Creamy Strawberry, Banana and Yogurt Gelatin",
+      "gancho": "Truly pink, with no colored packet: the banana sweetens it. Make it early: it needs 4 hours in the fridge.",
+      "momento": "For the grandkids",
+      "minutos": 20,
+      "porciones": "4 dessert glasses",
+      "ingredientes": [
+        "1 packet unflavored gelatin (¼ oz / 7 g)",
+        "¼ cup cold water (60 ml)",
+        "1½ cups very ripe strawberries (225 g)",
+        "1 ripe banana (100 g peeled)",
+        "¾ cup plain unsweetened yogurt (180 g)",
+        "1 teaspoon vanilla"
+      ],
+      "pasos": [
+        "Sprinkle the gelatin over the cold water and wait 5 minutes, until it looks like a sponge.",
+        "Warm it over a pan of hot water for 1 or 2 minutes, stirring, until liquid. It should not boil.",
+        "Blend the strawberries, banana, yogurt and vanilla. With the blender running, pour in the gelatin in a thin stream.",
+        "Divide among 4 dessert glasses, cover and refrigerate for 4 hours. It keeps 2 days."
+      ],
+      "truco": "Have the fruit and yogurt at room temperature: if they are ice cold, the gelatin turns stringy. And never use raw pineapple, papaya or kiwi: their enzymes keep it from setting."
+    },
+    {
+      "id": "crocante-manzana-avena",
+      "nombre": "Apple Crisp with Oats and Walnuts",
+      "gancho": "A golden topping with no flour or sugar: ripe banana holds the oats together.",
+      "momento": "Sunday dessert",
+      "minutos": 55,
+      "porciones": "6 small bowls",
+      "ingredientes": [
+        "4 red apples, thinly sliced, skin on (1½ lb / 650 g)",
+        "2 tablespoons raisins (20 g)",
+        "1 tablespoon lemon juice",
+        "1 teaspoon cinnamon",
+        "¼ cup water (60 ml)",
+        "1 cup rolled oats (90 g)",
+        "½ cup chopped walnuts (50 g)",
+        "½ very ripe banana, mashed (60 g)",
+        "2 tablespoons melted butter or oil",
+        "1 pinch of salt"
+      ],
+      "pasos": [
+        "Heat the oven to 375 °F (190 °C).",
+        "Mix the apple, raisins, lemon juice, half of the cinnamon and the water in a medium baking dish. Cover with foil and bake for 20 minutes.",
+        "Rub together the oats, walnuts, banana, butter, salt and the rest of the cinnamon until clumps form.",
+        "Uncover the apples, scatter the clumps on top and bake 20 minutes more, until golden.",
+        "Wait 10 minutes: the juices thicken and the topping finishes hardening. It keeps 3 days in the fridge."
+      ],
+      "truco": "Cover the apples at first: they release their juice and make their own syrup. If the topping goes on from the start, it burns before the fruit is tender.",
+      "cuidado": "Contains walnuts. If you have celiac disease, use only certified gluten-free oats."
+    },
+    {
+      "id": "trufas-ciruela-cacao",
+      "nombre": "Prune and Cocoa Truffles",
+      "gancho": "No oven: inside they are as soft as the filling of a chocolate bonbon.",
+      "momento": "Make ahead",
+      "minutos": 35,
+      "porciones": "16 truffles",
+      "ingredientes": [
+        "1 cup pitted prunes (170 g)",
+        "½ cup unsalted roasted peanuts (70 g)",
+        "¼ cup rolled oats (25 g)",
+        "4 tablespoons unsweetened cocoa powder (22 g)",
+        "1 teaspoon vanilla",
+        "1 teaspoon orange zest",
+        "1 pinch of salt"
+      ],
+      "pasos": [
+        "Soak the prunes in hot water for 5 minutes and dry them very well with paper towels.",
+        "Blend the peanuts with the oats until they look like coarse sand.",
+        "Chop the prunes into a paste. Knead it with the peanuts, 3 tablespoons of the cocoa, the vanilla, zest and salt.",
+        "Refrigerate for 15 minutes. Shape 16 balls and roll them in the remaining cocoa.",
+        "Keep them in a jar in the fridge for up to 10 days."
+      ],
+      "truco": "Wet your hands to shape the balls and they won't stick. If the mixture is soft, add oats 1 tablespoon at a time; more cocoa would make it bitter.",
+      "cuidado": "Two a day is enough: prunes help keep you regular and too many can loosen your stomach. Contains peanuts."
+    }
+  ],
+  "cantidad": {
+    "titulo": "What counts as a portion, and what's in it",
+    "texto": "No added sugar doesn't mean no limit: blended or dried, fruit concentrates its sweetness. Stick to one portion a day. These are the approximate total carbs in each one, calculated from USDA tables; they shift a little with the size of your fruit.",
+    "filas": [
+      ["Gelatin", "1 dessert glass: 12 g"],
+      ["Frozen yogurt or brownie", "1 dessert glass or 1 square: 18 g"],
+      ["Truffles", "2 pieces: 19 g"],
+      ["French toast or thick hot chocolate", "1 slice or 1 cup: 24 g"],
+      ["Carrot banana loaf", "1 slice: 29 g"],
+      ["Rice pudding or apple crisp", "1 small bowl: 31 g"]
+    ]
+  },
+  "evita": [
+    "If you use insulin or diabetes pills, talk to your doctor before you start: your dose may need adjusting. Don't change it on your own.",
+    "If your blood sugar drops below 70 mg/dL, the challenge is on hold: have ½ cup of juice or 1 tablespoon of sugar, wait 15 minutes and check again. If someone passes out or can't swallow, give nothing by mouth: call 911.",
+    "Kidney disease: bananas, dates, prunes, cocoa and beans bring potassium. Your doctor or dietitian will tell you which ones you can have and how much.",
+    "Pregnancy, children or older adults who are underweight: no strict diets. Here you cut added sugar, not food.",
+    "If you have ever had an eating disorder, a 30-day challenge can do you harm. Talk first with the person who treats you.",
+    "This guide is home cooking: it does not replace your doctor or dietitian."
+  ],
+  "errores": [
+    "Swapping sugar for honey, raw cane sugar or juice: to your body it is still sugar.",
+    "Looking only for the word “sugar” on the label: it also goes by corn syrup, dextrose, maltose, agave or juice concentrate.",
+    "Using unripe fruit and blaming the recipe: the sweetness comes from bananas with black spots and mangoes that already smell like mango.",
+    "Skipping meals to “save up”: by 9 at night, the craving wins.",
+    "Eating double because it is “sugar free”: 2 slices of the loaf already add up to more than 50 g of carbs."
+  ],
+  "mito": {
+    "mito": "After 30 days you stop wanting sweets.",
+    "verdad": "There is no set date. In a small study of healthy adults who cut back on sugar, the first month made no difference; by the third, the same pudding tasted about 40% sweeter to them than to everyone else. Thirty days is a good start: what changes your taste is keeping it up."
+  },
+  "fuentes": [
+    { "nombre": "WHO – Healthy diet: free sugars, fruit and sweeteners", "url": "https://www.who.int/news-room/fact-sheets/detail/healthy-diet" },
+    { "nombre": "American Diabetes Association – Fruit and carbs", "url": "https://diabetes.org/food-nutrition/reading-food-labels/fruit" },
+    { "nombre": "CDC – What to do when blood sugar is low", "url": "https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar-hypoglycemia.html" },
+    { "nombre": "Appetite, 2019 – Three days without sugary drinks", "url": "https://pubmed.ncbi.nlm.nih.gov/30385262/" },
+    { "nombre": "Am J Clin Nutr, 2016 – Less sugar and how taste changes", "url": "https://pubmed.ncbi.nlm.nih.gov/26607941/" },
+    { "nombre": "BMJ, 2013 – Whole fruit, juice and type 2 diabetes", "url": "https://pubmed.ncbi.nlm.nih.gov/23990623/" }
+  ],
+  "relacionadas": ["avena", "higado", "energia"]
+}

@@ -1,0 +1,299 @@
+{
+  "id": "energia",
+  "slug": "walking",
+  "chip": "Walking 1 hour",
+  "emoji": "🚶",
+  "titulo": "Walk 1 hour: empty stomach or breakfast first? 9 recipes for before and after",
+  "entrada": "You don't need 10,000 steps or a sports drink. See what to eat before you go, what to drink when you get back, and 9 cheap, quick recipes; several fit in your pocket.",
+  "descripcion": "Walk on an empty stomach or eat first? What to drink after, what to do with diabetes, whether you need 10,000 steps, and 9 quick recipes for both.",
+  "portada": ["EAT FIRST OR NOT?", "9 QUICK RECIPES"],
+  "respuestas": [
+    {
+      "p": "Empty stomach or breakfast first?",
+      "r": "Both work: an empty stomach if you go easy and feel fine; something light first if you get dizzy, walk fast or take diabetes medicine. What to eat? Half a banana 10 minutes before, or a small breakfast 1 or 2 hours before."
+    },
+    {
+      "p": "What should I drink when I get back?",
+      "r": "Water. An hour of walking doesn't call for a sports drink, and those tend to be high in sugar. If you sweated a lot, fruit, yogurt or broth put salts back. Then have protein with carbs: eggs with a tortilla, rice and beans, or yogurt with fruit."
+    },
+    {
+      "p": "What if I have diabetes?",
+      "r": "If you use insulin or pills that can drop your sugar too low, check it first. At 100 mg/dL or less, drink ½ cup (4 oz) of juice, wait 15 minutes and check again; head out once you're above 100. Carry juice or hard candy, and check when you get back: it can drop even hours later."
+    },
+    {
+      "p": "Do I really need 10,000 steps?",
+      "r": "No. That number started in 1965 as the name of a Japanese pedometer, not in a study. From age 60 on, the benefit grows up to about 6,000 to 8,000 steps a day; under 60, up to about 8,000 to 10,000. One brisk hour already adds up to around 6,000."
+    },
+    {
+      "p": "Morning or evening?",
+      "r": "Whichever time you can repeat: being consistent matters more than the clock. Mornings leave fewer excuses. Walk after a meal and your blood sugar rises less: even 2 to 5 minutes help. In hot weather, avoid midday."
+    },
+    {
+      "p": "Will I lose weight walking an hour?",
+      "r": "It helps, but by itself it barely moves the scale. A brisk hour burns about 280 calories if you weigh 154 lb, almost what 3 oat peanut bites contain. To lose weight, what you eat matters more; to keep it off, what matters is to keep moving."
+    }
+  ],
+  "recetas": [
+    {
+      "id": "rollito-platano-mani",
+      "nombre": "Toasted Banana Peanut Butter Roll-Up",
+      "gancho": "One half before you leave; the other, wrapped, for the road.",
+      "momento": "1 hour before",
+      "minutos": 5,
+      "porciones": "1 roll-up (2 halves)",
+      "ingredientes": [
+        "1 medium whole wheat tortilla (or pita bread)",
+        "1 tablespoon unsweetened peanut butter",
+        "1 small banana",
+        "1 pinch of cinnamon"
+      ],
+      "pasos": [
+        "Spread the peanut butter over the whole tortilla and dust it with cinnamon.",
+        "Put the peeled banana along one edge and roll it up tight.",
+        "Toast the roll in a dry skillet, 1 minute per side.",
+        "Cut it in two and wrap the half you're taking in paper."
+      ],
+      "truco": "Toasting isn't just for looks: the peanut butter softens, seals the tortilla, and the roll won't come open on the way.",
+      "cuidado": "A whole one has close to 50 g of carbs, so count them if you use insulin. Allergic to peanuts? Use sunflower seed butter."
+    },
+    {
+      "id": "cafe-frio-platano",
+      "nombre": "Iced Coffee Banana Smoothie with Oats",
+      "gancho": "Your usual coffee with breakfast inside, for people who aren't hungry early.",
+      "momento": "When you wake up",
+      "minutos": 5,
+      "porciones": "1 large glass",
+      "ingredientes": [
+        "½ cup strong coffee, cooled",
+        "½ cup milk",
+        "1 tablespoon rolled oats",
+        "1 ripe banana, sliced and frozen",
+        "1 pinch of cinnamon"
+      ],
+      "pasos": [
+        "Blend the oats with the milk for 20 seconds so there are no lumps.",
+        "Add the coffee, banana and cinnamon.",
+        "Blend 40 seconds, until frothy.",
+        "Drink it slowly, 30 to 60 minutes before you head out."
+      ],
+      "truco": "Freeze leftover coffee in an ice cube tray: those cubes chill the smoothie without watering it down.",
+      "cuidado": "With uncontrolled high blood pressure, palpitations or pregnancy, use decaf. If coffee gives you reflux, swap it for more milk."
+    },
+    {
+      "id": "camote-yogur-canela",
+      "nombre": "Sweet Potato with Yogurt, Cinnamon and Peanuts",
+      "gancho": "Cheap, filling and warm: for people who walk in the afternoon.",
+      "momento": "Afternoon, before",
+      "minutos": 10,
+      "porciones": "Serves 1",
+      "ingredientes": [
+        "1 medium sweet potato (about 7 oz)",
+        "3 tablespoons plain unsweetened yogurt",
+        "1 tablespoon chopped peanuts or walnuts",
+        "1 pinch of cinnamon"
+      ],
+      "pasos": [
+        "Wash the sweet potato and poke it 8 times with a fork.",
+        "Wrap it in a damp paper towel and microwave on high for 5 to 7 minutes, turning it halfway through.",
+        "Wait 2 minutes and cut it open lengthwise.",
+        "Fill it with the yogurt, cinnamon and peanuts."
+      ],
+      "truco": "No microwave? Boil 4 sweet potatoes in their skins for 30 minutes. They keep 4 days in the fridge, and you can eat them cold on the way, like fruit."
+    },
+    {
+      "id": "bolitas-avena-mani",
+      "nombre": "No-Bake Oat, Peanut Butter and Raisin Bites",
+      "gancho": "One jar on Sunday and you have something to grab all week.",
+      "momento": "To go",
+      "minutos": 20,
+      "porciones": "14 bites",
+      "ingredientes": [
+        "1 cup rolled oats",
+        "½ cup seedless raisins",
+        "½ cup unsweetened peanut butter",
+        "1 teaspoon cinnamon",
+        "1 pinch of salt",
+        "2 tablespoons sesame seeds or shredded coconut"
+      ],
+      "pasos": [
+        "Soak the raisins in hot water for 10 minutes. Drain them and save a little of that water.",
+        "Toast the oats in a dry skillet for 4 minutes, stirring the whole time. Let them cool.",
+        "Chop the raisins very fine, until they look like a paste.",
+        "Mix everything except the sesame seeds. If it crumbles, add the raisin water one tablespoon at a time.",
+        "Shape 14 walnut-size balls and roll them in the sesame seeds.",
+        "Chill for 30 minutes. In a jar in the fridge, they keep 1 week."
+      ],
+      "truco": "Don't skip the toasting: 4 minutes in the skillet and the oats taste like a cookie instead of raw.",
+      "cuidado": "Each has about 100 calories, so 1 or 2 are enough. They won't fix low blood sugar, because the fat in the peanut butter slows them down; use juice for that."
+    },
+    {
+      "id": "garbanzos-crujientes",
+      "nombre": "Crispy Skillet Chickpeas",
+      "gancho": "A salty snack that fits in a little bag and isn't potato chips.",
+      "momento": "For your pocket",
+      "minutos": 20,
+      "porciones": "3 big handfuls",
+      "ingredientes": [
+        "1 can (15 oz) chickpeas, drained (1½ cups)",
+        "1 tablespoon oil",
+        "1 teaspoon paprika or chili powder",
+        "½ teaspoon ground cumin",
+        "1 pinch of salt",
+        "Zest of ½ lemon"
+      ],
+      "pasos": [
+        "Rinse the chickpeas, drain them and dry them very well with a towel.",
+        "Heat the oil in a wide skillet over medium-high heat and add them in a single layer.",
+        "Toast for 15 minutes, shaking the pan every 2 minutes, until golden and dry-sounding.",
+        "Turn off the heat and toss with the paprika, cumin, salt and zest.",
+        "Let them cool uncovered, then keep them in a small paper bag."
+      ],
+      "truco": "Spices go in last: added early, they burn and turn bitter. Eat them the same day, while they still crunch."
+    },
+    {
+      "id": "omelette-en-taza",
+      "nombre": "Spinach and Cheese Omelet in a Mug",
+      "gancho": "You walk in hungry and 5 minutes later you're eating a hot breakfast, with one mug to wash.",
+      "momento": "Breakfast, after",
+      "minutos": 5,
+      "porciones": "Serves 1",
+      "ingredientes": [
+        "2 eggs",
+        "2 tablespoons milk",
+        "¼ cup chopped spinach (or Swiss chard)",
+        "2 tablespoons crumbled queso fresco or feta",
+        "1 teaspoon oil",
+        "1 pinch of salt and pepper",
+        "2 warm corn tortillas (or 1 slice of bread)"
+      ],
+      "pasos": [
+        "Grease a large microwave-safe mug with the oil.",
+        "Beat the eggs right in it with the milk, salt and pepper. Add the spinach and cheese.",
+        "Microwave on high for 45 seconds and stir.",
+        "Microwave another 45 seconds. If there's still liquid egg, keep going 15 seconds at a time: every microwave is different.",
+        "Wait 1 minute and eat it with the tortillas."
+      ],
+      "truco": "Fill the mug only halfway, because the egg puffs up. No microwave? Use a small covered skillet, 4 minutes over low heat.",
+      "cuidado": "The egg should be firm, especially if you are 65 or older, pregnant, or have diabetes or a weak immune system."
+    },
+    {
+      "id": "licuado-fresa-yogur-avena",
+      "nombre": "Welcome-Back Strawberry Yogurt Smoothie",
+      "gancho": "Fluid, protein and carbs in one glass: exactly what you need when you get back.",
+      "momento": "After, on hot days",
+      "minutos": 5,
+      "porciones": "2 glasses",
+      "ingredientes": [
+        "1 cup strawberries (about 5 oz), fresh or frozen",
+        "¾ cup plain unsweetened yogurt",
+        "½ cup cold water",
+        "2 tablespoons rolled oats",
+        "½ ripe banana"
+      ],
+      "pasos": [
+        "Wash the strawberries and pull off the leaves.",
+        "Blend the oats with the water for 20 seconds.",
+        "Add the strawberries, yogurt and banana. Blend 40 seconds.",
+        "Serve right away, before the oats thicken it."
+      ],
+      "truco": "Wash and freeze strawberries when they're cheap: they go straight into the blender and you won't need ice.",
+      "cuidado": "Taking it in a thermos? Start with it very cold and drink it within 2 hours."
+    },
+    {
+      "id": "ensalada-arroz-frijoles",
+      "nombre": "Black Bean and Rice Salad with Lime",
+      "gancho": "Made with yesterday's rice: a cold lunch that travels well and needs no lettuce.",
+      "momento": "Lunch",
+      "minutos": 15,
+      "porciones": "2 plates",
+      "ingredientes": [
+        "1½ cups cooked rice, cold",
+        "1 cup cooked black beans",
+        "½ cup cooked corn kernels",
+        "1 tomato, diced",
+        "2 tablespoons chopped red onion",
+        "¼ cup chopped cilantro or parsley",
+        "2 tablespoons lime juice",
+        "1 tablespoon olive oil",
+        "½ teaspoon ground cumin",
+        "1 pinch of salt"
+      ],
+      "pasos": [
+        "Rinse the beans until the water runs clear and drain them well.",
+        "Shake the lime juice, oil, cumin and salt in a jar.",
+        "Loosen the rice with a fork and pour that dressing over it.",
+        "Add the beans, corn, tomato, onion and cilantro. Toss.",
+        "Eat it now, or keep it covered in the fridge for up to 2 days."
+      ],
+      "truco": "Dress the rice first, by itself. The grains soak up the lime and the salad isn't dry the next day.",
+      "cuidado": "Use rice you put away in the fridge, not rice that sat in the pot overnight: that can make you sick even if you reheat it. Taking it with you? Pack it with ice."
+    },
+    {
+      "id": "caldo-fideos-huevo",
+      "nombre": "Egg Drop Noodle Soup with Spinach",
+      "gancho": "For evening walkers: a hot dinner in 15 minutes and one pot.",
+      "momento": "Dinner, after",
+      "minutos": 15,
+      "porciones": "2 large bowls",
+      "ingredientes": [
+        "1 teaspoon oil",
+        "1 garlic clove, chopped",
+        "1 carrot, grated",
+        "4 cups homemade or low-sodium broth",
+        "3 oz angel hair pasta",
+        "2 cups chopped spinach (or Swiss chard)",
+        "2 eggs, beaten",
+        "½ lemon"
+      ],
+      "pasos": [
+        "Cook the garlic in the oil for 30 seconds. Add the carrot and broth, and wait for it to boil.",
+        "Add the pasta and cook 4 minutes.",
+        "Add the spinach and cook 1 minute more.",
+        "Lower the heat, stir the soup in circles and pour in the egg in a thin stream.",
+        "Wait 1 minute, turn off the heat and serve with the lemon juice."
+      ],
+      "truco": "Get the soup moving before you pour the egg, not after: you get fine ribbons instead of clumps.",
+      "cuidado": "Bouillon cubes are very salty. If you have high blood pressure, use half a cube or make your own broth. With kidney disease, don't swap in potassium salt without your doctor's OK."
+    }
+  ],
+  "cantidad": {
+    "titulo": "What to eat, and when?",
+    "texto": "Walking an hour doesn't call for eating more, just for spacing it better: something light before, water during, and protein with carbs after. If your next meal falls within that hour, that already is your after-walk meal; no need to add another.",
+    "filas": [
+      ["1 or 2 hours before", "Light breakfast: bread, oatmeal or a tortilla, low in fat"],
+      ["10 minutes before", "½ banana or another fruit"],
+      ["During", "Sips of water; for 1 hour you don't need food"],
+      ["Within the next hour", "Water, and protein with carbs"],
+      ["Steps a day, 60 and older", "6,000 to 8,000"],
+      ["Steps a day, under 60", "8,000 to 10,000"]
+    ]
+  },
+  "evita": [
+    "Chest pain or pressure, shortness of breath that won't ease, strong dizziness or a numb arm: stop and call 911. It isn't tiredness, and food won't fix it.",
+    "If you use insulin or pills such as glyburide or glimepiride: check before and after. Above 300 mg/dL, or if your sugar is high and you feel unwell, stay home and call your doctor. Walking most days? Ask about your dose; don't change it on your own.",
+    "If you have diabetes and a sore, a blister or little feeling in your feet: ask before you walk an hour, and check your feet when you get back.",
+    "If you have kidney disease or heart failure: water has a limit, and bananas, sweet potatoes and beans add up in potassium. Your doctor sets the amount.",
+    "If your blood pressure isn't under control, you're pregnant, you had recent surgery or you haven't moved in years: talk to your doctor and start with 10 minutes.",
+    "This guide does not replace your doctor. If you have celiac disease, use certified gluten-free oats."
+  ],
+  "errores": [
+    "Starting with the full hour: three 10-minute walks count too. Add a few minutes each week.",
+    "Rewarding yourself with a soda: one can may have 7 to 10 teaspoons of sugar.",
+    "Heading out fast on a full stomach: after a big meal, walk gently and save the brisk pace for later.",
+    "Carrying eggs, yogurt or tuna for more than 2 hours without keeping them cold (1 hour if it is above 90 °F): bacteria grow even if it smells fine.",
+    "Going out at midday in hot weather: early morning or near sunset is better, and always bring water."
+  ],
+  "mito": {
+    "mito": "Walking on an empty stomach burns twice as much fat.",
+    "verdad": "In a small study of 20 young women, half did an hour of exercise fasted and half after having something to eat, all on a low-calorie diet. After 4 weeks both groups had lost weight, with no difference between them. What counts is walking often and what you eat all day."
+  },
+  "fuentes": [
+    { "nombre": "American Diabetes Association – Understanding Blood Glucose and Exercise", "url": "https://diabetes.org/health-wellness/fitness/blood-glucose-and-exercise" },
+    { "nombre": "American Heart Association – Food as Fuel Before, During and After Workouts", "url": "https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/nutrition-basics/food-as-fuel-before-during-and-after-workouts" },
+    { "nombre": "PubMed – Daily steps and mortality: 15 studies, 47,000 adults (Lancet Public Health, 2022)", "url": "https://pubmed.ncbi.nlm.nih.gov/35247352/" },
+    { "nombre": "Cleveland Clinic – How Walking After Eating Impacts Your Blood Sugar", "url": "https://health.clevelandclinic.org/walking-after-eating" },
+    { "nombre": "CDC – Physical Activity and Your Weight and Health", "url": "https://www.cdc.gov/healthy-weight-growth/physical-activity/index.html" },
+    { "nombre": "PubMed – Fasted versus fed exercise and body composition (J Int Soc Sports Nutr, 2014)", "url": "https://pubmed.ncbi.nlm.nih.gov/25429252/" }
+  ],
+  "relacionadas": ["agua", "avena", "corazon"]
+}
