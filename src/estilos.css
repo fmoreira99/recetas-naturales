@@ -207,6 +207,26 @@ details p { margin: 0 0 var(--e3); max-width: 65ch; }
 .cruce-texto b { font: 400 1.3rem/1.2 var(--serif); }
 .cruce-flecha { font-size: 1.8rem; color: var(--hoja); }
 
+/* Recetario en PDF: franja en las guías y su página */
+.libro { display: grid; grid-template-columns: 8.5rem minmax(0, 1fr); gap: var(--e4); align-items: center; margin: 0 0 var(--e3); padding: var(--e4); border-radius: 1.75rem; background: var(--bosque); color: #fff; text-decoration: none; }
+.libro-tapa img, .venta-tapa img { width: 100%; height: auto; border-radius: 0.4rem; box-shadow: 0 12px 28px oklch(0.15 0.04 155 / 0.45); }
+.libro-texto { display: grid; gap: var(--e1); justify-items: start; }
+.libro-texto b { font: 400 1.7rem/1.15 var(--serif); text-wrap: balance; }
+.libro-texto .boton { margin-top: var(--e1); }
+.venta-cabeza { background: var(--bosque); color: #fff; }
+.venta-fila { display: grid; grid-template-columns: minmax(0, 19rem) minmax(0, 1fr); gap: var(--e5); align-items: center; padding-block: var(--e5) var(--e6); }
+.venta h1 { font-size: clamp(2.3rem, 5vw, 3.7rem); }
+.venta h2 { font-size: clamp(1.8rem, 4vw, 2.5rem); }
+.venta-sub { margin: var(--e3) 0 var(--e4); font-size: 1.35rem; color: oklch(0.93 0.025 150); max-width: 38ch; }
+.venta-nota { margin: var(--e3) 0 0; font-size: 1.1rem; color: oklch(0.93 0.025 150); max-width: 44ch; }
+.venta-trae, .venta-muestra, .venta-dudas { padding-top: var(--e5); }
+.venta-trae dl { margin: var(--e2) 0 0; }
+.venta-trae dl div { padding: var(--e3) 0; border-top: 1px solid var(--linea); }
+.venta-trae dt { font: 400 1.45rem/1.2 var(--serif); }
+.venta-trae dd { margin: var(--e1) 0 0; max-width: 62ch; color: var(--tinta-2); }
+.hojas { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--e3); margin-top: var(--e3); }
+.hojas img { width: 100%; border-radius: 0.6rem; border: 1px solid var(--linea); }
+
 .cantidad, .evita, .errores, .mito, .guardar { margin: var(--e4) 0 0; }
 .cantidad { padding-top: var(--e4); border-top: 1px solid var(--linea); }
 .cantidad p { max-width: 65ch; }
@@ -268,6 +288,14 @@ details p { margin: 0 0 var(--e3); max-width: 65ch; }
   .cruce { grid-template-columns: 5.5rem minmax(0, 1fr) auto; gap: var(--e2); padding-right: var(--e2); }
   .cruce-texto b { font-size: 1.15rem; }
   .plato-pie .wa { width: 100%; }
+  .libro { grid-template-columns: 6rem minmax(0, 1fr); gap: var(--e3); margin-inline: -0.5rem; padding: var(--e3); }
+  .libro-texto b { font-size: 1.4rem; }
+  .libro-texto .boton { padding: 0.6rem 1.1rem; min-height: 3.2rem; font-size: 1.1rem; }
+  .venta-fila { display: block; padding-block: var(--e4) var(--e5); text-align: center; }
+  .venta-tapa { width: min(15rem, 66vw); margin: 0 auto var(--e4); }
+  .venta-sub, .venta-nota { margin-inline: auto; }
+  .venta-fila .boton { width: 100%; justify-content: center; }
+  .hojas { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--e2); }
 }
 
 @media (prefers-reduced-motion: reduce) {

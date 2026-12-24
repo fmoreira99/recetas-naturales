@@ -3,7 +3,8 @@
 export async function onRequestPost({ request, env }) {
   try {
     const ua = request.headers.get('user-agent') || '';
-    if (env.VISITAS && !/bot|crawl|spider|externalhit|preview|headless/i.test(ua)) {
+    // La dirección de prueba no cuenta: ahí solo entramos nosotros.
+    if (env.VISITAS && !new URL(request.url).hostname.startsWith('prueba.') && !/bot|crawl|spider|externalhit|preview|headless/i.test(ua)) {
       const d = JSON.parse((await request.text()).slice(0, 600));
       const corto = (x, n) => String(x ?? '').replace(/[^\w\-./]/g, '').slice(0, n);
       const pagina = corto(d.p, 90);

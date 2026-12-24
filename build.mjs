@@ -4,9 +4,10 @@
 //   /<idioma>/           → portada (ingredientes, temas y recetas rápidas)
 //   /<idioma>/g/<slug>/  → guía: un ingrediente o tema con varias recetas (el link que va en el comentario del video)
 //   /<idioma>/r/<id>/    → receta suelta
+//   /es/recetario/       → venta del recetario en PDF; solo existe si config.recetario.es.url tiene el link de cobro (src/recetario.mjs)
 //   /g/<id>/ y /r/<id>/  → links sin idioma: mandan al idioma del navegador y llevan las vistas previas
 // Guías: guias/<id>.<idioma>.json + img/g/<id>.jpg (src/guias.mjs). Recetas: contenido/<id>.<idioma>.md + img/<id>.jpg.
-import { readFile, writeFile, readdir, mkdir, rm, copyFile, access } from 'node:fs/promises';
+import { readFile, writeFile, readdir, mkdir, rm, cp, copyFile, access } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import matter from 'gray-matter';
@@ -15,6 +16,7 @@ import config, { textos, idiomas, idiomaPorDefecto } from './config.mjs';
 import { leerGuias, plantillas, rutaGuia } from './src/guias.mjs';
 import { fotosLivianas, imagenSocial } from './src/imagenes.mjs';
 import { legal } from './src/legal.mjs';
+import { recetario } from './src/recetario.mjs';
 
 const RAIZ = path.dirname(fileURLToPath(import.meta.url));
 const DIST = path.join(RAIZ, 'dist');
@@ -239,7 +241,8 @@ async function escribir(rel, contenido) {
   await writeFile(destino, contenido);
 }
 
-const vista = plantillas({ u, abs, esc, anuncio, pagina, listaFilas });
+const libro = recetario({ config, u, abs, esc, pagina });
+const vista = plantillas({ u, abs, esc, anuncio, pagina, listaFilas, libro });
 const guias = await leerGuias(RAIZ);
 const todas = await leerRecetas();
 const porId = new Map();
@@ -279,6 +282,11 @@ for (const lang of idiomas) {
     urls.push(abs(`/${lang}/r/${r.id}/`));
   }
   for (const cual of Object.keys(legal)) { await escribir(`${lang}/${cual}/index.html`, paginaLegal(cual, lang)); urls.push(abs(`/${lang}/${cual}/`)); }
+}
+if (libro.activo) {
+  await cp(path.join(RAIZ, 'img', 'recetario'), path.join(DIST, 'img', 'recetario'), { recursive: true });
+  await escribir(`${libro.ruta.slice(1)}index.html`, libro.paginaRecetario([...guias.values()].reduce((n, v) => n + v.es.recetas.length, 0)));
+  urls.push(libro.url);
 }
 for (const [id, v] of guias) {
   await escribir(`g/${id}/index.html`, redireccion(`/g/${id}/`, v, rutaGuia, (v.es || v.en).foto ? `/og/${id}-${v[idiomaPorDefecto] ? idiomaPorDefecto : Object.keys(v)[0]}.jpg` : null));

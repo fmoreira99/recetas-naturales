@@ -24,7 +24,7 @@ export async function leerGuias(RAIZ) {
   return new Map([...porId].sort((a, b) => orden.indexOf(a[0]) - orden.indexOf(b[0])));
 }
 
-export function plantillas({ u, abs, esc, anuncio, pagina, listaFilas }) {
+export function plantillas({ u, abs, esc, anuncio, pagina, listaFilas, libro }) {
   const foto = (nombre, alt, { sizes = '100vw', eager = false } = {}) => (nombre
     ? `<img src="${u(`/img/g/${nombre}-1200.webp`)}" srcset="${u(`/img/g/${nombre}-640.webp`)} 640w, ${u(`/img/g/${nombre}-1200.webp`)} 1200w" sizes="${sizes}" alt="${esc(alt)}" width="1200" height="900" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">`
     : '<div class="sin-foto" aria-hidden="true"></div>');
@@ -95,8 +95,8 @@ export function plantillas({ u, abs, esc, anuncio, pagina, listaFilas }) {
     const nativo = anuncio(lang, config.adsterra.nativeBanner), banner = anuncio(lang, config.adsterra.banner300);
 
     const platos = g.recetas.map((r, i) => plato(g, r, i, lang, ruta));
-    // Entre recetas: un anuncio después de la 1.ª y otro después de la 5.ª; otra guía después de la 3.ª y la 7.ª.
-    const intercalar = { 0: nativo, 2: rel[0] ? cruce(rel[0], lang) : '', 4: banner, 6: rel[1] ? cruce(rel[1], lang) : '' };
+    // Entre recetas: el anuncio después de la 1.ª, el recetario (si ya se vende) o un segundo anuncio después de la 5.ª; otra guía después de la 3.ª y la 7.ª.
+    const intercalar = { 0: nativo, 2: rel[0] ? cruce(rel[0], lang) : '', 4: libro.franja(lang, g.id) || banner, 6: rel[1] ? cruce(rel[1], lang) : '' };
 
     const cuerpo = `<article class="guia">
 <header class="guia-cabeza"><div class="ancho guia-cabeza-fila">
