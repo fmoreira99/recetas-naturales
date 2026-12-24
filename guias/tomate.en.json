@@ -1,0 +1,324 @@
+{
+  "id": "tomate",
+  "slug": "tomato",
+  "chip": "Tomato",
+  "emoji": "🍅",
+  "titulo": "Tomatoes: Raw or Cooked? The Teaspoon-of-Oil Trick and 9 Recipes",
+  "entrada": "Tomatoes without a drop of oil? Much of their red pigment passes right through. See when raw wins, if they cause heartburn, what's known about the prostate, and 9 recipes, sauce to dessert.",
+  "descripcion": "Raw or cooked tomatoes: how much oil is enough, what we know about the prostate, heartburn, whether to refrigerate them, and 9 tomato recipes.",
+  "portada": ["RAW OR COOKED?", "9 RECIPES"],
+  "respuestas": [
+    {
+      "p": "Are they better raw or cooked?",
+      "r": "Cooked, with oil, if you're after lycopene, the pigment that makes them red; raw, if you want the vitamin C. After 15 minutes on the stove they release more lycopene, and with 1 teaspoon of oil, or a little avocado, you absorb much more. Best of all, alternate: sauce some days, salad on others."
+    },
+    {
+      "p": "Are they good for the prostate?",
+      "r": "They're good food, not a treatment. Some studies saw less prostate cancer in men who ate more tomatoes, and others didn't. The National Cancer Institute says there isn't enough evidence that lycopene prevents or treats it. The capsules haven't proven it either."
+    },
+    {
+      "p": "Do they cause heartburn or reflux?",
+      "r": "In some people, yes, because they're acidic; others don't feel a thing. Write down when you eat them and when it burns: if the two match, cut back. Small portions help, and so does having dinner at least 3 hours before you lie down. If heartburn comes back every week, don't cover it up with antacids: see your doctor."
+    },
+    {
+      "p": "Do tomatoes go in the fridge?",
+      "r": "Green, no: the cold dulls their aroma. Leave them on the counter, out of the sun. Once red, yes, if you won't eat them within 2 or 3 days; take them out an hour before serving. And once cut, always in the fridge, within 2 hours."
+    },
+    {
+      "p": "Can I eat them with kidney disease?",
+      "r": "It depends on your potassium, and a blood test tells you that. In the early stages, most people don't have to limit them; on hemodialysis, how much you eat matters. So does the form: 1 or 2 raw slices have much less potassium than a cup of cooked tomatoes. Your doctor sets the amount."
+    },
+    {
+      "p": "Is jarred sauce any good?",
+      "r": "Yes, if you read the label: tomatoes first on the list, no added sugar and 250 mg of sodium or less per ½ cup. Many have 400 to 500. No-salt canned tomatoes or purée work too, because they're already cooked. Ketchup doesn't count: it has a lot of sugar."
+    }
+  ],
+  "recetas": [
+    {
+      "id": "salsa-tomate-congelar",
+      "nombre": "Tomato Sauce to Freeze, No Sugar",
+      "gancho": "One pot puts 8 portions in your freezer. Carrot softens the acid, and nobody notices it.",
+      "momento": "For the freezer",
+      "minutos": 55,
+      "porciones": "about 4 cups (8 portions)",
+      "ingredientes": [
+        "3¼ lb (1.5 kg) ripe tomatoes, ideally plum",
+        "2 tablespoons oil",
+        "1 onion, finely chopped",
+        "1 carrot, finely grated",
+        "3 garlic cloves, minced",
+        "1 teaspoon dried oregano",
+        "¾ teaspoon salt"
+      ],
+      "pasos": [
+        "Cut a cross in the bottom of each tomato and drop them in boiling water for 1 minute. Move them to cold water: the skin slips off. Chop them, juice and all.",
+        "Cook the onion and carrot in the oil for 8 minutes over medium-low heat. Add the garlic, 1 minute more.",
+        "Add the tomatoes, oregano and salt. Cook in a wide pot with the lid off for 25 to 30 minutes over medium heat, until the spoon leaves a trail on the bottom.",
+        "If you want it smooth, wait 5 minutes and blend it in batches, with the lid ajar and a towel over it.",
+        "Cool it in a shallow container and, within 2 hours, freeze it in ½-cup portions, with the date. It keeps for 4 days in the fridge and 6 months in the freezer."
+      ],
+      "truco": "Freeze it in bags laid flat, thin as a book. They stack without taking up space, and 5 minutes in a pot is enough to heat them.",
+      "cuidado": "No jars in the pantry. Some tomatoes are low in acid, and you can't see, smell or taste the toxin that causes botulism. Freeze it or eat it."
+    },
+    {
+      "id": "pico-gallo-aguacate",
+      "nombre": "Pico de Gallo with Avocado, and Not Just for Looks",
+      "gancho": "In a study of 11 people, adding avocado to salsa let them absorb 4 times as much lycopene.",
+      "momento": "On the side",
+      "minutos": 15,
+      "porciones": "4 people",
+      "ingredientes": [
+        "4 firm red tomatoes, diced",
+        "½ white onion, finely chopped",
+        "3 tablespoons (45 ml) lime juice",
+        "¼ teaspoon salt",
+        "1 serrano or jalapeño pepper, seeded and chopped",
+        "½ cup chopped cilantro",
+        "1 ripe avocado, cubed"
+      ],
+      "pasos": [
+        "Mix the onion with the lime juice and let it sit while you chop the rest: it loses its bite.",
+        "Leave the tomatoes in a strainer with the salt for 5 minutes and save the juice they release.",
+        "Combine the tomatoes, pepper, cilantro and the onion with its lime juice.",
+        "Add the avocado last and fold it in with two turns. Serve right away with fish, eggs, beans or rice."
+      ],
+      "truco": "The juice from the strainer is pure flavor. Use it in place of some of the water in the red rice, recipe 5.",
+      "cuidado": "Avocado brings potassium and vitamin K. If you have kidney disease or take warfarin, ask how much you can eat."
+    },
+    {
+      "id": "crema-tomate-asado",
+      "nombre": "Creamy Roasted Tomato Soup, No Cream",
+      "gancho": "The oven brings out the sweetness, and one slice of bread makes it creamy.",
+      "momento": "Dinner",
+      "minutos": 60,
+      "porciones": "4 bowls",
+      "ingredientes": [
+        "2¼ lb (1 kg) ripe tomatoes, halved",
+        "1 onion, in wedges",
+        "5 garlic cloves, skin on",
+        "2 tablespoons olive oil",
+        "1 teaspoon dried thyme or oregano",
+        "½ teaspoon salt",
+        "1 slice of bread, crust removed",
+        "2½ cups (600 ml) hot water",
+        "4 tablespoons plain yogurt, to serve"
+      ],
+      "pasos": [
+        "Heat the oven to 400°F (200°C). Put the tomatoes on a tray, cut side up, with the onion and garlic. Drizzle with the oil and sprinkle on the thyme and salt.",
+        "Roast for 40 minutes, until the edges brown.",
+        "Squeeze the garlic out of its skin. In a pot, combine the vegetables and all their juices with the bread and water, and wait 5 minutes.",
+        "Blend in batches, never more than half full, with the lid ajar and a towel over it.",
+        "Return the soup to the pot, heat it for 3 minutes and serve each bowl with 1 tablespoon of yogurt."
+      ],
+      "truco": "No oven? Char the tomatoes, onion and garlic in a very hot, dry skillet, in 12-minute batches, until they have black spots. That char is the flavor.",
+      "cuidado": "If you have reflux, save it for lunch: an acidic soup right before bed is asking for heartburn."
+    },
+    {
+      "id": "tomates-huevo",
+      "nombre": "Egg-Stuffed Tomatoes in a Skillet, No Oven",
+      "gancho": "The tomato is the bowl and the sauce at the same time. The skillet lid does the oven's job.",
+      "momento": "Breakfast",
+      "minutos": 40,
+      "porciones": "2 people",
+      "ingredientes": [
+        "4 large, firm round tomatoes (7 oz / 200 g each)",
+        "4 medium eggs",
+        "1 tablespoon oil",
+        "¼ onion, finely chopped",
+        "¼ teaspoon dried oregano",
+        "3 tablespoons grated cheese",
+        "1 pinch of salt and 1 of pepper",
+        "2 slices of toast"
+      ],
+      "pasos": [
+        "Cut the tops off the tomatoes and scoop them out with a teaspoon without piercing the bottom. Turn them upside down while you carry on.",
+        "Chop the pulp. In a deep skillet with a lid, cook the onion in the oil for 3 minutes. Add the pulp and oregano and cook for 4 minutes.",
+        "Stand the tomatoes in that sauce and cover for 3 minutes, so they warm up inside.",
+        "Drop an egg into each one, with the salt, pepper and cheese.",
+        "Cover and cook over medium-low heat for 18 to 22 minutes, until the whites and yolks are firm. If the sauce dries out, add 2 tablespoons of water. Serve with the toast."
+      ],
+      "truco": "Crack each egg into a cup and pour it in slowly. If the tomato is small, leave a little egg white in the cup and it won't overflow.",
+      "cuidado": "Cook the eggs until firm, especially if you're pregnant, over 65 or have a weak immune system."
+    },
+    {
+      "id": "arroz-rojo",
+      "nombre": "Mexican Red Rice Without the Bouillon Cube",
+      "gancho": "The color comes from tomatoes and the flavor from toasting the grain. You won't need the cube.",
+      "momento": "Lunch",
+      "minutos": 50,
+      "porciones": "6 servings",
+      "ingredientes": [
+        "1½ cups (300 g) long-grain white rice",
+        "4 ripe tomatoes (1 lb / 500 g)",
+        "¼ onion",
+        "2 garlic cloves",
+        "1½ cups (360 ml) water, more or less",
+        "2 tablespoons oil",
+        "1 carrot, diced",
+        "½ cup (75 g) peas",
+        "1 teaspoon salt",
+        "1 whole serrano pepper, if you like"
+      ],
+      "pasos": [
+        "Rinse the rice until the water runs almost clear. Leave it in the strainer for 10 minutes so it drains very well.",
+        "Blend the tomatoes, onion and garlic. Strain into a measuring cup and add water to reach 3 cups (720 ml).",
+        "Toast the rice in the oil over medium heat for 7 minutes, stirring the whole time, until it sounds like sand.",
+        "Pour in the tomato mixture, carefully because it splatters. Add the salt, carrot, peas and pepper, and wait for it to boil.",
+        "Cover, turn the heat to the lowest setting and cook for 18 minutes. Turn it off and leave it for 10 minutes more with the lid on.",
+        "Take out the pepper and fluff the rice with a fork."
+      ],
+      "truco": "Your ears will tell you. If the rice still falls heavy and sticky, keep stirring; when it sounds like dry sand, it's time for the tomato.",
+      "cuidado": "Put leftovers in the fridge within 2 hours. With diabetes, let rice take up a quarter of the plate and vegetables half."
+    },
+    {
+      "id": "ensalada-tomate-sandia",
+      "nombre": "Tomato and Watermelon Salad with Fresh Cheese",
+      "gancho": "A cup of watermelon has twice the lycopene of a raw tomato. Together, with oil, even better.",
+      "momento": "Hot-weather dinner",
+      "minutos": 15,
+      "porciones": "4 plates",
+      "ingredientes": [
+        "4 ripe, firm tomatoes, in wedges",
+        "3 cups (1 lb / 450 g) seedless watermelon, cubed and very cold",
+        "1 cucumber, in half-moons",
+        "¼ red onion, thinly sliced",
+        "4 oz (120 g) pasteurized fresh cheese, cubed",
+        "1 handful of mint or basil",
+        "2 tablespoons olive oil",
+        "2 tablespoons lemon juice",
+        "¼ teaspoon salt",
+        "1 pinch of pepper or chili powder"
+      ],
+      "pasos": [
+        "Leave the onion in cold water for 5 minutes and drain it, so it has less bite.",
+        "Meanwhile, leave the tomatoes with the salt in a strainer for 5 minutes. They release their water there and not on your plate.",
+        "Whisk the oil with the lemon juice and pepper.",
+        "Combine the tomatoes, watermelon, cucumber and onion on a wide platter. Pour on the dressing and fold with two turns.",
+        "Finish with the cheese and mint, and serve right away."
+      ],
+      "truco": "Watermelon straight from the fridge; tomatoes at room temperature. That contrast makes the salad, and an ice-cold tomato tastes like nothing.",
+      "cuidado": "With diabetes: each plate has ¾ cup of watermelon, about 9 g of carbs. With kidney disease ask first, because tomato and watermelon both add potassium."
+    },
+    {
+      "id": "jugo-tomate-olla",
+      "nombre": "Simmered Tomato Juice, Ice Cold",
+      "gancho": "A glass from the carton can have over 500 mg of sodium. This one has about 150.",
+      "momento": "Mid-morning",
+      "minutos": 30,
+      "porciones": "4 glasses",
+      "ingredientes": [
+        "2¼ lb (1 kg) very ripe tomatoes, in chunks",
+        "1 celery stalk, in chunks",
+        "1 cup (240 ml) water",
+        "1 tablespoon olive oil",
+        "1 tablespoon lemon juice",
+        "¼ teaspoon salt",
+        "1 pinch of pepper, or a few drops of hot sauce"
+      ],
+      "pasos": [
+        "Put the tomatoes, celery and water in a pot. Once it boils, lower the heat, cover and cook for 15 minutes.",
+        "Wait 5 minutes. Blend in batches with the oil, with the lid ajar and a towel over it, and strain.",
+        "Stir in the lemon juice, salt and pepper.",
+        "Chill for 2 hours in the fridge. Shake and serve over ice. It keeps for 3 days."
+      ],
+      "truco": "Don't go past 15 minutes on the stove: in a lab test, at 30 minutes there was no more lycopene, and there was less vitamin C.",
+      "cuidado": "It's acidic: with reflux, try a small glass with food. And each glass packs the potassium of 2 tomatoes, so ask first if you have kidney disease."
+    },
+    {
+      "id": "sudado-pollo",
+      "nombre": "Colombian Chicken Stew: Tomato Makes the Broth",
+      "gancho": "The Colombian classic called sudado: one pot and just one cup of water.",
+      "momento": "Family meal",
+      "minutos": 65,
+      "porciones": "4 plates",
+      "ingredientes": [
+        "8 pieces of skinless chicken: 4 thighs and 4 drumsticks (2¼ lb / 1 kg)",
+        "5 ripe tomatoes",
+        "1 onion, chopped, or 4 large scallions",
+        "3 garlic cloves, minced",
+        "1 teaspoon ground cumin",
+        "1 teaspoon paprika or achiote",
+        "1 tablespoon oil",
+        "4 medium potatoes, halved (1⅓ lb / 600 g)",
+        "1 cup (240 ml) water",
+        "1 teaspoon salt",
+        "1 handful of chopped cilantro"
+      ],
+      "pasos": [
+        "Rub the chicken with the garlic, cumin, paprika and half the salt.",
+        "Cut the tomatoes in half and grate them. The skin stays in your hand: throw it out.",
+        "Cook the onion in the oil for 4 minutes. Add the tomato and cook for 8 minutes, until dark and shiny.",
+        "Nestle in the chicken and potatoes. Add the water and the rest of the salt. Once it boils, cover tightly and cook for 40 minutes on low. Turn the chicken halfway through.",
+        "It's ready when a fork slides into the potatoes and the chicken reads 165°F (74°C) next to the bone. Serve with the cilantro."
+      ],
+      "truco": "Don't keep lifting the lid: the steam that escapes is your broth. Once, to turn the chicken, and that's it.",
+      "cuidado": "Potatoes and tomatoes together add up to a lot of potassium. With kidney disease, ask your doctor or dietitian first."
+    },
+    {
+      "id": "dulce-tomate",
+      "nombre": "Argentine Tomato Jam with Cheese",
+      "gancho": "Yes, tomato for dessert. It takes 1 cup of sugar; the usual recipes call for 2½ to 4.",
+      "momento": "Dessert",
+      "minutos": 75,
+      "porciones": "1¼ cups (20 tablespoons)",
+      "ingredientes": [
+        "2¼ lb (1 kg) ripe tomatoes, ideally plum",
+        "1 cup (200 g) sugar",
+        "2 tablespoons lemon juice",
+        "1 cinnamon stick",
+        "1 teaspoon vanilla",
+        "1 slice of mild cheese (1 oz / 30 g) per person"
+      ],
+      "pasos": [
+        "Cut a cross in the bottom of the tomatoes and drop them in boiling water for 1 minute. Move them to cold water, peel them, take out the seeds and chop them.",
+        "Mix them in the pot with the sugar and lemon juice. Wait 10 minutes, until they release their juice.",
+        "Add the cinnamon and cook with the lid off for 45 minutes over medium-low heat. Stir every 5 minutes, and almost nonstop at the end.",
+        "Drag the spoon across the bottom: if the trail is slow to close, it's ready. Turn off the heat, take out the cinnamon and add the vanilla.",
+        "Keep it in a clean jar, always in the fridge: 2 weeks. In the freezer, 6 months.",
+        "Serve 1 tablespoon over the slice of cheese."
+      ],
+      "truco": "Turn it off a little before it looks ready. It thickens a lot as it cools, and if you go too far it sets like hard candy.",
+      "cuidado": "Each tablespoon adds about 10 g of sugar: with diabetes, measure it. And don't leave it in the pantry, because it has too little sugar to keep on its own."
+    }
+  ],
+  "cantidad": {
+    "titulo": "How Much Tomato, and How Much Oil?",
+    "texto": "There's no official amount for lycopene. A practical guide: 1 medium tomato, or ½ cup of sauce, counts as a serving of vegetables. And 3 to 5 grams of fat in that meal, meaning 1 teaspoon of oil, seems to be enough to absorb it. The figures change with the variety and how ripe the tomato is.",
+    "filas": [
+      ["1 medium raw tomato", "About 3 mg of lycopene"],
+      ["1 tablespoon of tomato paste", "Between 4 and 5 mg"],
+      ["1 cup (240 ml) of juice", "About 22 mg"],
+      ["½ cup of purée", "About 27 mg"],
+      ["Oil per plate", "1 teaspoon, olive or sunflower"],
+      ["Lycopene capsules", "No proven benefit"]
+    ]
+  },
+  "evita": [
+    "If you have kidney disease with high potassium, or you're on hemodialysis: sauce, juice and paste pack it in. Ask for your amount.",
+    "If you take losartan, enalapril or spironolactone: they can raise potassium. Tell your doctor before you drink tomato juice every day.",
+    "If you have reflux or gastritis and tomatoes burn: eat less, skip them at night and see your doctor if heartburn comes back every week.",
+    "If you're allergic to latex and raw tomato makes your mouth itch: stop and tell your allergist, because the two sometimes go together.",
+    "If you're being treated for cancer: no lycopene capsules without talking to your oncologist first.",
+    "This guide doesn't replace your doctor, and no sauce replaces a prostate checkup. Ask when you're due, especially if your father or a brother had that cancer."
+  ],
+  "errores": [
+    "Storing homemade sauce in jars in the pantry: it's a botulism risk. Freeze it. If someone gives you a jar, boil the sauce for 10 minutes before tasting it, plus 1 for every 1,000 feet of altitude. If the lid is bulging, throw it out unopened.",
+    "Eating them with no fat at all: much of the lycopene passes right through. All it takes is 1 teaspoon of oil, or a little avocado, cheese or nuts.",
+    "Putting green tomatoes in the fridge: the cold dulls their aroma. Let them ripen on the counter first.",
+    "Adding sugar to acidic sauce. A grated carrot and a well-cooked onion do the same job.",
+    "Dropping tomato paste straight into water. Fry it first for 1 minute in the oil: it darkens and loses that canned taste."
+  ],
+  "mito": {
+    "mito": "Tomato seeds cause kidney stones.",
+    "verdad": "The National Kidney Foundation is clear: eating tomatoes has no effect on forming kidney stones. On Harvard's oxalate list, a medium one has about 7 mg, which is very little. Sauce and juice are more concentrated, so watch the portion there. If you've had stones, drinking enough water and eating less salt helps more."
+  },
+  "fuentes": [
+    { "nombre": "Linus Pauling Institute, Oregon State University – Carotenoids: lycopene, fat and cooking", "url": "https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/carotenoids" },
+    { "nombre": "PubMed – Avocado and lycopene absorption from salsa (J Nutr, 2005)", "url": "https://pubmed.ncbi.nlm.nih.gov/15735074/" },
+    { "nombre": "National Cancer Institute (NIH) – Prostate Cancer, Nutrition, and Dietary Supplements", "url": "https://www.cancer.gov/about-cancer/treatment/cam/patient/prostate-supplements-pdq" },
+    { "nombre": "NIDDK (NIH) – Eating, Diet, & Nutrition for GER & GERD", "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/acid-reflux-ger-gerd-adults/eating-diet-nutrition" },
+    { "nombre": "National Kidney Foundation – Tomatoes: potassium and kidney stones", "url": "https://www.kidney.org/kidney-topics/tomatoes" },
+    { "nombre": "CDC – Botulism Prevention: home-canned foods", "url": "https://www.cdc.gov/botulism/prevention/index.html" }
+  ],
+  "relacionadas": ["aguacate", "ajo", "rinones"]
+}

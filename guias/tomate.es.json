@@ -1,0 +1,334 @@
+{
+  "id": "tomate",
+  "slug": "tomate",
+  "chip": "Tomate",
+  "emoji": "🍅",
+  "titulo": "Tomate: ¿crudo o cocido? El truco de la cucharadita de aceite y 9 recetas",
+  "entrada": "¿Tomate sin una gota de aceite? Gran parte de su pigmento rojo pasa de largo. Mira cuándo conviene crudo, si da acidez, qué se sabe de la próstata y 9 recetas, de la salsa al postre.",
+  "descripcion": "Tomate crudo o cocido: cuánto aceite basta, qué se sabe de la próstata, si da reflujo, si va al refrigerador y 9 recetas con tomate (jitomate).",
+  "portada": ["¿CRUDO O COCIDO?", "9 RECETAS"],
+  "fotoPortada": "Real appetizing food photography, a ripe red tomato cut in half showing juicy flesh next to a small cast iron pan of thick glossy tomato sauce, a teaspoon letting a golden drop of olive oil fall over it, a few basil leaves, warm side light making the red glow, dark navy blue background, shallow depth of field, clean empty space above, crisp natural colors, no text, no labels, no people, no hands",
+  "respuestas": [
+    {
+      "p": "¿Es mejor crudo o cocido?",
+      "r": "Cocido y con aceite, si buscas el licopeno, el pigmento que lo pinta de rojo; crudo, si buscas la vitamina C. Con 15 minutos de fuego suelta más licopeno, y con 1 cucharadita de aceite, o un poco de aguacate (palta), absorbes mucho más. Lo mejor es alternar: unos días salsa, otros días ensalada."
+    },
+    {
+      "p": "¿Es bueno para la próstata?",
+      "r": "Es buena comida, pero no un tratamiento. Unos estudios vieron menos cáncer de próstata en hombres que comían más tomate, y otros no. Para el Instituto Nacional del Cáncer de EE. UU., falta evidencia de que el licopeno lo prevenga o lo trate. Las cápsulas tampoco lo han demostrado."
+    },
+    {
+      "p": "¿Da acidez o reflujo?",
+      "r": "A algunas personas sí, porque es ácido; a otras no les hace nada. Anota cuándo lo comes y cuándo te arde: si coincide, baja la cantidad. Ayuda servir poco y cenar al menos 3 horas antes de acostarte. Si la acidez vuelve cada semana, no la tapes con antiácidos: pide cita."
+    },
+    {
+      "p": "¿Se guarda en el refrigerador?",
+      "r": "Verde, no: el frío le apaga el aroma. Déjalo en la cocina, lejos del sol. Ya rojo, sí, si no lo vas a comer en 2 o 3 días; sácalo una hora antes de servirlo. Y cortado, siempre al refrigerador (nevera, heladera), antes de 2 horas."
+    },
+    {
+      "p": "¿Puedo comerlo si tengo mal los riñones?",
+      "r": "Depende de tu potasio, y eso lo dice un análisis. En las etapas tempranas, la mayoría no tiene que limitarlo; en hemodiálisis importa cuánto comes. Y la forma cuenta: 1 o 2 rodajas crudas traen mucho menos potasio que una taza de tomate cocido. La cantidad la pone tu médico."
+    },
+    {
+      "p": "¿La salsa de frasco sirve?",
+      "r": "Sí, si lees la etiqueta: tomate de primer ingrediente, sin azúcar añadida y 250 mg de sodio o menos por ½ taza. Muchas traen de 400 a 500. El puré o el tomate de lata sin sal también sirven, porque ya vienen cocidos. El kétchup no cuenta: lleva mucha azúcar."
+    }
+  ],
+  "recetas": [
+    {
+      "id": "salsa-tomate-congelar",
+      "nombre": "Salsa de tomate para congelar, sin azúcar",
+      "gancho": "Una olla te deja 8 porciones en el congelador. La zanahoria suaviza lo ácido y nadie la nota.",
+      "momento": "Para el congelador",
+      "minutos": 55,
+      "porciones": "unas 4 tazas (8 porciones)",
+      "ingredientes": [
+        "1½ kg de tomates (jitomates) maduros, mejor alargados",
+        "2 cucharadas de aceite",
+        "1 cebolla picada fina",
+        "1 zanahoria rallada fina",
+        "3 dientes de ajo picados",
+        "1 cucharadita de orégano seco",
+        "¾ de cucharadita de sal"
+      ],
+      "pasos": [
+        "Haz una cruz en la base de cada tomate y ponlos 1 minuto en agua hirviendo. Pásalos a agua fría: la piel sale sola. Pícalos con su jugo.",
+        "Cocina la cebolla y la zanahoria en el aceite 8 minutos, a fuego medio-bajo. Suma el ajo, 1 minuto más.",
+        "Agrega el tomate, el orégano y la sal. Cocina sin tapa, en una olla ancha, de 25 a 30 minutos a fuego medio, hasta que la cuchara deje un camino en el fondo.",
+        "Si la quieres lisa, espera 5 minutos y licúala por tandas, con la tapa entreabierta y un paño encima.",
+        "Enfríala en un recipiente bajo y, antes de 2 horas, congélala en porciones de ½ taza, con la fecha. Dura 4 días en el refrigerador y 6 meses en el congelador."
+      ],
+      "truco": "Congélala en bolsas acostadas, delgadas como un libro. Se apilan sin ocupar lugar y en 5 minutos de olla ya están calientes.",
+      "cuidado": "Nada de frascos en la alacena. Hay tomates poco ácidos, y la toxina del botulismo no se ve, no huele y no sabe a nada. Se congela o se come.",
+      "foto": "Real food photography, close-up of thick glossy red tomato sauce in a dark pot with a wooden spoon leaving a trail, flat freezer bags of red sauce and fresh plum tomatoes beside it, warm side light, dark navy background, no text, no labels, no people"
+    },
+    {
+      "id": "pico-gallo-aguacate",
+      "nombre": "Pico de gallo con aguacate, y no de adorno",
+      "gancho": "En un estudio con 11 personas, la salsa con aguacate multiplicó por 4 el licopeno que absorbieron.",
+      "momento": "Para acompañar",
+      "minutos": 15,
+      "porciones": "4 personas",
+      "ingredientes": [
+        "4 tomates (jitomates) rojos y firmes, en cubitos",
+        "½ cebolla blanca picada fina",
+        "3 cucharadas (45 ml) de jugo de limón",
+        "¼ de cucharadita de sal",
+        "1 chile serrano o jalapeño (ají), sin semillas y picado",
+        "½ taza de cilantro picado",
+        "1 aguacate (palta) maduro, en cubos"
+      ],
+      "pasos": [
+        "Mezcla la cebolla con el limón y déjala así mientras cortas lo demás: se pone más suave.",
+        "Pon el tomate con la sal en un colador, 5 minutos, y guarda el jugo que suelte.",
+        "Junta el tomate, el chile, el cilantro y la cebolla con su limón.",
+        "Agrega el aguacate al final y revuelve con dos vueltas. Sirve enseguida, con pescado, huevos, frijoles o arroz."
+      ],
+      "truco": "El jugo del colador es puro sabor. Úsalo en lugar de una parte del agua del arroz rojo, la receta 5.",
+      "cuidado": "El aguacate trae potasio y vitamina K. Si tienes enfermedad renal o tomas warfarina, pregunta cuánto puedes comer.",
+      "foto": "Real food photography, close-up of a dark stone bowl of fresh pico de gallo with shiny red tomato cubes, large creamy avocado cubes, white onion and cilantro, a lime half beside it, fresh side light, dark green background, no text, no people"
+    },
+    {
+      "id": "crema-tomate-asado",
+      "nombre": "Crema de tomate asado, sin crema",
+      "gancho": "El horno le saca lo dulce y una rebanada de pan la deja cremosa.",
+      "momento": "Cena",
+      "minutos": 60,
+      "porciones": "4 platos",
+      "ingredientes": [
+        "1 kg de tomates (jitomates) maduros, en mitades",
+        "1 cebolla en gajos",
+        "5 dientes de ajo con su cáscara",
+        "2 cucharadas de aceite de oliva",
+        "1 cucharadita de tomillo o de orégano seco",
+        "½ cucharadita de sal",
+        "1 rebanada de pan sin corteza",
+        "2½ tazas (600 ml) de agua caliente",
+        "4 cucharadas de yogur natural, para servir"
+      ],
+      "pasos": [
+        "Calienta el horno a 200 °C (400 °F). Pon en una bandeja el tomate con el corte hacia arriba, la cebolla y el ajo. Reparte el aceite, el tomillo y la sal.",
+        "Hornea 40 minutos, hasta que los bordes se doren.",
+        "Aprieta los ajos para sacarlos de su cáscara. Junta en una olla la verdura con todo su jugo, el pan y el agua, y espera 5 minutos.",
+        "Licúa por tandas, sin pasar de la mitad del vaso, con la tapa entreabierta y un paño encima.",
+        "Regresa la sopa a la olla, caliéntala 3 minutos y sirve cada plato con 1 cucharada de yogur."
+      ],
+      "truco": "¿Sin horno? Dora el tomate, la cebolla y el ajo en una sartén seca y muy caliente, por tandas de 12 minutos, hasta que tengan manchas negras. Ese tostado es el sabor.",
+      "cuidado": "Si tienes reflujo, déjala para el almuerzo: una sopa ácida antes de acostarte es buscar el ardor.",
+      "foto": "Real food photography, close-up of a dark bowl of velvety orange-red roasted tomato soup with a swirl of white yogurt and black pepper, charred roasted tomato halves and garlic on a tray behind, gentle steam, cozy evening side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "tomates-huevo",
+      "nombre": "Tomates rellenos de huevo, en sartén y sin horno",
+      "gancho": "El tomate es el plato y también la salsa. La tapa de la sartén hace el trabajo del horno.",
+      "momento": "Desayuno",
+      "minutos": 40,
+      "porciones": "2 personas",
+      "ingredientes": [
+        "4 tomates (jitomates) redondos, grandes y firmes (200 g cada uno)",
+        "4 huevos medianos",
+        "1 cucharada de aceite",
+        "¼ de cebolla picada fina",
+        "¼ de cucharadita de orégano",
+        "3 cucharadas de queso rallado",
+        "1 pizca de sal y otra de pimienta",
+        "2 rebanadas de pan tostado"
+      ],
+      "pasos": [
+        "Corta la tapa de los tomates y vacíalos con una cucharita, sin romper el fondo. Ponlos boca abajo mientras sigues.",
+        "Pica la pulpa. En una sartén honda con tapa, cocina la cebolla en el aceite 3 minutos. Suma la pulpa y el orégano, y cocina 4 minutos.",
+        "Acomoda los tomates de pie sobre esa salsa y tápalos 3 minutos, para que se calienten por dentro.",
+        "Echa un huevo en cada uno, con la sal, la pimienta y el queso.",
+        "Tapa y cocina a fuego medio-bajo de 18 a 22 minutos, hasta que la clara y la yema estén firmes. Si la salsa se seca, suma 2 cucharadas de agua. Sirve con el pan."
+      ],
+      "truco": "Rompe cada huevo en una taza y viértelo despacio. Si el tomate es pequeño, deja un poco de clara en la taza y no se desborda.",
+      "cuidado": "El huevo, bien firme, sobre todo en el embarazo, desde los 65 años o con las defensas bajas.",
+      "foto": "Real food photography, close-up of four whole red tomatoes stuffed with baked eggs with set yolks and melted cheese, sitting in a cast iron pan with chunky tomato sauce, chopped parsley, toasted bread beside it, morning side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "arroz-rojo",
+      "nombre": "Arroz rojo a la mexicana, sin cubito",
+      "gancho": "El color sale del jitomate y el sabor, de dorar el grano. El cubito de caldo no hace falta.",
+      "momento": "Almuerzo",
+      "minutos": 50,
+      "porciones": "6 porciones",
+      "ingredientes": [
+        "1½ tazas (300 g) de arroz blanco de grano largo",
+        "4 tomates (jitomates) maduros (500 g)",
+        "¼ de cebolla",
+        "2 dientes de ajo",
+        "1½ tazas (360 ml) de agua, más o menos",
+        "2 cucharadas de aceite",
+        "1 zanahoria en cubitos",
+        "½ taza (75 g) de chícharos (arvejas)",
+        "1 cucharadita de sal",
+        "1 chile serrano entero, si te gusta"
+      ],
+      "pasos": [
+        "Lava el arroz hasta que el agua salga casi clara. Déjalo 10 minutos en el colador, para que escurra muy bien.",
+        "Licúa el tomate, la cebolla y el ajo. Cuela en una taza medidora y completa con agua hasta tener 3 tazas (720 ml).",
+        "Dora el arroz en el aceite a fuego medio, sin dejar de mover, 7 minutos, hasta que suene como arena.",
+        "Vierte el licuado, con cuidado porque salpica. Agrega la sal, la zanahoria, los chícharos y el chile, y espera a que hierva.",
+        "Tapa, baja el fuego al mínimo y cocina 18 minutos. Apaga y deja 10 minutos más sin destapar.",
+        "Saca el chile y suelta el arroz con un tenedor."
+      ],
+      "truco": "El oído te avisa. Si el arroz todavía cae pesado y pegado, sigue moviendo; cuando suena a arena seca, es la hora del tomate.",
+      "cuidado": "Guárdalo en el refrigerador antes de 2 horas. Con diabetes, que el arroz ocupe un cuarto del plato y las verduras, la mitad.",
+      "foto": "Real food photography, close-up of a clay dish of fluffy Mexican red rice with carrot cubes and green peas, separate grains, a whole serrano chile and cilantro on top, light steam, warm side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "ensalada-tomate-sandia",
+      "nombre": "Ensalada de tomate y sandía con queso fresco",
+      "gancho": "Una taza de sandía trae el doble de licopeno que un tomate crudo. Juntos y con aceite, mejor.",
+      "momento": "Cena con calor",
+      "minutos": 15,
+      "porciones": "4 platos",
+      "ingredientes": [
+        "4 tomates (jitomates) maduros y firmes, en gajos",
+        "3 tazas (450 g) de sandía sin semillas, en cubos y bien fría",
+        "1 pepino en medias lunas",
+        "¼ de cebolla morada en tiras finas",
+        "120 g de queso fresco pasteurizado, en cubos",
+        "1 puñado de hierbabuena (menta) o de albahaca",
+        "2 cucharadas de aceite de oliva",
+        "2 cucharadas de jugo de limón",
+        "¼ de cucharadita de sal",
+        "1 pizca de pimienta o de chile en polvo"
+      ],
+      "pasos": [
+        "Pon la cebolla en agua fría 5 minutos y escúrrela: así pica menos.",
+        "Mientras, deja el tomate con la sal en un colador, 5 minutos. Suelta el agua ahí y no en tu plato.",
+        "Bate el aceite con el limón y la pimienta.",
+        "Junta el tomate, la sandía, el pepino y la cebolla en una fuente ancha. Báñalos con el aderezo y revuelve con dos vueltas.",
+        "Termina con el queso y la hierbabuena, y sirve enseguida."
+      ],
+      "truco": "La sandía, recién salida del refrigerador; el tomate, a temperatura ambiente. Ese contraste hace la ensalada, y un tomate helado no sabe a nada.",
+      "cuidado": "Con diabetes: cada plato lleva ¾ de taza de sandía, unos 9 g de carbohidratos. Con enfermedad renal pregunta antes, porque el tomate y la sandía suman potasio.",
+      "foto": "Real food photography, close-up of a wide dark platter of juicy red tomato wedges and bright watermelon cubes with white fresh cheese, cucumber, thin red onion and mint leaves, glistening lemon dressing, summer side light, dark green background, no text, no people"
+    },
+    {
+      "id": "jugo-tomate-olla",
+      "nombre": "Jugo de tomate de olla, bien frío",
+      "gancho": "Un vaso del de caja puede traer más de 500 mg de sodio. Este, unos 150.",
+      "momento": "Media mañana",
+      "minutos": 30,
+      "porciones": "4 vasos",
+      "ingredientes": [
+        "1 kg de tomates (jitomates) muy maduros, en trozos",
+        "1 rama de apio en trozos",
+        "1 taza (240 ml) de agua",
+        "1 cucharada de aceite de oliva",
+        "1 cucharada de jugo de limón",
+        "¼ de cucharadita de sal",
+        "1 pizca de pimienta, o unas gotas de salsa picante"
+      ],
+      "pasos": [
+        "Pon el tomate, el apio y el agua en una olla. Cuando hierva, baja el fuego, tapa y cocina 15 minutos.",
+        "Espera 5 minutos. Licúa por tandas con el aceite, con la tapa entreabierta y un paño encima, y cuela.",
+        "Agrega el limón, la sal y la pimienta.",
+        "Enfríalo 2 horas en el refrigerador. Agita y sirve con hielo. Dura 3 días."
+      ],
+      "truco": "No pases de 15 minutos de fuego: en una prueba de laboratorio, a los 30 ya no había más licopeno y sí menos vitamina C.",
+      "cuidado": "Es ácido: con reflujo, pruébalo con comida y en vaso pequeño. Y cada vaso junta el potasio de 2 tomates: con enfermedad renal, pregunta antes.",
+      "foto": "Real food photography, close-up of a tall glass of thick deep red tomato juice with ice, a celery stick and cracked black pepper, condensation on the glass, ripe tomatoes beside it, bright side light glowing through the drink, dark navy background, no text, no people"
+    },
+    {
+      "id": "sudado-pollo",
+      "nombre": "Sudado de pollo: el caldo lo pone el tomate",
+      "gancho": "El clásico colombiano de una sola olla, con apenas una taza de agua.",
+      "momento": "Comida en familia",
+      "minutos": 65,
+      "porciones": "4 platos",
+      "ingredientes": [
+        "8 piezas de pollo sin piel: 4 muslos y 4 piernas (1 kg)",
+        "5 tomates (jitomates) maduros",
+        "1 cebolla picada, o 4 tallos de cebolla larga (cebollín)",
+        "3 dientes de ajo picados",
+        "1 cucharadita de comino",
+        "1 cucharadita de pimentón (paprika) o de achiote",
+        "1 cucharada de aceite",
+        "4 papas medianas en mitades (600 g)",
+        "1 taza (240 ml) de agua",
+        "1 cucharadita de sal",
+        "1 puñado de cilantro picado"
+      ],
+      "pasos": [
+        "Frota el pollo con el ajo, el comino, el pimentón y la mitad de la sal.",
+        "Parte los tomates por la mitad y rállalos. La piel se te queda en la mano: tírala.",
+        "Cocina la cebolla en el aceite 4 minutos. Agrega el tomate y cocina 8 minutos, hasta que se ponga oscuro y brillante.",
+        "Acomoda el pollo y las papas. Suma el agua y el resto de la sal. Cuando hierva, tapa bien y cocina 40 minutos a fuego bajo. Dale la vuelta al pollo a la mitad.",
+        "Está listo cuando la papa cede al tenedor y el pollo marca 74 °C (165 °F) junto al hueso. Sirve con el cilantro."
+      ],
+      "truco": "No destapes a cada rato: el vapor que se escapa es tu caldo. Una vez, para dar la vuelta al pollo, y nada más.",
+      "cuidado": "Papa y tomate juntos suman mucho potasio. Con enfermedad renal, pregunta antes a tu médico o nutricionista.",
+      "foto": "Real food photography, close-up of a wide pot of Colombian chicken stew with skinless chicken legs and potato halves in thick shiny red tomato sauce, chopped cilantro, light steam, warm side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "dulce-tomate",
+      "nombre": "Dulce de tomate argentino, con queso",
+      "gancho": "Sí, tomate de postre. Lleva 1 taza de azúcar; las recetas de siempre piden de 2½ a 4.",
+      "momento": "Postre",
+      "minutos": 75,
+      "porciones": "1¼ tazas (20 cucharadas)",
+      "ingredientes": [
+        "1 kg de tomates (jitomates) maduros, mejor alargados",
+        "1 taza (200 g) de azúcar",
+        "2 cucharadas de jugo de limón",
+        "1 rama de canela",
+        "1 cucharadita de vainilla",
+        "1 rebanada de queso (30 g) por persona"
+      ],
+      "pasos": [
+        "Haz una cruz en la base de los tomates y ponlos 1 minuto en agua hirviendo. Pásalos a agua fría, pélalos, quítales las semillas y pícalos.",
+        "Mézclalos en la olla con el azúcar y el limón. Espera 10 minutos, hasta que suelten su jugo.",
+        "Agrega la canela y cocina sin tapa 45 minutos, a fuego medio-bajo. Remueve cada 5 minutos, y casi sin parar al final.",
+        "Pasa la cuchara por el fondo: si el camino tarda en cerrarse, está listo. Apaga, saca la canela y agrega la vainilla.",
+        "Guárdalo en un frasco limpio, siempre en el refrigerador: 2 semanas. En el congelador, 6 meses.",
+        "Sirve 1 cucharada sobre la rebanada de queso."
+      ],
+      "truco": "Apágalo un poco antes de que te parezca listo. Al enfriarse espesa mucho más, y si te pasas queda como caramelo duro.",
+      "cuidado": "Cada cucharada suma unos 10 g de azúcar: con diabetes, mídela. Y no lo dejes en la alacena, porque lleva poca azúcar para conservarse solo.",
+      "foto": "Real food photography, close-up of glossy dark red tomato jam on a thick slice of white mild cheese on a small plate, an open glass jar of the jam with a spoon and a cinnamon stick beside it, warm side light, dark green background, no text, no labels, no people"
+    }
+  ],
+  "cantidad": {
+    "titulo": "¿Cuánto tomate y cuánto aceite?",
+    "texto": "No hay una cantidad oficial de licopeno. Una guía práctica: 1 tomate mediano, o ½ taza de salsa, cuenta como una porción de verdura. Y de 3 a 5 gramos de grasa en esa comida, o sea 1 cucharadita de aceite, parecen bastar para absorberlo. Las cifras cambian con la variedad y con lo maduro que esté.",
+    "filas": [
+      ["1 tomate mediano crudo", "Unos 3 mg de licopeno"],
+      ["1 cucharada de concentrado (pasta)", "Entre 4 y 5 mg"],
+      ["1 vaso (240 ml) de jugo", "Unos 22 mg"],
+      ["½ taza de puré", "Unos 27 mg"],
+      ["Aceite por plato", "1 cucharadita, de oliva o de girasol"],
+      ["Cápsulas de licopeno", "Sin beneficio probado"]
+    ]
+  },
+  "evita": [
+    "Si tienes enfermedad renal con el potasio alto, o estás en hemodiálisis: la salsa, el jugo y el concentrado lo traen junto. Pregunta tu cantidad.",
+    "Si tomas losartán, enalapril o espironolactona: pueden subir el potasio. Avisa a tu médico antes de tomar jugo de tomate a diario.",
+    "Si tienes reflujo o gastritis y el tomate te arde: come menos, evítalo de noche y consulta si la acidez vuelve cada semana.",
+    "Si eres alérgico al látex y el tomate crudo te da picazón en la boca: déjalo y cuéntaselo a tu alergólogo, porque a veces van juntos.",
+    "Si estás en tratamiento contra el cáncer: nada de cápsulas de licopeno sin hablar antes con tu oncólogo.",
+    "Esta guía no reemplaza a tu médico, y ninguna salsa reemplaza el control de la próstata. Pregunta cuándo te toca, sobre todo si tu padre o un hermano tuvo ese cáncer."
+  ],
+  "errores": [
+    "Guardar salsa casera en frascos en la alacena: es un riesgo de botulismo. Congélala. Si te regalan un frasco, hierve la salsa 10 minutos antes de probarla, y 1 más por cada 300 metros de altura. Si la tapa está hinchada, tíralo sin abrir.",
+    "Comerlo sin nada de grasa: gran parte del licopeno pasa de largo. Basta 1 cucharadita de aceite, o un poco de aguacate, queso o nueces.",
+    "Meter al refrigerador los tomates verdes: el frío les apaga el aroma. Primero, que maduren en la cocina.",
+    "Ponerle azúcar a la salsa ácida. Una zanahoria rallada y una cebolla bien cocida hacen lo mismo.",
+    "Echar el concentrado de tomate directo al agua. Fríelo antes 1 minuto en el aceite: se oscurece y pierde el sabor a lata."
+  ],
+  "mito": {
+    "mito": "Las semillas del tomate forman piedras en los riñones.",
+    "verdad": "La National Kidney Foundation lo dice claro: comer tomate no influye en la formación de cálculos. En la lista de oxalatos de Harvard, uno mediano tiene unos 7 mg: muy poco. La salsa y el jugo concentran más, así que ahí cuida la porción. Si ya tuviste piedras, ayuda más tomar suficiente agua y comer con menos sal."
+  },
+  "fuentes": [
+    { "nombre": "Linus Pauling Institute, Universidad Estatal de Oregón – Carotenoids: licopeno, grasa y cocción (en inglés)", "url": "https://lpi.oregonstate.edu/mic/dietary-factors/phytochemicals/carotenoids" },
+    { "nombre": "PubMed – El aguacate y la absorción del licopeno de la salsa (J Nutr, 2005, en inglés)", "url": "https://pubmed.ncbi.nlm.nih.gov/15735074/" },
+    { "nombre": "Instituto Nacional del Cáncer (NIH) – Cáncer de próstata, nutrición y suplementos", "url": "https://www.cancer.gov/espanol/cancer/tratamiento/mca/paciente/prostata-suplementos-pdq" },
+    { "nombre": "NIDDK (NIH) – Alimentación, dieta y nutrición para el reflujo", "url": "https://www.niddk.nih.gov/health-information/informacion-de-la-salud/enfermedades-digestivas/reflujo-gastrico-rge-enfermedad-por-reflujo-gastroesofagico-erge-adultos/alimentacion-dieta-nutricion" },
+    { "nombre": "National Kidney Foundation – Tomatoes: potasio y cálculos (en inglés)", "url": "https://www.kidney.org/kidney-topics/tomatoes" },
+    { "nombre": "CDC – Botulism Prevention: conservas caseras (en inglés)", "url": "https://www.cdc.gov/botulism/prevention/index.html" }
+  ],
+  "relacionadas": ["aguacate", "ajo", "rinones"]
+}

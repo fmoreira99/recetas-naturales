@@ -1,0 +1,299 @@
+{
+  "id": "manzanilla",
+  "slug": "chamomile",
+  "chip": "Chamomile & herbal teas",
+  "emoji": "🌼",
+  "titulo": "Chamomile for Everything? Never in Your Eyes. Which Tea to Pick and 9 Recipes",
+  "entrada": "It helps a little with sleep; for a heavy stomach, another herb may suit you better. See which to pick, how long to cover it, and 9 recipes, from a tea for Mom to a pudding.",
+  "descripcion": "Chamomile, mint, linden, lemon balm, lemon verbena, anise: what each tea is for, how long to steep it covered, who should skip it, and 9 recipes.",
+  "portada": ["CHAMOMILE OR MINT?", "9 RECIPES"],
+  "respuestas": [
+    {
+      "p": "Does chamomile help you sleep?",
+      "r": "A little. A review of 10 studies with 772 people found slightly better sleep and, in some of them, fewer wake-ups. It didn't add hours of sleep or ease daytime tiredness. Drink it an hour before bed so you don't have to get up for the bathroom. If insomnia lasts more than a month, see your doctor."
+    },
+    {
+      "p": "Which one is best for a heavy stomach?",
+      "r": "For gas or that overstuffed feeling, mint. For mild cramps, chamomile. Do you have reflux or heartburn? Then skip the mint, because it can make them worse. This is traditional use, with few studies behind it. Strong pain, fever or blood call for a doctor, not a cup of tea."
+    },
+    {
+      "p": "Can I drink it if I take blood thinners?",
+      "r": "Ask your doctor first. Interactions with warfarin have been reported: in one published case, a 70-year-old woman had internal bleeding after using chamomile tea and lotion. It may also add to the effect of sleeping pills. Tell your doctor which teas you drink, not just which pills you take."
+    },
+    {
+      "p": "Is it good for washing your eyes?",
+      "r": "No. A homemade tea isn't sterile: it can carry bacteria, fungi and pollen into your eye. In people with allergies it has caused pink eye and swollen eyelids. For dry or irritated eyes, use preservative-free artificial tears. If there's pain, pus or blurry vision, see a doctor that same day."
+    },
+    {
+      "p": "Can I give it to a baby?",
+      "r": "Not without asking the pediatrician. Before 6 months, only breast milk or formula: no tea and no water. And never star anise: it can be mixed with a toxic look-alike. In 2004, doctors reported 7 babies with nervous system reactions after drinking that tea."
+    },
+    {
+      "p": "How many minutes, and why covered?",
+      "r": "Flowers and leaves: 5 to 10 minutes. Seeds such as anise or fennel: crushed, 10 to 15. Always covered, because the aroma is an oil that escapes with the steam. When you lift the saucer, let its drops fall back into the cup. Past 10 minutes, chamomile starts to turn bitter."
+    }
+  ],
+  "recetas": [
+    {
+      "id": "manzanilla-naranja-canela",
+      "nombre": "Tea for Mom: Chamomile, Orange and Cinnamon",
+      "gancho": "The house smells like a hug. The secret is the lid: without it, the aroma leaves with the steam.",
+      "momento": "Family afternoon",
+      "minutos": 12,
+      "porciones": "3 cups",
+      "ingredientes": [
+        "3 cups (700 ml) water",
+        "1 cinnamon stick",
+        "3 heaping tablespoons dried chamomile flowers (6 to 9 g), or 6 tea bags",
+        "2 slices of well-washed orange, peel on",
+        "1 teaspoon honey per cup, if you want it sweet"
+      ],
+      "pasos": [
+        "Put the water and cinnamon in a pot. As soon as it boils, turn off the heat.",
+        "Add the chamomile and orange. Cover and time 7 minutes, no more: after that, the flowers and the peel turn bitter.",
+        "Lift the lid and let its drops fall back into the pot: they hold part of the aroma. Strain.",
+        "Pour into 3 cups. The honey goes in at the end, once the cup is just warm."
+      ],
+      "truco": "Just for you, before bed? 1 heaping tablespoon of flowers in the cup, just-boiled water and a saucer on top for 6 minutes. Drink it an hour before you lie down.",
+      "cuidado": "Allergic to ragweed or daisies? Pick another herb: chamomile belongs to the same family. With honey, never for babies under 1 year."
+    },
+    {
+      "id": "refresco-pina-hierba-luisa",
+      "nombre": "Pineapple Peel and Lemongrass Cooler",
+      "gancho": "The peel you were about to throw away makes 7 glasses that smell of fruit and lemon.",
+      "momento": "With lunch",
+      "minutos": 40,
+      "porciones": "7 glasses",
+      "ingredientes": [
+        "Peel and core of 1 ripe pineapple",
+        "5 cups (1.2 liters) water for boiling",
+        "3 cups (700 ml) ice water",
+        "6 long lemongrass leaves, 2 smashed stalks, or 3 tablespoons dried",
+        "Juice of 2 limes",
+        "3 tablespoons (36 g) sugar, if it needs it",
+        "Ice, to taste"
+      ],
+      "pasos": [
+        "Scrub the whole pineapple under running water and dry it. Peel it and save the fruit for later.",
+        "Boil the peel and core in the 5 cups of water for 15 minutes, with the lid half on.",
+        "Fold the lemongrass leaves and tie them in a knot. Turn off the heat, drop them into the pot and cover for 10 minutes.",
+        "Strain into a pitcher. Taste before you sweeten: with a ripe pineapple, you may not need to.",
+        "Add the ice water, lime juice and ice. It keeps for 3 days in the fridge."
+      ],
+      "truco": "The knot isn't just pretty: it breaks the leaf, releases more aroma, and lets you pull it all out in one tug.",
+      "cuidado": "If you have diabetes, leave out the sugar and add more lime."
+    },
+    {
+      "id": "tres-semillas-tostadas",
+      "nombre": "Three Toasted Seeds for a Heavy Stomach",
+      "gancho": "Anise, fennel and cumin: one minute of heat and the kitchen smells like a bakery.",
+      "momento": "After a meal",
+      "minutos": 25,
+      "porciones": "2 cups",
+      "ingredientes": [
+        "1 teaspoon anise seeds, the regular kind (not star anise)",
+        "1 teaspoon fennel seeds",
+        "½ teaspoon cumin seeds",
+        "2½ cups (600 ml) water",
+        "1 strip of lemon peel, if you like it"
+      ],
+      "pasos": [
+        "Toast the seeds in a dry pot for 1 minute over low heat, stirring the whole time.",
+        "Tip them onto a board and crush them with the bottom of a glass. They just need to crack open.",
+        "Return them to the pot with the water. Once it boils, lower the heat and time 5 minutes.",
+        "Turn off the heat, add the peel, cover and wait 10 minutes.",
+        "Strain and sip it warm after your meal."
+      ],
+      "truco": "Take the seeds off the heat as soon as you can smell them. If the anise darkens, it makes the whole pot bitter.",
+      "cuidado": "Not for pregnancy, breastfeeding or children under 12. Skip it too if you're allergic to celery or cilantro, which belong to the same family."
+    },
+    {
+      "id": "licuado-durazno-cedron",
+      "nombre": "Peach and Lemon Verbena Smoothie",
+      "gancho": "Lemon verbena smells like lemon drops. With a ripe peach, you won't need sugar.",
+      "momento": "Breakfast",
+      "minutos": 15,
+      "porciones": "2 glasses",
+      "ingredientes": [
+        "1 tablespoon dried lemon verbena, or 8 fresh leaves",
+        "½ cup (125 ml) water",
+        "4 ice cubes",
+        "2 ripe peaches (about 10 oz / 300 g), or 1½ cups frozen",
+        "1 cup (240 g) plain yogurt",
+        "2 tablespoons oats"
+      ],
+      "pasos": [
+        "Boil the water, turn off the heat, add the lemon verbena and cover for 8 minutes. It's very little water on purpose: the tea has to be strong.",
+        "Strain it over the ice. It's cold in a minute.",
+        "Wash the peaches and take out the pits. Leave the skin on: it adds color and fiber.",
+        "Blend everything for 1 minute, until creamy.",
+        "Taste it. If the peaches were tart, add half a banana and blend again."
+      ],
+      "truco": "Make twice as much tea and freeze it in cubes. Tomorrow you skip the first step, and the ice already has flavor."
+    },
+    {
+      "id": "tilo-limon-miel",
+      "nombre": "Linden, Lemon and Honey Tea for When You Have a Cold",
+      "gancho": "Linden flowers, clove and a teaspoon of honey, for when your nose has had enough.",
+      "momento": "Sick-day evening",
+      "minutos": 25,
+      "porciones": "2 cups",
+      "ingredientes": [
+        "2 tablespoons dried linden flowers (tila), or 3 tea bags",
+        "2½ cups (600 ml) water",
+        "2 whole cloves",
+        "2 teaspoons honey",
+        "2 teaspoons lemon juice"
+      ],
+      "pasos": [
+        "Boil the water with the cloves for 3 minutes. Turn off the heat.",
+        "Add the linden, cover and wait 10 minutes.",
+        "Strain and pour 1 cup. The other one goes in the fridge, covered.",
+        "Once you can hold the cup without burning yourself, stir in 1 teaspoon of honey and 1 of lemon.",
+        "Later, reheat the second cup and add its honey and lemon the same way, at the end."
+      ],
+      "truco": "Honey and lemon go in last, once the cup is just warm. The lemon tastes fresh and you get by with less honey.",
+      "cuidado": "Because of the honey, never for babies under 1 year. With heart disease, don't drink linden daily without asking. See a doctor if there's a high fever, trouble breathing or no improvement in 10 days."
+    },
+    {
+      "id": "crema-arvejas-hierbabuena",
+      "nombre": "Green Pea Soup with Fresh Mint",
+      "gancho": "Here the herb goes in the pot, not the cup. One bag of peas makes 4 bowls.",
+      "momento": "Dinner",
+      "minutos": 35,
+      "porciones": "4 bowls",
+      "ingredientes": [
+        "3 cups (1 lb / 450 g) frozen peas",
+        "1 medium potato (7 oz / 200 g), peeled and thinly sliced",
+        "1 onion, chopped",
+        "1 tablespoon oil",
+        "4 cups (1 liter) hot water",
+        "1 level teaspoon salt",
+        "20 fresh mint leaves",
+        "½ cup (120 g) plain yogurt",
+        "1 tablespoon lemon juice"
+      ],
+      "pasos": [
+        "Cook the onion in the oil for 5 minutes over medium heat, without browning it.",
+        "Add the potato, water and salt. Boil for 10 minutes, until the potato breaks with a spoon.",
+        "Add the peas. Once it boils again, time 4 minutes and no more, so they stay bright green.",
+        "Turn off the heat, add the mint and cover for 3 minutes.",
+        "Blend in two batches. Fill the blender only halfway and hold the lid down with a towel, because the steam pushes up.",
+        "Off the heat, stir in the yogurt and lemon. It's good cold, too: it keeps for 3 days in the fridge."
+      ],
+      "truco": "The herb goes in with the heat off. If it boils, it turns brown and tastes like grass. That's true for this soup and for any leaf tea."
+    },
+    {
+      "id": "natilla-manzanilla",
+      "nombre": "Chamomile Vanilla Pudding, No Eggs",
+      "gancho": "The flowers scent the milk the way they scent water. Then it thickens in 5 minutes.",
+      "momento": "Dessert",
+      "minutos": 30,
+      "porciones": "5 cups (plus 2 h to chill)",
+      "ingredientes": [
+        "3 cups (750 ml) whole milk",
+        "4 tablespoons dried chamomile flowers, or 6 tea bags",
+        "4 level tablespoons (32 g) cornstarch",
+        "3 tablespoons (36 g) sugar",
+        "1 pinch of salt",
+        "1 teaspoon vanilla",
+        "1 cup (150 g) strawberries or peaches, in pieces"
+      ],
+      "pasos": [
+        "Set aside ½ cup of the cold milk and dissolve the cornstarch, sugar and salt in it.",
+        "Heat the rest of the milk with the chamomile. When bubbles form around the edge, turn off the heat, cover and wait 10 minutes.",
+        "Strain, press the flowers well with a spoon and return the milk to the pot.",
+        "Stir the cornstarch mixture and add it. Cook over medium heat, stirring the whole time, until it thickens and boils for 1 minute.",
+        "Turn off the heat, add the vanilla and divide among 5 cups. Chill for 2 hours and serve with the fruit."
+      ],
+      "truco": "Cover each cup with plastic wrap pressed right onto the pudding. That way no skin forms on top, and it keeps for 3 days in the fridge.",
+      "cuidado": "Each cup has about 7 g of added sugar. If you're watching it, use 1 tablespoon and double the fruit."
+    },
+    {
+      "id": "toronjil-mandarina",
+      "nombre": "Lemon Balm with Tangerine Peel",
+      "gancho": "For when you turn off the TV: it smells of soft lemon and fresh-peeled tangerine.",
+      "momento": "End of the day",
+      "minutos": 25,
+      "porciones": "2 cups",
+      "ingredientes": [
+        "1 big handful of fresh lemon balm (about 30 leaves), or 2 tablespoons dried",
+        "Peel of 1 tangerine, well washed",
+        "2½ cups (600 ml) water"
+      ],
+      "pasos": [
+        "Eat the tangerine and scrape the white part off the peel with a teaspoon: that's the bitter part.",
+        "Boil the peel in the water for 5 minutes over low heat. Turn it off.",
+        "Rub the fresh leaves between your hands until you can smell them and drop them in the pot. Dried ones go in as they are.",
+        "Cover for 10 minutes, strain and drink it without sugar."
+      ],
+      "truco": "Lemon balm grows easily in a pot with half a day of sun, almost like mint. Cut it often and you'll always have tender leaves.",
+      "cuidado": "It can make you sleepy, so don't drive afterward. If you take something for sleep, nerves or your thyroid, ask first. In Mexican markets, \"toronjil\" is often another plant: ask for melisa."
+    },
+    {
+      "id": "bolsitas-caseras",
+      "nombre": "Your Own Tea Bags: 12 Nights in a Jar",
+      "gancho": "A coffee filter, some string and three herbs. It's also a gift that costs next to nothing.",
+      "momento": "Make ahead",
+      "minutos": 25,
+      "porciones": "1 jar (12 tea bags)",
+      "ingredientes": [
+        "8 tablespoons (½ cup) dried chamomile flowers",
+        "4 tablespoons dried linden flowers (tila)",
+        "4 tablespoons dried lemon balm",
+        "12 whole cloves",
+        "12 small paper coffee filters",
+        "12 pieces of cotton string, 8 inches (20 cm) each"
+      ],
+      "pasos": [
+        "Squeeze the herbs: they should crackle. If they're limp, leave them for 5 minutes in a warm skillet with the heat off.",
+        "Mix them in a bowl with your hands, without crushing them to dust.",
+        "Put 1 heaping tablespoon of the mix and 1 clove in each filter. Fold in the sides, roll it up and tie it, leaving one long end of string.",
+        "Keep them in a dry jar, tightly closed and out of the light.",
+        "To use: 1 bag per cup (240 ml) of just-boiled water, 8 minutes, covered."
+      ],
+      "truco": "Write the date on the lid and use them within 3 months. After that they won't hurt you, but there's hardly any smell or flavor left.",
+      "cuidado": "Not for children. If you're pregnant, breastfeeding, taking sleeping pills or living with heart disease, ask first."
+    }
+  ],
+  "cantidad": {
+    "titulo": "How Much Herb, and How Many Minutes?",
+    "texto": "Amounts for 1 cup (240 ml), always covered. A healthy adult can have 2 or 3 cups a day. Keep anise and fennel to 2 weeks in a row at most. And watch the names at the Latin market: \"hierba luisa\" can be lemongrass, with long leaves like grass, or lemon verbena, with short ones.",
+    "filas": [
+      ["Chamomile", "1 heaping tablespoon of flowers, 5 to 10 min"],
+      ["Mint", "10 leaves, or 1 tablespoon dried, 5 to 10 min"],
+      ["Linden or lemon balm", "1 tablespoon dried, 10 min"],
+      ["Lemon verbena or lemongrass", "1 tablespoon dried, 8 to 10 min"],
+      ["Anise or fennel", "1 teaspoon, crushed, 10 to 15 min"],
+      ["Store-bought tea bags", "2 for a big mug, 5 to 10 min"]
+    ]
+  },
+  "evita": [
+    "If you're allergic to ragweed, daisies, chrysanthemums, sunflowers or marigolds: they're relatives of chamomile, and the reaction can be serious.",
+    "If you take blood thinners, transplant medicines, sleeping pills or iron: chamomile can interact with them. It might also weaken birth control pills.",
+    "If you're pregnant or breastfeeding: anise and fennel aren't recommended, and little is known about the others. Ask at your checkup.",
+    "If you have reflux: skip mint tea. Ask before you drink it if you have gallstones, and before drinking lemon balm every day if you take thyroid medicine.",
+    "If you take tamoxifen or menopause hormones, or have or had a hormone-sensitive cancer, such as some breast or uterine cancers: ask first, because chamomile might act a little like estrogen.",
+    "This guide doesn't replace your doctor. Strong pain, fever, blood or insomnia that won't go away call for a visit, not another cup."
+  ],
+  "errores": [
+    "Boiling the flowers or leaves: the aroma leaves and the bitterness stays. Boil the water by itself, turn off the heat and add them after. Seeds and peels can take the boil.",
+    "Drinking it scalding hot: the WHO's cancer agency says drinks above 149 °F (65 °C) probably raise the risk of esophageal cancer. Wait about 5 minutes.",
+    "One tea bag for a big mug: you get colored water. Use 2, or 1 heaping tablespoon of flowers per cup. Whole flowers smell stronger than the dust in tea bags and usually cost less.",
+    "Keeping herbs in a jar next to the stove: light and heat take the aroma away. Store them tightly closed and in the dark.",
+    "Picking flowers by the roadside: they carry dust, exhaust and pesticides, and they aren't always chamomile."
+  ],
+  "mito": {
+    "mito": "Lemongrass tea makes you sleepy.",
+    "verdad": "That's its reputation, but in a study with 50 volunteers they slept no better than with a placebo. It didn't calm the nerves of 18 anxious people either. Drink it because it's tasty, cheap and caffeine-free. For bedtime, chamomile and lemon balm have a bit more behind them."
+  },
+  "fuentes": [
+    { "nombre": "NCCIH, National Institutes of Health – Chamomile: Usefulness and Safety", "url": "https://www.nccih.nih.gov/health/chamomile" },
+    { "nombre": "European Medicines Agency – Matricaria flower: uses, amounts and precautions", "url": "https://www.ema.europa.eu/en/medicines/herbal/matricariae-flos" },
+    { "nombre": "PubMed – Chamomile and sleep, a review of 10 studies (Complementary Therapies in Medicine, 2024)", "url": "https://pubmed.ncbi.nlm.nih.gov/39106912/" },
+    { "nombre": "PMC – Chamomile eye compresses: the risks (Frontiers in Pharmacology, 2025)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12104180/" },
+    { "nombre": "PubMed – Star anise tea and reactions in infants (Pediatrics, 2004)", "url": "https://pubmed.ncbi.nlm.nih.gov/15492355/" },
+    { "nombre": "PubMed – Lemongrass and sleep, a trial with 50 volunteers (Journal of Ethnopharmacology, 1986)", "url": "https://pubmed.ncbi.nlm.nih.gov/2429120/" }
+  ],
+  "relacionadas": ["dormir", "digestion", "jengibre"]
+}

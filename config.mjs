@@ -13,15 +13,19 @@ const config = {
   base: (process.env.SITIO_BASE || '').replace(/\/+$/, ''),
   facebook: 'https://www.facebook.com/profile.php?id=61584237454869',
 
-  // Adsterra: pegar aquí el código que da el panel (vacío = no se muestra nada).
-  // Popunder a propósito NO: asusta al público mayor y Facebook bloquea el dominio.
+  // Adsterra: solo el banner nativo (24 dic 2026). En los datos propios de 2026 dejó 0,38 de los 0,49 dólares ganados.
+  // Apagados a propósito: Popunder y Social Bar (imitan avisos o chats: espantan al público mayor, arriesgan la página de Facebook y Google no los acepta si se pide AdSense)
+  // y el 300x250 (paga solo si alguien compra o se registra). Para volver a encenderlos, pasar su código de `apagados` a `adsterra`.
+  // Sitio natures-daily-finds.pages.dev (ID 6290233). Unidades: NativeBanner_1 32930352, SocialBar_1 32930353, 300x250_1 32930354, 320x50_1 32930355.
+  // Regla: un Native Banner y un banner iframe por página como máximo (comparten variables globales).
   adsterra: {
-    // Sitio natures-daily-finds.pages.dev (ID 6290233). Unidades: NativeBanner_1 32930352, SocialBar_1 32930353, 300x250_1 32930354, 320x50_1 32930355.
-    // Regla: un Native Banner y un banner iframe por página como máximo (comparten variables globales).
     nativeBanner: '<script async="async" data-cfasync="false" src="https://bauval.org/21/aa4db849442510bc4c0aa6615ad24000"></script>\n<div id="container-aa4db849442510bc4c0aa6615ad24000"></div>',
+    socialBar: '',
+    banner300: '',
+  },
+  apagados: {
     socialBar: '<script data-cfasync="false" src="https://bauval.org/14/b1619195c47467a411e7af679c32b336"></script>',
     banner300: '<script>atOptions = { \'key\': \'b32e25c6d2599aef102b2e34ee01035d\', \'format\': \'iframe\', \'height\': 250, \'width\': 300, \'params\': {} };</script>\n<script data-cfasync="false" src="https://bauval.org/22/b32e25c6d2599aef102b2e34ee01035d"></script>',
-    banner320: '', // 320x50 (71a04196ddc9093085a3d00288dd38d2): sin usar; chocaría con el 300x250 en la misma página
   },
 
   categorias: {
@@ -40,7 +44,7 @@ const config = {
     cuidar: ['digestion', 'corazon', 'energia', 'agua', 'higado', 'rinones', 'sin-azucar', 'dormir', 'huesos', 'caldos'],
   },
   // Guías escritas que aún no pasan la revisión de salud: no se publican. Al aprobarlas, se sacan de aquí.
-  enRevision: ['canela', 'papaya', 'zanahoria', 'linaza', 'tomate', 'legumbres', 'jamaica', 'manzanilla', 'huesos', 'caldos'],
+  enRevision: [],
   // Vistas reales del video de Facebook de donde sale cada guía (medidas el 24 dic 2026).
   vistas: {
     curcuma: { es: '2,4 millones', en: '2.4 million' },
@@ -57,13 +61,13 @@ const config = {
     rinones: { es: '50 mil', en: '50,000' },
   },
   // Recetas retiradas: su link manda a la guía que las reemplaza. (El ajo crudo en miel por semanas es riesgo de botulismo; la guía trae la versión segura.)
-  retiradas: { 'honey-garlic-jar': 'ajo' },
+  // El agua de canela hervida con 2 ramas pasaba la cantidad prudente de cassia que explica la guía de canela.
+  retiradas: { 'honey-garlic-jar': 'ajo', 'cinnamon-water-morning': 'canela' },
   // Receta suelta → guía con más recetas del mismo ingrediente.
   guiaDeReceta: {
     'golden-milk-turmeric': 'curcuma',
     'ginger-lemon-honey-tea': 'jengibre',
     'oatmeal-every-day': 'avena',
-    'cinnamon-water-morning': 'agua',
     'three-ingredient-banana-cookies': 'sin-azucar',
   },
 };

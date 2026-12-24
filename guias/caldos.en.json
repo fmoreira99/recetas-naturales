@@ -1,0 +1,318 @@
+{
+  "id": "caldos",
+  "slug": "soups-and-teas",
+  "chip": "Soups & teas",
+  "emoji": "🍲",
+  "titulo": "Chicken Soup or Vitamin C? What Really Eases a Cold, Plus 9 Recipes",
+  "entrada": "Ran out for vitamin C at the first sneeze? It comes too late. Hot soup does bring some relief. See what to have for a cough, for a sore throat or when you're not hungry.",
+  "descripcion": "What we know about chicken soup, honey, milk and vitamin C for a cold, when to see a doctor, how long soup keeps in the fridge, and 9 easy recipes.",
+  "portada": ["SOUP OR VITAMIN C?", "9 SOUPS AND TEAS"],
+  "respuestas": [
+    {
+      "p": "Does chicken soup really help a cold?",
+      "r": "Yes, it eases it a little. A 2025 review pooled 4 studies with 342 people: with soup, symptoms were somewhat milder. And heat counts: in another study, a hot drink soothed sore throat, chills and tiredness; the same drink at room temperature didn't. It doesn't replace your medicine."
+    },
+    {
+      "p": "Does honey work for a cough?",
+      "r": "Yes, from age 1 and up. Half a teaspoon to 1 teaspoon before bed may calm a nighttime cough; nearly all the studies were done with children. Never give a baby under 1 year even a taste: honey can cause infant botulism, a serious illness. If you have diabetes, count it as sugar."
+    },
+    {
+      "p": "Does vitamin C cut a cold short?",
+      "r": "Not if you start once your nose is already running: by then it changes neither how long the cold lasts nor how bad it gets. For people who take it every day, a week-long cold is about half a day shorter. Fruit is enough. With kidney disease or too much iron, no vitamin C pills without your doctor's okay."
+    },
+    {
+      "p": "Can I drink milk if I'm congested?",
+      "r": "Yes. Researchers weighed the used tissues of 51 volunteers with a cold virus for 10 days, and those who drank more milk didn't make more mucus. People who believed \"milk makes mucus\" said they felt worse, but their tissues weren't any heavier. If it feels heavy to you, skip it for a few days."
+    },
+    {
+      "p": "What should I eat if I'm not hungry?",
+      "r": "Liquids first: small sips all day long, even if you're not thirsty. Then soft food, a little at a time: half a bowl of soupy rice, noodle soup, applesauce, gelatin or an ice pop. Your appetite will come back. If you barely urinate, feel dizzy when you stand or can't keep anything down, get medical care."
+    },
+    {
+      "p": "When should I see a doctor?",
+      "r": "Right away if you have trouble breathing, chest pain or pressure, confusion, fainting, or you barely urinate. Also if your fever tops 103°F (39.4°C) or lasts over 3 days, if you improve and then get worse, or if you're no better after 10 days. At 65 or older, or with pregnancy, diabetes or weak immunity, call sooner."
+    }
+  ],
+  "recetas": [
+    {
+      "id": "caldo-pollo-sin-cubito",
+      "nombre": "Homemade Chicken Soup, No Bouillon Cube",
+      "gancho": "One hour on the stove, hardly any work, and the flavor the cube is trying to copy.",
+      "momento": "Lunch",
+      "minutos": 70,
+      "porciones": "6 bowls",
+      "ingredientes": [
+        "2¼ lb (1 kg) bone-in chicken drumsticks and thighs, skin removed",
+        "10 cups (2.5 liters) cold water",
+        "1 onion, halved",
+        "4 garlic cloves, smashed",
+        "2 celery stalks",
+        "3 carrots, in thick slices",
+        "2 medium potatoes, cubed",
+        "1½ teaspoons salt",
+        "1 handful of chopped cilantro or parsley",
+        "2 limes, quartered"
+      ],
+      "pasos": [
+        "Put the chicken, cold water, onion, garlic and celery in a large pot. When it boils, skim off the foam with a spoon.",
+        "Lower the heat, cover partway and cook for 35 minutes at a gentle simmer.",
+        "Take out the onion and celery. Add the carrots, potatoes and salt, and cook 15 minutes more.",
+        "Take out the chicken, shred it without the bones and return it to the pot.",
+        "Serve nice and hot, with the cilantro and a squeeze of lime.",
+        "Divide the leftovers into shallow containers and refrigerate them within 2 hours. It keeps for 3 to 4 days."
+      ],
+      "truco": "Cold water to start, gentle heat after that: the broth comes out clear and the chicken stays juicy. At a hard boil it turns cloudy and the meat dries out.",
+      "cuidado": "With high blood pressure, heart failure or kidney disease, make it without salt and season with garlic, lime and cilantro. If you have a fluid limit, soup counts too."
+    },
+    {
+      "id": "te-tomillo-naranja-miel",
+      "nombre": "Thyme and Orange Tea with Honey for a Nighttime Cough",
+      "gancho": "Thyme brings the aroma; honey coats the throat and goes in last, once the tea stops scalding.",
+      "momento": "Before bed",
+      "minutos": 20,
+      "porciones": "1 large cup",
+      "ingredientes": [
+        "4 sprigs of fresh thyme, or 1 teaspoon dried thyme",
+        "1½ cups (375 ml) water",
+        "2 strips of orange peel, well washed",
+        "1 teaspoon honey"
+      ],
+      "pasos": [
+        "Boil the water with the orange peel for 3 minutes. Turn off the heat.",
+        "Add the thyme, cover and wait 10 minutes.",
+        "Strain into a cup. Wait until you can hold it in both hands without burning yourself.",
+        "Stir in the honey. Sip it half an hour before you go to bed."
+      ],
+      "truco": "Keep the pot covered while it steeps, because the aroma leaves with the steam. And try an extra pillow that night: with your head up, the cough may bother you less.",
+      "cuidado": "Contains honey: never for babies under 1 year, because of the risk of infant botulism. If you have diabetes, that teaspoon counts as sugar."
+    },
+    {
+      "id": "changua-leche-huevo",
+      "nombre": "Changua: Colombian Milk and Egg Soup",
+      "gancho": "Milk with a runny nose? Go ahead. In Bogotá it's breakfast, and it takes 20 minutes.",
+      "momento": "Breakfast",
+      "minutos": 20,
+      "porciones": "2 bowls",
+      "ingredientes": [
+        "2 cups (500 ml) milk",
+        "1½ cups (375 ml) water",
+        "3 scallions, chopped",
+        "2 eggs",
+        "½ teaspoon salt",
+        "2 tablespoons chopped cilantro",
+        "2 slices of toast, broken into pieces"
+      ],
+      "pasos": [
+        "Boil the water with the salt and half the scallions for 3 minutes.",
+        "Add the milk and warm it over medium heat until it bubbles around the edge.",
+        "Lower the heat. Crack each egg into a cup and slide it gently into the pot, away from the other one.",
+        "Cover partway and cook for 6 to 8 minutes without stirring, until the whites and yolks are firm.",
+        "Put the toast in the bowls, ladle the soup on top and finish with the cilantro and the rest of the scallions."
+      ],
+      "truco": "Don't let the milk boil hard: it climbs, spills over and breaks the egg into threads. Keep the heat low from the moment the eggs go in.",
+      "cuidado": "The egg should be fully set, especially if you're pregnant, over 65 or have a weak immune system. If milk upsets your stomach, use lactose-free."
+    },
+    {
+      "id": "arroz-caldoso-jengibre",
+      "nombre": "Soupy Ginger Rice for When You Can't Face Food",
+      "gancho": "You eat it in small spoonfuls and hardly need to chew. The rice thickens the broth by itself.",
+      "momento": "When you're not hungry",
+      "minutos": 50,
+      "porciones": "4 bowls",
+      "ingredientes": [
+        "½ cup (100 g) white rice, rinsed",
+        "6 cups (1.5 liters) water or unsalted broth",
+        "1 piece of fresh ginger, 1¼ inches (15 g), sliced",
+        "1 cup (140 g) cooked shredded chicken",
+        "½ teaspoon salt",
+        "1 scallion, chopped",
+        "A few drops of lime juice"
+      ],
+      "pasos": [
+        "Put the rice, water and ginger in a pot and bring it to a boil.",
+        "Lower the heat, cover partway and cook for 40 minutes. Stir every 10 so it doesn't stick.",
+        "When the grains split open and the broth turns creamy, take out the ginger.",
+        "Add the chicken and salt. Cook for 3 minutes, until it boils again.",
+        "Serve half a bowl with the scallion and lime. If it sits well, have more in a couple of hours."
+      ],
+      "truco": "Want it in 20 minutes? Freeze the raw rice, rinsed and drained, the night before. The ice cracks the grains and they fall apart much sooner. In that case, use 5 cups of water.",
+      "cuidado": "Don't leave the pot lukewarm waiting for your second bowl: into the fridge within 2 hours, and bring it to a boil when you reheat it. It keeps for 3 days."
+    },
+    {
+      "id": "caldo-tlalpeno-garbanzos",
+      "nombre": "Caldo Tlalpeño: Chipotle Chicken and Chickpea Soup",
+      "gancho": "Just spicy enough to make your nose run for a while, and filling enough to be the whole meal.",
+      "momento": "Main dish",
+      "minutos": 55,
+      "porciones": "4 bowls",
+      "ingredientes": [
+        "1 lb (500 g) bone-in chicken thighs, skin removed",
+        "7 cups (1¾ liters) water",
+        "1 teaspoon salt",
+        "2 tomatoes",
+        "½ onion",
+        "2 garlic cloves",
+        "1 chipotle pepper in adobo",
+        "1 tablespoon oil",
+        "1½ cups (250 g) cooked chickpeas, or 1 can, rinsed",
+        "2 carrots, sliced",
+        "1 cup (100 g) green beans, in pieces",
+        "1 avocado, cubed, and 1 lime"
+      ],
+      "pasos": [
+        "Simmer the chicken in the salted water for 25 minutes over medium-low heat, counting from when it boils. Take it out and shred it.",
+        "Meanwhile, blend the tomatoes with the onion, garlic and chipotle.",
+        "Fry that sauce in the oil for 5 minutes, until it's dark and thick.",
+        "Add it to the broth with the carrots, green beans and chickpeas. Cook for 12 minutes.",
+        "Return the chicken to the pot and heat for 2 minutes. Serve with the avocado and lime."
+      ],
+      "truco": "Start with half the chipotle, taste, and then decide on the other half. And rinse canned chickpeas under the tap: a good part of the salt goes down the drain.",
+      "cuidado": "With reflux or gastritis, or if you can't find chipotle, use ½ teaspoon of smoked paprika: the same smoky aroma, without the burn."
+    },
+    {
+      "id": "paletas-melon-leche",
+      "nombre": "Creamy Cantaloupe Ice Pops for a Sore Throat",
+      "gancho": "Something frozen for a sore throat? Yes: cold soothes too, and these actually feed you.",
+      "momento": "Sore throat",
+      "minutos": 10,
+      "porciones": "6 pops (plus 5 h to freeze)",
+      "ingredientes": [
+        "1½ cups (240 g) ripe cantaloupe, cubed",
+        "1 small ripe banana",
+        "¾ cup (180 ml) evaporated milk, or whole milk plus 2 tablespoons of powdered milk",
+        "1 teaspoon vanilla extract"
+      ],
+      "pasos": [
+        "Scrub the melon rind under running water before you cut it, so you don't carry bacteria into the flesh. Blend everything for 1 minute, until there are no chunks left.",
+        "Pour into 6 molds or small paper cups. Stick a wooden stick or a small spoon in each one.",
+        "Freeze for at least 5 hours.",
+        "To unmold them, dip the mold in lukewarm water for 10 seconds."
+      ],
+      "truco": "Take one out 5 minutes early: softer means less scratchy. And save the lemon, orange and passion fruit ones for another day, because acid stings a sore throat.",
+      "cuidado": "If you can't even swallow your saliva, or you have trouble breathing, this isn't the time for ice pops: go to the ER."
+    },
+    {
+      "id": "chilcano-pescado-limon",
+      "nombre": "Chilcano: Peruvian Fish Soup with Lime and Ginger",
+      "gancho": "Light, hot and finished with a hit of lime. From cutting board to bowl in 35 minutes.",
+      "momento": "Dinner",
+      "minutos": 35,
+      "porciones": "4 bowls",
+      "ingredientes": [
+        "1½ lb (700 g) cleaned white fish, in bone-in pieces (whiting, sea bass, tilapia)",
+        "7 cups (1¾ liters) water",
+        "1 onion, quartered",
+        "2 celery stalks",
+        "3 garlic cloves, smashed",
+        "1 piece of fresh ginger, 1¼ inches (15 g), sliced",
+        "1 teaspoon salt",
+        "Juice of 3 limes (about ⅓ cup / 75 ml)",
+        "1 handful of chopped cilantro",
+        "1 fresh chili, seeded and sliced, if you like it"
+      ],
+      "pasos": [
+        "Boil the water with the onion, celery, garlic, ginger and salt for 10 minutes.",
+        "Lower the heat, add the fish and cook for 10 minutes without a hard boil, until it flakes with a fork.",
+        "Lift out the fish with a slotted spoon. Take your time removing the skin and bones.",
+        "Strain the broth and heat it again until it boils.",
+        "Divide the fish among the bowls and pour in the broth. Finish with the lime, cilantro and chili."
+      ],
+      "truco": "Ask for heads and backbones at the fish counter: they're cheap and give more flavor. Boil them from the start, for 20 minutes and no longer, or the broth turns bitter.",
+      "cuidado": "Check twice for bones, especially if children or older adults will be eating it."
+    },
+    {
+      "id": "ponche-guayaba-manzana",
+      "nombre": "Hot Guava Apple Punch, No Added Sugar",
+      "gancho": "It makes the house smell like a party, and guava, apple and a few prunes do the sweetening.",
+      "momento": "Mid-afternoon",
+      "minutos": 45,
+      "porciones": "8 cups",
+      "ingredientes": [
+        "8 ripe guavas (about 1 lb / 500 g), quartered",
+        "2 apples, cubed",
+        "8 pitted prunes",
+        "8 cups (2 liters) water",
+        "1 cinnamon stick",
+        "3 whole cloves",
+        "1 strip of orange peel, well washed"
+      ],
+      "pasos": [
+        "Boil the water with the cinnamon, cloves and orange peel for 10 minutes.",
+        "Add the apples and prunes. Cook for 10 minutes over medium heat.",
+        "Add the guavas and cook 10 minutes more, until soft.",
+        "Wait 5 minutes. Blend half the guavas with 1 cup of the punch, with the lid ajar and a towel over it. Strain out the seeds and return it to the pot.",
+        "Serve in mugs, with pieces of fruit and a small spoon. Leftovers keep for 3 days in the fridge."
+      ],
+      "truco": "Buy guavas you can smell before you see them, and that give a little when pressed. Green ones make the punch harsh and flat.",
+      "cuidado": "With diabetes: each cup, fruit included, adds about 20 g of carbs. Have 1, no refills."
+    },
+    {
+      "id": "frasco-sopa-seca",
+      "nombre": "Dry Soup Mix in a Jar: Just Add Water",
+      "gancho": "Put it together today, while you're well. On fever day, nobody has to run to the store.",
+      "momento": "For the pantry",
+      "minutos": 45,
+      "porciones": "1 jar (5 bowls)",
+      "ingredientes": [
+        "1 cup (200 g) lentils",
+        "½ cup (100 g) rice",
+        "1 tablespoon onion powder",
+        "1 teaspoon garlic powder",
+        "1 teaspoon ground cumin",
+        "1 teaspoon dried oregano",
+        "1 bay leaf",
+        "1 teaspoon salt",
+        "On cooking day: 9 cups water, 2 tablespoons oil and 1 lime"
+      ],
+      "pasos": [
+        "Mix the onion powder, garlic powder, cumin, oregano and salt in a small bag with the bay leaf. Close it.",
+        "In a clean, very dry pint jar, layer the lentils, the rice and the little bag on top. Write the date: it keeps for 3 months in the pantry.",
+        "The day you use it, rinse the lentils and rice in a strainer.",
+        "Put them in a pot with the water, oil and spices. When it boils, cover partway and cook for 35 minutes over medium-low heat.",
+        "Turn off the heat, take out the bay leaf and add the lime juice."
+      ],
+      "truco": "Make two: one for you and one to give away, with the steps written on the label. If there's a carrot in the house, grate it into the pot.",
+      "cuidado": "If you watch your salt, leave it out of the bag and add just a pinch to your own bowl."
+    }
+  ],
+  "cantidad": {
+    "titulo": "How Long Does Soup Keep? And Other Handy Amounts",
+    "texto": "It keeps for 3 to 4 days in the fridge, if you store it in time. Lukewarm soup is where bacteria grow best, so don't leave it in the pot overnight. Divide it into shallow containers so it cools fast, and refrigerate it within 2 hours, even if it's still warm. How much should you have? There's no set dose: sip it through the day.",
+    "filas": [
+      ["Out of the fridge", "2 hours at most"],
+      ["In the fridge", "3 to 4 days"],
+      ["In the freezer", "2 to 3 months"],
+      ["When reheating", "Bring it to a boil, not just warm"],
+      ["Honey for a cough", "½ to 1 teaspoon, from age 1"],
+      ["Salt-water gargle", "½ teaspoon salt in 1 cup warm water"]
+    ]
+  },
+  "evita": [
+    "If you have high blood pressure, heart failure or kidney disease: cook without salt or bouillon cubes, and stick to the fluid limit your doctor gave you.",
+    "If you have high blood pressure, ask before taking a cold medicine with a decongestant (pseudoephedrine, phenylephrine): it can raise your numbers.",
+    "If you take blood thinners or you're pregnant: the ginger in one bowl is a small amount, but ask before having it every day.",
+    "Babies under 1 year: no honey, not in tea and not on a pacifier.",
+    "If you're 65 or older, pregnant, or have diabetes, asthma, heart problems or a weak immune system: call your doctor on the first day of fever. If it's the flu, antivirals work best in the first 2 days.",
+    "These recipes bring relief, but they don't replace your doctor. Trouble breathing, chest pain, confusion or fainting are emergencies: call 911, don't wait for the soup to work."
+  ],
+  "errores": [
+    "Leaving the pot out until morning because \"it's cold in here\": after 2 hours it's already a risk, and boiling it again doesn't always fix it.",
+    "Making the soup with bouillon cubes: in some brands, a whole cube has more than 2,000 mg of sodium, the most the WHO recommends for an entire day.",
+    "Doubling up on cold medicine and acetaminophen (Tylenol): many cold and flu products already contain it, and a double dose can harm your liver. Read the label.",
+    "Rinsing your nose with tap water: it can carry germs that are dangerous by that route. Use sterile or distilled water, or water boiled for 5 minutes and cooled.",
+    "Drinking it scalding hot \"so it works\": if you burn yourself, your throat ends up worse. It's ready when you can sip it without blowing."
+  ],
+  "mito": {
+    "mito": "If your mucus turned green, you need an antibiotic.",
+    "verdad": "Not because of the color. It's normal for it to turn yellow or green within a few days, and MedlinePlus says that's no reason for antibiotics: they don't work on cold viruses. See a doctor if you're no better after 10 days, if you improve and then get worse, or if the fever is high or lasts more than 3 days."
+  },
+  "fuentes": [
+    { "nombre": "PMC – Soup for colds and flu: a review of 4 studies (Nutrients, 2025)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12251769/" },
+    { "nombre": "PubMed – A hot drink vs. the same drink at room temperature for a cold (Rhinology, 2008)", "url": "https://pubmed.ncbi.nlm.nih.gov/19145994/" },
+    { "nombre": "NCCIH, National Institutes of Health – Colds and flu: honey, vitamin C and nasal rinses", "url": "https://www.nccih.nih.gov/health/colds-flu-and-complementary-health-approaches" },
+    { "nombre": "PubMed – Milk and mucus in volunteers with a cold (American Review of Respiratory Disease, 1990)", "url": "https://pubmed.ncbi.nlm.nih.gov/2154152/" },
+    { "nombre": "MedlinePlus (NIH) – Common cold: green mucus, antibiotics and when to call", "url": "https://medlineplus.gov/ency/article/000678.htm" },
+    { "nombre": "FDA – Refrigerator and freezer storage chart (PDF)", "url": "https://www.fda.gov/media/74435/download" }
+  ],
+  "relacionadas": ["jengibre", "ajo", "manzanilla"]
+}

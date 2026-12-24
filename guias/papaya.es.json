@@ -1,0 +1,320 @@
+{
+  "id": "papaya",
+  "slug": "papaya",
+  "chip": "Papaya",
+  "emoji": "🧡",
+  "titulo": "¿Vas poco al baño? La papaya ayuda, pero no sola: a qué hora y 9 recetas",
+  "entrada": "Lechosa, fruta bomba o papaya: sola se queda corta. Mira con qué juntarla para que sí te ayude, a qué hora, cuál evitar en el embarazo y 9 recetas, de un barco de desayuno a unos tacos.",
+  "descripcion": "Cuánta papaya comer si vas poco al baño, a qué hora, si las semillas sirven, qué pasa con la verde en el embarazo, y 9 recetas del desayuno al postre.",
+  "portada": ["¿VAS POCO AL BAÑO?", "9 RECETAS"],
+  "fotoPortada": "Real appetizing food photography, a ripe papaya cut lengthwise showing glowing deep orange flesh and a hollow full of glossy black seeds, a small ceramic bowl of juicy papaya cubes and a lime wedge beside it, warm morning side light, dark navy blue background, shallow depth of field, clean empty space above, crisp natural colors, no text, no labels, no people, no hands",
+  "respuestas": [
+    {
+      "p": "¿La papaya ayuda al estreñimiento?",
+      "r": "Ayuda, pero no sola. Una taza en cubos trae unos 2 gramos y medio de fibra, y un adulto necesita de 22 a 34 al día. Las frutas con mejores pruebas contra el estreñimiento son otras: las ciruelas pasas y el kiwi. Junta la papaya con ciruelas, avena o linaza, y toma un vaso grande de agua."
+    },
+    {
+      "p": "¿A qué hora conviene comerla?",
+      "r": "No hay hora mágica, pero el desayuno ayuda, porque comer pone a trabajar el colon. Cómela, toma un vaso grande de agua y ve al baño sin apuro entre 15 y 45 minutos después, con los pies sobre un banquito. ¿La prefieres de noche? También vale: la fibra cuenta igual."
+    },
+    {
+      "p": "¿Se comen las semillas?",
+      "r": "Como remedio, mejor no. El estudio más citado dio una sola dosis a 30 niños con parásitos: salió bien, pero es pequeño y faltan otros grandes. Traen trazas de cianuro, y a cucharadas podrían hacerte daño. ¿Sospechas que tienes parásitos? Pide un examen: hay medicinas que sí funcionan."
+    },
+    {
+      "p": "¿Y la verde en el embarazo? ¿Y si soy alérgico al látex?",
+      "r": "En el embarazo, nada de papaya verde ni a medio madurar: trae un látex que, en estudios con ratas, contrajo el útero. La bien madura se come como cualquier fruta. Con alergia al látex, cuidado con las dos: pueden darte reacción, igual que el plátano, el kiwi o el aguacate (palta). Pregunta antes de comerla."
+    },
+    {
+      "p": "¿Puedo comerla si tengo diabetes?",
+      "r": "Sí, con medida: 1 taza en cubos trae unos 16 g de carbohidratos y cuenta como una porción de fruta. La Asociación Americana de la Diabetes la pone entre las frutas con menos carbohidratos. Mejor en trozos que en jugo, y sin azúcar encima. Si usas insulina o pastillas, mide tu glucosa y avisa a tu médico."
+    },
+    {
+      "p": "¿Cómo elijo una madura y cuánto dura cortada?",
+      "r": "Que esté más amarilla que verde, huela dulce y ceda un poco al apretarla. Si está verde, déjala afuera unos días: en el frío no madura bien. Lávala antes de cortarla. Ya cortada, tapada y al refrigerador (nevera, heladera) antes de 2 horas (1 si hace calor), y cómela en 2 días. ¿Te sobró? Congélala en cubos."
+    }
+  ],
+  "recetas": [
+    {
+      "id": "tazon-papaya-ciruela-linaza",
+      "nombre": "Tazón de papaya, ciruela y linaza para ir al baño",
+      "gancho": "Tres ayudas en un solo tazón: más del doble de fibra que la papaya sola.",
+      "momento": "Desayuno",
+      "minutos": 15,
+      "porciones": "1 tazón",
+      "ingredientes": [
+        "1 taza (150 g) de papaya (lechosa, fruta bomba) madura, en cubos",
+        "3 ciruelas pasas sin hueso, picadas",
+        "3 cucharadas (45 ml) de jugo de naranja",
+        "1 cucharada de linaza molida, mejor si está tostada",
+        "1 cucharadita de jugo de limón",
+        "1 vaso grande (300 ml) de agua, para acompañar"
+      ],
+      "pasos": [
+        "Pon las ciruelas en el jugo de naranja y espera 10 minutos, hasta que se ablanden.",
+        "Agrega la linaza y el limón, y revuelve: en 1 minuto se hace una salsa espesa, como jarabe.",
+        "Sirve la papaya sin semillas y báñala con la salsa.",
+        "Cómela despacio y toma todo el vaso de agua. Después, dale su tiempo al baño: entre 15 y 45 minutos."
+      ],
+      "truco": "Deja las ciruelas en el jugo desde la noche, en el refrigerador. Por la mañana solo picas la papaya, mezclas y listo: 3 minutos.",
+      "cuidado": "El tazón trae unos 40 g de carbohidratos. Con diabetes, usa 1 ciruela y agua en lugar de jugo. ¿Primera vez con linaza? Empieza con 1 cucharadita, al menos 1 hora después de tus pastillas.",
+      "foto": "Real food photography, close-up of a ceramic bowl of juicy ripe papaya cubes topped with a glossy dark sauce of chopped prunes, orange juice and ground flaxseed, a tall glass of water and two whole prunes beside it, fresh morning side light, dark green background, no text, no people"
+    },
+    {
+      "id": "barco-papaya-platano-nueces",
+      "nombre": "Barco de papaya con yogur, plátano y nueces",
+      "gancho": "El desayuno que trae su propio plato: sin olla, sin licuadora y casi nada que lavar.",
+      "momento": "Desayuno",
+      "minutos": 5,
+      "porciones": "2 barcos",
+      "ingredientes": [
+        "1 papaya (lechosa, fruta bomba) madura y pequeña, de unos 500 g",
+        "1 taza (240 g) de yogur natural sin azúcar",
+        "1 plátano (banano) en rodajas",
+        "2 cucharadas (15 g) de nueces picadas",
+        "1 cucharadita de jugo de limón"
+      ],
+      "pasos": [
+        "Lava la papaya, pártela a lo largo y sácale las semillas con una cuchara.",
+        "Rebana un poquito la cáscara por debajo de cada mitad: así el barco no se voltea en el plato.",
+        "Échale el limón. Reparte el yogur en los dos huecos y pon encima el plátano y las nueces.",
+        "Cómelo enseguida, a cucharadas, raspando desde la orilla."
+      ],
+      "truco": "¿Para llevar? El yogur va aparte y se junta al momento: la papaya tiene una enzima que lo amarga si espera. ¿Tu papaya es de las grandes? Con un trozo de 250 g por persona basta.",
+      "cuidado": "Cada barco trae casi 40 g de carbohidratos. Con diabetes, cambia el plátano por fresas (frutillas) y baja a unos 30. Con alergia al látex, ni papaya ni plátano.",
+      "foto": "Real food photography, close-up of a small ripe papaya half used as a bowl, bright orange flesh filled with thick white yogurt, banana slices and chopped walnuts, the second filled half softly blurred behind, a lime wedge and a spoon beside it, fresh morning side light, dark green background, no text, no people"
+    },
+    {
+      "id": "agua-fresca-papaya-limon",
+      "nombre": "Agua fresca de papaya y limón, sin azúcar",
+      "gancho": "¿No te gusta el olor de la papaya? El limón y el hielo lo suavizan. Dale otra oportunidad.",
+      "momento": "Con el almuerzo",
+      "minutos": 10,
+      "porciones": "6 vasos",
+      "ingredientes": [
+        "3 tazas (450 g) de papaya bien madura, en cubos",
+        "4 tazas (1 litro) de agua fría",
+        "Jugo de 2 limones (60 ml)",
+        "1 pizca de sal",
+        "1 taza de hielo"
+      ],
+      "pasos": [
+        "Licúa la papaya con 2 tazas del agua, 1 minuto. No la cueles: ahí va la fibra.",
+        "Pásala a una jarra con el resto del agua, el limón, la sal y el hielo.",
+        "Revuelve y prueba. ¿Le falta dulce? La papaya no estaba madura: agrega el jugo de 1 naranja, no azúcar.",
+        "Tómala el mismo día. Mientras tanto, en el refrigerador; revuélvela antes de servir."
+      ],
+      "truco": "Lo que sobre va a moldes de paleta (helado de palito), con cubitos de papaya adentro. En 5 horas de congelador tienes la merienda de mañana.",
+      "foto": "Real food photography, close-up of a glass pitcher and two tall glasses of bright coral orange papaya agua fresca with ice cubes and lime slices, condensation on the glass, a papaya half beside them, sunny side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "ensalada-papaya-aguacate-chile",
+      "nombre": "Ensalada de papaya, aguacate y pepino con chile y limón",
+      "gancho": "Dulce, ácida, picante y crujiente: el puesto de fruta de la esquina, en un plato hondo.",
+      "momento": "Almuerzo",
+      "minutos": 15,
+      "porciones": "4 porciones",
+      "ingredientes": [
+        "¼ de cebolla morada, en tiras finas",
+        "Jugo de 1 limón (30 ml)",
+        "1 cucharada (15 ml) de aceite de oliva",
+        "½ cucharadita de chile en polvo o ají molido",
+        "¼ de cucharadita de sal",
+        "1 pepino en medias lunas",
+        "2 tazas (300 g) de papaya madura pero firme, en cubos",
+        "1 aguacate (palta) en cubos",
+        "1 puñado de cilantro picado",
+        "3 cucharadas de maní (cacahuate) tostado, picado"
+      ],
+      "pasos": [
+        "Remoja la cebolla 5 minutos en agua fría con una pizca de sal y escúrrela: pierde lo bravo.",
+        "En el fondo de un tazón grande, mezcla el limón, el aceite, el chile y la sal.",
+        "Agrega el pepino y la cebolla, y revuelve. Suma al final la papaya y el aguacate, con cuidado, para no aplastarlos.",
+        "Termina con el cilantro y el maní. Sírvela enseguida."
+      ],
+      "truco": "Corta todo del ancho de un dedo. En cada cucharada entra un poco de cada cosa, y la papaya no se deshace al mezclar.",
+      "cuidado": "Papaya y aguacate pueden darle reacción a quien es alérgico al látex, y el maní es otro alérgeno común. Si hay invitados, pregunta antes.",
+      "foto": "Real food photography, close-up of a deep bowl of papaya cubes, avocado, cucumber half moons and thin red onion strips dusted with red chili powder, chopped roasted peanuts and cilantro on top, a squeezed lime beside it, bright side light, dark green background, no text, no people"
+    },
+    {
+      "id": "tiras-res-papaya",
+      "nombre": "Tiras de res blanditas con papaya, para tacos o arroz",
+      "gancho": "La papaya ablanda un corte barato en 30 minutos. Si la dejas toda la noche, lo vuelve pasta.",
+      "momento": "Cena",
+      "minutos": 50,
+      "porciones": "4 personas",
+      "ingredientes": [
+        "500 g de carne de res de corte económico",
+        "3 cucharadas (45 g) de papaya en puré, de la parte pegada a la cáscara",
+        "2 dientes de ajo machacados",
+        "1 cucharadita de comino",
+        "½ cucharadita de pimienta",
+        "2 cucharadas (30 ml) de aceite",
+        "½ cucharadita de sal",
+        "1 cebolla en tiras",
+        "1 pimiento (morrón, chile dulce) en tiras",
+        "1 limón",
+        "8 tortillas de maíz, o 4 porciones de arroz"
+      ],
+      "pasos": [
+        "Corta la carne en tiras de 1 cm, cruzando las líneas de la fibra: así cada bocado ya sale más blando.",
+        "Mézclala con la papaya, el ajo, el comino y la pimienta. Tapa y refrigera 30 minutos, 1 hora como mucho.",
+        "Quítale la papaya con papel de cocina y sécala: lo que queda pegado se quema y amarga.",
+        "Dora la carne en 1 cucharada de aceite a fuego alto, en dos tandas de 3 minutos. Sácala y ponle la sal.",
+        "En la misma sartén, cocina la cebolla y el pimiento con el resto del aceite, 5 minutos.",
+        "Devuelve la carne 1 minuto, exprime el limón y sirve en las tortillas calientes."
+      ],
+      "truco": "Congela el puré de papaya que te sobre en cubitos de 1 cucharada. Con 3 cubitos tienes la próxima marinada, sin abrir otra papaya.",
+      "cuidado": "Marina siempre en el refrigerador y tira el marinado, porque tocó carne cruda. Si en casa hay alergia al látex, deja fuera la papaya.",
+      "foto": "Real food photography, close-up of warm corn tortillas filled with browned juicy beef strips, charred onion and red bell pepper strips, a squeeze of lime and cilantro, a wedge of ripe papaya blurred behind, warm evening side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "picadillo-papaya-verde",
+      "nombre": "Picadillo de papaya verde con carne, a la tica",
+      "gancho": "Olvida que es fruta: verde y cocida es una verdura suave que toma el sabor de lo que le pongas.",
+      "momento": "Almuerzo",
+      "minutos": 50,
+      "porciones": "6 porciones",
+      "ingredientes": [
+        "1 papaya verde mediana (1 kg)",
+        "1 cucharadita de sal",
+        "2 cucharadas (30 ml) de aceite",
+        "1 cucharadita de achiote (onoto, bija) o de paprika",
+        "1 cebolla picada",
+        "1 pimiento (chile dulce) picado",
+        "4 dientes de ajo picados",
+        "250 g de carne de res molida",
+        "½ cucharadita de comino",
+        "½ taza de cilantro picado"
+      ],
+      "pasos": [
+        "Con guantes, pela la papaya, quítale las semillas y córtala en trozos grandes. Hiérvela 12 minutos en agua con la mitad de la sal: tierna, pero firme.",
+        "Escúrrela bien y pícala en cubitos de ½ cm.",
+        "Cocina la cebolla, el pimiento y el ajo en el aceite con el achiote, 5 minutos a fuego medio.",
+        "Agrega la carne, el comino y el resto de la sal. Cocina 8 minutos, deshaciendo los grumos, hasta que no quede nada rosado.",
+        "Suma la papaya y cocina 5 minutos más a fuego bajo. Apaga, agrega el cilantro y sirve con tortillas o arroz."
+      ],
+      "truco": "Una hora antes de pelarla, hazle cortes a lo largo de la cáscara y déjala en el fregadero. Suelta ahí su leche blanca y el picadillo no amarga.",
+      "cuidado": "No es para el embarazo ni para quien tiene alergia al látex. La leche de la papaya verde irrita la piel: usa guantes y cómela siempre cocida.",
+      "foto": "Real food photography, close-up of a rustic plate of Costa Rican green papaya hash with small tender pale green cubes, browned ground beef, red bell pepper and chopped cilantro, warm corn tortillas beside it, homemade look, warm side light, dark green background, no text, no people"
+    },
+    {
+      "id": "salsa-picante-papaya",
+      "nombre": "Salsa picante de papaya para el frasco",
+      "gancho": "La papaya le baja el fuego al habanero y le da cuerpo, sin una gota de aceite.",
+      "momento": "Para guardar",
+      "minutos": 30,
+      "porciones": "1 frasco de 400 ml",
+      "ingredientes": [
+        "1½ tazas (220 g) de papaya madura, en cubos",
+        "2 chiles habaneros (o ají limo), sin semillas",
+        "½ cebolla picada",
+        "2 dientes de ajo pelados",
+        "½ taza (120 ml) de vinagre blanco de 5 % de acidez",
+        "¼ de taza (60 ml) de agua",
+        "1 cucharadita de sal",
+        "½ cucharadita de comino"
+      ],
+      "pasos": [
+        "Abre la ventana, que el vapor del chile pica. Pon todo en una olla y cocina 12 minutos a fuego medio, hasta que la cebolla esté blanda.",
+        "Deja que se entibie 10 minutos y licúa hasta que quede lisa.",
+        "Pásala a un frasco de vidrio muy limpio. Cuando se enfríe, tapa y refrigera.",
+        "Espera 1 día antes de juzgarla: el picante se asienta. Dura 2 semanas en frío."
+      ],
+      "truco": "¿Quedó muy brava? Licúala con ½ taza más de papaya cocida y 1 cucharada de vinagre. El agua no le quita lo picante, solo el sabor.",
+      "cuidado": "Usa guantes con los chiles y no te toques los ojos. Con reflujo, gastritis o hemorroides, déjala pasar. No bajes el vinagre: la conserva.",
+      "foto": "Real food photography, close-up of a small glass jar of smooth glossy bright orange papaya habanero hot sauce with a spoon dripping sauce, whole orange habanero peppers and papaya cubes beside it, dramatic side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "papaya-dorada-canela-queso",
+      "nombre": "Papaya dorada a la sartén con canela y queso fresco",
+      "gancho": "¿La papaya te sabe a desayuno de hospital? Con 5 minutos de sartén es otra cosa.",
+      "momento": "Postre caliente",
+      "minutos": 12,
+      "porciones": "2 platos",
+      "ingredientes": [
+        "4 tajadas de papaya madura pero firme (400 g), sin cáscara, de 2 cm de grosor",
+        "1 cucharada (15 g) de mantequilla (manteca, en Argentina)",
+        "1 cucharada de panela (piloncillo) rallada, o de azúcar",
+        "½ cucharadita de canela",
+        "½ limón",
+        "60 g de queso fresco, desmenuzado",
+        "2 cucharadas de nueces picadas"
+      ],
+      "pasos": [
+        "Seca las tajadas con papel de cocina: mojadas no se doran.",
+        "Derrite la mantequilla a fuego medio-alto y dora la papaya 3 minutos, sin moverla.",
+        "Dale la vuelta, reparte la panela y la canela alrededor, y cocina 2 minutos más, hasta que burbujee.",
+        "Apaga, exprime el limón y baña las tajadas con el jugo de la sartén.",
+        "Sirve tibia, con el queso y las nueces encima."
+      ],
+      "truco": "Usa una sartén ancha: las 4 tajadas deben caber sin tocarse. Amontonadas sueltan agua, se cuecen y no se doran.",
+      "cuidado": "En el embarazo, que la papaya esté bien madura y el queso sea pasteurizado.",
+      "foto": "Real food photography, close-up of thick pan-seared papaya slices with caramelized golden brown edges, glossy cinnamon butter sauce, crumbled white fresh cheese and chopped walnuts on top, lime wedge beside them, warm evening side light, dark green background, no text, no people"
+    },
+    {
+      "id": "crema-helada-papaya",
+      "nombre": "Crema helada de papaya, la de las churrasquerías",
+      "gancho": "Papaya congelada, helado de vainilla y 1 minuto de licuadora. En Brasil llega después del asado.",
+      "momento": "Postre",
+      "minutos": 15,
+      "porciones": "4 copas",
+      "ingredientes": [
+        "3 tazas (450 g) de papaya bien madura, en cubos y congelada",
+        "¼ de taza (60 ml) de leche fría",
+        "1 cucharada (15 ml) de jugo de limón",
+        "4 bolas (250 g) de helado de vainilla",
+        "4 cucharaditas de mermelada de mora"
+      ],
+      "pasos": [
+        "Saca la papaya del congelador 10 minutos antes: un poco blanda no traba la licuadora.",
+        "Licúala con la leche y el limón, a pulsos. Apaga y empuja con una cuchara las veces que haga falta, hasta que parezca nieve.",
+        "Agrega el helado y licúa 20 segundos más, lo justo para mezclar.",
+        "Sirve en copas frías, con 1 cucharadita de mermelada encima, y cómela enseguida."
+      ],
+      "truco": "No la hagas antes: la papaya y la leche juntas se ponen amargas en un rato. Ten los cubos en el congelador y licúala mientras recogen los platos.",
+      "cuidado": "Cada copa trae unos 30 g de carbohidratos. Con diabetes, usa yogur griego natural en vez de helado y sáltate la mermelada.",
+      "foto": "Real food photography, close-up of two glass dessert cups filled with thick smooth pale orange frozen papaya cream, a swirl of dark blackberry jam on top, fresh papaya cubes beside them, frosty glass, soft side light, dark navy background, no text, no people"
+    }
+  ],
+  "cantidad": {
+    "titulo": "Cuánta papaya al día, y con qué",
+    "texto": "Una taza al día le va bien a casi todo el mundo: trae la vitamina C de todo el día, pero apenas la décima parte de la fibra. De postre, esa vitamina C te ayuda a aprovechar el hierro de los frijoles (porotos) y las lentejas. Si la comes para ir al baño, súmale otra fuente de fibra, agua y una caminata. Sube de a poco, en una o dos semanas: la fibra de golpe da gases.",
+    "filas": [
+      ["Papaya madura", "1 taza en cubos (150 g) al día"],
+      ["Con qué juntarla", "3 ciruelas pasas, 1 cucharada de linaza o ½ taza de avena"],
+      ["Agua", "1 vaso grande con la fruta, y más durante el día"],
+      ["Hora del baño", "De 15 a 45 minutos después del desayuno"],
+      ["Ya cortada", "Tapada, en frío y en 2 días"],
+      ["Papaya verde", "Solo cocida, y nunca en el embarazo"]
+    ]
+  },
+  "evita": [
+    "Si estás embarazada: nada de papaya verde ni a medio madurar, ni cápsulas de papaína. La madura, en cantidad de comida.",
+    "Si eres alérgico al látex: la papaya puede darte reacción, verde o madura. Ronchas, labios hinchados o falta de aire son una emergencia.",
+    "Si tomas warfarina: la papaya puede aumentar el riesgo de sangrado. No pases de poca a mucha sin avisar, y cumple con tus análisis.",
+    "Si tomas pastillas para la tiroides o para la diabetes: mucha papaya puede restarle efecto a la levotiroxina, y también puede bajar más tu azúcar.",
+    "Si tienes enfermedad del riñón y te limitan el potasio: 1 taza de papaya (unos 270 mg) ya cuenta como una porción alta. Pregunta cuánta te toca y, si también te limitan los líquidos, cuánta agua.",
+    "Esta guía no reemplaza a tu médico. Si con el estreñimiento hay sangre, vómito, fiebre, dolor que no para, no puedes ni soltar gases o bajas de peso sin querer, busca atención cuanto antes."
+  ],
+  "errores": [
+    "Comer más fibra y seguir tomando poca agua: así el estreñimiento puede ponerse peor.",
+    "Meter la papaya verde al refrigerador: con el frío no madura bien y se queda sin sabor. Primero afuera; en frío, cuando ya está amarilla.",
+    "Licuarla con leche y guardarla: una enzima de la papaya corta la proteína de la leche y la amarga. Con leche o yogur, se toma en el momento.",
+    "Cortarla sin lavarla: el cuchillo arrastra hacia adentro lo que trae la cáscara. En Estados Unidos ha habido brotes de salmonela por papayas enteras.",
+    "Echarla cruda a la gelatina: la misma enzima no la deja cuajar. Si quieres papaya ahí, hiérvela antes."
+  ],
+  "mito": {
+    "mito": "La papaya «destapa» porque tiene papaína.",
+    "verdad": "La papaína abunda en la papaya verde, no en la madura, y el estómago la transforma antes de que llegue al intestino. Lo que ayuda es menos misterioso: fibra, agua y fruta todos los días. En un ensayo, un concentrado comercial de papaya alivió el estreñimiento, pero no es lo mismo que la fruta, y el efecto no duró al dejarlo."
+  },
+  "fuentes": [
+    { "nombre": "MedlinePlus – Papaya: seguridad, embarazo, látex y medicinas", "url": "https://medlineplus.gov/spanish/druginfo/natural/488.html" },
+    { "nombre": "NIDDK (Institutos Nacionales de Salud de EE. UU.) – Tratamiento del estreñimiento", "url": "https://www.niddk.nih.gov/health-information/informacion-de-la-salud/enfermedades-digestivas/estrenimiento/tratamiento" },
+    { "nombre": "PubMed – Kiwi, ciruelas pasas y psyllium contra el estreñimiento (Am J Gastroenterol, 2021, en inglés)", "url": "https://pubmed.ncbi.nlm.nih.gov/34074830/" },
+    { "nombre": "Cleveland Clinic – Semillas de papaya y parásitos (en inglés)", "url": "https://health.clevelandclinic.org/papaya-seeds-parasite-cleanse" },
+    { "nombre": "Asociación Americana de la Diabetes – Fruta", "url": "https://diabetes.org/es/alimentos-nutricion/leer-etiquetas-de-alimentos/fruta" },
+    { "nombre": "FDA – Cómo elegir y servir frutas y verduras sin riesgo (en inglés)", "url": "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely" }
+  ],
+  "relacionadas": ["digestion", "linaza", "chia"]
+}

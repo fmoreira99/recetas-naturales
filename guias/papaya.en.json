@@ -1,0 +1,310 @@
+{
+  "id": "papaya",
+  "slug": "papaya",
+  "chip": "Papaya",
+  "emoji": "🧡",
+  "titulo": "Constipated? Papaya Helps, but Not Alone: When to Eat It, and 9 Recipes",
+  "entrada": "Lechosa, fruta bomba or papaya: by itself, it falls short. See what to pair it with, when to eat it, which kind to avoid in pregnancy, and 9 recipes, from a breakfast boat to tacos.",
+  "descripcion": "How much papaya to eat for constipation, the best time, whether the seeds work, why to skip green papaya in pregnancy, and 9 recipes to try.",
+  "portada": ["CONSTIPATED?", "9 RECIPES"],
+  "respuestas": [
+    {
+      "p": "Does papaya help with constipation?",
+      "r": "It helps, but not alone. A cup of cubes has about 2½ grams of fiber, and an adult needs 22 to 34 a day. The fruits with the best proof against constipation are others: prunes and kiwi. Pair papaya with prunes, oats or flaxseed, and drink a big glass of water with it."
+    },
+    {
+      "p": "What's the best time to eat it?",
+      "r": "There's no magic hour, but breakfast helps, because eating gets your colon moving. Have your papaya, drink a big glass of water and sit on the toilet, no rush, 15 to 45 minutes later, with your feet on a stool. Prefer it at night? That works too: the fiber counts the same."
+    },
+    {
+      "p": "Can you eat the seeds?",
+      "r": "As a remedy, better not. The most quoted study gave a single dose to 30 children with parasites: it went well, but it's small, and large ones are missing. The seeds carry traces of cyanide, and by the spoonful they could harm you. Think you have parasites? Get tested: there are medicines that do work."
+    },
+    {
+      "p": "What about green papaya in pregnancy? And a latex allergy?",
+      "r": "In pregnancy, no green or half-ripe papaya: it has a latex that made the uterus contract in studies with rats. Fully ripe papaya can be eaten like any other fruit. With a latex allergy, be careful with both: they can cause a reaction, just like bananas, kiwi or avocado. Ask before you eat it."
+    },
+    {
+      "p": "Can I eat it if I have diabetes?",
+      "r": "Yes, if you measure it: 1 cup of cubes has about 16 g of carbs and counts as one serving of fruit. The American Diabetes Association lists papaya among the lower-carb fruits. Eat it in chunks rather than as juice, with no sugar on top. If you use insulin or pills, check your glucose and tell your doctor."
+    },
+    {
+      "p": "How do I pick a ripe one, and how long does it keep once cut?",
+      "r": "Look for more yellow than green, a sweet smell and a little give when you press it. If it's green, leave it on the counter for a few days: it doesn't ripen well in the cold. Wash it before cutting. Once cut, cover it, refrigerate it within 2 hours (1 in hot weather) and eat it within 2 days. Extra? Freeze it in cubes."
+    }
+  ],
+  "recetas": [
+    {
+      "id": "tazon-papaya-ciruela-linaza",
+      "nombre": "Papaya, Prune and Flaxseed Bowl to Keep You Regular",
+      "gancho": "Three helpers in one bowl: more than twice the fiber of papaya by itself.",
+      "momento": "Breakfast",
+      "minutos": 15,
+      "porciones": "1 bowl",
+      "ingredientes": [
+        "1 cup (150 g) ripe papaya, cubed",
+        "3 pitted prunes, chopped",
+        "3 tablespoons (45 ml) orange juice",
+        "1 tablespoon ground flaxseed, toasted if you can",
+        "1 teaspoon lime juice",
+        "1 big glass (10 oz / 300 ml) of water, to drink with it"
+      ],
+      "pasos": [
+        "Put the prunes in the orange juice and wait 10 minutes, until they soften.",
+        "Add the flaxseed and lime juice and stir: in 1 minute you'll have a thick sauce, like syrup.",
+        "Put the seeded papaya in a bowl and pour the sauce over it.",
+        "Eat slowly and finish the glass of water. Then give the bathroom its time: 15 to 45 minutes later."
+      ],
+      "truco": "Leave the prunes in the juice overnight, in the fridge. In the morning you just cube the papaya, mix and go: 3 minutes.",
+      "cuidado": "The bowl has about 40 g of carbs. If you have diabetes, use 1 prune and water instead of juice. New to flaxseed? Start with 1 teaspoon, at least 1 hour after your pills."
+    },
+    {
+      "id": "barco-papaya-platano-nueces",
+      "nombre": "Papaya Boats with Yogurt, Banana and Walnuts",
+      "gancho": "The breakfast that brings its own bowl: no pot, no blender and next to nothing to wash.",
+      "momento": "Breakfast",
+      "minutos": 5,
+      "porciones": "2 boats",
+      "ingredientes": [
+        "1 small ripe papaya, about 1 lb (500 g)",
+        "1 cup (240 g) plain unsweetened yogurt",
+        "1 banana, sliced",
+        "2 tablespoons (15 g) chopped walnuts",
+        "1 teaspoon lime juice"
+      ],
+      "pasos": [
+        "Wash the papaya, cut it in half lengthwise and scoop out the seeds with a spoon.",
+        "Shave a thin slice off the skin under each half, so the boat doesn't tip over on the plate.",
+        "Drizzle on the lime juice. Divide the yogurt between the two hollows and top with the banana and walnuts.",
+        "Eat it right away with a spoon, scraping in from the edge."
+      ],
+      "truco": "To go? Pack the yogurt separately and add it at the last minute: an enzyme in papaya turns it bitter if it waits. Is yours one of the big ones? A 9 oz (250 g) piece per person is plenty.",
+      "cuidado": "Each boat has almost 40 g of carbs. If you have diabetes, trade the banana for strawberries and it drops to about 30. With a latex allergy, skip both the papaya and the banana."
+    },
+    {
+      "id": "agua-fresca-papaya-limon",
+      "nombre": "Papaya Lime Agua Fresca, No Sugar",
+      "gancho": "Not a fan of how papaya smells? Lime and ice soften it. Give it another chance.",
+      "momento": "With lunch",
+      "minutos": 10,
+      "porciones": "6 glasses",
+      "ingredientes": [
+        "3 cups (1 lb / 450 g) very ripe papaya, cubed",
+        "4 cups (1 liter) cold water",
+        "Juice of 2 limes (¼ cup / 60 ml)",
+        "1 pinch of salt",
+        "1 cup of ice"
+      ],
+      "pasos": [
+        "Blend the papaya with 2 cups of the water for 1 minute. Don't strain it: that's where the fiber is.",
+        "Pour it into a pitcher with the rest of the water, the lime juice, salt and ice.",
+        "Stir and taste. Not sweet enough? The papaya wasn't ripe: add the juice of 1 orange, not sugar.",
+        "Drink it the same day. Keep it in the fridge until then, and stir before you pour."
+      ],
+      "truco": "Pour what's left into popsicle molds with small cubes of papaya. After 5 hours in the freezer, tomorrow's snack is ready."
+    },
+    {
+      "id": "ensalada-papaya-aguacate-chile",
+      "nombre": "Papaya, Avocado and Cucumber Salad with Chili and Lime",
+      "gancho": "Sweet, sour, spicy and crunchy: a Mexican street fruit cup, in a deep bowl.",
+      "momento": "Lunch",
+      "minutos": 15,
+      "porciones": "4 servings",
+      "ingredientes": [
+        "¼ red onion, thinly sliced",
+        "Juice of 1 lime (2 tablespoons / 30 ml)",
+        "1 tablespoon (15 ml) olive oil",
+        "½ teaspoon chili powder or red pepper flakes",
+        "¼ teaspoon salt",
+        "1 cucumber, in half moons",
+        "2 cups (10 oz / 300 g) ripe but firm papaya, cubed",
+        "1 avocado, cubed",
+        "1 handful of chopped cilantro",
+        "3 tablespoons roasted peanuts, chopped"
+      ],
+      "pasos": [
+        "Soak the onion for 5 minutes in cold water with a pinch of salt and drain it: it loses its bite.",
+        "In the bottom of a large bowl, mix the lime juice, oil, chili and salt.",
+        "Add the cucumber and onion and toss. Gently fold in the papaya and avocado last, so you don't crush them.",
+        "Finish with the cilantro and peanuts. Serve right away."
+      ],
+      "truco": "Cut everything about as wide as your finger. You get a bit of each in every spoonful, and the papaya doesn't fall apart when you toss it.",
+      "cuidado": "Papaya and avocado can cause a reaction in people with a latex allergy, and peanuts are another common allergen. If you have guests, ask first."
+    },
+    {
+      "id": "tiras-res-papaya",
+      "nombre": "Papaya-Tenderized Beef Strips for Tacos or Rice",
+      "gancho": "Papaya softens a cheap cut in 30 minutes. Leave it on all night and the meat turns to mush.",
+      "momento": "Dinner",
+      "minutos": 50,
+      "porciones": "4 people",
+      "ingredientes": [
+        "1 lb (about 500 g) inexpensive beef, such as round or chuck steak",
+        "3 tablespoons (45 g) mashed papaya, from the part next to the skin",
+        "2 garlic cloves, crushed",
+        "1 teaspoon ground cumin",
+        "½ teaspoon black pepper",
+        "2 tablespoons (30 ml) oil",
+        "½ teaspoon salt",
+        "1 onion, sliced",
+        "1 bell pepper, sliced",
+        "1 lime",
+        "8 corn tortillas, or 4 servings of rice"
+      ],
+      "pasos": [
+        "Cut the beef into ½-inch (1 cm) strips, across the grain: that alone makes every bite more tender.",
+        "Mix it with the papaya, garlic, cumin and pepper. Cover and refrigerate for 30 minutes, 1 hour at most.",
+        "Wipe off the papaya with paper towels and pat the beef dry: whatever sticks will burn and taste bitter.",
+        "Sear the beef in 1 tablespoon of the oil over high heat, in two batches, 3 minutes each. Take it out and salt it.",
+        "In the same skillet, cook the onion and bell pepper with the rest of the oil for 5 minutes.",
+        "Return the beef for 1 minute, squeeze in the lime and serve in the hot tortillas."
+      ],
+      "truco": "Freeze leftover mashed papaya in 1-tablespoon cubes. With 3 cubes your next marinade is ready, without opening another papaya.",
+      "cuidado": "Always marinate in the fridge and throw out the marinade, because it touched raw meat. If anyone at home has a latex allergy, leave the papaya out."
+    },
+    {
+      "id": "picadillo-papaya-verde",
+      "nombre": "Costa Rican Green Papaya and Beef Picadillo",
+      "gancho": "Forget it's a fruit: green and cooked, it's a mild vegetable that tastes like whatever you add.",
+      "momento": "Lunch",
+      "minutos": 50,
+      "porciones": "6 servings",
+      "ingredientes": [
+        "1 medium green papaya (2¼ lb / 1 kg)",
+        "1 teaspoon salt",
+        "2 tablespoons (30 ml) oil",
+        "1 teaspoon ground achiote (annatto) or paprika",
+        "1 onion, chopped",
+        "1 red bell pepper, chopped",
+        "4 garlic cloves, minced",
+        "½ lb (about 250 g) ground beef",
+        "½ teaspoon ground cumin",
+        "½ cup chopped cilantro"
+      ],
+      "pasos": [
+        "Wearing gloves, peel the papaya, take out the seeds and cut it into large chunks. Boil it for 12 minutes in water with half the salt: tender but firm.",
+        "Drain it well and chop it into ¼-inch (½ cm) cubes.",
+        "Cook the onion, bell pepper and garlic in the oil with the achiote for 5 minutes over medium heat.",
+        "Add the beef, cumin and the rest of the salt. Cook for 8 minutes, breaking up the lumps, until no pink is left.",
+        "Add the papaya and cook 5 minutes more over low heat. Turn off the heat, add the cilantro and serve with tortillas or rice."
+      ],
+      "truco": "An hour before peeling it, score the skin lengthwise and leave the papaya in the sink. The white sap drains out there, and the picadillo won't taste bitter.",
+      "cuidado": "Not for pregnancy or for anyone with a latex allergy. Green papaya sap irritates the skin: wear gloves, and always eat it cooked."
+    },
+    {
+      "id": "salsa-picante-papaya",
+      "nombre": "Papaya Hot Sauce for the Jar",
+      "gancho": "Papaya tames the habanero and gives the sauce body, without a drop of oil.",
+      "momento": "Make ahead",
+      "minutos": 30,
+      "porciones": "One 14 oz (400 ml) jar",
+      "ingredientes": [
+        "1½ cups (8 oz / 220 g) ripe papaya, cubed",
+        "2 habanero peppers, seeded",
+        "½ onion, chopped",
+        "2 garlic cloves, peeled",
+        "½ cup (120 ml) white vinegar, 5% acidity",
+        "¼ cup (60 ml) water",
+        "1 teaspoon salt",
+        "½ teaspoon ground cumin"
+      ],
+      "pasos": [
+        "Open a window, because the pepper steam stings. Put everything in a pot and cook for 12 minutes over medium heat, until the onion is soft.",
+        "Let it cool for 10 minutes, then blend until smooth.",
+        "Pour it into a very clean glass jar. Once it's cold, close it and refrigerate.",
+        "Wait 1 day before you judge it: the heat settles down. It keeps for 2 weeks in the fridge."
+      ],
+      "truco": "Too fierce? Blend in another ½ cup of cooked papaya and 1 tablespoon of vinegar. Water won't take away the heat, only the flavor.",
+      "cuidado": "Wear gloves with the peppers and don't touch your eyes. If you have reflux, gastritis or hemorrhoids, skip it. Don't cut the vinegar: it's what preserves it."
+    },
+    {
+      "id": "papaya-dorada-canela-queso",
+      "nombre": "Pan-Seared Papaya with Cinnamon and Queso Fresco",
+      "gancho": "Does papaya taste like hospital breakfast to you? Five minutes in a skillet changes everything.",
+      "momento": "Warm dessert",
+      "minutos": 12,
+      "porciones": "2 plates",
+      "ingredientes": [
+        "4 slices of ripe but firm papaya (14 oz / 400 g), peeled, ¾ inch (2 cm) thick",
+        "1 tablespoon (15 g) butter",
+        "1 tablespoon brown sugar or grated piloncillo",
+        "½ teaspoon cinnamon",
+        "½ lime",
+        "2 oz (60 g) queso fresco or mild feta, crumbled",
+        "2 tablespoons chopped walnuts"
+      ],
+      "pasos": [
+        "Pat the slices dry with paper towels: wet papaya won't brown.",
+        "Melt the butter over medium-high heat and sear the papaya for 3 minutes without moving it.",
+        "Flip it, sprinkle the sugar and cinnamon around the slices, and cook 2 minutes more, until it bubbles.",
+        "Turn off the heat, squeeze in the lime and spoon the pan juices over the slices.",
+        "Serve warm, with the cheese and walnuts on top."
+      ],
+      "truco": "Use a wide skillet: the 4 slices should fit without touching. Crowded, they let out water and steam instead of browning.",
+      "cuidado": "In pregnancy, make sure the papaya is fully ripe and the cheese is pasteurized."
+    },
+    {
+      "id": "crema-helada-papaya",
+      "nombre": "Brazilian Steakhouse Papaya Cream",
+      "gancho": "Frozen papaya, vanilla ice cream and 1 minute in the blender. In Brazil it comes after the barbecue.",
+      "momento": "Dessert",
+      "minutos": 15,
+      "porciones": "4 small cups",
+      "ingredientes": [
+        "3 cups (1 lb / 450 g) very ripe papaya, cubed and frozen",
+        "¼ cup (60 ml) cold milk",
+        "1 tablespoon (15 ml) lime juice",
+        "4 scoops (9 oz / 250 g) vanilla ice cream",
+        "4 teaspoons blackberry jam"
+      ],
+      "pasos": [
+        "Take the papaya out of the freezer 10 minutes ahead: slightly soft, it won't jam the blender.",
+        "Pulse it with the milk and lime juice. Turn off the blender and push it down with a spoon as often as you need to, until it looks like snow.",
+        "Add the ice cream and blend for 20 more seconds, just enough to combine.",
+        "Serve in chilled cups with 1 teaspoon of jam on top, and eat it right away."
+      ],
+      "truco": "Don't make it ahead: papaya and milk turn bitter together after a while. Keep the cubes in the freezer and blend it while someone clears the table.",
+      "cuidado": "Each cup has about 30 g of carbs. If you have diabetes, use plain Greek yogurt instead of ice cream and skip the jam."
+    }
+  ],
+  "cantidad": {
+    "titulo": "How Much Papaya a Day, and with What",
+    "texto": "One cup a day suits almost everyone: it has a full day's vitamin C, but only about a tenth of the fiber you need. As dessert, that vitamin C helps you absorb the iron in beans and lentils. If you're eating it to stay regular, add another source of fiber, water and a walk. Build up slowly, over a week or two: a sudden jump in fiber gives you gas.",
+    "filas": [
+      ["Ripe papaya", "1 cup of cubes (5 oz / 150 g) a day"],
+      ["What to pair it with", "3 prunes, 1 tablespoon of flaxseed or ½ cup of oats"],
+      ["Water", "1 big glass with the fruit, and more during the day"],
+      ["Bathroom time", "15 to 45 minutes after breakfast"],
+      ["Once cut", "Covered, in the fridge and eaten within 2 days"],
+      ["Green papaya", "Only cooked, and never in pregnancy"]
+    ]
+  },
+  "evita": [
+    "If you're pregnant: no green or half-ripe papaya, and no papain capsules. Ripe papaya, in food amounts.",
+    "If you're allergic to latex: papaya can cause a reaction, green or ripe. Hives, swollen lips or trouble breathing is an emergency.",
+    "If you take warfarin: papaya may raise the risk of bleeding. Don't go from a little to a lot without telling your doctor, and keep up with your blood tests.",
+    "If you take thyroid or diabetes pills: a lot of papaya may weaken levothyroxine, and it may also push your blood sugar lower.",
+    "If you have kidney disease and your potassium is limited: 1 cup of papaya (about 270 mg) already counts as a high-potassium serving. Ask how much you can have and, if your fluids are limited too, how much water.",
+    "This guide doesn't replace your doctor. If constipation comes with blood, vomiting, fever, pain that won't stop, not being able to pass gas or losing weight without trying, get medical care right away."
+  ],
+  "errores": [
+    "Eating more fiber and still drinking very little water: that can make constipation worse.",
+    "Putting a green papaya in the fridge: it doesn't ripen well in the cold and ends up bland. Counter first; fridge once it's yellow.",
+    "Blending it with milk and saving it: an enzyme in papaya cuts the milk protein and turns it bitter. With milk or yogurt, have it right away.",
+    "Cutting it without washing it: the knife drags whatever is on the skin into the fruit. The United States has had salmonella outbreaks from whole papayas.",
+    "Adding it raw to gelatin: the same enzyme keeps it from setting. If you want papaya in there, boil it first."
+  ],
+  "mito": {
+    "mito": "Papaya \"unclogs\" you because it has papain.",
+    "verdad": "Papain is plentiful in green papaya, not ripe, and your stomach changes it before it reaches the intestine. What helps is less mysterious: fiber, water and fruit every day. In one trial, a commercial papaya concentrate eased constipation, but that isn't the same as the fruit, and the effect didn't last once people stopped."
+  },
+  "fuentes": [
+    { "nombre": "MedlinePlus – Papaya: safety, pregnancy, latex and medicines", "url": "https://medlineplus.gov/druginfo/natural/488.html" },
+    { "nombre": "NIDDK, National Institutes of Health – Treatment for Constipation", "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/constipation/treatment" },
+    { "nombre": "PubMed – Kiwifruit, prunes and psyllium for constipation (Am J Gastroenterol, 2021)", "url": "https://pubmed.ncbi.nlm.nih.gov/34074830/" },
+    { "nombre": "Cleveland Clinic – Papaya seeds and parasites", "url": "https://health.clevelandclinic.org/papaya-seeds-parasite-cleanse" },
+    { "nombre": "American Diabetes Association – Fruit", "url": "https://diabetes.org/food-nutrition/reading-food-labels/fruit" },
+    { "nombre": "FDA – Selecting and Serving Produce Safely", "url": "https://www.fda.gov/food/buy-store-serve-safe-food/selecting-and-serving-produce-safely" }
+  ],
+  "relacionadas": ["digestion", "linaza", "chia"]
+}

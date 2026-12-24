@@ -1,0 +1,328 @@
+{
+  "id": "caldos",
+  "slug": "caldos",
+  "chip": "Caldos y tés",
+  "emoji": "🍲",
+  "titulo": "¿Caldo de pollo o vitamina C? Lo que sí alivia un resfriado, y 9 recetas",
+  "entrada": "¿Corriste por vitamina C con el primer estornudo? Llega tarde. El caldo caliente sí alivia. Mira qué tomar si el resfrío o la gripa te dejó con tos, sin hambre o con la garganta irritada.",
+  "descripcion": "Qué se sabe del caldo de pollo, la miel, la leche y la vitamina C, cuándo ir al médico, cuántos días dura el caldo guardado y 9 recetas para el resfriado.",
+  "portada": ["¿CALDO O VITAMINA C?", "9 CALDOS Y TÉS"],
+  "fotoPortada": "Real appetizing food photography, one deep ceramic bowl of steaming golden homemade chicken soup with tender shredded chicken, bright carrot slices, potato and fresh cilantro, a lime wedge on the rim, visible wisps of steam lit from the side, a wooden spoon beside it, dark navy blue background, shallow depth of field, clean empty space above, crisp natural colors, no text, no labels, no people, no hands",
+  "respuestas": [
+    {
+      "p": "¿El caldo de pollo de verdad ayuda?",
+      "r": "Sí, alivia un poco. Una revisión de 2025 juntó 4 estudios con 342 personas: con sopa, los síntomas fueron algo más suaves. Y el calor cuenta: en otro estudio, una bebida caliente calmó la garganta, los escalofríos y el cansancio; la misma bebida a temperatura ambiente, no. No reemplaza a tu medicina."
+    },
+    {
+      "p": "¿Sirve la miel para la tos?",
+      "r": "Sí, a partir del año de edad. De ½ a 1 cucharadita antes de dormir puede calmar la tos de la noche; casi todos los estudios se hicieron con niños. A un bebé menor de 1 año no le des ni una probadita: la miel puede causarle botulismo, una enfermedad grave. Si tienes diabetes, cuéntala como azúcar."
+    },
+    {
+      "p": "¿La vitamina C corta el resfriado?",
+      "r": "No, si la empiezas cuando ya tienes mocos: ahí no cambia ni la duración ni la fuerza. A quien la toma todos los días, un resfriado de una semana le dura cerca de medio día menos. Con fruta alcanza. Con enfermedad de los riñones o exceso de hierro, nada de pastillas de vitamina C sin permiso de tu médico."
+    },
+    {
+      "p": "¿Puedo tomar leche si tengo mocos?",
+      "r": "Sí. A 51 voluntarios con un virus del resfriado les pesaron los pañuelos usados durante 10 días, y quienes tomaban más leche no tuvieron más mocos. Los que creían que «la leche da moco» dijeron sentirse peor, pero sus pañuelos no pesaban más. Si te cae pesada, déjala unos días."
+    },
+    {
+      "p": "¿Qué como si no tengo hambre?",
+      "r": "Primero, líquidos: a sorbos, durante todo el día, aunque no tengas sed. Después, comida blanda y de a poquito: medio tazón de arroz caldoso, sopa con fideos, compota, gelatina o una paleta (helado de palito). El hambre vuelve sola. Si casi no orinas, te mareas al pararte o lo vomitas todo, busca atención médica."
+    },
+    {
+      "p": "¿Cuándo hay que ir al médico?",
+      "r": "De inmediato si te falta el aire, te duele o aprieta el pecho, hay confusión, desmayo o casi no orinas. También si la fiebre pasa de 39,4 °C (103 °F) o dura más de 3 días, si mejoras y luego empeoras, o si a los 10 días sigues igual. Desde los 65 años, o con embarazo, diabetes o defensas bajas, llama antes."
+    }
+  ],
+  "recetas": [
+    {
+      "id": "caldo-pollo-sin-cubito",
+      "nombre": "Caldo de pollo casero, sin cubito",
+      "gancho": "Una hora de olla, casi sin trabajo, y el sabor que el cubito intenta copiar.",
+      "momento": "Almuerzo",
+      "minutos": 70,
+      "porciones": "6 platos hondos",
+      "ingredientes": [
+        "1 kg de piernas y muslos de pollo con hueso, sin piel",
+        "10 tazas (2,5 litros) de agua fría",
+        "1 cebolla partida en 2",
+        "4 dientes de ajo aplastados",
+        "2 ramas de apio",
+        "3 zanahorias en rodajas gruesas",
+        "2 papas medianas en cubos",
+        "1½ cucharaditas de sal",
+        "1 puñado de cilantro o perejil picado",
+        "2 limones en cuartos"
+      ],
+      "pasos": [
+        "Pon en una olla grande el pollo, el agua fría, la cebolla, el ajo y el apio. Cuando hierva, retira la espuma con una cuchara.",
+        "Baja el fuego, tapa a medias y cocina 35 minutos, con burbujas pequeñas.",
+        "Saca la cebolla y el apio. Agrega la zanahoria, la papa y la sal, y cocina 15 minutos más.",
+        "Saca el pollo, desmenúzalo sin los huesos y regrésalo a la olla.",
+        "Sirve bien caliente, con el cilantro y un chorro de limón.",
+        "Reparte lo que sobre en recipientes bajos y llévalo al refrigerador (nevera, heladera) antes de 2 horas. Dura 3 o 4 días."
+      ],
+      "truco": "Agua fría al empezar y fuego suave después: el caldo sale claro y el pollo, jugoso. Si hierve a borbotones, se pone turbio y la carne se seca.",
+      "cuidado": "Con presión alta, insuficiencia cardíaca o enfermedad renal, hazlo sin sal y dale sabor con ajo, limón y cilantro. Si tienes un límite de líquidos, el caldo también cuenta.",
+      "foto": "Real food photography, close-up of a deep bowl of clear golden chicken soup with shredded chicken, thick carrot slices, potato cubes and fresh cilantro, lime wedges beside it, gentle steam, cozy side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "te-tomillo-naranja-miel",
+      "nombre": "Té de tomillo y naranja con miel, para la tos de la noche",
+      "gancho": "El tomillo pone el aroma; la miel suaviza la garganta y va al final, cuando el té ya no quema.",
+      "momento": "Antes de dormir",
+      "minutos": 20,
+      "porciones": "1 taza grande",
+      "ingredientes": [
+        "4 ramitas de tomillo fresco, o 1 cucharadita de tomillo seco",
+        "1½ tazas (375 ml) de agua",
+        "2 tiras de cáscara de naranja, bien lavada",
+        "1 cucharadita de miel"
+      ],
+      "pasos": [
+        "Hierve el agua con la cáscara de naranja, 3 minutos. Apaga.",
+        "Agrega el tomillo, tapa y espera 10 minutos.",
+        "Cuela en una taza. Espera a que puedas sostenerla con las dos manos sin quemarte.",
+        "Mezcla la miel. Tómalo a sorbos, media hora antes de acostarte."
+      ],
+      "truco": "Tapa la olla mientras reposa, porque el aroma se va con el vapor. Y esa noche prueba con una almohada más: con la cabeza en alto, la tos puede molestar menos.",
+      "cuidado": "Lleva miel: nunca a menores de 1 año, por el riesgo de botulismo. Si tienes diabetes, esa cucharadita cuenta como azúcar.",
+      "foto": "Real food photography, close-up of a clear glass mug of steaming pale golden thyme and orange tea, honey dripping from a wooden dipper, fresh thyme sprigs and strips of orange peel beside it, warm night lamp side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "changua-leche-huevo",
+      "nombre": "Changua: sopa de leche con huevo, a la bogotana",
+      "gancho": "¿Leche con mocos? Sí se puede. En Bogotá es desayuno y sale en 20 minutos.",
+      "momento": "Desayuno",
+      "minutos": 20,
+      "porciones": "2 platos",
+      "ingredientes": [
+        "2 tazas (500 ml) de leche",
+        "1½ tazas (375 ml) de agua",
+        "3 tallos de cebolla larga (cebollita de verdeo), picados",
+        "2 huevos",
+        "½ cucharadita de sal",
+        "2 cucharadas de cilantro picado",
+        "2 rebanadas de pan tostado, en trozos"
+      ],
+      "pasos": [
+        "Hierve el agua con la sal y la mitad de la cebolla, 3 minutos.",
+        "Agrega la leche y calienta a fuego medio, hasta que suelte burbujas en la orilla.",
+        "Baja el fuego. Casca cada huevo en una taza y déjalo caer con cuidado en la olla, separado del otro.",
+        "Tapa a medias y cocina de 6 a 8 minutos sin revolver, hasta que la clara y la yema estén firmes.",
+        "Reparte el pan en los platos, sirve la sopa encima y termina con el cilantro y el resto de la cebolla."
+      ],
+      "truco": "No dejes que la leche hierva fuerte: se sube, se derrama y el huevo se deshace en hilos. Fuego bajo desde que entran los huevos.",
+      "cuidado": "El huevo debe quedar firme, sobre todo en el embarazo, desde los 65 años o con las defensas bajas. Si la leche te cae mal, usa deslactosada.",
+      "foto": "Real food photography, close-up of a rustic bowl of creamy white Colombian milk soup with one whole poached egg, chopped green onion and cilantro on top, pieces of toasted bread at the edge, light steam, soft morning side light, dark green background, no text, no people"
+    },
+    {
+      "id": "arroz-caldoso-jengibre",
+      "nombre": "Arroz caldoso de jengibre para cuando no hay hambre",
+      "gancho": "Se come a cucharadas pequeñas, casi sin masticar. El arroz solito espesa el caldo.",
+      "momento": "Cuando no hay hambre",
+      "minutos": 50,
+      "porciones": "4 tazones",
+      "ingredientes": [
+        "½ taza (100 g) de arroz blanco, lavado",
+        "6 tazas (litro y medio) de agua, o de caldo sin sal",
+        "1 trozo de jengibre (kion) de 3 cm (15 g), en rodajas",
+        "1 taza (140 g) de pollo cocido y desmenuzado",
+        "½ cucharadita de sal",
+        "1 tallo de cebollita de verdeo picado",
+        "Unas gotas de limón"
+      ],
+      "pasos": [
+        "Pon el arroz, el agua y el jengibre en una olla, y espera a que hierva.",
+        "Baja el fuego, tapa a medias y cocina 40 minutos. Revuelve cada 10, para que no se pegue.",
+        "Cuando el grano se abra y el caldo quede cremoso, saca el jengibre.",
+        "Agrega el pollo y la sal. Cocina 3 minutos, hasta que vuelva a hervir.",
+        "Sirve medio tazón, con la cebollita y el limón. Si te cae bien, repite en un par de horas."
+      ],
+      "truco": "¿Lo quieres en 20 minutos? Congela el arroz crudo, lavado y escurrido, desde la noche anterior. El hielo parte el grano y se deshace mucho antes. Usa entonces 5 tazas de agua.",
+      "cuidado": "No dejes la olla tibia esperando el segundo tazón: al refrigerador antes de 2 horas, y al recalentar, que hierva. Dura 3 días.",
+      "foto": "Real food photography, close-up of a small bowl of creamy white rice porridge with shredded chicken, thin ginger slices and chopped green onion on top, a spoon resting in it, gentle steam, soft side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "caldo-tlalpeno-garbanzos",
+      "nombre": "Caldo tlalpeño con garbanzos y chipotle",
+      "gancho": "Pica lo justo para que la nariz corra un rato, y llena como plato fuerte.",
+      "momento": "Plato fuerte",
+      "minutos": 55,
+      "porciones": "4 platos hondos",
+      "ingredientes": [
+        "500 g de muslos de pollo con hueso, sin piel",
+        "7 tazas (1¾ litros) de agua",
+        "1 cucharadita de sal",
+        "2 tomates (jitomates)",
+        "½ cebolla",
+        "2 dientes de ajo",
+        "1 chile chipotle en adobo",
+        "1 cucharada de aceite",
+        "1½ tazas (250 g) de garbanzos cocidos, o 1 lata enjuagada",
+        "2 zanahorias en rodajas",
+        "1 taza (100 g) de ejotes (judías verdes, chauchas, vainitas) en trozos",
+        "1 aguacate (palta) en cubos y 1 limón"
+      ],
+      "pasos": [
+        "Cocina el pollo en el agua con la sal, 25 minutos a fuego medio-bajo desde que hierva. Sácalo y desmenúzalo.",
+        "Mientras tanto, licúa los tomates con la cebolla, el ajo y el chipotle.",
+        "Fríe esa salsa en el aceite, 5 minutos, hasta que se ponga oscura y espesa.",
+        "Échala al caldo con la zanahoria, los ejotes y los garbanzos. Cocina 12 minutos.",
+        "Regresa el pollo a la olla y calienta 2 minutos. Sirve con el aguacate y el limón."
+      ],
+      "truco": "Empieza con medio chipotle, prueba y decide si va la otra mitad. Y enjuaga los garbanzos de lata bajo el chorro: se va buena parte de la sal.",
+      "cuidado": "Con reflujo o gastritis, o si no consigues chipotle, usa ½ cucharadita de pimentón (páprika) ahumado: el mismo aroma, sin el ardor.",
+      "foto": "Real food photography, close-up of a deep clay bowl of red orange Mexican chicken broth with chickpeas, shredded chicken, carrot slices, green beans and avocado cubes on top, a lime half beside it, gentle steam, warm side light, dark green background, no text, no people"
+    },
+    {
+      "id": "paletas-melon-leche",
+      "nombre": "Paletas de melón con leche, para la garganta irritada",
+      "gancho": "¿Algo helado con dolor de garganta? Sí: el frío también calma, y esta además alimenta.",
+      "momento": "Garganta irritada",
+      "minutos": 10,
+      "porciones": "6 paletas (más 5 h de frío)",
+      "ingredientes": [
+        "1½ tazas (240 g) de melón maduro, en cubos",
+        "1 plátano (banana) maduro pequeño",
+        "¾ de taza (180 ml) de leche evaporada, o de leche entera con 2 cucharadas de leche en polvo",
+        "1 cucharadita de vainilla"
+      ],
+      "pasos": [
+        "Cepilla la cáscara del melón bajo el chorro antes de cortarlo, para no pasarle bacterias a la pulpa. Licúa todo 1 minuto, hasta que no quede ni un trozo.",
+        "Reparte en 6 moldes o vasitos de papel. Clava en cada uno un palito o una cucharita.",
+        "Congela por lo menos 5 horas.",
+        "Para soltarlas, moja el molde 10 segundos en agua tibia."
+      ],
+      "truco": "Sácala 5 minutos antes: menos dura, raspa menos. Y deja las de limón, naranja o maracuyá para otro día, que lo ácido arde en la garganta irritada.",
+      "cuidado": "Si no puedes tragar ni la saliva, o te cuesta respirar, no es momento de paletas: ve a emergencias.",
+      "foto": "Real food photography, close-up of three creamy pale orange cantaloupe milk popsicles on a dark slate plate with crushed ice, fresh melon cubes beside them, light frost on the surface, soft bright side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "chilcano-pescado-limon",
+      "nombre": "Chilcano: caldo peruano de pescado, limón y kion",
+      "gancho": "Ligero, caliente y con el golpe del limón al final. De la tabla al plato, 35 minutos.",
+      "momento": "Cena",
+      "minutos": 35,
+      "porciones": "4 platos",
+      "ingredientes": [
+        "700 g de pescado blanco limpio, en trozos con hueso (merluza, corvina, tilapia)",
+        "7 tazas (1¾ litros) de agua",
+        "1 cebolla en cuartos",
+        "2 ramas de apio",
+        "3 dientes de ajo aplastados",
+        "1 trozo de jengibre (kion) de 3 cm (15 g), en rodajas",
+        "1 cucharadita de sal",
+        "Jugo de 3 limones (unos 75 ml)",
+        "1 puñado de cilantro picado",
+        "1 ají o chile en rodajas, sin semillas, si te gusta"
+      ],
+      "pasos": [
+        "Hierve el agua con la cebolla, el apio, el ajo, el jengibre y la sal, 10 minutos.",
+        "Baja el fuego, agrega el pescado y cocina 10 minutos sin que hierva fuerte, hasta que se separe con el tenedor.",
+        "Saca el pescado con una espumadera. Quítale la piel y las espinas, con calma.",
+        "Cuela el caldo y vuelve a calentarlo, hasta que hierva.",
+        "Reparte el pescado en los platos y vierte el caldo. Termina con el limón, el cilantro y el ají."
+      ],
+      "truco": "Pide cabezas y espinazos en la pescadería: cuestan poco y dan más sabor. Hiérvelos desde el principio, 20 minutos y no más, porque después el caldo amarga.",
+      "cuidado": "Revisa las espinas dos veces, sobre todo si lo comen niños o personas mayores.",
+      "foto": "Real food photography, close-up of a wide bowl of clear light Peruvian fish broth with flaky white fish chunks, chopped cilantro, thin red chili rings and a lime half, ginger slices beside it, gentle steam, cool evening side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "ponche-guayaba-manzana",
+      "nombre": "Ponche caliente de guayaba y manzana, sin azúcar añadida",
+      "gancho": "La casa huele a fiesta, y lo dulce lo ponen la guayaba, la manzana y unas ciruelas pasas.",
+      "momento": "Media tarde",
+      "minutos": 45,
+      "porciones": "8 tazas",
+      "ingredientes": [
+        "8 guayabas maduras (500 g), en cuartos",
+        "2 manzanas en cubos",
+        "8 ciruelas pasas sin hueso",
+        "8 tazas (2 litros) de agua",
+        "1 rama de canela",
+        "3 clavos de olor",
+        "1 tira de cáscara de naranja, bien lavada"
+      ],
+      "pasos": [
+        "Hierve el agua con la canela, los clavos y la cáscara de naranja, 10 minutos.",
+        "Agrega la manzana y las ciruelas. Cocina 10 minutos a fuego medio.",
+        "Suma las guayabas y cocina 10 minutos más, hasta que estén blandas.",
+        "Espera 5 minutos. Licúa la mitad de las guayabas con 1 taza del ponche, con la tapa entreabierta y un paño encima. Cuela, para quitar las semillas, y regrésalo a la olla.",
+        "Sirve en tazas, con trozos de fruta y una cucharita. Lo que sobre dura 3 días en el refrigerador."
+      ],
+      "truco": "Compra guayabas que se huelan antes de verlas y cedan al dedo. Verdes, dejan el ponche áspero y sin dulce.",
+      "cuidado": "Con diabetes: cada taza, con su fruta, suma unos 20 g de carbohidratos. Sírvete 1, sin repetir.",
+      "foto": "Real food photography, close-up of a clear glass mug of steaming golden pink guava punch with chunks of guava, apple and a prune, a cinnamon stick inside, cut pink guavas beside it, warm afternoon side light, dark green background, no text, no people"
+    },
+    {
+      "id": "frasco-sopa-seca",
+      "nombre": "Frasco de sopa seca: solo le falta el agua",
+      "gancho": "Lo armas hoy, con calma. El día de la fiebre nadie tiene que ir al mercado.",
+      "momento": "Para la despensa",
+      "minutos": 45,
+      "porciones": "1 frasco (5 platos)",
+      "ingredientes": [
+        "1 taza (200 g) de lentejas",
+        "½ taza (100 g) de arroz",
+        "1 cucharada de cebolla en polvo",
+        "1 cucharadita de ajo en polvo",
+        "1 cucharadita de comino",
+        "1 cucharadita de orégano seco",
+        "1 hoja de laurel",
+        "1 cucharadita de sal",
+        "El día de cocinar: 9 tazas de agua, 2 cucharadas de aceite y 1 limón"
+      ],
+      "pasos": [
+        "Mezcla la cebolla, el ajo, el comino, el orégano y la sal en una bolsita, con el laurel. Ciérrala.",
+        "En un frasco de ½ litro, limpio y bien seco, pon las lentejas, el arroz y la bolsita encima. Escribe la fecha: dura 3 meses en la despensa (alacena).",
+        "El día que lo uses, enjuaga las lentejas y el arroz en un colador.",
+        "Ponlos en una olla con el agua, el aceite y las especias. Cuando hierva, tapa a medias y cocina 35 minutos a fuego medio-bajo.",
+        "Apaga, saca el laurel y agrega el jugo del limón."
+      ],
+      "truco": "Arma dos: uno para ti y otro para regalar, con los pasos escritos en la etiqueta. Si hay una zanahoria en casa, rállala en la olla.",
+      "cuidado": "Si cuidas la sal, déjala fuera de la bolsita y pon solo una pizca en tu plato.",
+      "foto": "Real food photography, close-up of a clear glass jar with neat layers of brown lentils and white rice and a small paper spice packet on top, a bowl of thick steaming lentil soup beside it, bay leaf and lemon, warm side light, dark navy background, no text, no people"
+    }
+  ],
+  "cantidad": {
+    "titulo": "¿Cuánto dura el caldo? Y otras medidas útiles",
+    "texto": "De 3 a 4 días en el refrigerador, si lo guardas a tiempo. El caldo tibio es donde mejor crecen las bacterias: no lo dejes en la olla toda la noche. Repártelo en recipientes bajos, para que se enfríe rápido, y mételo al refrigerador antes de 2 horas, aunque siga tibio. ¿Y cuánto tomar? No hay una dosis: a sorbos, durante el día.",
+    "filas": [
+      ["Fuera del refrigerador", "2 horas como máximo"],
+      ["En el refrigerador", "3 o 4 días"],
+      ["En el congelador", "2 o 3 meses"],
+      ["Al recalentar", "Que hierva; tibio no basta"],
+      ["Miel para la tos", "½ a 1 cucharadita, desde 1 año"],
+      ["Gárgaras", "½ cucharadita de sal en 1 taza de agua tibia"]
+    ]
+  },
+  "evita": [
+    "Si tienes presión alta, insuficiencia cardíaca o enfermedad de los riñones: cocina sin sal ni cubitos, y respeta el límite de líquidos que te dio tu médico.",
+    "Si tienes la presión alta, pregunta antes de tomar un antigripal con descongestionante (pseudoefedrina, fenilefrina): puede subirla.",
+    "Si tomas anticoagulantes o estás embarazada: el jengibre de un plato es poco, pero consulta antes de tomarlo todos los días.",
+    "Bebés menores de 1 año: nada de miel, ni en el té ni en el chupón (chupete).",
+    "Desde los 65 años, en el embarazo, o con diabetes, asma, problemas del corazón o defensas bajas: llama al médico el primer día de fiebre. Si es gripe (influenza), los antivirales funcionan mejor en los primeros 2 días.",
+    "Estas recetas alivian, pero no reemplazan a tu médico. Falta de aire, dolor en el pecho, confusión o desmayo son emergencias: pide ayuda de inmediato, no esperes a que el caldo haga efecto."
+  ],
+  "errores": [
+    "Dejar la olla afuera hasta mañana porque «hace frío»: después de 2 horas ya es un riesgo, y volver a hervirla no siempre lo arregla.",
+    "Hacer el caldo con cubitos: en algunas marcas, uno entero trae más de 2000 mg de sodio, lo que la OMS pide no pasar en todo el día.",
+    "Sumar antigripal y paracetamol (acetaminofén): muchos antigripales ya lo traen, y la dosis doble puede dañar el hígado. Lee la etiqueta.",
+    "Lavarte la nariz con agua de la llave (canilla, caño): puede traer microbios peligrosos por esa vía. Usa agua estéril, destilada, o hervida 5 minutos y ya fría.",
+    "Tomarlo hirviendo «para que haga efecto»: si te quemas, la garganta queda peor. Está en su punto cuando lo sorbes sin soplar."
+  ],
+  "mito": {
+    "mito": "Si el moco se puso verde, necesitas antibiótico.",
+    "verdad": "No por el color. Es normal que a los pocos días se vuelva amarillo o verde, y MedlinePlus aclara que eso no es razón para usar antibióticos: no sirven contra los virus del resfriado. Consulta si pasan 10 días sin mejorar, si mejoras y luego empeoras, o si la fiebre es alta o dura más de 3 días."
+  },
+  "fuentes": [
+    { "nombre": "PMC – La sopa en resfriados y gripe: revisión de 4 estudios (Nutrients, 2025, en inglés)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12251769/" },
+    { "nombre": "PubMed – Bebida caliente o a temperatura ambiente con resfriado (Rhinology, 2008, en inglés)", "url": "https://pubmed.ncbi.nlm.nih.gov/19145994/" },
+    { "nombre": "NCCIH (Institutos Nacionales de Salud de EE. UU.) – La gripe y los resfriados: miel, vitamina C y lavados nasales", "url": "https://www.nccih.nih.gov/health/espanol/la-gripe-y-los-resfriados-en-detalles" },
+    { "nombre": "PubMed – Leche y mocos en voluntarios resfriados (American Review of Respiratory Disease, 1990, en inglés)", "url": "https://pubmed.ncbi.nlm.nih.gov/2154152/" },
+    { "nombre": "MedlinePlus (NIH) – Resfriado común: moco verde, antibióticos y cuándo consultar", "url": "https://medlineplus.gov/spanish/ency/article/000678.htm" },
+    { "nombre": "FDA – Tabla: cuánto duran los alimentos en el refrigerador y el congelador (PDF, en inglés)", "url": "https://www.fda.gov/media/74435/download" }
+  ],
+  "relacionadas": ["jengibre", "ajo", "manzanilla"]
+}

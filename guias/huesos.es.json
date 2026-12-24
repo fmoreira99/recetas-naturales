@@ -1,0 +1,299 @@
+{
+  "id": "huesos",
+  "slug": "huesos",
+  "chip": "Huesos",
+  "emoji": "🦴",
+  "titulo": "El caldo de huesos casi no tiene calcio: cuánto te toca y 8 recetas que sí",
+  "entrada": "Te tocan de 1000 a 1200 mg de calcio al día, según tu edad. Mira en qué comidas está, cuánto absorbes de cada una y 8 recetas que te lo cuentan plato por plato. Cinco no llevan leche.",
+  "descripcion": "Cuánto calcio necesitas a tu edad, qué comer si no tomas leche, qué hay de cierto con el colágeno y el caldo de huesos, y 8 recetas con su calcio.",
+  "portada": ["¿CUÁNTO CALCIO?", "8 RECETAS"],
+  "fotoPortada": "Real appetizing food photography, two corn tortillas filled with golden sardines, red tomato, purple onion and cilantro on a dark plate, a small glass of milk and a little bowl of golden toasted sesame seeds slightly blurred behind, a lime half in front, warm side light, dark navy blue background, shallow depth of field, clean empty space above, crisp natural colors, no text, no labels, no people, no hands",
+  "respuestas": [
+    {
+      "p": "¿Cuánto calcio necesito a mi edad?",
+      "r": "Si eres mujer y pasaste los 50, 1200 mg al día. Si eres hombre, 1000 hasta los 70 y 1200 después. De 19 a 50 años, 1000 para todos. Un vaso de leche da unos 300, y ¾ de taza de yogur, parecido. Más no es mejor: después de los 50, el tope es de 2000 mg al día, sumando comida y pastillas."
+    },
+    {
+      "p": "¿Qué como si no tomo leche?",
+      "r": "Sardinas de lata con su espina, tofu cuajado con calcio, col rizada (kale), repollo chino (bok choy), brócoli y bebida de soya (soja) fortificada. De esas verduras absorbes cerca de la mitad del calcio; de la leche, un tercio; de la espinaca, un 5 %. Y agita bien la caja de soya: parte del calcio se va al fondo."
+    },
+    {
+      "p": "¿Y la vitamina D?",
+      "r": "Sin ella absorbes mal el calcio. Te tocan 600 UI al día hasta los 70 años y 800 después. Está en la sardina, el salmón, la yema y la leche fortificada, y tu piel la fabrica con el sol. Con la comida sola cuesta llegar: pregunta a tu médico si necesitas suplemento. Por tu cuenta, nunca más de 4000 UI al día."
+    },
+    {
+      "p": "¿El colágeno sirve para las rodillas?",
+      "r": "Quizá alivie algo. Un análisis de 11 ensayos, con 870 personas con artrosis de rodilla, vio menos dolor. Pero los estudios eran muy distintos entre sí, y casi todos los paga en parte la industria. No está probado que repare el cartílago, y falta saber si comer gelatina o caldo hace lo mismo."
+    },
+    {
+      "p": "¿El caldo de huesos tiene mucho calcio?",
+      "r": "No. Cuando midieron caldos caseros y comprados, una porción no llegó al 5 % del calcio del día. El vinagre y muchas horas de olla sacan algo más, pero sigue siendo poco. Tómalo porque sabe bien, y súmale lo que sí aporta: frijol blanco, col rizada, queso o tofu."
+    },
+    {
+      "p": "¿Qué ejercicio ayuda?",
+      "r": "El que te hace cargar tu peso: caminar rápido, bailar, subir escaleras. Y fuerza con pesas livianas. Apunta a 3 o más días por semana, más de 90 minutos en total. El yoga y el taichí casi no suman hueso, pero ayudan a evitar caídas. Con osteoporosis, o si pasaste los 50 y llevas tiempo sin moverte, pregunta antes."
+    }
+  ],
+  "recetas": [
+    {
+      "id": "tacos-sardina",
+      "nombre": "Tacos de sardina, con espina y todo",
+      "gancho": "Sin leche: de 300 a 400 mg de calcio por persona, y la espina ni se nota.",
+      "momento": "Almuerzo rápido",
+      "minutos": 15,
+      "porciones": "2 personas (6 tacos)",
+      "ingredientes": [
+        "2 latas pequeñas de sardinas con espina (125 g cada una)",
+        "6 tortillas de maíz",
+        "1 tomate (jitomate) en cubitos",
+        "¼ de cebolla morada picada fina",
+        "1 taza de repollo (col) en tiras finas",
+        "1 chile jalapeño (ají) picado, si te gusta",
+        "1 puñado de cilantro picado",
+        "1 limón"
+      ],
+      "pasos": [
+        "Mezcla la cebolla con el jugo de ½ limón y déjala 5 minutos.",
+        "Escurre las sardinas y aplástalas con un tenedor, sin quitarles la espina: es tan blanda que desaparece.",
+        "Caliéntalas 3 minutos en una sartén a fuego medio, con el tomate y el chile.",
+        "Calienta las tortillas en una sartén seca, 30 segundos por lado.",
+        "Rellénalas con el repollo, la sardina, la cebolla y el cilantro. Exprime el otro medio limón."
+      ],
+      "truco": "Echa el limón sobre la sardina todavía caliente: le baja el sabor fuerte. ¿Sin tortillas? Va igual de bien en arepa o en pan tostado.",
+      "cuidado": "Con gota o ácido úrico alto, la sardina no te conviene: haz la receta 2. Y compara latas, porque la sal cambia mucho entre marcas.",
+      "foto": "Real food photography, close-up of three corn tortilla tacos filled with flaked golden sardines, diced red tomato, shredded cabbage, pink lime-marinated onion and cilantro, a lime wedge beside them, bright side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "tofu-revuelto-mexicana",
+      "nombre": "Tofu revuelto a la mexicana",
+      "gancho": "Sin leche: desde 300 mg de calcio por plato, si la etiqueta dice «sulfato de calcio».",
+      "momento": "Desayuno",
+      "minutos": 20,
+      "porciones": "2 platos",
+      "ingredientes": [
+        "1 paquete de tofu firme (300 g), cuajado con calcio",
+        "1 cucharada de aceite",
+        "½ cebolla picada",
+        "1 chile serrano o jalapeño (ají), sin semillas y picado",
+        "1 tomate (jitomate) picado",
+        "¼ de cucharadita de cúrcuma, para el color",
+        "¼ de cucharadita de sal",
+        "1 puñado de cilantro picado",
+        "4 tortillas de maíz"
+      ],
+      "pasos": [
+        "Envuelve el tofu en un paño limpio y ponle un plato pesado encima, 5 minutos. Sin esa agua, se dora.",
+        "Desmorónalo con los dedos, en trozos desiguales.",
+        "Cocina la cebolla y el chile en el aceite, 3 minutos a fuego medio-alto.",
+        "Agrega el tofu y la cúrcuma. No lo muevas en 3 minutos; después revuelve y dora 3 más.",
+        "Suma el tomate y la sal, y cocina 2 minutos. Sirve con el cilantro y las tortillas calientes."
+      ],
+      "truco": "Aguanta las ganas de moverlo. En esos 3 minutos quieto agarra el dorado que lo separa de un tofu triste.",
+      "cuidado": "Es soya (soja): no es para alérgicos. Si tomas levotiroxina, pregunta a tu médico, porque la soya puede cambiar su efecto.",
+      "foto": "Real food photography, close-up of a dark skillet of golden browned crumbled tofu scramble with tomato, onion, green chile and cilantro, warm corn tortillas folded beside it, morning side light, dark green background, no text, no people"
+    },
+    {
+      "id": "malteada-ciruela-cacao",
+      "nombre": "Malteada de cacao y ciruela pasa, con doble leche",
+      "gancho": "Sabe a chocolate, no lleva azúcar añadida y te da unos 500 mg de calcio por vaso.",
+      "momento": "Merienda",
+      "minutos": 15,
+      "porciones": "2 vasos",
+      "ingredientes": [
+        "1½ tazas (360 ml) de leche",
+        "8 ciruelas pasas sin hueso (70 g)",
+        "½ taza (60 g) de leche en polvo",
+        "1 cucharada de cacao en polvo sin azúcar",
+        "½ cucharadita de vainilla",
+        "6 cubos de hielo"
+      ],
+      "pasos": [
+        "Calienta ½ taza de la leche, sin que hierva, y remoja ahí las ciruelas 10 minutos, hasta que se hinchen.",
+        "Licúalas con esa leche y el cacao, 1 minuto, hasta que no queden trozos.",
+        "Agrega el resto de la leche bien fría, la leche en polvo, la vainilla y el hielo. Licúa 1 minuto más y sirve."
+      ],
+      "truco": "¿Por qué ciruela? En un estudio de un año con 235 mujeres tras la menopausia (Penn State, 2022), 5 o 6 al día ayudaron a perder menos hueso en la cadera. Lo pagó la industria de la ciruela: es una pista, no una promesa.",
+      "cuidado": "Con diabetes, cuenta unos 45 g de carbohidratos por vaso. Si la leche te cae pesada, las dos deben ser deslactosadas: la líquida y la que viene en polvo. Con enfermedad renal, pregunta antes.",
+      "foto": "Real food photography, close-up of two tall glasses of thick creamy chocolate milkshake with a light dusting of cocoa, plump dark prunes and a small bowl of milk powder beside them, soft side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "caldo-frijol-blanco-col",
+      "nombre": "Caldo de pollo con frijol blanco y col rizada",
+      "gancho": "Sin leche: de 100 a 150 mg de calcio por plato. Los ponen el frijol y la col, no los huesos.",
+      "momento": "Cena",
+      "minutos": 45,
+      "porciones": "4 platos hondos",
+      "ingredientes": [
+        "4 muslos de pollo sin piel (600 g)",
+        "1 cebolla picada",
+        "2 dientes de ajo picados",
+        "1 zanahoria en rodajas",
+        "1 cucharada de aceite de oliva",
+        "6 tazas (litro y medio) de agua",
+        "1 cucharadita de sal",
+        "1 lata de 400 g de frijoles (porotos) blancos, enjuagados",
+        "1 manojo de col rizada (kale), 150 g ya sin tallos, en tiras",
+        "½ limón"
+      ],
+      "pasos": [
+        "Cocina la cebolla, el ajo y la zanahoria en el aceite, 4 minutos a fuego medio.",
+        "Agrega el pollo, el agua y la sal. Cuando hierva, baja el fuego, tapa y cocina 25 minutos.",
+        "Saca el pollo: debe marcar 74 °C (165 °F) en lo más grueso. Desmenúzalo y tira los huesos.",
+        "Aplasta un tercio de los frijoles con un tenedor y échalos al caldo con los demás: así espesa sin harina.",
+        "Suma la col rizada y cocina 6 minutos, hasta que esté blanda. Devuelve el pollo, apaga y exprime el limón."
+      ],
+      "truco": "Para quitar el tallo, sujétalo con una mano y desliza dos dedos de la otra hacia la punta: la hoja sale entera, y sin tallo no queda dura.",
+      "cuidado": "La col rizada tiene mucha vitamina K. Si tomas warfarina, pregunta cuánta puedes comer y mantén la misma cantidad cada semana.",
+      "foto": "Real food photography, close-up of a deep bowl of golden chicken broth with creamy white beans, dark green kale ribbons, shredded chicken and carrot slices, a lemon half beside it, gentle steam, cozy evening side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "pasta-brocoli-requeson",
+      "nombre": "Pasta con brócoli y salsa de requesón, en una sola olla",
+      "gancho": "Unos 270 mg de calcio por plato, y el tallo que ibas a tirar también va adentro.",
+      "momento": "Almuerzo",
+      "minutos": 25,
+      "porciones": "4 platos",
+      "ingredientes": [
+        "320 g de pasta corta",
+        "1 brócoli mediano (350 g), con su tallo",
+        "1 taza (250 g) de requesón (ricota)",
+        "½ taza (40 g) de queso parmesano, o de otro queso maduro, rallado",
+        "½ limón: la ralladura y el jugo",
+        "2 cucharadas de aceite de oliva",
+        "3 dientes de ajo en láminas",
+        "½ cucharadita de sal, para el agua",
+        "1 pizca de pimienta"
+      ],
+      "pasos": [
+        "Pon a hervir 3 litros de agua con la sal. Pela el tallo del brócoli y córtalo en rodajas finas. Separa los ramitos.",
+        "Cocina la pasta. Cuando le falten 5 minutos, echa el tallo; cuando le falten 3, los ramitos.",
+        "Mientras tanto, mezcla el requesón con el parmesano, la ralladura y el jugo de limón.",
+        "Guarda 1 taza del agua de la pasta y escurre el resto.",
+        "En la misma olla dora el ajo en el aceite, 1 minuto. Apaga y devuelve la pasta con el brócoli.",
+        "Agrega el queso y ½ taza del agua guardada. Revuelve hasta que quede cremosa y sirve con la pimienta. Si se seca, ponle más de esa agua."
+      ],
+      "truco": "No tires toda el agua de la pasta: su almidón une el queso y hace la crema. Sin ella, el requesón queda en grumos.",
+      "cuidado": "El queso maduro ya trae bastante sal: no agregues más. Con enfermedad renal pregunta antes, por el fósforo de los quesos.",
+      "foto": "Real food photography, close-up of a dark bowl of short pasta coated in creamy white ricotta sauce with bright green broccoli florets, golden garlic slices, grated cheese and black pepper, light steam, warm side light, dark green background, no text, no people"
+    },
+    {
+      "id": "ensalada-rucula-garbanzos",
+      "nombre": "Ensalada de rúcula y garbanzos con ajonjolí",
+      "gancho": "Sin leche: unos 280 mg de calcio por plato, entre la rúcula, los garbanzos y un aderezo de ajonjolí.",
+      "momento": "Para llevar",
+      "minutos": 15,
+      "porciones": "2 platos grandes",
+      "ingredientes": [
+        "5 tazas (100 g) de rúcula (arúgula)",
+        "1 lata de 400 g de garbanzos, escurridos y enjuagados",
+        "1 naranja en cubos",
+        "¼ de cebolla morada en tiras finas",
+        "3 cucharadas (27 g) de ajonjolí (sésamo) con cáscara",
+        "3 cucharadas (45 ml) de jugo de limón",
+        "2 cucharadas de aceite de oliva",
+        "2 cucharadas de agua",
+        "¼ de cucharadita de sal"
+      ],
+      "pasos": [
+        "Tuesta el ajonjolí en una sartén seca, 3 minutos a fuego medio, moviéndolo hasta que huela y empiece a saltar. Pásalo a un plato.",
+        "Muélelo tibio, en un mortero, en un molinillo de café o en el vaso pequeño de la licuadora. Agrega el limón, el aceite, el agua y la sal, y mezcla hasta que quede cremoso.",
+        "Junta los garbanzos y la cebolla con la mitad del aderezo. Espera 5 minutos.",
+        "Agrega la rúcula y la naranja, baña con el resto y sirve. ¿Es para llevar? Ese resto va aparte, en un frasquito."
+      ],
+      "truco": "Muele siempre el ajonjolí. Entero es tan pequeño que casi no lo masticas, y se va como entró.",
+      "cuidado": "Lleva ajonjolí, que da alergia a algunas personas. Y no cambies la rúcula por berros crudos: en zonas ganaderas, como los Andes, pueden traer un parásito del hígado.",
+      "foto": "Real food photography, close-up of a wide bowl of fresh arugula with chickpeas, orange cubes and thin red onion, creamy golden toasted sesame dressing dripping over it, sesame seeds scattered, fresh side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "yogur-casero",
+      "nombre": "Yogur casero: 1 litro de leche y 4 cucharadas de yogur",
+      "gancho": "Unos 280 mg de calcio en ¾ de taza, sin azúcar y sin yogurtera.",
+      "momento": "Para guardar",
+      "minutos": 50,
+      "porciones": "4 tazas (más 5 a 7 h de reposo)",
+      "ingredientes": [
+        "1 litro de leche entera pasteurizada",
+        "⅓ de taza (40 g) de leche en polvo",
+        "4 cucharadas (60 g) de yogur natural sin azúcar, con cultivos vivos"
+      ],
+      "pasos": [
+        "Disuelve la leche en polvo en la leche fría. Caliéntala a fuego medio-bajo, moviendo, hasta que humee y haga burbujitas en la orilla (93 °C / 200 °F).",
+        "Mantenla así 10 minutos, sin que hierva: eso la deja espesa.",
+        "Pon la olla en agua fría hasta que la leche baje a unos 45 °C (112 °F). ¿Sin termómetro? Con una cuchara limpia, echa unas gotas en tu muñeca: deben sentirse calientes, sin quemar.",
+        "Mezcla el yogur con ½ taza de esa leche, échalo a la olla y revuelve suave.",
+        "Tapa, envuelve la olla en una toalla gruesa y déjala de 5 a 7 horas en el horno apagado, con la luz encendida. No la muevas.",
+        "Ya cuajado, refrigéralo toda la noche. Dura 10 días."
+      ],
+      "truco": "Guarda 4 cucharadas para el próximo litro y úsalas antes de 7 días. Cada 4 o 5 tandas empieza con un yogur nuevo, porque el cultivo pierde fuerza.",
+      "cuidado": "Olla, cuchara y frascos, recién lavados con agua bien caliente. Si no cuajó, huele raro o tiene moho, tíralo.",
+      "foto": "Real food photography, close-up of a glass jar of thick creamy white homemade yogurt with a spoon lifting a smooth dollop, a small milk pan behind it, soft morning side light, dark navy background, no text, no labels, no people"
+    },
+    {
+      "id": "alegrias-amaranto",
+      "nombre": "Alegrías de amaranto con ajonjolí y maní",
+      "gancho": "Las crujientes de las ferias de México, en 30 minutos. Sin leche, y con unos 50 mg de calcio por barrita.",
+      "momento": "Postre",
+      "minutos": 30,
+      "porciones": "12 barritas",
+      "ingredientes": [
+        "3 tazas (75 g) de amaranto reventado (kiwicha pop)",
+        "¼ de taza (35 g) de ajonjolí (sésamo) con cáscara",
+        "¼ de taza (35 g) de maní (cacahuate) sin sal, picado",
+        "130 g de piloncillo (panela, chancaca), rallado",
+        "¼ de taza (60 ml) de agua",
+        "1 cucharadita de jugo de limón"
+      ],
+      "pasos": [
+        "Forra un molde cuadrado de 20 cm con papel para hornear, untado con unas gotas de aceite.",
+        "Tuesta el ajonjolí y el maní en una sartén seca, 3 minutos a fuego medio. Mézclalos con el amaranto en un tazón.",
+        "Hierve el piloncillo con el agua y el limón, de 6 a 8 minutos a fuego medio, hasta que una gota en agua fría forme una bolita firme.",
+        "Vierte ese jarabe sobre la mezcla y revuelve rápido con una cuchara engrasada.",
+        "Pásala al molde y aprieta fuerte con el fondo de un vaso. Espera 10 minutos.",
+        "Corta 12 barritas mientras siga tibia. Ya frías, duran 2 semanas en un frasco cerrado."
+      ],
+      "truco": "Aprieta sin miedo y corta tibio. Si esperas a que se enfríe, en lugar de barritas tendrás granola.",
+      "cuidado": "El jarabe quema mucho: no lo toques ni lo pruebes. Lleva maní y ajonjolí, dos alergias comunes. Con diabetes, 1 barrita: son unos 16 g de carbohidratos.",
+      "foto": "Real food photography, close-up of stacked rustic Mexican puffed amaranth bars with sesame seeds and peanuts, glossy caramel piloncillo binding, loose amaranth and a cone of piloncillo beside them, warm side light, dark green background, no text, no people"
+    }
+  ],
+  "cantidad": {
+    "titulo": "¿De dónde saco el calcio del día?",
+    "texto": "Suma porciones hasta llegar a tu número, repartidas en el día, porque el cuerpo aprovecha unos 500 mg por vez. Si con la comida no llegas, la pastilla la decide tu médico: 500 mg o menos por toma. Los números de las recetas son aproximados y salen de las tablas de alimentos del USDA.",
+    "filas": [
+      ["1 vaso de leche", "Unos 300 mg"],
+      ["85 g de sardinas con espina", "De 200 a 320 mg"],
+      ["115 g de tofu cuajado con calcio", "De 250 a 750 mg"],
+      ["1 taza de col rizada (kale) cocida", "Unos 180 mg"],
+      ["½ taza de frijoles blancos", "Unos 70 mg"],
+      ["1 taza de caldo de huesos", "Menos de 50 mg"]
+    ]
+  },
+  "evita": [
+    "Si has tenido piedras en el riñón: no dejes el calcio de la comida, salvo que tu médico te lo pida. Las pastillas de calcio son otra cosa: pregunta antes de tomarlas.",
+    "Si tienes enfermedad renal: los lácteos, la sardina y los frijoles traen fósforo, y el calcio en pastilla no es para todos. Tu dieta la pone tu médico.",
+    "Si tienes gota o ácido úrico alto: deja la sardina. Saca el calcio de la leche y el yogur bajos en grasa, del tofu o de las verduras.",
+    "Si tomas warfarina: la col rizada, el brócoli y la rúcula traen vitamina K. Come una cantidad parecida cada semana, sin saltos.",
+    "Si tomas levotiroxina: separa las pastillas de calcio al menos 4 horas. Si tomas alendronato para los huesos: en ayunas, solo con agua, y espera 30 minutos antes de la leche, el calcio o el desayuno. Con otras medicinas, pregunta a tu farmacéutico.",
+    "Esta guía no reemplaza a tu médico. Si eres mujer de 65 años o más, te rompiste un hueso después de los 50 o has perdido estatura, pregunta por la densitometría."
+  ],
+  "errores": [
+    "Tomar 1000 mg de calcio en una sola pastilla: el cuerpo aprovecha unos 500 por vez. Pregunta cómo repartirlos.",
+    "Quitarle la espina a la sardina: ahí está el calcio. Es tan blanda que se aplasta con el tenedor.",
+    "Contar la espinaca como calcio. Tiene, pero su ácido oxálico casi no lo deja pasar. Mejor col rizada, brócoli o repollo chino (bok choy).",
+    "Comprar cualquier tofu o cualquier bebida vegetal. Si la etiqueta no habla de calcio, puede traer muy poco.",
+    "Creer que con el calcio basta. También cuentan la vitamina D, caminar y hacer fuerza. Y el cigarro y el exceso de alcohol le restan al hueso."
+  ],
+  "mito": {
+    "mito": "Una cucharada de ajonjolí (sésamo) tiene más calcio que un vaso de leche.",
+    "verdad": "Ni cerca. Una cucharada con cáscara trae unos 88 mg, y más o menos la mitad está atada a oxalato, que casi no se absorbe; un vaso de leche, 300. El blanco, ya pelado, casi no tiene, porque el calcio está en la cáscara. Sirve para sumar, no para reemplazar. Compra el que diga «con cáscara» o «integral», y muélelo."
+  },
+  "fuentes": [
+    { "nombre": "MedlinePlus (NIH) – Calcio en la dieta", "url": "https://medlineplus.gov/spanish/ency/article/002412.htm" },
+    { "nombre": "Cleveland Clinic – Calcium-Rich Foods: tofu, sardina, col y ajonjolí (en inglés)", "url": "https://health.clevelandclinic.org/calcium-rich-foods" },
+    { "nombre": "PMC – Calcio y metales en caldos de huesos caseros y comprados (2017, en inglés)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5533136/" },
+    { "nombre": "Harvard T.H. Chan, The Nutrition Source – Collagen (en inglés)", "url": "https://nutritionsource.hsph.harvard.edu/collagen/" },
+    { "nombre": "MedlinePlus (NIH) – Ejercicio, estilo de vida y sus huesos", "url": "https://medlineplus.gov/spanish/ency/patientinstructions/000492.htm" },
+    { "nombre": "Harvard T.H. Chan, The Nutrition Source – Calcium: absorción y cálculos renales (en inglés)", "url": "https://nutritionsource.hsph.harvard.edu/calcium/" }
+  ],
+  "relacionadas": ["legumbres", "caldos", "rinones"]
+}

@@ -1,0 +1,294 @@
+{
+  "id": "linaza",
+  "slug": "linaza",
+  "chip": "Linaza",
+  "emoji": "🟤",
+  "titulo": "¿Linaza entera? Puede salir como entró. Cuánta, cómo molerla y 8 recetas",
+  "entrada": "La linaza (semilla de lino) es barata y rinde, salvo que la comas entera, seca o con tus pastillas. Mira cómo molerla, cuánta al día y 8 recetas, de un pan en 90 segundos a unas milanesas.",
+  "descripcion": "Linaza molida o entera, cuántas cucharadas al día, cómo molerla y guardarla en casa, si choca con tus medicinas, y 8 recetas fáciles y baratas.",
+  "portada": ["¿MOLIDA O ENTERA?", "8 RECETAS"],
+  "fotoPortada": "Real appetizing food photography, a wooden spoon heaped with freshly ground golden flaxseed resting on the rim of a small dark ceramic bowl full of glossy whole brown flaxseeds, a few seeds scattered in the foreground and a golden seeded bread roll softly blurred beside it, warm side light, deep green background, shallow depth of field, clean empty space above, crisp natural colors, no text, no labels, no people, no hands",
+  "respuestas": [
+    {
+      "p": "¿Es mejor molida o entera?",
+      "r": "Molida. La entera puede salir del cuerpo sin digerir, y su omega-3 se va con ella. En un estudio de 3 meses con panecillos, ese omega-3 subió en la sangre de quienes comieron linaza molida; en los de la entera, no. La entera puede ayudarte a ir al baño, siempre que tomes mucha agua."
+    },
+    {
+      "p": "¿Cuánta al día?",
+      "r": "De 1 a 2 cucharadas molidas (7 a 14 g), con un vaso grande de agua por cada una. Empieza con 1 cucharadita y sube en dos semanas, para evitar los gases. Mejor tostada u horneada que cruda: sin cocinar puede soltar algo de cianuro, y el calor lo baja mucho. Más cantidad no conviene."
+    },
+    {
+      "p": "¿Hay que remojarla?",
+      "r": "Molida, no: mézclala con algo húmedo, como yogur, avena, sopa o licuado, y toma agua. Remojar la entera toda la noche la ablanda, pero no la abre. ¿Y el agua de linaza colada? Es suave y te llevas parte del gel, pero el omega-3 y buena parte de la fibra se quedan en el colador."
+    },
+    {
+      "p": "¿Cómo la muelo en casa y cuánto dura?",
+      "r": "En molinillo de café, ¼ de taza por vez, 15 segundos a pulsos. En licuadora, bien seca y con ½ taza como mínimo. Va en frasco cerrado y oscuro, en el refrigerador (nevera, heladera): unos 3 meses. Entera aguanta un año en la alacena. Si amarga o huele a pintura, está rancia: a la basura."
+    },
+    {
+      "p": "¿Y si tomo medicinas o estoy embarazada?",
+      "r": "Toma tus pastillas 1 hora antes de la linaza, o 2 horas después, porque puede retrasar que las absorbas. Con anticoagulantes, o medicinas para la tiroides, el azúcar o la presión, pregunta antes a tu médico. En el embarazo y la lactancia, la Agencia Europea de Medicamentos no recomienda usarla: háblalo en tu control."
+    },
+    {
+      "p": "¿Linaza o chía?",
+      "r": "La que vayas a comer todos los días. En la misma cantidad (14 g), la linaza da un poco más de omega-3 vegetal (3 g contra 2 y medio), y la chía algo más de fibra (casi 5 g contra 4) y más calcio. La diferencia está en la cocina: la linaza hay que molerla; la chía se puede comer entera, bien remojada."
+    }
+  ],
+  "recetas": [
+    {
+      "id": "linaza-tostada-molida-frasco",
+      "nombre": "Linaza tostada y molida en casa, para el frasco",
+      "gancho": "Media hora hoy y tienes tu cucharada diaria para casi un mes. La cocina queda oliendo a nuez.",
+      "momento": "Para guardar",
+      "minutos": 30,
+      "porciones": "unas 26 cucharadas",
+      "ingredientes": [
+        "1 taza (170 g) de linaza entera (semillas de lino), dorada o marrón",
+        "2 cucharadas (18 g) de ajonjolí (sésamo)",
+        "½ cucharadita de canela"
+      ],
+      "pasos": [
+        "Tuesta la linaza en una sartén ancha y seca, a fuego medio-bajo, 5 minutos. No dejes de mover: está lista cuando empieza a saltar y huele a nuez.",
+        "Agrega el ajonjolí y tuesta 1 minuto más.",
+        "Extiéndela en un plato y espera 15 minutos. Caliente no se muele: se hace pasta.",
+        "Muele por tandas y a pulsos. En molinillo de café, ¼ de taza, 15 segundos. En licuadora, ½ taza, agitando el vaso entre golpe y golpe.",
+        "Mezcla con la canela y guárdala en un frasco oscuro y bien cerrado, en el refrigerador. Escríbele la fecha: dura unos 3 meses."
+      ],
+      "truco": "Detente cuando parezca arena gruesa. Si sigues, suelta el aceite y se apelmaza. ¿La licuadora la lanza a las paredes y no muele? Le falta semilla: tiene que tapar las cuchillas.",
+      "cuidado": "Nunca a cucharadas secas: siempre con algo húmedo y un vaso de agua. ¿Alergia al ajonjolí? Déjalo fuera.",
+      "foto": "Real food photography, close-up of an open dark amber glass jar filled with coarse golden brown ground toasted flaxseed, a wooden spoon scooping some out, whole flaxseeds and sesame seeds scattered on a rustic wooden board, a cinnamon stick, warm side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "pan-linaza-90-segundos",
+      "nombre": "Pan de linaza en 90 segundos, sin harina",
+      "gancho": "Para cuando no hay pan en casa: una taza, un huevo, el microondas y a la tostadora.",
+      "momento": "Desayuno salado",
+      "minutos": 10,
+      "porciones": "4 rodajas (2 personas)",
+      "ingredientes": [
+        "4 cucharadas (28 g) de linaza molida",
+        "½ cucharadita de polvo de hornear",
+        "1 pizca de sal",
+        "1 huevo",
+        "1 cucharada (15 ml) de aceite, y unas gotas para la taza"
+      ],
+      "pasos": [
+        "Aceita una taza ancha para microondas, de 300 ml o más. Mezcla dentro la linaza, el polvo de hornear y la sal.",
+        "Agrega el huevo y el aceite. Bate con un tenedor hasta que no quede polvo en el fondo y espera 2 minutos, para que espese.",
+        "Cocina 90 segundos a máxima potencia. El centro debe verse seco y firme; si está húmedo, dale 15 segundos más.",
+        "Espera 1 minuto y vuélcalo. Córtalo en 4 rodajas y dóralas en la tostadora o en una sartén seca: ahí toma sabor a pan.",
+        "Come 2 rodajas con queso, aguacate (palta) o tomate, y un vaso grande de agua. Las otras 2 duran 2 días en el refrigerador."
+      ],
+      "truco": "¿Sin microondas? Echa la mezcla en una sartén pequeña aceitada, tapa y cocina a fuego bajo, 4 minutos por lado. ¿Antojo dulce? Cambia la sal por canela y ponle plátano encima.",
+      "cuidado": "Es para dos: el pan entero lleva 28 g de linaza y el tope del día son 20. Con tu mitad ya comiste tus 2 cucharadas.",
+      "foto": "Real food photography, close-up of small round slices of brown flaxseed bread toasted at the edges, visible seed flecks and a moist airy crumb, two slices topped with mashed avocado and tomato, an empty ceramic mug with a few crumbs beside them, soft morning side light, dark green background, no text, no people"
+    },
+    {
+      "id": "licuado-guayaba-linaza",
+      "nombre": "Licuado de guayaba y linaza",
+      "gancho": "La guayaba pone el perfume y la linaza lo espesa: queda como yogur bebible, sin azúcar añadida.",
+      "momento": "Desayuno",
+      "minutos": 10,
+      "porciones": "2 vasos",
+      "ingredientes": [
+        "200 g de guayaba madura (4 pequeñas o 2 grandes)",
+        "1 taza (240 ml) de agua fría",
+        "1 taza (240 ml) de leche fría, o bebida vegetal",
+        "2 cucharadas de linaza tostada y molida",
+        "¼ de cucharadita de canela",
+        "3 cubos de hielo"
+      ],
+      "pasos": [
+        "Licúa la guayaba con el agua, 30 segundos, y cuela: sus semillas son muy duras.",
+        "Devuelve el jugo a la licuadora con la leche, la linaza, la canela y el hielo. Licúa 40 segundos.",
+        "Espera 5 minutos, para que la linaza lo espese, y sirve.",
+        "Tómalo con un vaso de agua al lado. Si lo dejas para más tarde, bátelo otra vez con un chorrito de leche."
+      ],
+      "truco": "¿No hay guayaba? Hazlo con 1 taza de mango o de fresas (frutillas), sin colar. Con papaya cambia la leche por agua, porque juntas amargan.",
+      "foto": "Real food photography, close-up of two glasses of thick creamy pink guava smoothie sprinkled with ground flaxseed, halved pink guavas and a small wooden spoon of flaxseed beside them, fresh morning side light, dark green background, no text, no people"
+    },
+    {
+      "id": "emoliente-linaza-cebada",
+      "nombre": "Emoliente casero de linaza y cebada",
+      "gancho": "La bebida caliente de las esquinas de Lima. La linaza la vuelve suave, casi sedosa.",
+      "momento": "Tarde fría",
+      "minutos": 45,
+      "porciones": "4 tazas",
+      "ingredientes": [
+        "¼ de taza (50 g) de cebada en grano",
+        "6 tazas (1 litro y medio) de agua",
+        "2 cucharadas (20 g) de linaza entera",
+        "1 rama de canela",
+        "Cáscara de 1 manzana o de ¼ de piña, bien lavada",
+        "1 puñado de hierba luisa (té limón, limonaria) o de cedrón, o 2 bolsitas de manzanilla",
+        "Jugo de 1 limón",
+        "1 cucharada de panela (piloncillo), si la quieres dulce"
+      ],
+      "pasos": [
+        "Tuesta la cebada en la olla seca, 5 minutos a fuego medio, hasta que se dore y huela a pan.",
+        "Agrega el agua, la linaza, la canela y la cáscara. Cuando hierva, baja el fuego y cocina 25 minutos, medio tapada.",
+        "Apaga, echa la hierba, tapa y espera 5 minutos.",
+        "Cuela de inmediato. Si se enfría, el gel de la linaza tapa el colador.",
+        "Agrega el limón y la panela, y sirve caliente."
+      ],
+      "truco": "¿Quedó muy espeso? Alárgalo con agua caliente. Y no tires la cebada: saca la canela, la hierba y las cáscaras, y échala a una sopa, con linaza y todo.",
+      "cuidado": "La cebada tiene gluten; si eres celíaco, usa quinua. Como la linaza se cuela, esta taza no cuenta como tu cucharada del día.",
+      "foto": "Real food photography, close-up of a clear glass mug of steaming golden amber Peruvian emoliente drink with a lime slice, toasted barley grains, whole flaxseeds, a cinnamon stick and fresh lemongrass beside it, cozy late afternoon side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "milanesas-pollo-linaza",
+      "nombre": "Milanesas de pollo con costra de linaza",
+      "gancho": "Crujen como las de siempre y llevan 1 cucharada de linaza cada una. Nadie lo adivina.",
+      "momento": "Almuerzo",
+      "minutos": 35,
+      "porciones": "4 milanesas",
+      "ingredientes": [
+        "4 filetes delgados de pechuga de pollo (500 g)",
+        "½ cucharadita de sal",
+        "1 huevo",
+        "1 cucharada de mostaza",
+        "¼ de taza (28 g) de linaza molida",
+        "¾ de taza (75 g) de pan rallado (pan molido)",
+        "1 cucharadita de paprika (pimentón en polvo)",
+        "½ cucharadita de ajo en polvo",
+        "4 cucharadas (60 ml) de aceite",
+        "1 limón, para servir"
+      ],
+      "pasos": [
+        "Aplana los filetes hasta que midan 1 cm de grosor y ponles la sal.",
+        "Bate el huevo con la mostaza en un plato hondo. En otro, mezcla la linaza, el pan rallado, la paprika y el ajo.",
+        "Pasa cada filete por el huevo y después por la mezcla seca, apretando con la palma. Refrigéralos 10 minutos: así no se suelta la costra.",
+        "Fríelos en el aceite a fuego medio, 4 minutos por lado, en dos tandas si no caben sin encimarse. Por dentro no debe quedar nada rosado (74 °C / 165 °F).",
+        "Escúrrelos sobre papel y sírvelos con limón."
+      ],
+      "truco": "Al horno también salen: 200 °C (400 °F), 18 minutos, pintadas con el mismo aceite y con una vuelta a la mitad.",
+      "cuidado": "Vigila el color: la linaza se dora antes que el pan. Si se oscurecen muy rápido, baja el fuego. A un niño dale media: con eso llega a su tope de linaza del día.",
+      "foto": "Real food photography, close-up of a crispy golden brown breaded chicken cutlet with a coarse flaxseed crust, one piece cut to show juicy white meat inside, lemon wedge and a few green leaves beside it, warm side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "ensalada-tomate-migas-linaza",
+      "nombre": "Ensalada de tomate con migas crocantes de linaza",
+      "gancho": "Pan viejo, linaza y orégano en la sartén: el crocante que hace que te termines la ensalada.",
+      "momento": "Cena ligera",
+      "minutos": 15,
+      "porciones": "4 porciones",
+      "ingredientes": [
+        "3 cucharadas (45 ml) de aceite de oliva",
+        "1 taza (60 g) de pan viejo, desmenuzado",
+        "3 cucharadas de linaza molida",
+        "1 cucharadita de orégano seco",
+        "4 tomates (jitomates) maduros, en gajos",
+        "1 pepino en rodajas",
+        "¼ de cebolla morada, en tiras finas",
+        "100 g de queso fresco, en cubos",
+        "1 cucharada (15 ml) de vinagre o de limón",
+        "½ cucharadita de sal"
+      ],
+      "pasos": [
+        "Calienta 1 cucharada del aceite a fuego medio. Tuesta el pan 4 minutos, sin dejar de mover, hasta que suene seco.",
+        "Agrega la linaza y el orégano, y tuesta 1 minuto más. Pásalo enseguida a un plato, porque en la sartén se sigue dorando.",
+        "Mezcla el tomate, el pepino, la cebolla y el queso con la sal, el vinagre y el resto del aceite.",
+        "Reparte las migas por encima justo al servir."
+      ],
+      "truco": "Haz el doble de migas. En un frasco bien cerrado siguen crujientes 3 días, y levantan una sopa de tomate, unos huevos o una pasta.",
+      "foto": "Real food photography, close-up of a tomato and cucumber salad with cubes of white fresh cheese and red onion, generously topped with golden crunchy breadcrumbs and flaxseed, oregano, olive oil glistening, bright side light, dark green background, no text, no people"
+    },
+    {
+      "id": "pesto-cilantro-linaza",
+      "nombre": "Pesto de cilantro y linaza",
+      "gancho": "La linaza hace el trabajo de los piñones, y no tienes que pagar los piñones.",
+      "momento": "Salsa",
+      "minutos": 15,
+      "porciones": "1 taza (8 porciones)",
+      "ingredientes": [
+        "⅓ de taza (80 ml) de aceite de oliva",
+        "Jugo de 1 limón (30 ml)",
+        "¼ de taza (60 ml) de agua",
+        "1 diente de ajo",
+        "2 tazas apretadas (60 g) de cilantro, con los tallos tiernos",
+        "¼ de taza (28 g) de linaza tostada y molida",
+        "¼ de taza (25 g) de queso parmesano o añejo, rallado",
+        "¼ de cucharadita de sal"
+      ],
+      "pasos": [
+        "Licúa el aceite con el limón, el agua y el ajo, 10 segundos.",
+        "Agrega el cilantro de a poco y licúa a pulsos, hasta que quede verde y parejo.",
+        "Suma la linaza, el queso y la sal. Licúa 10 segundos más y espera 5 minutos: espesa solo.",
+        "Sirve 2 cucharadas por persona, sobre pasta, papas, pescado o pollo."
+      ],
+      "truco": "¿Va con pasta? Guarda media taza del agua de cocción. Unas 3 cucharadas aflojan el pesto y lo pegan a los fideos.",
+      "cuidado": "Lleva ajo crudo y aceite: siempre en el refrigerador y 4 días como máximo. Para más tiempo, congélalo en cubitos.",
+      "foto": "Real food photography, close-up of a small stone bowl of thick bright green cilantro pesto flecked with ground flaxseed, a spoon coating hot spaghetti beside it, fresh cilantro leaves, shaved aged cheese and a lemon half, fresh side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "panquecitos-naranja-sin-huevo",
+      "nombre": "Panquecitos de naranja sin huevo",
+      "gancho": "1 cucharada de linaza molida con 3 de agua hace de huevo. Aquí la ves trabajar.",
+      "momento": "Merienda",
+      "minutos": 45,
+      "porciones": "12 panquecitos",
+      "ingredientes": [
+        "½ taza (56 g) de linaza molida",
+        "6 cucharadas (90 ml) de agua",
+        "½ taza (100 g) de azúcar",
+        "⅓ de taza (80 ml) de aceite suave",
+        "Ralladura de 1 naranja",
+        "¾ de taza (180 ml) de jugo de naranja",
+        "1¾ tazas (210 g) de harina de trigo",
+        "2 cucharaditas de polvo de hornear",
+        "¼ de cucharadita de bicarbonato",
+        "1 pizca de sal"
+      ],
+      "pasos": [
+        "Calienta el horno a 190 °C (375 °F). Mezcla 2 cucharadas de la linaza con el agua y espera 10 minutos, hasta que parezca clara de huevo.",
+        "Bate ese gel con el azúcar, el aceite, la ralladura y el jugo.",
+        "Mezcla aparte la harina, el resto de la linaza, el polvo de hornear, el bicarbonato y la sal. Júntalo con lo líquido, sin batir de más.",
+        "Reparte en 12 moldes con papel, llenos hasta ¾.",
+        "Hornea 20 minutos, hasta que un palillo salga limpio. Espera 10 minutos antes de quitarles el papel."
+      ],
+      "truco": "Congélalos el mismo día. Con 30 segundos de microondas saben a recién hechos; afuera aguantan 2 días.",
+      "cuidado": "Cada uno trae unos 8 g de azúcar añadida. El huevo de linaza sirve para panes y panqueques, no para flanes ni merengues.",
+      "foto": "Real food photography, close-up of golden orange flaxseed muffins in paper liners, one broken open showing a moist fluffy crumb with brown seed flecks, orange zest and orange slices beside them, warm afternoon side light, dark green background, no text, no people"
+    }
+  ],
+  "cantidad": {
+    "titulo": "La cantidad justa, en cucharadas",
+    "texto": "Poca, todos los días y con agua: así rinde la linaza. Una cucharada molida (7 g) trae 37 calorías, unos 2 g de fibra y gramo y medio de omega-3 vegetal. Suma también la del pan o el licuado, y no pases de 20 g al día, el tope que aconseja la autoridad alemana de alimentos. ¿Y el colesterol? Puede bajarlo un poco, pero en los estudios usaron de 30 a 50 g, más que ese tope: no dejes tus pastillas por ella.",
+    "filas": [
+      ["Primera semana", "1 cucharadita molida al día"],
+      ["Después", "De 1 a 2 cucharadas molidas (7 a 14 g)"],
+      ["Agua", "1 vaso grande (250 ml) por cucharada"],
+      ["Licuado o milanesa", "Cada porción lleva 1 cucharada"],
+      ["Medio pan de 90 segundos", "Lleva 2: con eso completas el día"],
+      ["Tus pastillas", "1 hora antes de la linaza, o 2 horas después"]
+    ]
+  },
+  "evita": [
+    "Si te cuesta tragar, o has tenido el esófago o el intestino estrecho u obstruido: no la comas sin permiso de tu médico, porque se hincha con el agua. Tampoco si te limitan los líquidos por el corazón o el riñón.",
+    "Si tomas anticoagulantes, opioides para el dolor, loperamida para la diarrea, o medicinas para la tiroides, la diabetes o la presión: pregunta antes. Y si te van a operar, avisa que la comes.",
+    "Si estás embarazada o amamantas: la Agencia Europea de Medicamentos no recomienda usarla y, en el embarazo, hay estudios que la ven posiblemente insegura, aunque no son concluyentes. No la comas a diario sin hablarlo en tu control.",
+    "Si tienes o tuviste un cáncer sensible a las hormonas, como algunos de mama, útero u ovario: pregunta a tu oncólogo. La linaza tiene lignanos, que pueden actuar un poco como estrógenos.",
+    "Si es para niños: a los pequeños no les des linaza cruda molida. Desde los 4 años, 1 cucharadita rasa al día como mucho, y mejor horneada.",
+    "Esta guía no reemplaza a tu médico. Si el estreñimiento no mejora en 3 días, si hay sangre o si tu ritmo cambió de golpe hace más de 2 semanas, pide cita en vez de comer más linaza."
+  ],
+  "errores": [
+    "Comerla a cucharadas secas, con dos sorbos de agua: se hincha en el camino, y puede atorarte o estreñirte más.",
+    "Moler medio kilo y dejarlo en la alacena: su aceite se pone rancio y amarga. Muele para 3 o 4 semanas y guárdala en frío.",
+    "Pasar de cero a 3 cucharadas: llegan los gases, y al tercer día la abandonas.",
+    "Freír con aceite de linaza: no aguanta el calor. Úsalo en frío, y recuerda que el aceite no trae fibra.",
+    "Pagar más por la dorada: alimenta igual que la marrón. La diferencia es el color."
+  ],
+  "mito": {
+    "mito": "Un vaso de agua de linaza en ayunas te baja la panza.",
+    "verdad": "Una revisión de 45 ensayos encontró, en promedio, 1 kilo menos. Los mejores resultados fueron con la semilla misma, no con extractos: 30 g o más al día, por 12 semanas o más. Nada que ver con un vaso de agua colada. Y 30 g ya pasan del tope diario. Cómela por la fibra, a la hora que no se te olvide, menos justo antes de acostarte."
+  },
+  "fuentes": [
+    { "nombre": "Mayo Clinic – Flaxseed: Is ground better than whole? (en inglés)", "url": "https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/expert-answers/flaxseed/faq-20058354" },
+    { "nombre": "NCCIH (Institutos Nacionales de Salud de EE. UU.) – Flaxseed and Flaxseed Oil (en inglés)", "url": "https://www.nccih.nih.gov/health/flaxseed-and-flaxseed-oil" },
+    { "nombre": "Agencia Europea de Medicamentos – Semilla de lino", "url": "https://www.ema.europa.eu/es/medicines/herbal/lini-semen" },
+    { "nombre": "BfR, autoridad alemana de alimentos – Cianuro y cadmio en la linaza (2026, en inglés)", "url": "https://www.bfr.bund.de/en/notification/hydrocyanic-acid-and-cadmium-in-linseeds" },
+    { "nombre": "PubMed – Omega-3 en la sangre con linaza entera, molida o en aceite (J Am Coll Nutr, 2008, en inglés)", "url": "https://pubmed.ncbi.nlm.nih.gov/18689552/" },
+    { "nombre": "PubMed – Linaza y peso: revisión de 45 ensayos (Obes Rev, 2017, en inglés)", "url": "https://pubmed.ncbi.nlm.nih.gov/28635182/" }
+  ],
+  "relacionadas": ["chia", "papaya", "avena"]
+}

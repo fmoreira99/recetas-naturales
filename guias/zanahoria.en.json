@@ -1,0 +1,313 @@
+{
+  "id": "zanahoria",
+  "slug": "carrot",
+  "chip": "Carrots",
+  "emoji": "🥕",
+  "titulo": "Do Carrots Improve Your Eyesight? Only in One Case. The Truth and 9 Recipes",
+  "entrada": "Grandma was half right. See why cooked carrots give you more, what's missing when you eat them plain, and how many turn your palms orange. Plus 9 recipes, from juice to blender cake.",
+  "descripcion": "What carrots do for your eyes, raw vs. cooked, how many a day, why they can turn your skin orange, and 9 recipes: juice, fritters, pickles and cake.",
+  "portada": ["BETTER EYESIGHT?", "9 RECIPES"],
+  "respuestas": [
+    {
+      "p": "Do carrots improve your eyesight?",
+      "r": "Only if you're low on vitamin A: your body makes it from the orange color in carrots and uses it to see in dim light. If you already eat a varied diet, more carrots won't get rid of your glasses or your cataracts. Trouble seeing at night? Get an eye exam, because there's usually another cause."
+    },
+    {
+      "p": "Are they better raw or cooked?",
+      "r": "Cooked gives you more. In a study with 8 people, the body absorbed 65% of the beta-carotene from cooked, pureed carrots and 41% from raw, chopped ones, both eaten with oil. Raw is fine too if you add a little fat: avocado, oil, cheese or peanuts."
+    },
+    {
+      "p": "Can they turn your skin orange?",
+      "r": "Yes, if you overdo it: about 10 a day for several weeks. It shows on your palms, the soles of your feet and your nose. It isn't dangerous, and it fades in weeks or months once you eat fewer. But if the whites of your eyes look yellow, that's not the carrots: see a doctor."
+    },
+    {
+      "p": "Is it better to juice them or eat them whole?",
+      "r": "Whole, almost always. An 8 oz (240 ml) glass from a juicer has the beta-carotene of more than 4 carrots but the fiber of just one, and it's gone in a minute. Love carrot juice? Make it in the blender and don't strain it: it's the first recipe below."
+    },
+    {
+      "p": "Will they raise my blood sugar if I have diabetes?",
+      "r": "Not much, in a normal serving. One medium carrot has about 6 g of carbs, and the American Diabetes Association lists carrots as a non-starchy vegetable. In a study of 10 people with type 1 diabetes, cooked carrots raised blood sugar no more than raw. Juice is different: about 22 g of carbs a glass."
+    },
+    {
+      "p": "How many can I eat a day?",
+      "r": "One or two medium carrots. Two already cover an adult's vitamin A for the day, and eating more won't sharpen your eyesight. Beta-carotene pills are another story: if you smoke or used to, don't take them, because in studies they raised the risk of lung cancer."
+    }
+  ],
+  "recetas": [
+    {
+      "id": "jugo-zanahoria-naranja-sin-colar",
+      "nombre": "No-Strain Carrot and Orange Juice",
+      "gancho": "Cook 2 carrots the night before, blend for 1 minute in the morning. Creamy, and nothing gets thrown out.",
+      "momento": "Breakfast",
+      "minutos": 20,
+      "porciones": "2 glasses",
+      "ingredientes": [
+        "2 medium carrots (4½ oz / 130 g), scrubbed or peeled, thinly sliced",
+        "1 cup (240 ml) water",
+        "Juice of 2 oranges (¾ cup / 180 ml), cold",
+        "1 tablespoon (15 ml) lemon juice",
+        "4 ice cubes"
+      ],
+      "pasos": [
+        "The night before, cook the carrots in the water, covered, for 12 minutes. They're ready when you can mash them with a fork.",
+        "Pour them into a jar with all their water. Once they cool down to warm, put the jar in the fridge.",
+        "In the morning, blend the carrots and their water with the juices and the ice for 1 minute on high.",
+        "Pour without straining. Have it with an egg, cheese or a handful of peanuts: they bring the fat it's missing."
+      ],
+      "truco": "Cook 2 pounds on Sunday and freeze them in bags of 2 carrots. Each morning, one goes straight into the blender with 1 cup of water, and you can skip the ice.",
+      "cuidado": "Watching your sugar? Use the juice of 1 orange and top it up with water."
+    },
+    {
+      "id": "tortitas-zanahoria-queso",
+      "nombre": "Crispy Carrot and Cheese Fritters",
+      "gancho": "The step almost everyone skips is squeezing the carrots. That's why these don't fall apart or turn soggy.",
+      "momento": "Quick dinner",
+      "minutos": 30,
+      "porciones": "8 fritters (4 people)",
+      "ingredientes": [
+        "3 medium carrots (7 oz / 200 g), coarsely grated",
+        "½ teaspoon salt",
+        "2 eggs",
+        "½ cup (50 g) shredded melting cheese, such as mozzarella or Oaxaca",
+        "¼ cup (35 g) all-purpose flour or oat flour",
+        "2 scallions, chopped",
+        "1 pinch of black pepper",
+        "2 tablespoons (30 ml) oil"
+      ],
+      "pasos": [
+        "Toss the carrots with the salt and wait 10 minutes. Squeeze them hard over the sink, one handful at a time.",
+        "Beat the eggs and add the carrots, cheese, flour, scallions and pepper. You'll have a thick batter.",
+        "Heat half the oil in a nonstick skillet over medium heat. Drop in 4 mounds of 2 tablespoons each and flatten them to about ½ inch (1 cm).",
+        "Cook for 4 minutes per side. Don't touch them for the first 3: they let go on their own once the crust forms.",
+        "Repeat with the rest of the oil and batter. Serve hot with plain yogurt or a squeeze of lemon."
+      ],
+      "truco": "Leftovers? They keep for 3 days in the fridge. Give them 2 minutes per side in a dry skillet and they crisp right up; in the microwave they go soft."
+    },
+    {
+      "id": "ensalada-zanahoria-crema-aguacate",
+      "nombre": "Shredded Carrots with Creamy Avocado and Lime",
+      "gancho": "The avocado isn't a garnish: in one study, it sent about 6 times more beta-carotene into the blood.",
+      "momento": "Lunch",
+      "minutos": 15,
+      "porciones": "2 plates or 4 side dishes",
+      "ingredientes": [
+        "4 medium carrots (9 oz / 250 g), coarsely grated",
+        "1 ripe avocado (5 oz / 150 g of flesh)",
+        "Juice of 1 lime (2 tablespoons)",
+        "2 tablespoons (30 ml) water",
+        "¼ teaspoon salt",
+        "3 tablespoons chopped cilantro or parsley",
+        "2 tablespoons (20 g) pumpkin seeds (pepitas) or peanuts"
+      ],
+      "pasos": [
+        "Toast the seeds in a dry skillet for 3 minutes over medium heat, until they start to pop. Set them aside.",
+        "Mash the avocado with the lime juice, water and salt until creamy.",
+        "Toss the avocado cream with the carrots and cilantro. Wait 5 minutes so the carrots soften and get well coated.",
+        "Add the seeds when you serve, so they stay crunchy."
+      ],
+      "truco": "Grate the carrots lengthwise, not tip-first: you get long, juicy strands instead of mush. Add a can of tuna or a hard-boiled egg and it's a full meal."
+    },
+    {
+      "id": "zanahorias-glaseadas-sarten",
+      "nombre": "One-Skillet Glazed Carrots, No Added Sugar",
+      "gancho": "They shine like the restaurant kind, and the sweetness comes from the carrots and half an orange.",
+      "momento": "Side dish",
+      "minutos": 25,
+      "porciones": "4 side dishes",
+      "ingredientes": [
+        "8 medium carrots (18 oz / 500 g), in ½-inch (1 cm) coins",
+        "½ cup (120 ml) water",
+        "1 tablespoon (15 g) butter",
+        "½ teaspoon ground cumin",
+        "½ teaspoon salt",
+        "Juice of ½ orange (3 tablespoons / 45 ml)",
+        "1 tablespoon chopped parsley"
+      ],
+      "pasos": [
+        "Put the carrots in a wide skillet with the water, butter, cumin and salt.",
+        "Cover and cook for 8 minutes over medium heat. A knife should go in with a little resistance.",
+        "Uncover, add the orange juice and turn up the heat. Cook for about 6 minutes, shaking the pan, until the liquid looks like syrup.",
+        "When they're shiny and starting to brown, turn off the heat and add the parsley."
+      ],
+      "truco": "Liquid gone and they're still hard? Add 3 tablespoons of water and cover for 2 more minutes. Already tender and swimming? Take them out and let the juice cook down by itself."
+    },
+    {
+      "id": "zanahorias-escabeche-taqueria",
+      "nombre": "Taqueria-Style Pickled Carrots",
+      "gancho": "20 minutes at the stove gets you a jar that lasts 2 weeks. Not a drop of oil.",
+      "momento": "Make ahead",
+      "minutos": 20,
+      "porciones": "One 1-quart (1 liter) jar",
+      "ingredientes": [
+        "6 medium carrots (14 oz / 400 g), in ¼-inch (½ cm) slices",
+        "½ white onion, sliced",
+        "2 jalapeños, sliced, or 1 bell pepper if you don't want heat",
+        "4 garlic cloves, peeled",
+        "1 cup (250 ml) white vinegar, 5% acidity",
+        "1 cup (250 ml) water",
+        "2 teaspoons salt",
+        "1 teaspoon sugar",
+        "1 teaspoon dried oregano",
+        "2 bay leaves and 6 peppercorns"
+      ],
+      "pasos": [
+        "Boil the vinegar, water, salt, sugar, garlic, oregano, bay leaves and peppercorns for 3 minutes.",
+        "Add the carrots and time 3 minutes from when it boils again. They should stay crunchy.",
+        "Add the onion and jalapeños, cook for 1 minute and turn off the heat.",
+        "Pack everything into a very clean glass jar, with the liquid covering the vegetables. Once it cools, close it and refrigerate.",
+        "Wait 24 hours before you try them. They keep for 2 weeks in the fridge: always take them out with a clean fork."
+      ],
+      "truco": "Don't pour out the liquid. A spoonful wakes up a pot of beans, a salad or a can of tuna.",
+      "cuidado": "This is a fridge pickle, not a pantry one. Don't cut back on the vinegar: it's what keeps it safe. If you watch your blood pressure, rinse them before eating."
+    },
+    {
+      "id": "atole-zanahoria-canela",
+      "nombre": "Carrot Cake Atole (Warm Mexican Drink)",
+      "gancho": "It tastes like carrot cake, but it fits in a mug and you make it in a pot.",
+      "momento": "Cold night",
+      "minutos": 30,
+      "porciones": "3 cups",
+      "ingredientes": [
+        "2 medium carrots (4½ oz / 130 g), thinly sliced",
+        "1 cup (250 ml) water",
+        "1 cinnamon stick",
+        "1 pinch of salt",
+        "2 cups (500 ml) cold whole milk",
+        "2 tablespoons (16 g) cornstarch",
+        "2 tablespoons brown sugar or grated piloncillo",
+        "1 teaspoon vanilla extract",
+        "2 tablespoons chopped walnuts, for serving"
+      ],
+      "pasos": [
+        "Cook the carrots with the water, cinnamon and salt for 12 minutes, covered. Take out the cinnamon and save it.",
+        "Blend the carrots and their water with 1 cup of the cold milk and the cornstarch until there isn't a single lump.",
+        "Return the mixture to the pot with the cinnamon, sugar and the rest of the milk.",
+        "Cook over medium-low heat, stirring the whole time. Once it boils, time 3 more minutes: that's when it thickens.",
+        "Turn off the heat, add the vanilla and serve with the walnuts on top."
+      ],
+      "truco": "As it cools, it sets like pudding. Leave it that way for a spoonable dessert, or warm it with a splash of milk and it's a drink again.",
+      "cuidado": "Each cup has about 25 g of carbs from the milk, cornstarch and sugar. If you have diabetes, skip the sugar and pour half a cup."
+    },
+    {
+      "id": "untable-zanahoria-ajonjoli",
+      "nombre": "Carrot, Sesame and Lemon Spread",
+      "gancho": "It goes on your toast where the butter used to be. Cooked and with oil: that's how you get the most out of carrots.",
+      "momento": "Snack",
+      "minutos": 30,
+      "porciones": "1½ cups (8 servings)",
+      "ingredientes": [
+        "6 medium carrots (14 oz / 400 g), in ½-inch (1 cm) slices",
+        "1 garlic clove, peeled",
+        "2 tablespoons (18 g) sesame seeds",
+        "2 tablespoons (30 ml) olive oil",
+        "1 tablespoon (15 ml) lemon juice",
+        "½ teaspoon ground cumin",
+        "½ teaspoon paprika",
+        "½ teaspoon salt"
+      ],
+      "pasos": [
+        "Boil the carrots and garlic in just enough water to cover them for 15 minutes, until very tender. Drain well.",
+        "Put them back in the hot, empty pot and stir for 1 minute: the moisture cooks off and the spread turns out thick.",
+        "Toast the sesame seeds in a dry skillet for 2 minutes over medium heat, until they smell nutty.",
+        "Pulse everything in the blender, pushing the mixture down with a spoon between pulses. If it gets stuck, add 1 tablespoon of water.",
+        "Keep it covered in the fridge for up to 4 days."
+      ],
+      "truco": "Stir in the juice of another half lemon and 2 tablespoons of water and it becomes a dressing. Spoon it over boiled potatoes, cold chicken or a grain bowl.",
+      "cuidado": "It has garlic and oil, so always refrigerate it and use it within 4 days. To keep it longer, freeze it. Sesame allergy? Use sunflower seeds."
+    },
+    {
+      "id": "budin-salado-zanahoria-queso",
+      "nombre": "Savory Carrot and Cheese Loaf",
+      "gancho": "About a pound of carrots, 3 eggs and dinner for 6. It's even better cold the next day.",
+      "momento": "Oven dinner",
+      "minutos": 90,
+      "porciones": "6 servings",
+      "ingredientes": [
+        "8 medium carrots (18 oz / 500 g), sliced",
+        "1 onion, chopped",
+        "1 tablespoon (15 ml) oil, plus a little for the pan",
+        "3 eggs",
+        "½ cup (120 ml) milk",
+        "1 cup (100 g) shredded cheese",
+        "½ cup (50 g) dry breadcrumbs",
+        "½ teaspoon salt",
+        "1 pinch of nutmeg"
+      ],
+      "pasos": [
+        "Heat the oven to 350°F (180 °C). Boil the carrots for 15 minutes, leave them in a colander for 5 minutes and mash them with a fork.",
+        "Meanwhile, cook the onion in the oil for 6 minutes over medium heat.",
+        "Beat the eggs with the milk, salt and nutmeg. Mix them with the carrots, onion, cheese and breadcrumbs.",
+        "Pour into an oiled 9-inch (22 cm) loaf pan. Bake for 40 to 50 minutes, until the center is firm and a knife comes out clean.",
+        "Wait 10 minutes before you turn it out: straight from the oven, it breaks. Leftovers keep for 3 days in the fridge."
+      ],
+      "truco": "Mash the carrots with a fork, not in the blender. Small chunks keep the loaf firm; pureed carrots let out water and it sinks in the middle."
+    },
+    {
+      "id": "torta-zanahoria-licuadora-chocolate",
+      "nombre": "Brazilian Blender Carrot Cake with Chocolate Glaze",
+      "gancho": "The one from Brazilian home kitchens: raw carrots, one blender and half the usual sugar.",
+      "momento": "Dessert",
+      "minutos": 60,
+      "porciones": "12 squares",
+      "ingredientes": [
+        "3 large carrots (9 oz / 250 g), raw, peeled and cut into chunks",
+        "3 eggs",
+        "½ cup (120 ml) neutral oil",
+        "¾ cup (150 g) sugar",
+        "2¼ cups (270 g) all-purpose flour",
+        "1 tablespoon (12 g) baking powder",
+        "1 pinch of salt",
+        "3½ oz (100 g) chocolate, 60% cacao or darker, chopped",
+        "¼ cup (60 ml) milk"
+      ],
+      "pasos": [
+        "Heat the oven to 350°F (180 °C). Oil and flour an 8 × 12-inch (20 × 30 cm) pan. A 9 × 13 works too: start checking it at 25 minutes.",
+        "Blend the carrots with the eggs and oil for 2 minutes, until you can't see a single piece. Add the sugar and blend for 30 seconds.",
+        "In a bowl, mix the flour, baking powder and salt. Pour in the carrot mixture and stir with a spoon just until the flour disappears.",
+        "Bake for 30 to 35 minutes, until a toothpick comes out of the center clean.",
+        "Heat the milk without letting it boil, turn off the heat and add the chocolate. Wait 1 minute, stir and pour it over the warm cake."
+      ],
+      "truco": "The flour goes in the bowl, never in the blender: it gets overworked in there and the cake turns out rubbery.",
+      "cuidado": "It's a dessert, not a vegetable: each square has about 17 g of sugar, glaze included."
+    }
+  ],
+  "cantidad": {
+    "titulo": "How Many Carrots a Day?",
+    "texto": "One medium carrot (2 oz / 60 g) covers more than half the vitamin A an adult needs in a day; two finish the job. Past that you don't see better, you just eat more carrots. What does change the result is the company: with a little fat, your body gets a lot more out of them.",
+    "filas": [
+      ["Raw or cooked", "1 or 2 medium carrots a day"],
+      ["What to eat them with", "1 teaspoon of oil, ¼ avocado, cheese or an egg"],
+      ["Juice from a juicer", "½ cup (120 ml), now and then"],
+      ["The sign you overdid it", "Your palms look orange"],
+      ["Beta-carotene pills", "No, if you smoke or used to"]
+    ]
+  },
+  "evita": [
+    "If you smoke, used to smoke or worked with asbestos: the carrots on your plate aren't the problem, but beta-carotene supplements are, because they may raise the risk of lung cancer.",
+    "If you have kidney disease and your potassium is limited: raw carrots and juice add up. Boiled and drained, they have less. Ask your dietitian how much you can have.",
+    "If you use insulin or diabetes pills: whole carrots fit on your plate, but a glass of juice has about 22 g of carbs. Tell your doctor before you drink it every day.",
+    "If you're allergic to birch pollen: raw carrots can make your mouth itch; cooked ones usually sit fine. Swollen lips or trouble breathing is an emergency.",
+    "If it's for a baby: no homemade carrot puree up to 6 months of age, because of nitrates. And don't give raw, hard pieces to children under 4, because they can choke.",
+    "This guide doesn't replace your doctor. If your vision is blurry, driving at night is hard or the whites of your eyes turn yellow, make an appointment."
+  ],
+  "errores": [
+    "Eating them plain, with lemon and salt: tasty, but with no fat you waste a good part of the beta-carotene. Add peanuts, cheese or avocado.",
+    "Storing them with the tops on or next to apples: the leaves pull out their water, and the gas from the apples turns them bitter. With the tops cut off, in a bag in the fridge, they last 2 to 3 weeks.",
+    "Boiling them in a full pot and pouring out the broth: that's where the flavor goes. Use just enough water to cover, put the lid on and save what's left for soup or rice.",
+    "Trading whole carrots for a glass from the juicer every day: less fiber, more sugar at once and, over time, orange palms.",
+    "Putting off your eye exam \"because I already eat carrots.\" Glaucoma, for one, usually gives no signs at first."
+  ],
+  "mito": {
+    "mito": "If I eat enough carrots, I can stop wearing glasses.",
+    "verdad": "Glasses correct how your eye focuses, and no food changes that. Vitamin A only shows up in your vision when you were short on it, which is rare if you eat a varied diet. The risk goes up with a very limited diet, celiac disease, Crohn's, cirrhosis, alcoholism or weight-loss surgery. If that's you, talk to your doctor: carrots alone won't be enough."
+  },
+  "fuentes": [
+    { "nombre": "American Academy of Ophthalmology – Common Eye and Vision Myths", "url": "https://www.aao.org/eye-health/tips-prevention/common-eye-vision-myths-facts" },
+    { "nombre": "MedlinePlus – Vitamin A", "url": "https://medlineplus.gov/ency/article/002400.htm" },
+    { "nombre": "Cleveland Clinic – Carotenemia: when your skin turns orange", "url": "https://health.clevelandclinic.org/carotenemia" },
+    { "nombre": "PubMed – Beta-carotene from raw vs. cooked carrots (Eur J Nutr, 2003)", "url": "https://pubmed.ncbi.nlm.nih.gov/14673607/" },
+    { "nombre": "PubMed – Carrots with avocado and vitamin A (J Nutr, 2014)", "url": "https://pubmed.ncbi.nlm.nih.gov/24899156/" },
+    { "nombre": "American Diabetes Association – Non-Starchy Vegetables", "url": "https://diabetes.org/food-nutrition/reading-food-labels/non-starchy-vegetables" }
+  ],
+  "relacionadas": ["aguacate", "jengibre", "remolacha"]
+}

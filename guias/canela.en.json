@@ -1,0 +1,307 @@
+{
+  "id": "canela",
+  "slug": "cinnamon",
+  "chip": "Cinnamon",
+  "emoji": "🟤",
+  "titulo": "Ceylon or Cassia? Check Your Cinnamon First: the Daily Limit and 9 Recipes",
+  "entrada": "Hardly anyone looks at the stick, and that's where the answer is: one kind needs no math, the other has a daily limit. Spot it in 5 seconds, then make baked apples or skillet rolls.",
+  "descripcion": "How to tell Ceylon from cassia cinnamon, how much a day for your weight, what it does to blood sugar and your liver, and 9 sweet and savory recipes.",
+  "portada": ["WHICH ONE IS YOURS?", "9 RECIPES"],
+  "respuestas": [
+    {
+      "p": "How do I tell Ceylon from cassia?",
+      "r": "By the end of the stick: many paper-thin layers, Ceylon; one thick, hard layer, cassia. Ceylon looks like a cut cigar, is light tan and snaps between your fingers. Ground, it's almost impossible to tell: look for \"Ceylon,\" \"Sri Lanka\" or \"verum\" on the label. If it says nothing, assume cassia."
+    },
+    {
+      "p": "How much cinnamon is too much?",
+      "r": "If it's cassia, more than ¾ level teaspoon (2 g) every day, for someone who weighs 130 pounds (60 kg). That's where you hit Europe's limit for coumarin, a natural compound that can harm the liver in excess. One big day isn't a problem: the habit is what counts. Ceylon has almost none."
+    },
+    {
+      "p": "Should I boil the stick or let it steep?",
+      "r": "Ceylon: either way. Cassia: steep it, 15 minutes in just-boiled water, covered. In one study, a cassia stick boiled for 10 minutes released up to 10 mg of coumarin, and the daily limit at 130 pounds (60 kg) is 6 mg. Without boiling, it released about 4 mg at most. Keep it to 1 stick a day."
+    },
+    {
+      "p": "Does it lower blood sugar?",
+      "r": "Maybe a little, and it isn't settled. A review of 24 trials in people with type 2 diabetes saw lower fasting glucose, but the National Institutes of Health says it's still unclear whether cinnamon helps. It doesn't replace your pills or your insulin. Tell your doctor before you take it every day."
+    },
+    {
+      "p": "Is it bad for the liver?",
+      "r": "The amount in food usually isn't a problem. The risk is a lot of cassia, every day, for a long time, above all if your liver is already sick. A 2025 report described a probable case: a 34-year-old woman drank boiled cinnamon water to lose weight, by the end twice a day. She stopped, and her liver recovered."
+    },
+    {
+      "p": "Is it safe during pregnancy?",
+      "r": "In food amounts, yes: a dessert or a mild cup now and then. What's not advised is large amounts: strong cinnamon water every day, capsules or essential oil. The same goes for breastfeeding, because little is known. If in doubt, ask at your next checkup."
+    }
+  ],
+  "recetas": [
+    {
+      "id": "rollos-canela-sarten",
+      "nombre": "Skillet Cinnamon Rolls, No Oven, No Yeast",
+      "gancho": "No long kneading, no waiting for the dough to rise: from bowl to table in 45 minutes.",
+      "momento": "Sunday breakfast",
+      "minutos": 45,
+      "porciones": "10 small rolls",
+      "ingredientes": [
+        "2 cups (250 g) all-purpose flour, plus a little for the counter",
+        "1 tablespoon (12 g) baking powder",
+        "¼ teaspoon salt",
+        "¾ cup (185 g) thick plain yogurt",
+        "3 tablespoons (42 g) butter, melted",
+        "4 tablespoons (48 g) brown sugar",
+        "2 level teaspoons (5 g) ground cinnamon"
+      ],
+      "pasos": [
+        "Mix the flour, baking powder, salt and 1 tablespoon of the sugar. Add the yogurt and 2 tablespoons of the butter. Bring the dough together by hand, without kneading. If it sticks, add flour; if it's dry, milk.",
+        "Roll it out on a floured counter into a 12 × 8 inch (30 × 20 cm) rectangle. Spread on the rest of the butter and cover with the rest of the sugar and the cinnamon.",
+        "Roll it up from the long side and cut 10 slices, a bit over 1 inch (3 cm) each.",
+        "Use a 10-inch (26 cm) skillet that has a lid and line it with parchment paper. Trim it: if it sticks out over the edge, a flame can catch it. Set the rolls in it, a finger apart.",
+        "Cover and cook for 12 minutes on the lowest heat. Flip them one by one and cook 8 minutes more, covered.",
+        "Open one: the center should look dry, not shiny. If it's not there yet, give them 3 more minutes. Serve warm, plain or with a drizzle of yogurt."
+      ],
+      "truco": "Don't skip the paper: the sugar that leaks out burns on the pan and turns everything bitter. On paper, it becomes caramel.",
+      "cuidado": "Each roll has ½ g of cinnamon. If it's cassia, that's the daily limit for a 33-pound (15 kg) child, so make them with Ceylon for little ones."
+    },
+    {
+      "id": "manzanas-asadas-canela",
+      "nombre": "Baked Apples with Cinnamon, No Added Sugar",
+      "gancho": "It smells like pie, but it's all fruit: the apple makes its own caramel.",
+      "momento": "Dessert",
+      "minutos": 50,
+      "porciones": "2 apples",
+      "ingredientes": [
+        "2 medium, firm apples (about 6 oz / 180 g each)",
+        "1 tablespoon raisins",
+        "2 tablespoons chopped walnuts",
+        "½ level teaspoon ground cinnamon",
+        "¼ cup (60 ml) water",
+        "Plain yogurt, for serving, if you like"
+      ],
+      "pasos": [
+        "Heat the oven to 350 °F (180 °C). Wash the apples and scoop out the cores from the top with a small knife and a teaspoon, without cutting through the base.",
+        "Make a shallow cut in the skin all the way around the middle, so they don't burst.",
+        "Put the raisins at the bottom of each hollow. Mix the walnuts with the cinnamon and spoon them on top: raisins on top burn.",
+        "Set them in a small baking dish with the water. Bake for 30 to 35 minutes, until a knife slides in easily.",
+        "Spoon the juices over them and wait 10 minutes, because the filling comes out boiling hot. Serve plain or with yogurt."
+      ],
+      "truco": "No oven? In a small pot with ½ cup (120 ml) of water, covered, over low heat for 20 minutes. They won't brown, but they turn tender. Halfway through, check that the water hasn't run out.",
+      "cuidado": "Each apple has about 30 g of carbs with its filling. If you have diabetes, have half with plain yogurt. Allergic to walnuts? Use pumpkin seeds (pepitas)."
+    },
+    {
+      "id": "canelazo-maracuya",
+      "nombre": "Alcohol-Free Canelazo with Passion Fruit",
+      "gancho": "The warm-up drink of Quito's street parties, minus the liquor: cinnamon, brown sugar and tart fruit.",
+      "momento": "Cold night",
+      "minutos": 30,
+      "porciones": "5 cups",
+      "ingredientes": [
+        "5 cups (1.2 liters) water",
+        "2 Ceylon cinnamon sticks, or 1 if it's cassia",
+        "4 whole cloves",
+        "4 tablespoons (50 g) brown sugar or grated piloncillo",
+        "1 strip of orange peel",
+        "½ cup (120 ml) strained passion fruit pulp, thawed if frozen"
+      ],
+      "pasos": [
+        "Simmer the water with the cinnamon, cloves, sugar and peel for 15 minutes over low heat, covered.",
+        "Add the pulp and cook 3 minutes more, without a hard boil.",
+        "Taste and adjust: more pulp if you like it tart, more water if it came out strong.",
+        "Strain and pour into cups. Wait a few minutes before the first sip."
+      ],
+      "truco": "The fruit goes in at the end. If it boils for the full 15 minutes, it loses its perfume and only the sourness is left.",
+      "cuidado": "With cassia, use 1 stick and stop at 1 or 2 cups. Each cup has about 10 g of sugar: if you have diabetes, use half the brown sugar."
+    },
+    {
+      "id": "chuletas-cerdo-manzana-canela",
+      "nombre": "Pork Chops with Apple and Cinnamon",
+      "gancho": "The apple turns into sauce, and the cinnamon has everyone asking what's in it.",
+      "momento": "Lunch",
+      "minutos": 30,
+      "porciones": "4 people",
+      "ingredientes": [
+        "4 pork chops, a bit over ½ inch (1.5 cm) thick, about 1¼ lb (600 g)",
+        "2 red apples, skin on, in thin wedges",
+        "1 onion, sliced",
+        "2 tablespoons oil",
+        "¾ cup (180 ml) water",
+        "1 tablespoon mustard",
+        "1 tablespoon vinegar",
+        "½ teaspoon ground cinnamon",
+        "1 teaspoon salt and 1 pinch of pepper"
+      ],
+      "pasos": [
+        "Pat the chops dry. Make 2 cuts in the edge of fat and season them with the salt and pepper.",
+        "Brown them in 1 tablespoon of the oil, 3 minutes per side over medium-high heat. Move them to a plate.",
+        "Lower to medium heat. Cook the onion and apple in the rest of the oil for 6 minutes, until they take on color.",
+        "Add the water, mustard, vinegar and cinnamon. Scrape up the browned bits with a spoon: that's where the flavor is.",
+        "Return the chops with their juices, cover and cook for 5 minutes over low heat. Turn it off and wait 3 minutes.",
+        "Serve with rice or mashed potatoes, and all of the sauce on top."
+      ],
+      "truco": "Those 2 cuts aren't fussy: without them the fat shrinks, the chop curls up and only browns around the edge.",
+      "cuidado": "When you cut in, the juices should run clear. With a thermometer: 145 °F (63 °C) in the center, plus 3 minutes of rest."
+    },
+    {
+      "id": "quinua-leche-canela",
+      "nombre": "Quinoa with Milk, Cinnamon and Banana",
+      "gancho": "Like rice pudding, but with more protein and no added sugar: the banana sweetens it.",
+      "momento": "Breakfast",
+      "minutos": 35,
+      "porciones": "4 bowls",
+      "ingredientes": [
+        "1 cup (180 g) quinoa",
+        "2 cups (480 ml) water",
+        "1 cinnamon stick",
+        "1 pinch of salt",
+        "2½ cups (600 ml) milk",
+        "1 very ripe banana, mashed",
+        "1 pinch of ground cinnamon, to serve"
+      ],
+      "pasos": [
+        "Rinse the quinoa in a strainer, rubbing it with your fingers, until the water runs without foam. That foam is what tastes bitter.",
+        "Cook it with the water, cinnamon stick and salt for 15 minutes over low heat, covered. It's ready when you see a little white tail on each grain.",
+        "Add the milk and cook 8 minutes more, uncovered and stirring, until it thickens.",
+        "Turn off the heat, take out the stick and stir in the banana.",
+        "Serve warm with the pinch of cinnamon. The next day, cold, it's like a pudding."
+      ],
+      "truco": "Cook twice as much quinoa with just water and cinnamon. It keeps for 4 days in the fridge, and each morning you finish it with milk in 5 minutes.",
+      "cuidado": "The stick does boil here, but it's shared by 4 bowls: even with cassia, an adult stays under the limit. For small children, use Ceylon."
+    },
+    {
+      "id": "leche-helada-canela-limon",
+      "nombre": "Frosty Cinnamon Lemon Milk",
+      "gancho": "Half frozen, half liquid: it comes out of the blender like snow.",
+      "momento": "Hot afternoon",
+      "minutos": 25,
+      "porciones": "5 glasses (plus 4 h to freeze)",
+      "ingredientes": [
+        "4 cups (1 liter) whole milk",
+        "1 cinnamon stick",
+        "Peel of 1 lemon, yellow part only",
+        "4 tablespoons (48 g) sugar",
+        "1 pinch of ground cinnamon, to serve"
+      ],
+      "pasos": [
+        "Heat the milk with the cinnamon stick, peel and sugar. When it starts to rise, lower the heat and time 5 minutes.",
+        "Turn off the heat, cover and wait 10 minutes. Strain.",
+        "Pour half into ice cube trays and freeze for 4 hours. The other half goes in the fridge, covered.",
+        "Blend the cubes with the cold milk for just a few seconds, until it looks like snow.",
+        "Serve right away with the pinch of cinnamon."
+      ],
+      "truco": "Use only the peel, without the white part, which is bitter. And no juice: lemon curdles the milk.",
+      "cuidado": "Each glass has about 10 g of added sugar. If you're watching it, use 2 tablespoons: less creamy, still good."
+    },
+    {
+      "id": "camote-horno-canela-chile",
+      "nombre": "Oven Sweet Potato Fries with Cinnamon and Chili",
+      "gancho": "Sweet, spicy and golden. One tablespoon of cornstarch keeps them from going limp.",
+      "momento": "Dinner",
+      "minutos": 45,
+      "porciones": "4 servings",
+      "ingredientes": [
+        "2 medium sweet potatoes, about 1¼ lb (600 g)",
+        "1 tablespoon (8 g) cornstarch",
+        "2 tablespoons oil",
+        "½ teaspoon ground cinnamon",
+        "½ teaspoon chili powder or paprika",
+        "½ teaspoon salt",
+        "½ lime"
+      ],
+      "pasos": [
+        "Heat the oven to 425 °F (220 °C). Wash the sweet potatoes and cut them, skin on, into sticks a little under ½ inch (1 cm) thick.",
+        "Dry them very well with a towel. Toss them with the cornstarch, then with the oil, until they shine.",
+        "Spread them on a large parchment-lined tray without touching: crowded, they steam.",
+        "Bake for 15 minutes, flip them and bake 12 more, until the tips are golden.",
+        "Straight out of the oven, sprinkle on the cinnamon, chili and salt. Squeeze the lime over them when you serve."
+      ],
+      "truco": "The spices go on at the end: half an hour in a hot oven burns cinnamon and makes it bitter. And salt, if it goes on early, softens them."
+    },
+    {
+      "id": "platanos-tentacion-canela",
+      "nombre": "Ripe Plantains in Cinnamon Orange Sauce",
+      "gancho": "The black plantain, the one nobody wants, is the best one for this sauce.",
+      "momento": "Afternoon snack",
+      "minutos": 30,
+      "porciones": "4 servings",
+      "ingredientes": [
+        "2 very ripe plantains, with almost black skin",
+        "1 tablespoon butter",
+        "Juice of 2 oranges (¾ cup / 180 ml)",
+        "½ cup (120 ml) water",
+        "1 cinnamon stick",
+        "1 tablespoon brown sugar, if it needs it",
+        "1 pinch of salt"
+      ],
+      "pasos": [
+        "Peel the plantains and cut each one into 4 pieces.",
+        "Brown them in the butter for 3 minutes per side over medium heat.",
+        "Add the juice, water, cinnamon stick and salt. Cover and cook for 10 minutes over low heat.",
+        "Uncover, flip them and spoon the sauce over them for 5 minutes more, until it's thick and shiny. Taste it and decide whether it needs the brown sugar.",
+        "Serve warm with a piece of fresh cheese."
+      ],
+      "truco": "Still yellow? Keep them in a paper bag with an apple. In a few days they turn black and sweet.",
+      "cuidado": "Ripe plantain already has plenty of sugar. If you have diabetes, have 1 or 2 pieces, with a meal and not on their own."
+    },
+    {
+      "id": "crema-mani-canela",
+      "nombre": "Cinnamon Peanut Butter in a Jar",
+      "gancho": "Peanuts, cinnamon and a blender. No sugar, and you know exactly what's in it.",
+      "momento": "Make ahead",
+      "minutos": 20,
+      "porciones": "1 jar (about 10 oz / 300 g)",
+      "ingredientes": [
+        "2 cups (300 g) roasted unsalted peanuts, shelled",
+        "1 teaspoon ground cinnamon",
+        "¼ teaspoon salt",
+        "1 tablespoon oil, only if the blender gets stuck"
+      ],
+      "pasos": [
+        "Warm the peanuts in a skillet for 5 minutes over low heat. Warm nuts release their oil much sooner.",
+        "Grind them in a blender or food processor for 1 minute. Stop and scrape down the sides with a spoon.",
+        "Repeat, giving the motor breaks: it goes from sand to a ball, and from a ball to cream. About 8 minutes in all.",
+        "Add the cinnamon and salt and blend 20 seconds more.",
+        "Spoon it into a clean, dry jar. It keeps for 1 month in the fridge."
+      ],
+      "truco": "Not one drop of water: the peanut butter seizes and turns to paste. If it's thick, add oil a teaspoon at a time.",
+      "cuidado": "Not for anyone with a peanut allergy. For small children, spread it in a thin layer: a whole spoonful can choke them."
+    }
+  ],
+  "cantidad": {
+    "titulo": "How Much Cinnamon a Day, by Body Weight?",
+    "texto": "Europe's limit is 0.1 mg of coumarin per kilo of body weight a day. In level teaspoons, that gives this table. Easy rule for cassia: ½ teaspoon a day, counting everything. One serving of any recipe here stays under an adult's limit. Use it daily? Buy Ceylon. The common kind in U.S. stores is cassia; sticks sold as \"canela\" in Mexican markets are often Ceylon, but check the end of the stick.",
+    "filas": [
+      ["110 lb (50 kg)", "Cassia: up to ⅔ teaspoon (1.7 g)"],
+      ["130 lb (60 kg)", "Cassia: up to ¾ teaspoon (2 g)"],
+      ["175 lb (80 kg)", "Cassia: up to 1 teaspoon (2.6 g)"],
+      ["Child of 33 lb (15 kg)", "Cassia: up to 1 big pinch (0.5 g)"],
+      ["Cassia stick", "1 a day, steeped 15 min, not boiled"],
+      ["Ceylon", "Almost no coumarin: no math needed"]
+    ]
+  },
+  "evita": [
+    "If you have liver disease, or take medicines every day that can affect the liver, such as acetaminophen (Tylenol), statins or methotrexate: choose Ceylon, in food amounts, and ask first. Don't stop your medicine.",
+    "If you use insulin or diabetes pills: tell your doctor before you take it daily or in capsules. Don't stop or change your treatment because of cinnamon.",
+    "If you take blood thinners or any other daily medicine: ask before going beyond kitchen amounts.",
+    "If you're pregnant or breastfeeding: food amounts only, no capsules and no essential oil.",
+    "If it's for a child who has cinnamon on oatmeal or rice pudding almost every day: use Ceylon. At a low body weight, you reach the limit fast.",
+    "This guide doesn't replace your doctor. If you notice yellow skin or eyes, dark urine or pain in your upper belly, stop the cinnamon and get medical care."
+  ],
+  "errores": [
+    "Using ground cinnamon without checking the brand: the FDA has more than 20 brands on its list of ground cinnamon with lead, several sold in Latin markets, and says to throw them away. Check yours: the list is in the sources.",
+    "Boiling cassia to \"get more out of it\": what you get more of is coumarin. Turn off the heat, drop in the stick and cover for 15 minutes.",
+    "Dropping the powder onto hot milk or coffee: it floats and clumps. Mix it first with the sugar, or with a teaspoon of water.",
+    "Swallowing a spoonful of dry powder, as in the internet challenge: it can get into your lungs. Don't do it, and don't let kids do it.",
+    "Adding it at the start, in a hot oven or pan: it burns in minutes and turns bitter. It goes in at the end, or along with the liquid."
+  ],
+  "mito": {
+    "mito": "Cinnamon water on an empty stomach makes you lose weight.",
+    "verdad": "It isn't proven. The National Institutes of Health says it's unclear whether cinnamon helps with weight loss, and we found no proof that an empty stomach makes it work better. What does help is drinking it unsweetened instead of soda. If it's cassia: 1 stick a day at most, steeped and not boiled."
+  },
+  "fuentes": [
+    { "nombre": "German Federal Institute for Risk Assessment (BfR) – FAQ on coumarin in cinnamon and other foods", "url": "https://www.bfr.bund.de/en/service/frequently-asked-questions/topic/faq-on-coumarin-in-cinnamon-and-other-foods/" },
+    { "nombre": "PMC – Coumarin in boiled and steeped sticks, by type of cinnamon (Turkish Journal of Medical Sciences, 2025)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11913506/" },
+    { "nombre": "NCCIH, National Institutes of Health – Cinnamon: Usefulness and Safety", "url": "https://www.nccih.nih.gov/health/cinnamon" },
+    { "nombre": "FDA – List of ground cinnamon with elevated lead, updated December 2026", "url": "https://www.fda.gov/food/alerts-advisories-safety-information/more-ground-cinnamon-products-added-fda-public-health-alert-due-presence-elevated-levels-lead" },
+    { "nombre": "PubMed – Cinnamon and type 2 diabetes, a review of 24 trials (Phytotherapy Research, 2024)", "url": "https://pubmed.ncbi.nlm.nih.gov/37818728/" },
+    { "nombre": "PMC – Probable liver injury from cinnamon water: a case report (Cureus, 2025)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12555773/" }
+  ],
+  "relacionadas": ["avena", "sin-azucar", "curcuma"]
+}

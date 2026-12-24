@@ -1,0 +1,309 @@
+{
+  "id": "manzanilla",
+  "slug": "manzanilla",
+  "chip": "Manzanilla e infusiones",
+  "emoji": "🌼",
+  "titulo": "¿Manzanilla para todo? En los ojos, nunca. Qué infusión elegir y 9 recetas",
+  "entrada": "Para dormir ayuda un poco; para la barriga pesada quizá te convenga otra. Mira cuál elegir, cuántos minutos va tapada y 9 recetas, de una infusión para mamá a una natilla.",
+  "descripcion": "Manzanilla, menta, tilo, toronjil, cedrón, anís: para qué sirve cada infusión, cuántos minutos va tapada, quién debe evitarla y 9 recetas.",
+  "portada": ["¿MANZANILLA O MENTA?", "9 RECETAS"],
+  "fotoPortada": "Real appetizing food photography, one clear glass cup of glowing golden chamomile tea as the hero, whole white and yellow chamomile flowers floating on top, a small bunch of fresh chamomile on the left and a bright green sprig of fresh mint on the right, soft steam rising, warm side light shining through the tea, deep dark green background, shallow depth of field, clean empty space above, crisp natural colors, no text, no labels, no people, no hands",
+  "respuestas": [
+    {
+      "p": "¿La manzanilla ayuda a dormir?",
+      "r": "Un poco. Una revisión de 10 estudios, con 772 personas, encontró que se duerme algo mejor y, en algunos, con menos despertares. No dio más horas de sueño ni quitó el cansancio del día. Tómala una hora antes de acostarte, para no levantarte al baño. Si el insomnio dura más de un mes, consulta."
+    },
+    {
+      "p": "¿Cuál va mejor para la barriga pesada?",
+      "r": "Si son gases o llenura, menta o hierbabuena. Si son retorcijones suaves, manzanilla. ¿Tienes reflujo o acidez? Entonces la menta no, porque puede empeorarlos. Es un uso de toda la vida, con pocos estudios detrás. Con dolor fuerte, fiebre o sangre, nada de infusiones: ve al médico."
+    },
+    {
+      "p": "¿Puedo tomarla si uso anticoagulantes?",
+      "r": "Pregunta antes a tu médico. Con la warfarina se han descrito interacciones: hay un caso publicado de una mujer de 70 años con hemorragias internas después de usar té y loción de manzanilla. También puede sumarse a las pastillas para dormir. Cuenta en la consulta qué infusiones tomas, no solo qué pastillas."
+    },
+    {
+      "p": "¿Sirve para lavarse los ojos?",
+      "r": "No. Una infusión hecha en casa no es estéril: puede llevar bacterias, hongos y polen al ojo. En personas alérgicas ha causado conjuntivitis y párpados hinchados. Para el ojo seco o irritado, lágrimas artificiales sin conservantes. Si hay dolor, pus o ves borroso, ve al médico ese mismo día."
+    },
+    {
+      "p": "¿Le puedo dar a un bebé?",
+      "r": "No sin preguntar al pediatra. Antes de los 6 meses, solo leche materna o fórmula: ni té ni agua. Y anís estrella, nunca: puede venir mezclado con otra especie que es tóxica. En 2004 se publicaron 7 casos de bebés con reacciones nerviosas después de tomar ese té."
+    },
+    {
+      "p": "¿Cuántos minutos, y por qué tapada?",
+      "r": "Flores y hojas: de 5 a 10 minutos. Semillas, como el anís o el hinojo: aplastadas y de 10 a 15. Siempre con tapa, porque el aroma es un aceite que se escapa con el vapor. Al destapar, deja caer en la taza las gotas del platito. Si la manzanilla pasa de 10 minutos, empieza a amargar."
+    }
+  ],
+  "recetas": [
+    {
+      "id": "manzanilla-naranja-canela",
+      "nombre": "Infusión para mamá: manzanilla, naranja y canela",
+      "gancho": "La casa huele a abrazo. El secreto es la tapa: sin ella, el aroma se te va con el vapor.",
+      "momento": "Tarde en familia",
+      "minutos": 12,
+      "porciones": "3 tazas",
+      "ingredientes": [
+        "3 tazas (700 ml) de agua",
+        "1 rama de canela",
+        "3 cucharadas colmadas de flores secas de manzanilla (6 a 9 g), o 6 bolsitas",
+        "2 rodajas de naranja bien lavada, con su cáscara",
+        "1 cucharadita de miel por taza, si la quieres dulce"
+      ],
+      "pasos": [
+        "Pon el agua y la canela en una olla. Apenas hierva, apaga el fuego.",
+        "Agrega la manzanilla y la naranja. Tapa y cuenta 7 minutos, no más: después, la flor y la cáscara amargan.",
+        "Levanta la tapa y deja caer sus gotas en la olla: llevan parte del aroma. Cuela.",
+        "Sirve en 3 tazas. La miel va al final, cuando la taza ya esté tibia."
+      ],
+      "truco": "¿Solo para ti y antes de dormir? 1 cucharada colmada de flores en la taza, agua recién hervida y un platito encima, 6 minutos. Tómala una hora antes de acostarte.",
+      "cuidado": "¿Te da alergia la ambrosía o las margaritas? Elige otra hierba: la manzanilla es de la misma familia. Con miel, nunca para menores de 1 año.",
+      "foto": "Real food photography, close-up of a clear glass teapot of glowing golden chamomile tea with whole white and yellow chamomile flowers, two orange slices and a cinnamon stick inside, three small glass cups beside it, the lid half lifted with drops of condensation, gentle steam, warm late afternoon side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "refresco-pina-hierba-luisa",
+      "nombre": "Refresco de cáscara de piña y hierba luisa",
+      "gancho": "De la cáscara que ibas a tirar salen 7 vasos que huelen a fruta y a limón.",
+      "momento": "Con el almuerzo",
+      "minutos": 40,
+      "porciones": "7 vasos",
+      "ingredientes": [
+        "Cáscara y corazón de 1 piña (ananá) madura",
+        "5 tazas (1,2 litros) de agua para hervir",
+        "3 tazas (700 ml) de agua helada",
+        "6 hojas largas de hierba luisa (té limón, limonaria), o 3 cucharadas secas",
+        "Jugo de 2 limones",
+        "3 cucharadas (36 g) de azúcar o panela (piloncillo), si hace falta",
+        "Hielo al gusto"
+      ],
+      "pasos": [
+        "Cepilla la piña entera bajo el chorro de agua y sécala. Pélala y guarda la fruta para otro momento.",
+        "Hierve la cáscara y el corazón en las 5 tazas de agua, 15 minutos, con la olla medio tapada.",
+        "Dobla las hojas de hierba luisa y hazles un nudo. Apaga el fuego, mételas en la olla y tapa 10 minutos.",
+        "Cuela en una jarra. Prueba antes de endulzar: con una piña madura quizá no haga falta.",
+        "Agrega el agua helada, el limón y el hielo. Dura 3 días en el refrigerador (nevera, heladera)."
+      ],
+      "truco": "El nudo no es por bonito: rompe la hoja, suelta más aroma y después la sacas entera de un tirón.",
+      "cuidado": "Si tienes diabetes, déjalo sin azúcar y con más limón.",
+      "foto": "Real food photography, close-up of a tall glass of clear pale golden pineapple peel iced drink with ice cubes and a lime slice, a knotted bundle of long green lemongrass leaves and pieces of pineapple peel beside it, condensation on the glass, bright midday side light, dark green background, no text, no people"
+    },
+    {
+      "id": "tres-semillas-tostadas",
+      "nombre": "Tres semillas tostadas para la barriga pesada",
+      "gancho": "Anís, hinojo y comino: un minuto de calor y la cocina huele a panadería.",
+      "momento": "Después de comer",
+      "minutos": 25,
+      "porciones": "2 tazas",
+      "ingredientes": [
+        "1 cucharadita de anís en grano, del común (no el estrella)",
+        "1 cucharadita de semillas de hinojo",
+        "½ cucharadita de comino en grano",
+        "2½ tazas (600 ml) de agua",
+        "1 tira de cáscara de limón, si te gusta"
+      ],
+      "pasos": [
+        "Tuesta las semillas en una olla seca, 1 minuto a fuego bajo y sin dejar de moverlas.",
+        "Pásalas a una tabla y aplástalas con el fondo de un vaso. Basta con que se abran.",
+        "Devuélvelas a la olla con el agua. Cuando hierva, baja el fuego y cuenta 5 minutos.",
+        "Apaga, agrega la cáscara, tapa y espera 10 minutos.",
+        "Cuela y tómala tibia, a sorbos, después de la comida."
+      ],
+      "truco": "Saca las semillas del fuego en cuanto huelan. Si el anís se oscurece, amarga toda la olla.",
+      "cuidado": "No es para el embarazo, la lactancia ni menores de 12 años. Tampoco si te da alergia el apio o el cilantro, que son de la misma familia.",
+      "foto": "Real food photography, close-up of a small glass cup of clear amber seed tea, a black iron pan with toasted anise, fennel and cumin seeds beside it, a strip of lemon peel on a wooden board, gentle steam, warm after-lunch side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "licuado-durazno-cedron",
+      "nombre": "Licuado de durazno y cedrón",
+      "gancho": "El cedrón huele a caramelo de limón. Con durazno maduro, no hace falta azúcar.",
+      "momento": "Desayuno",
+      "minutos": 15,
+      "porciones": "2 vasos",
+      "ingredientes": [
+        "1 cucharada de cedrón seco, o 8 hojas frescas",
+        "½ taza (125 ml) de agua",
+        "4 cubos de hielo",
+        "2 duraznos (melocotones) maduros, unos 300 g, o 1½ tazas congelados",
+        "1 taza (240 g) de yogur natural",
+        "2 cucharadas de avena"
+      ],
+      "pasos": [
+        "Hierve el agua, apaga, echa el cedrón y tapa 8 minutos. Es poca agua a propósito: tiene que quedar fuerte.",
+        "Cuela sobre el hielo. En un minuto está fría.",
+        "Lava los duraznos y quítales el hueso. La cáscara se queda: da color y fibra.",
+        "Licúa todo 1 minuto, hasta que quede cremoso.",
+        "Pruébalo. Si el durazno salió ácido, agrega medio plátano (banano) y licúa otra vez."
+      ],
+      "truco": "Haz el doble de infusión y congélala en cubitos. Mañana te saltas el primer paso, y el hielo ya trae sabor.",
+      "foto": "Real food photography, close-up of two tall glasses of thick creamy pale orange peach smoothie topped with a small sprig of lemon verbena leaves, halved ripe peaches and fresh green lemon verbena beside them, bright morning side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "tilo-limon-miel",
+      "nombre": "Tilo con limón y miel para la noche de resfrío",
+      "gancho": "Flor de tilo, clavo y una cucharadita de miel, para cuando la nariz no da más.",
+      "momento": "Noche de resfrío",
+      "minutos": 25,
+      "porciones": "2 tazas",
+      "ingredientes": [
+        "2 cucharadas de flores de tilo (tila) secas, o 3 bolsitas",
+        "2½ tazas (600 ml) de agua",
+        "2 clavos de olor",
+        "2 cucharaditas de miel",
+        "2 cucharaditas de jugo de limón"
+      ],
+      "pasos": [
+        "Hierve el agua con los clavos, 3 minutos. Apaga.",
+        "Echa el tilo, tapa y espera 10 minutos.",
+        "Cuela y sirve 1 taza. La otra, tapada y al refrigerador.",
+        "Cuando puedas sostener la taza sin quemarte, agrega 1 cucharadita de miel y 1 de limón, y revuelve.",
+        "Más tarde, recalienta la segunda y ponle su miel y su limón igual, al final."
+      ],
+      "truco": "La miel y el limón van al final, con la taza tibia. Así el limón sabe fresco y te basta con menos miel.",
+      "cuidado": "Por la miel, nunca para menores de 1 año. Con una enfermedad del corazón, no tomes tilo a diario sin preguntar. Ve al médico si hay fiebre alta, te falta el aire o no mejoras en 10 días.",
+      "foto": "Real food photography, close-up of a ceramic mug of golden linden flower tea with a lemon slice, a wooden honey dipper dripping honey, dried pale linden blossoms and two cloves beside it, gentle steam, cozy night side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "crema-arvejas-hierbabuena",
+      "nombre": "Crema verde de arvejas con hierbabuena",
+      "gancho": "Aquí la hierba no va a la taza: va a la olla. Una bolsa de arvejas rinde 4 platos.",
+      "momento": "Cena",
+      "minutos": 35,
+      "porciones": "4 platos",
+      "ingredientes": [
+        "3 tazas (450 g) de arvejas (chícharos, guisantes) congeladas",
+        "1 papa mediana (200 g), pelada y en láminas finas",
+        "1 cebolla picada",
+        "1 cucharada de aceite",
+        "4 tazas (1 litro) de agua caliente",
+        "1 cucharadita rasa de sal",
+        "20 hojas de hierbabuena o menta",
+        "½ taza (120 g) de yogur natural",
+        "1 cucharada de jugo de limón"
+      ],
+      "pasos": [
+        "Cocina la cebolla en el aceite, 5 minutos a fuego medio, sin que se dore.",
+        "Agrega la papa, el agua y la sal. Hierve 10 minutos, hasta que la papa se rompa con la cuchara.",
+        "Echa las arvejas. Cuando vuelva a hervir, cuenta 4 minutos, no más: así siguen bien verdes.",
+        "Apaga, agrega la hierbabuena y tapa 3 minutos.",
+        "Licúa en dos tandas. Llena la licuadora solo hasta la mitad y sujeta la tapa con un paño, porque el vapor empuja.",
+        "Mezcla con el yogur y el limón, ya fuera del fuego. También está rica fría: dura 3 días en el refrigerador."
+      ],
+      "truco": "La hierba entra con el fuego apagado. Si hierve, se pone marrón y sabe a pasto. Vale para esta crema y para cualquier infusión de hojas.",
+      "foto": "Real food photography, close-up of a deep bowl of smooth vivid green pea soup with a swirl of white yogurt, fresh mint leaves and a few whole peas on top, a slice of toasted bread beside it, gentle steam, soft evening side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "natilla-manzanilla",
+      "nombre": "Natilla de manzanilla y vainilla, sin huevo",
+      "gancho": "La flor perfuma la leche igual que perfuma el agua. Luego espesa en 5 minutos.",
+      "momento": "Postre",
+      "minutos": 30,
+      "porciones": "5 copas (más 2 h de frío)",
+      "ingredientes": [
+        "3 tazas (750 ml) de leche entera",
+        "4 cucharadas de flores secas de manzanilla, o 6 bolsitas",
+        "4 cucharadas rasas (32 g) de maicena (fécula de maíz)",
+        "3 cucharadas (36 g) de azúcar",
+        "1 pizca de sal",
+        "1 cucharadita de vainilla",
+        "1 taza (150 g) de fresas (frutillas) o de durazno, en trozos"
+      ],
+      "pasos": [
+        "Aparta ½ taza de leche fría y disuelve en ella la maicena, el azúcar y la sal.",
+        "Calienta el resto de la leche con la manzanilla. Cuando salgan burbujas en la orilla, apaga, tapa y espera 10 minutos.",
+        "Cuela, aprieta bien las flores con una cuchara y devuelve la leche a la olla.",
+        "Revuelve la mezcla de maicena y agrégala. Cocina a fuego medio, sin dejar de mover, hasta que espese y hierva 1 minuto.",
+        "Apaga, agrega la vainilla y reparte en 5 copas. Enfría 2 horas en el refrigerador y sirve con la fruta."
+      ],
+      "truco": "Cubre cada copa con plástico de cocina pegado a la crema, tocándola. Así no se le forma nata y dura 3 días en el refrigerador.",
+      "cuidado": "Cada copa lleva unos 7 g de azúcar añadida. Si la cuidas, pon 1 cucharada y dobla la fruta.",
+      "foto": "Real food photography, close-up of a glass cup of silky pale cream chamomile vanilla custard topped with fresh strawberry pieces and two small chamomile flowers, a spoon taking a smooth scoop, soft side light, dark green background, no text, no people"
+    },
+    {
+      "id": "toronjil-mandarina",
+      "nombre": "Toronjil con cáscara de mandarina",
+      "gancho": "Para cuando apagas el televisor: huele a limón suave y a mandarina recién pelada.",
+      "momento": "Al final del día",
+      "minutos": 25,
+      "porciones": "2 tazas",
+      "ingredientes": [
+        "1 puñado grande de toronjil (melisa) fresco, unas 30 hojas, o 2 cucharadas secas",
+        "Cáscara de 1 mandarina, bien lavada",
+        "2½ tazas (600 ml) de agua"
+      ],
+      "pasos": [
+        "Cómete la mandarina y raspa lo blanco de la cáscara con una cucharita: es lo que amarga.",
+        "Hierve la cáscara en el agua, 5 minutos a fuego bajo. Apaga.",
+        "Frota las hojas frescas entre las manos hasta que huelan y échalas a la olla. Las secas van tal cual.",
+        "Tapa 10 minutos, cuela y toma sin azúcar."
+      ],
+      "truco": "El toronjil crece fácil en una maceta con medio sol, casi como la menta. Córtalo seguido y siempre tendrás hojas tiernas.",
+      "cuidado": "Puede dar sueño: no manejes (conduzcas) después. Si tomas algo para dormir, para los nervios o para la tiroides, pregunta antes. En México, «toronjil» suele ser otra planta: pide melisa.",
+      "foto": "Real food photography, close-up of a clear glass teapot and a small cup of pale yellow-green lemon balm tea, fresh green lemon balm leaves and curls of bright orange tangerine peel beside it, gentle steam, calm night lamp side light, dark green background, no text, no people"
+    },
+    {
+      "id": "bolsitas-caseras",
+      "nombre": "Tus propias bolsitas: 12 noches en un frasco",
+      "gancho": "Un filtro de café, un hilo y tres hierbas. También es un regalo que cuesta casi nada.",
+      "momento": "Para guardar",
+      "minutos": 25,
+      "porciones": "1 frasco (12 bolsitas)",
+      "ingredientes": [
+        "8 cucharadas (½ taza) de flores secas de manzanilla",
+        "4 cucharadas de flores secas de tilo (tila)",
+        "4 cucharadas de toronjil (melisa) seco",
+        "12 clavos de olor",
+        "12 filtros de papel para café, pequeños",
+        "12 trozos de hilo de algodón, de 20 cm"
+      ],
+      "pasos": [
+        "Aprieta las hierbas: deben crujir. Si están blandas, ponlas 5 minutos en una sartén tibia, ya sin fuego.",
+        "Mézclalas en un tazón con las manos, sin hacerlas polvo.",
+        "Pon en cada filtro 1 cucharada colmada de mezcla y 1 clavo. Dobla los lados, enrolla y ata con el hilo, con una punta larga.",
+        "Guárdalas en un frasco seco, bien cerrado y a oscuras.",
+        "Para usarlas: 1 bolsita por taza (240 ml) de agua recién hervida, 8 minutos y con tapa."
+      ],
+      "truco": "Escribe la fecha en la tapa y úsalas en 3 meses. Después no hacen daño, pero ya casi no huelen ni saben.",
+      "cuidado": "No son para niños. Si estás embarazada, amamantas, tomas pastillas para dormir o tienes una enfermedad del corazón, pregunta antes.",
+      "foto": "Real food photography, close-up of a glass jar filled with homemade paper tea bags tied with natural cotton string, two bags on the wooden table with dried chamomile flowers, pale linden blossoms and cloves spilling out, warm side light, dark navy background, no text, no people"
+    }
+  ],
+  "cantidad": {
+    "titulo": "¿Cuánta hierba y cuántos minutos?",
+    "texto": "Medidas para 1 taza (240 ml), siempre con tapa. Un adulto sano puede tomar 2 o 3 tazas al día. El anís y el hinojo, no más de 2 semanas seguidas. Y ojo con los nombres: en Ecuador y Perú la hierba luisa es una hoja larga, como de pasto; en España llaman así al cedrón, de hoja corta.",
+    "filas": [
+      ["Manzanilla", "1 cucharada colmada de flores, 5 a 10 min"],
+      ["Menta o hierbabuena", "10 hojas, o 1 cucharada seca, 5 a 10 min"],
+      ["Tilo o toronjil", "1 cucharada seca, 10 min"],
+      ["Cedrón o hierba luisa", "1 cucharada seca, 8 a 10 min"],
+      ["Anís o hinojo", "1 cucharadita aplastada, 10 a 15 min"],
+      ["Bolsitas compradas", "2 para un tazón grande, 5 a 10 min"]
+    ]
+  },
+  "evita": [
+    "Si te da alergia la ambrosía, las margaritas, los crisantemos, los girasoles o la caléndula: son parientes de la manzanilla y la reacción puede ser grave.",
+    "Si tomas anticoagulantes, medicinas por un trasplante, pastillas para dormir o hierro: la manzanilla puede chocar con ellos. También podría restarle efecto a la pastilla anticonceptiva.",
+    "Si estás embarazada o amamantas: el anís y el hinojo no se recomiendan, y de las demás se sabe poco. Pregunta en tu control.",
+    "Si tienes reflujo: evita la infusión de menta. Pregunta antes de tomarla si tienes cálculos (piedras) en la vesícula, y antes de tomar toronjil a diario si usas medicinas para la tiroides.",
+    "Si tomas tamoxifeno u hormonas para la menopausia, o tienes o tuviste un cáncer sensible a las hormonas, como algunos de mama o útero: pregunta antes, porque la manzanilla podría actuar un poco como estrógeno.",
+    "Esta guía no reemplaza a tu médico. Dolor fuerte, fiebre, sangre o un insomnio que no se va piden consulta, no otra taza."
+  ],
+  "errores": [
+    "Hervir las flores o las hojas: el aroma se va y queda lo amargo. Hierve el agua sola, apaga y échalas después. Las semillas y las cáscaras sí aguantan el hervor.",
+    "Tomarla hirviendo: la agencia de cáncer de la OMS considera que las bebidas a más de 65 °C (149 °F) probablemente aumentan el riesgo de cáncer de esófago. Espera unos 5 minutos.",
+    "Una sola bolsita para un tazón grande: sale agua con color. Pon 2, o 1 cucharada colmada de flores por taza. La flor entera huele más que el polvo de las bolsitas y suele costar menos.",
+    "Guardar las hierbas en un frasco junto a la estufa: la luz y el calor se llevan el aroma. Mejor bien cerradas y a oscuras.",
+    "Recoger flores a la orilla de la carretera: traen polvo, humo y plaguicidas, y no siempre son manzanilla."
+  ],
+  "mito": {
+    "mito": "La hierba luisa (té limón, limonaria) da sueño.",
+    "verdad": "Es su fama, pero en un estudio con 50 voluntarios no durmieron mejor que con un placebo. Tampoco les bajó los nervios a 18 personas ansiosas. Tómala porque es rica, barata y no lleva cafeína. Para la noche, la manzanilla y el toronjil tienen algo más de respaldo."
+  },
+  "fuentes": [
+    { "nombre": "Manual MSD, versión para público general – Manzanilla: usos, alergias y medicinas con las que choca (en español)", "url": "https://www.msdmanuals.com/es/hogar/temas-especiales/complementos-diet%C3%A9ticos-y-vitaminas/camomila-o-manzanilla" },
+    { "nombre": "Agencia Europea de Medicamentos (EMA) – Flor de manzanilla: usos, cantidades y precauciones (en inglés)", "url": "https://www.ema.europa.eu/es/medicines/herbal/matricariae-flos" },
+    { "nombre": "PubMed – Manzanilla y sueño, revisión de 10 estudios (Complementary Therapies in Medicine, 2024, en inglés)", "url": "https://pubmed.ncbi.nlm.nih.gov/39106912/" },
+    { "nombre": "PMC – Compresas de manzanilla en los ojos: riesgos (Frontiers in Pharmacology, 2025, en inglés)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12104180/" },
+    { "nombre": "PubMed – Té de anís estrella y reacciones en bebés (Pediatrics, 2004, en inglés)", "url": "https://pubmed.ncbi.nlm.nih.gov/15492355/" },
+    { "nombre": "PubMed – Hierba luisa y sueño, ensayo con 50 voluntarios (Journal of Ethnopharmacology, 1986, en inglés)", "url": "https://pubmed.ncbi.nlm.nih.gov/2429120/" }
+  ],
+  "relacionadas": ["dormir", "digestion", "jengibre"]
+}

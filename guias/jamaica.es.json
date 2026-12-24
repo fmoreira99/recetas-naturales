@@ -1,0 +1,294 @@
+{
+  "id": "jamaica",
+  "slug": "jamaica",
+  "chip": "Flor de Jamaica",
+  "emoji": "🌺",
+  "titulo": "¿La flor de Jamaica baja la presión? Qué pasó con 3 tazas al día. 8 recetas",
+  "entrada": "En un estudio, 3 tazas al día por 6 semanas bajaron la presión unos 7 puntos. No reemplaza tu pastilla, y con algunas choca. Mira la medida y 8 recetas, hasta unas quesadillas con la flor.",
+  "descripcion": "Cuánto bajó la presión con 3 tazas de jamaica al día, con qué medicinas choca, cuánta azúcar lleva la de la calle y 8 recetas, también con la flor.",
+  "portada": ["¿BAJA LA PRESIÓN?", "JAMAICA: 8 RECETAS"],
+  "fotoPortada": "Real appetizing food photography, one tall clear glass of deep ruby red iced hibiscus tea glowing with warm backlight, ice cubes and one orange slice inside, light condensation on the glass, a small heap of dried dark crimson hibiscus calyces and a cinnamon stick at its base, dark navy blue background, shallow depth of field, clean empty space above, crisp natural colors, no text, no labels, no people, no hands",
+  "respuestas": [
+    {
+      "p": "¿La jamaica baja la presión?",
+      "r": "Quizá un poco, y con semanas de constancia. En un estudio con 65 adultos de presión algo alta, que no tomaban pastillas, 3 tazas al día por 6 semanas bajaron la máxima (el número de arriba) unos 7 puntos; una bebida parecida, 1. Una revisión de Cochrane dice que faltan pruebas. No reemplaza tu medicina."
+    },
+    {
+      "p": "¿Puedo tomarla si uso medicinas para la presión?",
+      "r": "Un vaso de vez en cuando no suele dar problemas; para tomarla a diario, pregunta antes. Junto con la pastilla, la presión puede bajarte de más, y con losartán podría subir el nivel de la medicina en tu cuerpo. Mídete más seguido, avisa si te mareas y no cambies la dosis por tu cuenta."
+    },
+    {
+      "p": "¿Es mejor fría o caliente?",
+      "r": "Como más te guste. En una prueba de laboratorio, 4 horas en agua a temperatura ambiente sacaron tanto color como 16 minutos en agua a 90 °C. La caliente está lista en minutos y saca algo más de antioxidantes. La fría conserva mejor el rojo, pero pide paciencia."
+    },
+    {
+      "p": "¿Cuánta azúcar lleva la de la calle?",
+      "r": "Más de la que parece. En Navojoa, México, midieron 4 aguas de jamaica de taquerías y paleterías, hechas con concentrado. Promedio: unas 6 cucharaditas de azúcar por vaso de 250 ml, lo que la OMS aconseja como tope ideal para todo el día. Un vaso grande, de medio litro, trae el doble."
+    },
+    {
+      "p": "¿Se puede tomar en el embarazo?",
+      "r": "Mejor no. MedlinePlus dice que posiblemente no es segura en el embarazo ni durante la lactancia, y recomienda evitarla. Cámbiala por agua con limón, con pepino o con la fruta que tengas. Si ya la tomabas seguido, coméntalo en tu próxima consulta."
+    },
+    {
+      "p": "¿Qué hago con las flores que sobran?",
+      "r": "Cómetelas. Después de hervidas todavía guardan bastante fibra y, salteadas con cebolla, quedan con textura de carne deshebrada: van en quesadillas, en tacos o en mermelada. Abajo tienes dos recetas. Escurridas y tapadas, aguantan 3 días en el refrigerador (nevera, heladera)."
+    }
+  ],
+  "recetas": [
+    {
+      "id": "taza-jamaica-canela",
+      "nombre": "Jamaica caliente con canela: la medida del estudio",
+      "gancho": "Cucharada y media de flor para 3 tazas. Es menos de lo que imaginas, y casi no pide azúcar.",
+      "momento": "Con las comidas",
+      "minutos": 15,
+      "porciones": "3 tazas de 240 ml",
+      "ingredientes": [
+        "1½ cucharadas (4 g) de flor de Jamaica seca (hibisco, saril, rosa de Jamaica)",
+        "3¼ tazas (780 ml) de agua",
+        "1 rama de canela",
+        "1 tira de cáscara de naranja, bien lavada",
+        "1 cucharadita de azúcar por taza, solo si la necesitas"
+      ],
+      "pasos": [
+        "Enjuaga las flores en un colador con un chorro rápido de agua fría, porque suelen traer tierra.",
+        "Hierve el agua con la canela y la cáscara de naranja, 5 minutos.",
+        "Apaga, echa las flores, tapa y espera 6 minutos.",
+        "Cuela y sirve una taza. Guarda las otras dos en un termo, para las demás comidas del día."
+      ],
+      "truco": "Mide la flor con cuchara, no a puñados. Muy cargada queda tan ácida que te va a pedir azúcar. Así de suave, con la canela y la naranja le alcanza.",
+      "cuidado": "Si tomas pastillas para la presión, pregunta antes de hacerla a diario. No es para el embarazo. Es ácida: con reflujo, tómala con comida, y al terminar enjuágate la boca, por el esmalte de los dientes.",
+      "foto": "Real food photography, close-up of a clear glass cup of steaming ruby red hibiscus tea, a cinnamon stick and a strip of orange peel on the saucer, a wooden spoon with dried crimson hibiscus flowers beside it, soft morning side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "quesadillas-flor-jamaica",
+      "nombre": "Quesadillas con las flores que ibas a tirar",
+      "gancho": "La flor del agua, dorada con cebolla y chipotle, se come como carne deshebrada.",
+      "momento": "Cena",
+      "minutos": 30,
+      "porciones": "8 quesadillas (4 personas)",
+      "ingredientes": [
+        "1 taza de flores de Jamaica ya hervidas y escurridas (salen de 1 taza seca, 40 g)",
+        "1 cebolla grande en tiras finas",
+        "1 diente de ajo picado",
+        "1 chile chipotle en adobo picado, o ½ cucharadita de pimentón (páprika) ahumado",
+        "2 cucharadas de aceite",
+        "200 g de queso que derrita (Oaxaca, quesillo, mozzarella)",
+        "8 tortillas de maíz, o 4 panes árabes",
+        "1 aguacate (palta) en rebanadas"
+      ],
+      "pasos": [
+        "Exprime las flores con la mano y pícalas. Si solo reposaron en agua, sin hervir, cocínalas antes 10 minutos para que ablanden.",
+        "Cocina la cebolla en el aceite, 8 minutos a fuego medio, hasta que se dore en las orillas. Agrega el ajo y revuelve 1 minuto.",
+        "Suma las flores y el chipotle. Cocina 5 minutos más, moviendo, hasta que no quede líquido.",
+        "Calienta las tortillas. Pon queso y relleno en una mitad, y dóblalas.",
+        "Dóralas 2 minutos por lado, hasta que el queso se derrita. Sirve con el aguacate."
+      ],
+      "truco": "Prueba una flor antes de picarlas. ¿Todavía muy ácida? Hiérvelas 5 minutos en agua nueva. De lo demás se encargan la cebolla bien dorada y el aguacate.",
+      "cuidado": "El queso y el chipotle de lata ya traen sal: si tienes la presión alta, no agregues más.",
+      "foto": "Real food photography, close-up of two golden toasted corn quesadillas cut open, melted stretchy white cheese with dark burgundy sautéed hibiscus flowers and caramelized onion inside, avocado slices beside them, warm evening side light, dark green background, no text, no people"
+    },
+    {
+      "id": "jamaica-fria-pina",
+      "nombre": "Jamaica en frío con piña, sin hervir nada",
+      "gancho": "La dejas de noche en el refrigerador. Por la mañana, la piña licuada le pone lo dulce.",
+      "momento": "Tarde de calor",
+      "minutos": 15,
+      "porciones": "6 vasos (más 8 h de frío)",
+      "ingredientes": [
+        "½ taza (20 g) de flor de Jamaica seca",
+        "6 tazas (litro y medio) de agua potable, fría",
+        "1 rama de canela",
+        "2 tazas (300 g) de piña (ananá) bien madura, en cubos",
+        "Hielo al gusto"
+      ],
+      "pasos": [
+        "Enjuaga las flores en un colador, rápido y con agua fría.",
+        "Ponlas en una jarra con el agua y la canela. Tapa y deja en el refrigerador toda la noche, unas 8 horas.",
+        "Cuela y aprieta las flores con una cuchara. Guárdalas: alcanzan para media receta de quesadillas.",
+        "Licúa la piña con 2 tazas de la jamaica. Cuela y regresa todo a la jarra.",
+        "Sirve con hielo. Dura 3 días en el refrigerador."
+      ],
+      "truco": "¿Salió poco dulce la piña? Agrega 2 cucharadas de azúcar a la jarra entera: es 1 cucharadita por vaso, contra las 6 de la calle.",
+      "cuidado": "Cada vaso lleva más del doble de flor que la taza de la receta 1: si es a diario, con uno basta. Y remójala siempre en el refrigerador, no sobre la mesa ni al sol: en agua tibia crecen las bacterias.",
+      "foto": "Real food photography, close-up of a glass pitcher and one tall glass of bright magenta red iced hibiscus pineapple drink, golden pineapple chunks and ice cubes inside, light condensation, bright summer side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "pollo-salsa-jamaica",
+      "nombre": "Pollo en salsa de jamaica y naranja",
+      "gancho": "Una salsa agridulce, brillante y roja como el vino, que no lleva vino ni colorante.",
+      "momento": "Almuerzo",
+      "minutos": 45,
+      "porciones": "4 personas",
+      "ingredientes": [
+        "700 g de muslos (contramuslos) de pollo sin hueso",
+        "⅓ de taza (13 g) de flor de Jamaica seca",
+        "1½ tazas (375 ml) de agua",
+        "Jugo de 1 naranja (90 ml)",
+        "1 cebolla en tiras",
+        "2 dientes de ajo picados",
+        "1½ cucharadas de panela (piloncillo) rallada, o de azúcar",
+        "2 cucharaditas de fécula de maíz (maicena)",
+        "1 cucharada de aceite",
+        "½ cucharadita de sal y 1 pizca de pimienta"
+      ],
+      "pasos": [
+        "Hierve las flores en el agua, 5 minutos. Cuela y aprieta: te debe quedar 1 taza de líquido bien rojo.",
+        "Sazona el pollo con la sal y la pimienta. Dóralo en el aceite, 5 minutos por lado a fuego medio-alto. Sácalo.",
+        "En la misma sartén, cocina la cebolla y el ajo, 4 minutos.",
+        "Agrega el líquido de jamaica, el jugo de naranja y la panela. Hierve 5 minutos.",
+        "Regresa el pollo y cocina 8 minutos a fuego bajo, hasta que no quede rosado por dentro (74 °C).",
+        "Disuelve la fécula en 2 cucharadas de agua fría. Échala y revuelve 1 minuto, hasta que la salsa brille y se pegue al pollo."
+      ],
+      "truco": "La fécula va en el último minuto: con algo tan ácido, si hierve mucho, la salsa se vuelve a aguar. Y no tires las flores: picadas en la salsa quedan como pasas ácidas.",
+      "cuidado": "Cada plato lleva más flor que 2 tazas de la receta 1. Si tomas pastillas para la presión, ese día no le sumes jamaica para beber. En el embarazo, mejor otra salsa.",
+      "foto": "Real food photography, close-up of juicy browned boneless chicken thighs coated in a glossy dark ruby red hibiscus sauce with soft onion strips and chopped hibiscus flowers, an orange wedge on the side, warm side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "ensalada-mango-pepino-jamaica",
+      "nombre": "Ensalada de mango y pepino con aderezo de jamaica",
+      "gancho": "El aderezo queda rojo rubí y no lleva vinagre ni limón: lo ácido lo pone la flor.",
+      "momento": "Almuerzo ligero",
+      "minutos": 25,
+      "porciones": "4 porciones",
+      "ingredientes": [
+        "2 cucharadas (5 g) de flor de Jamaica seca",
+        "½ taza (125 ml) de agua",
+        "1 cucharadita de azúcar",
+        "¼ de cucharadita de sal",
+        "2 cucharadas (30 ml) de aceite de oliva",
+        "1 mango maduro pero firme, en cubos",
+        "2 pepinos en medias lunas",
+        "1 taza (130 g) de jícama en bastones, o 1 manzana verde",
+        "¼ de cebolla morada en tiras finas",
+        "3 cucharadas de maní (cacahuate) tostado, sin sal",
+        "1 puñado de cilantro picado"
+      ],
+      "pasos": [
+        "Hierve las flores en el agua, 5 minutos a fuego bajo. Cuela y aprieta: necesitas unas 4 cucharadas de líquido.",
+        "Disuelve ahí el azúcar y la sal. Deja entibiar 5 minutos, pásalo a un frasco con el aceite y agita con ganas.",
+        "Mezcla el mango, el pepino, la jícama y la cebolla en una fuente.",
+        "Baña con el aderezo y termina con el maní y el cilantro. Sirve enseguida."
+      ],
+      "truco": "Ponle el aderezo en la mesa, no antes. La jamaica pinta todo de rosa y la sal le saca el agua al pepino.",
+      "cuidado": "¿Alergia al maní? Cámbialo por pepitas (semillas) de calabaza tostadas.",
+      "foto": "Real food photography, close-up of a colorful salad of golden mango cubes, crisp cucumber half moons, white jicama sticks and purple onion, drizzled with glossy ruby red hibiscus dressing, crushed peanuts and cilantro on top, fresh side light, dark green background, no text, no people"
+    },
+    {
+      "id": "peras-jamaica-sin-vino",
+      "nombre": "Peras al vino… sin vino: el rojo es de jamaica",
+      "gancho": "Rojas por fuera, blancas por dentro, y en la mesa todos preguntan qué vino usaste.",
+      "momento": "Postre",
+      "minutos": 50,
+      "porciones": "4 porciones",
+      "ingredientes": [
+        "4 peras firmes, peladas, con su tallo",
+        "½ taza (20 g) de flor de Jamaica seca",
+        "5 tazas (1,25 litros) de agua",
+        "⅓ de taza (65 g) de azúcar",
+        "1 rama de canela",
+        "3 clavos de olor",
+        "1 tira de cáscara de naranja, bien lavada",
+        "2 cucharaditas de fécula de maíz (maicena)"
+      ],
+      "pasos": [
+        "Hierve las flores en el agua, 5 minutos. Cuela y regresa el líquido a la olla.",
+        "Agrega el azúcar, la canela, los clavos y la cáscara de naranja. Revuelve hasta que el azúcar se disuelva.",
+        "Acuesta las peras en el líquido. Tapa y cocina 25 minutos a fuego bajo; dales la vuelta a la mitad del tiempo.",
+        "Saca las peras. Pon a hervir 1 taza del líquido en una olla pequeña.",
+        "Disuelve la fécula en 1 cucharada de agua fría, échala y revuelve 1 minuto, hasta que brille. Baña las peras, tibias o frías."
+      ],
+      "truco": "Hazlas la noche anterior y déjalas en su líquido, en el refrigerador: amanecen mucho más rojas. ¿Sobró líquido? Mézclalo con la misma cantidad de agua y hielo: es jamaica con especias.",
+      "cuidado": "Cada porción lleva de 1 a 2 cucharaditas de azúcar añadida. Si tienes diabetes, cuéntalas junto con la fruta.",
+      "foto": "Real food photography, close-up of one whole poached pear stained deep ruby red with its stem, standing in a shallow bowl of glossy hibiscus sauce, one pear cut in half showing the red edge and pale center, cinnamon stick and cloves beside it, moody side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "concentrado-saril-jengibre",
+      "nombre": "Concentrado de saril con jengibre: 8 vasos en un frasco",
+      "gancho": "Como el saril de Panamá: agua, hielo y listo. Con la cuarta parte del azúcar que trae la de la calle.",
+      "momento": "Para guardar",
+      "minutos": 35,
+      "porciones": "2 tazas (rinden 8 vasos)",
+      "ingredientes": [
+        "¾ de taza (30 g) de flor de Jamaica seca (saril)",
+        "3 tazas (750 ml) de agua",
+        "1 trozo de jengibre (kion) de 5 cm (25 g), en rodajas",
+        "2 clavos de olor",
+        "1 tira de cáscara de naranja, bien lavada",
+        "¼ de taza (50 g) de azúcar o de panela (piloncillo)"
+      ],
+      "pasos": [
+        "Hierve el agua con el jengibre, los clavos y la cáscara de naranja, 10 minutos.",
+        "Agrega las flores y cocina 5 minutos a fuego bajo. Apaga, tapa y espera 10 minutos.",
+        "Cuela y aprieta bien las flores. Disuelve el azúcar mientras está caliente.",
+        "Deja enfriar y guarda en un frasco de vidrio limpio. Dura 5 días en el refrigerador.",
+        "Para cada vaso, mezcla ¼ de taza (60 ml) de concentrado con ¾ de taza (190 ml) de agua, sola o con gas, y hielo."
+      ],
+      "truco": "Congela la mitad en un molde para hielo (cubetera). Dos cubos en un vaso con agua son una jamaica al momento, y aguantan 3 meses.",
+      "cuidado": "Con 1 vaso al día alcanza: ya suma unos 3 g de jengibre. Si tomas anticoagulantes o medicinas para la presión o la diabetes, pregunta antes.",
+      "foto": "Real food photography, close-up of a small glass bottle of very dark ruby hibiscus ginger concentrate next to a tall glass of sparkling red drink with ice and a strip of orange peel, fresh ginger slices and dried hibiscus flowers beside them, bright side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "mermelada-jamaica-manzana",
+      "nombre": "Mermelada de jamaica y manzana para el pan",
+      "gancho": "Otra vida para las flores del agua: queda agridulce, como de frutos rojos.",
+      "momento": "Desayuno",
+      "minutos": 35,
+      "porciones": "1 frasco (unas 25 cucharadas)",
+      "ingredientes": [
+        "1 taza de flores de Jamaica ya hervidas y escurridas",
+        "2 manzanas (300 g), ralladas con cáscara",
+        "1 taza (250 ml) de agua de jamaica sin azúcar, o de agua sola",
+        "⅓ de taza (65 g) de azúcar",
+        "½ cucharadita de canela en polvo"
+      ],
+      "pasos": [
+        "Pica las flores muy finas, o dales tres golpes de licuadora con el agua.",
+        "Ponlas en una olla con la manzana, el agua, el azúcar y la canela.",
+        "Cocina 25 minutos a fuego medio-bajo, moviendo cada tanto, hasta que al pasar la cuchara se vea el fondo.",
+        "Pásala a un frasco limpio, deja que se enfríe y refrigera. Dura 1 semana."
+      ],
+      "truco": "No le quites la cáscara a la manzana: ahí está casi toda la pectina, que es la que espesa. Por eso no hace falta una taza de azúcar.",
+      "cuidado": "Tiene menos de 1 cucharadita de azúcar por cucharada. Con tan poca, no aguanta fuera del refrigerador.",
+      "foto": "Real food photography, close-up of a small open glass jar of chunky glossy dark crimson hibiscus apple jam, a spoon lifting some onto a slice of toasted rustic bread, half a red apple beside it, soft morning side light, dark green background, no text, no people"
+    }
+  ],
+  "cantidad": {
+    "titulo": "¿Cuántas tazas al día?",
+    "texto": "Hasta 3 tazas (720 ml) de la receta 1 al día, y no más de 6 semanas seguidas: es lo que se ha usado sin problemas, según MedlinePlus. Los vasos de las recetas 3 y 7 llevan más del doble de flor: si es a diario, con uno basta. ¿La quieres por la presión? Háblalo con tu médico y mídete. ¿Solo te gusta como bebida? Alterna: unos días jamaica, otros días agua con fruta.",
+    "filas": [
+      ["Flor seca por taza", "½ cucharada rasa (1¼ g)"],
+      ["En todo el día", "Hasta 3 tazas (720 ml) de la receta 1"],
+      ["Azúcar por vaso", "De 0 a 1 cucharadita"],
+      ["En platos y salsas", "La porción de la receta"],
+      ["Cápsulas y extractos", "Solo si tu médico lo aprueba"]
+    ]
+  },
+  "evita": [
+    "Si tomas pastillas para la presión, o la tienes baja: habla antes con tu médico. La jamaica puede bajártela de más; el aviso es un mareo al levantarte. Con losartán, además, podría subir el nivel de la medicina en tu cuerpo.",
+    "Si estás embarazada o amamantas: evítala. En menores de 12 años tampoco hay datos suficientes para darla a diario.",
+    "Si usas insulina o pastillas para la diabetes: la jamaica podría bajar un poco más el azúcar. Mídete más seguido y avisa a tu médico.",
+    "Si tomas cloroquina, no la combines. Pregunta antes si usas simvastatina o diclofenaco, porque puede cambiar cómo actúan, o si tienes una enfermedad de los riñones o del hígado.",
+    "Si te van a operar: déjala por lo menos 2 semanas antes.",
+    "Esta guía no reemplaza a tu médico. No dejes ni bajes la pastilla de la presión porque «ya tomas jamaica»: eso lo decide quien te la recetó."
+  ],
+  "errores": [
+    "Endulzarla de memoria: 1 taza de azúcar en una jarra de 2 litros son 6 cucharaditas por vaso, igual que la de la calle. Empieza con 2 cucharadas para toda la jarra y prueba.",
+    "Hervirla en una olla de aluminio o de hierro sin recubrimiento: por lo ácida, toma sabor a metal y el rojo se apaga. Usa acero inoxidable, esmalte o vidrio.",
+    "Tomarla a sorbitos toda la tarde: ese ácido desgasta el esmalte de los dientes. Mejor de una vez, con la comida, y un trago de agua al final.",
+    "Tomarla por la presión y no medirte: sin tensiómetro (baumanómetro) no sabes si te sirve. Anota tu presión antes de empezar y luego cada semana, a la misma hora.",
+    "Usar el hibisco del jardín: es otra planta, y la de vivero puede traer pesticidas. Para beber, compra flor de Jamaica seca (Hibiscus sabdariffa), de la que se vende como alimento."
+  ],
+  "mito": {
+    "mito": "Un vaso de jamaica te baja la presión cuando se te dispara.",
+    "verdad": "No es un remedio de urgencia: en el estudio, el cambio se vio a las 6 semanas. Si marcas 180/120 o más y tienes dolor de pecho, falta de aire, visión borrosa o dificultad para hablar, llama a emergencias. Si no tienes síntomas, descansa unos minutos y mide otra vez; si sigue igual, busca atención médica."
+  },
+  "fuentes": [
+    { "nombre": "MedlinePlus (NIH) – Hibisco: seguridad, dosis y medicinas con las que choca", "url": "https://medlineplus.gov/spanish/druginfo/natural/211.html" },
+    { "nombre": "PubMed – 3 tazas de té de jamaica al día por 6 semanas (Journal of Nutrition, 2010, en inglés)", "url": "https://pubmed.ncbi.nlm.nih.gov/20018807/" },
+    { "nombre": "Cochrane – Rosa de Jamaica para reducir la presión arterial en adultos (2021)", "url": "https://www.cochrane.org/es/evidence/CD007894_red-tea-roselle-lowering-blood-pressure-adults" },
+    { "nombre": "Revista Científica Cuadernos de Investigación – Azúcar en 28 aguas frescas de Navojoa, México (2024)", "url": "https://publicaciones.unach.cl/index.php/rcci/es/article/view/e25" },
+    { "nombre": "PubMed – Jamaica en agua fría o caliente: qué saca cada una (Journal of Food Science, 2011, en inglés)", "url": "https://pubmed.ncbi.nlm.nih.gov/21535810/" },
+    { "nombre": "Cleveland Clinic – Crisis de presión alta: cuándo llamar a emergencias (en inglés)", "url": "https://my.clevelandclinic.org/health/diseases/24470-hypertensive-crisis" }
+  ],
+  "relacionadas": ["corazon", "rinones", "agua"]
+}

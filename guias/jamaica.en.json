@@ -1,0 +1,285 @@
+{
+  "id": "jamaica",
+  "slug": "hibiscus",
+  "chip": "Hibiscus tea",
+  "emoji": "🌺",
+  "titulo": "Does Hibiscus Tea Lower Blood Pressure? What 3 Cups a Day Did. 8 Recipes",
+  "entrada": "In one study, 3 cups a day for 6 weeks lowered blood pressure by about 7 points. It doesn't replace your pills, and it clashes with some. Here's the amount, plus 8 recipes, even quesadillas.",
+  "descripcion": "How far 3 cups of hibiscus tea a day lowered blood pressure, which medicines it clashes with, how much sugar to watch for, and 8 recipes, flowers included.",
+  "portada": ["BLOOD PRESSURE TEA?", "HIBISCUS: 8 RECIPES"],
+  "respuestas": [
+    {
+      "p": "Does hibiscus tea lower blood pressure?",
+      "r": "Maybe a little, and only with weeks of steady use. In a study of 65 adults with slightly high blood pressure who took no pills for it, 3 cups a day for 6 weeks lowered the top number by about 7 points; a look-alike drink, by 1. A Cochrane review says more proof is needed. It doesn't replace your medicine."
+    },
+    {
+      "p": "Can I drink it if I take blood pressure medicine?",
+      "r": "An occasional glass isn't usually a problem; ask before you make it a daily habit. Together with your pill, it could bring your pressure down too far, and it may raise the level of losartan in your body. Check your numbers more often, report any dizziness and don't change your dose on your own."
+    },
+    {
+      "p": "Is it better hot or cold?",
+      "r": "Whichever you like. In a lab test, 4 hours in room-temperature water pulled out as much color as 16 minutes in water at 194°F (90°C). Hot is ready in minutes and draws out a bit more of the antioxidants. Cold keeps its red color better, but it takes patience."
+    },
+    {
+      "p": "How much sugar is in the agua de Jamaica you buy?",
+      "r": "More than you'd guess. In Navojoa, Mexico, researchers tested 4 hibiscus drinks that taco stands and ice pop shops made from concentrate. The average: about 6 teaspoons of sugar in an 8-ounce glass, what the WHO advises as the ideal cap for a whole day. A 16-ounce cup has twice that."
+    },
+    {
+      "p": "Is it safe during pregnancy?",
+      "r": "Better not. MedlinePlus says it's possibly unsafe during pregnancy and breastfeeding, and recommends avoiding it. Switch to water with lemon, cucumber or whatever fruit you have. If you've been drinking it regularly, mention it at your next appointment."
+    },
+    {
+      "p": "What can I do with the leftover flowers?",
+      "r": "Eat them. After boiling, they still hold a good amount of fiber and, once sautéed with onion, they get a texture like shredded beef: use them in quesadillas, tacos or jam. You'll find two recipes below. Drained and covered, they keep for 3 days in the fridge."
+    }
+  ],
+  "recetas": [
+    {
+      "id": "taza-jamaica-canela",
+      "nombre": "Hot Hibiscus Tea with Cinnamon, Measured Like the Study",
+      "gancho": "A tablespoon and a half of flowers for 3 cups. It's less than you'd think, and it barely needs sugar.",
+      "momento": "With meals",
+      "minutos": 15,
+      "porciones": "3 cups (8 oz / 240 ml each)",
+      "ingredientes": [
+        "1½ tablespoons (4 g) dried hibiscus flowers (flor de Jamaica, roselle, sorrel)",
+        "3¼ cups (780 ml) water",
+        "1 cinnamon stick",
+        "1 strip of orange peel, well washed",
+        "1 teaspoon sugar per cup, only if you need it"
+      ],
+      "pasos": [
+        "Rinse the flowers in a strainer under a quick splash of cold water, because they often carry some grit.",
+        "Boil the water with the cinnamon and orange peel for 5 minutes.",
+        "Turn off the heat, add the flowers, cover and wait 6 minutes.",
+        "Strain and pour yourself a cup. Keep the other two in a thermos for the rest of the day's meals."
+      ],
+      "truco": "Measure the flowers with a spoon, not by the handful. Too strong, and it turns so tart that it begs for sugar. At this strength, the cinnamon and orange are enough.",
+      "cuidado": "If you take blood pressure pills, ask before you make it daily. Not for pregnancy. It's acidic: with reflux, drink it with food, and rinse your mouth when you finish, to protect your tooth enamel."
+    },
+    {
+      "id": "quesadillas-flor-jamaica",
+      "nombre": "Quesadillas with the Flowers You Were About to Toss",
+      "gancho": "Flowers from the tea, browned with onion and chipotle, eat like shredded beef.",
+      "momento": "Dinner",
+      "minutos": 30,
+      "porciones": "8 quesadillas (4 people)",
+      "ingredientes": [
+        "1 cup boiled, drained hibiscus flowers (from about 1 cup dried, 40 g)",
+        "1 large onion, thinly sliced",
+        "1 garlic clove, minced",
+        "1 chipotle in adobo, chopped, or ½ teaspoon smoked paprika",
+        "2 tablespoons oil",
+        "7 oz (200 g) melting cheese (Oaxaca or mozzarella)",
+        "8 corn tortillas, or 4 pita breads",
+        "1 avocado, sliced"
+      ],
+      "pasos": [
+        "Squeeze the flowers dry with your hand and chop them. If they only steeped and never boiled, simmer them for 10 minutes first to soften them.",
+        "Cook the onion in the oil for 8 minutes over medium heat, until brown at the edges. Add the garlic and stir for 1 minute.",
+        "Add the flowers and chipotle. Cook 5 minutes more, stirring, until no liquid is left.",
+        "Warm the tortillas. Put cheese and filling on one half of each, and fold them over.",
+        "Toast them for 2 minutes per side, until the cheese melts. Serve with the avocado."
+      ],
+      "truco": "Taste a flower before you chop them. Still very tart? Boil them for 5 minutes in fresh water. The well-browned onion and the avocado take care of the rest.",
+      "cuidado": "The cheese and the canned chipotle already bring salt: if you have high blood pressure, don't add more."
+    },
+    {
+      "id": "jamaica-fria-pina",
+      "nombre": "Cold-Brew Hibiscus with Pineapple, No Boiling Needed",
+      "gancho": "Leave it in the fridge at night. In the morning, blended pineapple makes it sweet.",
+      "momento": "Hot afternoon",
+      "minutos": 15,
+      "porciones": "6 glasses (plus 8 h in the fridge)",
+      "ingredientes": [
+        "½ cup (20 g) dried hibiscus flowers",
+        "6 cups (1.5 liters) cold drinking water",
+        "1 cinnamon stick",
+        "2 cups (300 g) very ripe pineapple chunks",
+        "Ice, to taste"
+      ],
+      "pasos": [
+        "Rinse the flowers quickly in a strainer with cold water.",
+        "Put them in a pitcher with the water and cinnamon. Cover and leave in the fridge overnight, about 8 hours.",
+        "Strain, pressing the flowers with a spoon. Save them: they're enough for half a batch of the quesadillas.",
+        "Blend the pineapple with 2 cups of the hibiscus water. Strain it back into the pitcher.",
+        "Serve over ice. It keeps for 3 days in the fridge."
+      ],
+      "truco": "Pineapple not that sweet? Add 2 tablespoons of sugar to the whole pitcher: that's 1 teaspoon per glass, versus 6 in the taco-stand kind.",
+      "cuidado": "Each glass has more than twice the flowers of a cup of recipe 1: if you drink it daily, one is enough. And always steep it in the fridge, not on the counter or in the sun: bacteria grow in lukewarm water."
+    },
+    {
+      "id": "pollo-salsa-jamaica",
+      "nombre": "Chicken in Hibiscus Orange Sauce",
+      "gancho": "A sweet-and-sour sauce, shiny and wine-red, with no wine and no food coloring.",
+      "momento": "Lunch",
+      "minutos": 45,
+      "porciones": "4 people",
+      "ingredientes": [
+        "1½ lb (700 g) boneless chicken thighs",
+        "⅓ cup (13 g) dried hibiscus flowers",
+        "1½ cups (375 ml) water",
+        "Juice of 1 orange (6 tablespoons / 90 ml)",
+        "1 onion, sliced",
+        "2 garlic cloves, minced",
+        "1½ tablespoons brown sugar",
+        "2 teaspoons cornstarch",
+        "1 tablespoon oil",
+        "½ teaspoon salt and 1 pinch of pepper"
+      ],
+      "pasos": [
+        "Boil the flowers in the water for 5 minutes. Strain and press: you should have 1 cup of deep red liquid.",
+        "Season the chicken with the salt and pepper. Brown it in the oil for 5 minutes per side over medium-high heat. Take it out.",
+        "In the same skillet, cook the onion and garlic for 4 minutes.",
+        "Add the hibiscus liquid, orange juice and brown sugar. Boil for 5 minutes.",
+        "Return the chicken and cook for 8 minutes over low heat, until it's no longer pink inside (165°F / 74°C).",
+        "Dissolve the cornstarch in 2 tablespoons of cold water. Stir it in for 1 minute, until the sauce turns glossy and clings to the chicken."
+      ],
+      "truco": "The cornstarch goes in at the last minute: with something this acidic, long boiling thins the sauce again. And keep the flowers: chopped into the sauce, they're like tart raisins.",
+      "cuidado": "Each plate has more flowers than 2 cups of recipe 1. If you take blood pressure pills, skip hibiscus drinks that day. If you're pregnant, choose another sauce."
+    },
+    {
+      "id": "ensalada-mango-pepino-jamaica",
+      "nombre": "Mango Cucumber Salad with Hibiscus Dressing",
+      "gancho": "The dressing comes out ruby red with no vinegar or lemon: the flower brings the tang.",
+      "momento": "Light lunch",
+      "minutos": 25,
+      "porciones": "4 servings",
+      "ingredientes": [
+        "2 tablespoons (5 g) dried hibiscus flowers",
+        "½ cup (125 ml) water",
+        "1 teaspoon sugar",
+        "¼ teaspoon salt",
+        "2 tablespoons (30 ml) olive oil",
+        "1 mango, ripe but firm, cubed",
+        "2 cucumbers, in half-moons",
+        "1 cup (130 g) jicama sticks, or 1 green apple",
+        "¼ red onion, thinly sliced",
+        "3 tablespoons unsalted roasted peanuts",
+        "1 handful of chopped cilantro"
+      ],
+      "pasos": [
+        "Simmer the flowers in the water for 5 minutes over low heat. Strain and press: you need about 4 tablespoons of liquid.",
+        "Dissolve the sugar and salt in it. Let it cool for 5 minutes, pour it into a jar with the oil and shake hard.",
+        "Toss the mango, cucumber, jicama and onion in a serving bowl.",
+        "Pour on the dressing and top with the peanuts and cilantro. Serve right away."
+      ],
+      "truco": "Dress it at the table, not before. Hibiscus turns everything pink, and the salt pulls water out of the cucumber.",
+      "cuidado": "Allergic to peanuts? Use toasted pumpkin seeds instead."
+    },
+    {
+      "id": "peras-jamaica-sin-vino",
+      "nombre": "Wine-Red Poached Pears, No Wine: It's Hibiscus",
+      "gancho": "Red outside, white inside, and everyone at the table will ask which wine you used.",
+      "momento": "Dessert",
+      "minutos": 50,
+      "porciones": "4 servings",
+      "ingredientes": [
+        "4 firm pears, peeled, stems on",
+        "½ cup (20 g) dried hibiscus flowers",
+        "5 cups (1.25 liters) water",
+        "⅓ cup (65 g) sugar",
+        "1 cinnamon stick",
+        "3 whole cloves",
+        "1 strip of orange peel, well washed",
+        "2 teaspoons cornstarch"
+      ],
+      "pasos": [
+        "Boil the flowers in the water for 5 minutes. Strain and return the liquid to the pot.",
+        "Add the sugar, cinnamon, cloves and orange peel. Stir until the sugar dissolves.",
+        "Lay the pears in the liquid. Cover and cook for 25 minutes over low heat, turning them halfway through.",
+        "Take the pears out. Bring 1 cup of the liquid to a boil in a small pot.",
+        "Dissolve the cornstarch in 1 tablespoon of cold water and stir it in for 1 minute, until glossy. Spoon it over the pears, warm or cold."
+      ],
+      "truco": "Make them the night before and leave them in their liquid in the fridge: they wake up much redder. Liquid left over? Mix it with the same amount of water and ice for a spiced hibiscus drink.",
+      "cuidado": "Each serving has 1 to 2 teaspoons of added sugar. If you have diabetes, count it along with the fruit."
+    },
+    {
+      "id": "concentrado-saril-jengibre",
+      "nombre": "Ginger Hibiscus Concentrate: 8 Glasses in One Jar",
+      "gancho": "Like the saril they drink in Panama: just add water and ice. A quarter of the taco-stand sugar.",
+      "momento": "Make ahead",
+      "minutos": 35,
+      "porciones": "2 cups (makes 8 glasses)",
+      "ingredientes": [
+        "¾ cup (30 g) dried hibiscus flowers (sorrel, saril)",
+        "3 cups (750 ml) water",
+        "1 piece of fresh ginger, 2 inches (25 g), sliced",
+        "2 whole cloves",
+        "1 strip of orange peel, well washed",
+        "¼ cup (50 g) sugar, white or brown"
+      ],
+      "pasos": [
+        "Boil the water with the ginger, cloves and orange peel for 10 minutes.",
+        "Add the flowers and simmer for 5 minutes on low. Turn off the heat, cover and wait 10 minutes.",
+        "Strain, pressing the flowers hard. Stir in the sugar while it's hot, until it dissolves.",
+        "Let it cool and store it in a clean glass jar. It keeps for 5 days in the fridge.",
+        "For each glass, mix ¼ cup (60 ml) of concentrate with ¾ cup (190 ml) of still or sparkling water, plus ice."
+      ],
+      "truco": "Freeze half of it in an ice cube tray. Two cubes in a glass of water make an instant hibiscus drink, and they keep for 3 months.",
+      "cuidado": "One glass a day is plenty: it already counts as about 3 g of ginger. If you take blood thinners or medicine for blood pressure or diabetes, ask first."
+    },
+    {
+      "id": "mermelada-jamaica-manzana",
+      "nombre": "Hibiscus Apple Jam for Your Toast",
+      "gancho": "A second life for the tea flowers: sweet and tart, like a berry jam.",
+      "momento": "Breakfast",
+      "minutos": 35,
+      "porciones": "1 jar (about 25 tablespoons)",
+      "ingredientes": [
+        "1 cup boiled, drained hibiscus flowers",
+        "2 apples (300 g), grated with the skin on",
+        "1 cup (250 ml) unsweetened hibiscus tea, or plain water",
+        "⅓ cup (65 g) sugar",
+        "½ teaspoon ground cinnamon"
+      ],
+      "pasos": [
+        "Chop the flowers very fine, or pulse them three times in the blender with the tea.",
+        "Put them in a pot with the apples, tea, sugar and cinnamon.",
+        "Cook for 25 minutes over medium-low heat, stirring now and then, until your spoon leaves a clear trail on the bottom.",
+        "Spoon it into a clean jar, let it cool and refrigerate. It keeps for 1 week."
+      ],
+      "truco": "Leave the skin on the apples: that's where most of the pectin is, and pectin does the thickening. It's why you don't need a full cup of sugar.",
+      "cuidado": "It has less than 1 teaspoon of sugar per tablespoon. With so little, it won't keep outside the fridge."
+    }
+  ],
+  "cantidad": {
+    "titulo": "How Many Cups a Day?",
+    "texto": "Up to 3 cups (720 ml) of recipe 1 a day, for no more than 6 weeks in a row: that's what has been used safely, according to MedlinePlus. A glass of recipe 3 or 7 has more than twice the flowers: if you drink it daily, one is enough. Want it for your blood pressure? Talk to your doctor and track your numbers. Just like the taste? Alternate: hibiscus some days, fruit water on others.",
+    "filas": [
+      ["Dried flowers per cup", "½ level tablespoon (1¼ g)"],
+      ["In a whole day", "Up to 3 cups (720 ml) of recipe 1"],
+      ["Sugar per glass", "0 to 1 teaspoon"],
+      ["In dishes and sauces", "One serving of the recipe"],
+      ["Capsules and extracts", "Only if your doctor approves"]
+    ]
+  },
+  "evita": [
+    "If you take blood pressure pills, or yours runs low: talk to your doctor first. Hibiscus can bring it down too far; the warning sign is feeling dizzy when you stand up. With losartan, it may also raise the level of the medicine in your body.",
+    "If you're pregnant or breastfeeding: avoid it. For children under 12, there isn't enough data to give it daily either.",
+    "If you use insulin or diabetes pills: hibiscus might lower your blood sugar a little more. Check it more often and tell your doctor.",
+    "If you take chloroquine, don't combine them. Ask first if you use simvastatin or diclofenac, because it can change how they work, or if you have kidney or liver disease.",
+    "If you have surgery coming up: stop at least 2 weeks before.",
+    "This guide doesn't replace your doctor. Don't stop or cut back your blood pressure pill because you \"already drink hibiscus\": that's up to whoever prescribed it."
+  ],
+  "errores": [
+    "Sweetening it on autopilot: 1 cup of sugar in a 2-quart pitcher is 6 teaspoons per glass, the same as the taco-stand kind. Start with 2 tablespoons for the whole pitcher, then taste.",
+    "Boiling it in bare aluminum or cast iron: it's acidic, so it picks up a metallic taste and the red goes dull. Use stainless steel, enamel or glass.",
+    "Sipping it all afternoon: that acid wears down tooth enamel. Better to drink it in one go, with a meal, and finish with a sip of water.",
+    "Drinking it for your blood pressure and never checking: without a home monitor you can't tell if it helps. Write down your reading before you start, then once a week at the same time of day.",
+    "Using the hibiscus from your yard: it's a different plant, and the nursery kind may carry pesticides. For drinking, buy dried hibiscus (Hibiscus sabdariffa) sold as food."
+  ],
+  "mito": {
+    "mito": "A glass of hibiscus tea brings your blood pressure down when it spikes.",
+    "verdad": "It's no emergency remedy: in the study, the change showed up at 6 weeks. If your reading is 180/120 or higher and you have chest pain, shortness of breath, blurry vision or trouble speaking, call 911. If you have no symptoms, rest a few minutes and check again; if it's still that high, get medical care."
+  },
+  "fuentes": [
+    { "nombre": "MedlinePlus (NIH) – Hibiscus: safety, dose and medicines it interacts with", "url": "https://medlineplus.gov/druginfo/natural/211.html" },
+    { "nombre": "PubMed – 3 cups of hibiscus tea a day for 6 weeks (Journal of Nutrition, 2010)", "url": "https://pubmed.ncbi.nlm.nih.gov/20018807/" },
+    { "nombre": "Cochrane – Roselle for lowering blood pressure in adults (2021)", "url": "https://www.cochrane.org/evidence/CD007894_red-tea-roselle-lowering-blood-pressure-adults" },
+    { "nombre": "Revista Científica Cuadernos de Investigación – Sugar in 28 aguas frescas from Navojoa, Mexico (2024, in Spanish)", "url": "https://publicaciones.unach.cl/index.php/rcci/es/article/view/e25" },
+    { "nombre": "PubMed – Hibiscus in cold or hot water: what each one draws out (Journal of Food Science, 2011)", "url": "https://pubmed.ncbi.nlm.nih.gov/21535810/" },
+    { "nombre": "Cleveland Clinic – Hypertensive crisis: when to call 911", "url": "https://my.clevelandclinic.org/health/diseases/24470-hypertensive-crisis" }
+  ],
+  "relacionadas": ["corazon", "rinones", "agua"]
+}

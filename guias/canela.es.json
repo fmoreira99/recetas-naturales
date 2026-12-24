@@ -1,0 +1,317 @@
+{
+  "id": "canela",
+  "slug": "canela",
+  "chip": "Canela",
+  "emoji": "🟤",
+  "titulo": "¿Hierves la canela? Mira antes si es Ceilán o cassia. La dosis y 9 recetas",
+  "entrada": "Casi nadie mira la rama, y ahí está la respuesta: con una no hay que hacer cuentas, la otra tiene un tope al día. Reconócela en 5 segundos y haz manzanas asadas, rollos en sartén o chuletas.",
+  "descripcion": "Cómo distinguir la canela de Ceilán de la cassia, cuánta al día según tu peso, si baja el azúcar o daña el hígado, y 9 recetas dulces y saladas.",
+  "portada": ["¿CUÁL ES TU CANELA?", "9 RECETAS"],
+  "fotoPortada": "Real appetizing food photography, two cinnamon sticks side by side with their cut ends facing the camera: on the left a pale tan Ceylon quill made of many paper-thin rolled layers like a cut cigar, on the right a dark reddish-brown cassia stick made of one single thick curled layer of bark, a small mound of ground cinnamon between them, warm side light, dark navy blue background, shallow depth of field, clean empty space above, crisp natural colors, no text, no labels, no people, no hands",
+  "respuestas": [
+    {
+      "p": "¿Cómo distingo la de Ceilán de la cassia?",
+      "r": "Por la punta de la rama: muchas capas finas, Ceilán; una sola capa gruesa y dura, cassia (o casia). La de Ceilán parece un puro (habano) cortado, es clara y se quiebra con los dedos. En polvo es casi imposible saberlo: busca «Ceilán», «Sri Lanka» o «verum» en la etiqueta. Si no dice nada, cuenta con que es cassia."
+    },
+    {
+      "p": "¿Cuánta canela es demasiada?",
+      "r": "Si es cassia, más de ¾ de cucharadita rasa (2 g) todos los días, para una persona de 60 kilos. Ahí se llega al límite europeo de cumarina, una sustancia natural que en exceso puede dañar el hígado. Pasarte un día no es problema: cuenta la costumbre. La de Ceilán casi no tiene cumarina."
+    },
+    {
+      "p": "¿Es mejor hervir la rama o dejarla reposar?",
+      "r": "La de Ceilán, como quieras. La cassia, en reposo: 15 minutos en agua recién hervida y con tapa. En un estudio, una rama de cassia hervida 10 minutos soltó hasta 10 mg de cumarina, y el límite diario para 60 kilos es de 6 mg. Sin hervir, soltó unos 4 mg como mucho. No pases de 1 rama al día."
+    },
+    {
+      "p": "¿Baja el azúcar en la sangre?",
+      "r": "Quizá un poco, y no está claro. Una revisión de 24 estudios en personas con diabetes tipo 2 vio bajar la glucosa en ayunas, pero los Institutos de Salud de EE. UU. dicen que aún no se sabe si ayuda. No reemplaza tus pastillas ni tu insulina. Avisa a tu médico antes de tomarla todos los días."
+    },
+    {
+      "p": "¿Daña el hígado?",
+      "r": "La que va en la comida no suele ser problema. El riesgo es mucha cassia, a diario y por mucho tiempo, sobre todo si tu hígado ya está enfermo. En 2025 se publicó un caso probable: una mujer de 34 años tomaba agua de canela hervida para adelgazar, al final dos veces al día. La dejó y su hígado se recuperó."
+    },
+    {
+      "p": "¿Se puede tomar en el embarazo?",
+      "r": "La de la comida, sí: un postre o una taza suave de vez en cuando. Lo que se desaconseja son las cantidades grandes: agua cargada todos los días, cápsulas o aceite esencial. Si das el pecho vale lo mismo, porque se sabe poco. Ante la duda, pregunta en tu control."
+    }
+  ],
+  "recetas": [
+    {
+      "id": "rollos-canela-sarten",
+      "nombre": "Rollos de canela en sartén, sin horno ni levadura",
+      "gancho": "Sin amasar media hora ni esperar a que suba la masa: del tazón a la mesa en 45 minutos.",
+      "momento": "Desayuno de domingo",
+      "minutos": 45,
+      "porciones": "10 rollos pequeños",
+      "ingredientes": [
+        "2 tazas (250 g) de harina de trigo, y un poco más para la mesa",
+        "1 cucharada (12 g) de polvo de hornear",
+        "¼ de cucharadita de sal",
+        "¾ de taza (185 g) de yogur natural espeso",
+        "3 cucharadas (42 g) de mantequilla (manteca, en Argentina) derretida",
+        "4 cucharadas (48 g) de azúcar morena o panela (piloncillo) rallada",
+        "2 cucharaditas rasas (5 g) de canela en polvo"
+      ],
+      "pasos": [
+        "Mezcla la harina, el polvo de hornear, la sal y 1 cucharada de azúcar. Agrega el yogur y 2 cucharadas de mantequilla. Junta la masa con la mano, sin amasar. Si se pega, más harina; si queda seca, leche.",
+        "Estírala sobre harina en un rectángulo de 30 × 20 cm. Úntale el resto de la mantequilla y cúbrela con el resto del azúcar y la canela.",
+        "Enróllala por el lado largo y corta 10 rodajas de 3 cm.",
+        "Forra con papel de hornear una sartén de 26 cm que tenga tapa. Recórtalo: si asoma por el borde, la llama lo puede quemar. Acomoda los rollos, separados un dedo.",
+        "Tapa y cocina 12 minutos a fuego mínimo. Voltéalos uno por uno y cocina 8 minutos más, con tapa.",
+        "Abre uno: el centro debe verse seco, no brillante. Si le falta, 3 minutos más. Sírvelos tibios, solos o con un hilo de yogur."
+      ],
+      "truco": "No te saltes el papel: el azúcar que se escapa se quema en la sartén y amarga todo. Sobre papel, se vuelve caramelo.",
+      "cuidado": "Cada rollo lleva ½ g de canela. Si es cassia, ese es el tope diario de un niño de 15 kilos: para los más pequeños, hazlos con Ceilán.",
+      "foto": "Real food photography, close-up of small golden cinnamon rolls cooked in a black skillet lined with parchment paper, visible dark cinnamon swirls, caramelized edges, a thin drizzle of white yogurt, one roll pulled open showing a soft fluffy center, warm morning side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "manzanas-asadas-canela",
+      "nombre": "Manzanas asadas con canela, sin azúcar añadida",
+      "gancho": "Huele a pastel recién hecho, pero es pura fruta: la manzana suelta su propio caramelo.",
+      "momento": "Postre",
+      "minutos": 50,
+      "porciones": "2 manzanas",
+      "ingredientes": [
+        "2 manzanas medianas y firmes (unos 180 g cada una)",
+        "1 cucharada de pasas",
+        "2 cucharadas de nueces picadas",
+        "½ cucharadita rasa de canela en polvo",
+        "¼ de taza (60 ml) de agua",
+        "Yogur natural, para servir, si te gusta"
+      ],
+      "pasos": [
+        "Calienta el horno a 180 °C (350 °F). Lava las manzanas y sácales el corazón por arriba, con un cuchillo pequeño y una cucharita, sin perforar la base.",
+        "Hazles un corte poco profundo en la cáscara, todo alrededor y a media altura: así no revientan.",
+        "Pon las pasas en el fondo del hueco. Mezcla las nueces con la canela y échalas encima: arriba, las pasas se queman.",
+        "Acomódalas en una fuente pequeña con el agua. Hornea de 30 a 35 minutos, hasta que el cuchillo entre sin esfuerzo.",
+        "Báñalas con el jugo de la fuente y espera 10 minutos, porque el relleno sale hirviendo. Sírvelas solas o con yogur."
+      ],
+      "truco": "¿Sin horno? En una olla pequeña, con medio vaso (120 ml) de agua, tapadas y a fuego bajo, 20 minutos. No se doran, pero quedan tiernas. A la mitad, mira que no se acabe el agua.",
+      "cuidado": "Cada manzana trae unos 30 g de carbohidratos con su relleno. Con diabetes, come media con yogur natural. ¿Alergia a las nueces? Usa semillas de calabaza (pepitas).",
+      "foto": "Real food photography, close-up of two whole baked apples in a small dark ceramic dish, glossy wrinkled red skins, hollow centers filled with raisins and chopped walnuts dusted with cinnamon, amber juice pooling in the dish, a cinnamon stick beside them, gentle steam, warm evening side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "canelazo-maracuya",
+      "nombre": "Canelazo sin alcohol con maracuyá",
+      "gancho": "El calentito de las fiestas de Quito, pero sin el trago: canela, panela y fruta ácida.",
+      "momento": "Noche de frío",
+      "minutos": 30,
+      "porciones": "5 tazas",
+      "ingredientes": [
+        "5 tazas (1,2 litros) de agua",
+        "2 ramas de canela de Ceilán, o 1 si es cassia",
+        "4 clavos de olor",
+        "4 cucharadas (50 g) de panela (piloncillo) rallada",
+        "1 tira de cáscara de naranja",
+        "½ taza (120 ml) de pulpa colada de maracuyá (parchita) o de naranjilla (lulo)"
+      ],
+      "pasos": [
+        "Hierve el agua con la canela, los clavos, la panela y la cáscara, 15 minutos a fuego bajo y con tapa.",
+        "Agrega la pulpa y cocina 3 minutos más, sin que hierva fuerte.",
+        "Prueba y ajusta: más pulpa si te gusta ácido, más agua si quedó cargado.",
+        "Cuela y sirve en tazas. Espera unos minutos antes del primer sorbo."
+      ],
+      "truco": "La fruta va al final. Si hierve los 15 minutos, pierde el perfume y solo queda lo ácido.",
+      "cuidado": "Con cassia, usa 1 rama y quédate en 1 o 2 tazas. Cada taza lleva unos 10 g de azúcar: si tienes diabetes, pon la mitad de la panela.",
+      "foto": "Real food photography, close-up of a rustic clay mug of steaming amber cinnamon and passion fruit punch, a cinnamon stick and a strip of orange peel on the rim, a halved passion fruit with bright yellow pulp and a few cloves beside it, cozy night side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "chuletas-cerdo-manzana-canela",
+      "nombre": "Chuletas de cerdo con manzana y canela",
+      "gancho": "La manzana se vuelve salsa, y la canela hace que todos pregunten qué lleva.",
+      "momento": "Almuerzo",
+      "minutos": 30,
+      "porciones": "4 personas",
+      "ingredientes": [
+        "4 chuletas de cerdo (puerco, chancho) de 1,5 cm de grosor, unos 600 g",
+        "2 manzanas rojas con cáscara, en gajos finos",
+        "1 cebolla en tiras",
+        "2 cucharadas de aceite",
+        "¾ de taza (180 ml) de agua",
+        "1 cucharada de mostaza",
+        "1 cucharada de vinagre",
+        "½ cucharadita de canela en polvo",
+        "1 cucharadita de sal y 1 pizca de pimienta"
+      ],
+      "pasos": [
+        "Seca las chuletas con papel. Hazles 2 cortes en el borde de grasa y sazónalas con la sal y la pimienta.",
+        "Dóralas en 1 cucharada de aceite, 3 minutos por lado a fuego medio-alto. Sácalas a un plato.",
+        "Baja a fuego medio. Cocina la cebolla y la manzana en el resto del aceite, 6 minutos, hasta que tomen color.",
+        "Agrega el agua, la mostaza, el vinagre y la canela. Raspa lo dorado del fondo con la cuchara: ahí está el sabor.",
+        "Devuelve las chuletas con su jugo, tapa y cocina 5 minutos a fuego bajo. Apaga y espera 3 minutos.",
+        "Sirve con arroz o puré de papa, y con toda la salsa encima."
+      ],
+      "truco": "Los 2 cortes no son capricho: sin ellos, la grasa se encoge, la chuleta se curva y solo se dora por las orillas.",
+      "cuidado": "Al cortar, el jugo debe salir claro. Si usas termómetro: 63 °C (145 °F) en el centro y 3 minutos de reposo.",
+      "foto": "Real food photography, close-up of golden seared pork chops in a black skillet with caramelized red apple wedges and soft onion in a glossy amber cinnamon pan sauce, a cinnamon stick on the edge, light steam, warm midday side light, dark green background, no text, no people"
+    },
+    {
+      "id": "quinua-leche-canela",
+      "nombre": "Quinua con leche, canela y plátano",
+      "gancho": "Como el arroz con leche, pero con más proteína y sin azúcar añadida: la endulza el plátano.",
+      "momento": "Desayuno",
+      "minutos": 35,
+      "porciones": "4 tazones",
+      "ingredientes": [
+        "1 taza (180 g) de quinua (quinoa)",
+        "2 tazas (480 ml) de agua",
+        "1 rama de canela",
+        "1 pizca de sal",
+        "2½ tazas (600 ml) de leche",
+        "1 plátano (banano) muy maduro, aplastado",
+        "1 pizca de canela en polvo, para servir"
+      ],
+      "pasos": [
+        "Lava la quinua en un colador, frotándola con los dedos, hasta que el agua salga sin espuma. Esa espuma es la que amarga.",
+        "Cocínala con el agua, la rama y la sal, 15 minutos a fuego bajo y con tapa. Está lista cuando se le ve una colita blanca.",
+        "Agrega la leche y cocina 8 minutos más, sin tapa y moviendo, hasta que espese.",
+        "Apaga, saca la rama y mezcla con el plátano.",
+        "Sirve tibia, con la pizca de canela. Al día siguiente, fría, queda como un pudín."
+      ],
+      "truco": "Cocina el doble de quinua solo con agua y canela. Dura 4 días en el refrigerador (nevera, heladera), y cada mañana la terminas con leche en 5 minutos.",
+      "cuidado": "Aquí la rama sí hierve, pero se reparte en 4 tazones: aun con cassia, un adulto queda por debajo del tope. Para niños pequeños, usa Ceilán.",
+      "foto": "Real food photography, close-up of a deep bowl of creamy quinoa cooked in milk, dusted with ground cinnamon, banana slices on top, a cinnamon stick on the side, gentle steam, soft early morning side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "leche-helada-canela-limon",
+      "nombre": "Leche helada de canela y limón",
+      "gancho": "Mitad congelada, mitad líquida: sale de la licuadora como nieve.",
+      "momento": "Tarde de calor",
+      "minutos": 25,
+      "porciones": "5 vasos (más 4 h de frío)",
+      "ingredientes": [
+        "4 tazas (1 litro) de leche entera",
+        "1 rama de canela",
+        "Cáscara de 1 limón, solo la parte de color",
+        "4 cucharadas (48 g) de azúcar",
+        "1 pizca de canela en polvo, para servir"
+      ],
+      "pasos": [
+        "Calienta la leche con la rama, la cáscara y el azúcar. Cuando empiece a subir, baja el fuego y cuenta 5 minutos.",
+        "Apaga, tapa y espera 10 minutos. Cuela.",
+        "Vierte la mitad en moldes de hielo (cubeteras) y congela 4 horas. La otra mitad, tapada, va al refrigerador.",
+        "Licúa los cubos con la leche fría, solo unos segundos, hasta que parezca nieve (granizado).",
+        "Sirve enseguida, con la pizca de canela."
+      ],
+      "truco": "Usa solo la cáscara, sin lo blanco, que amarga. Y nada de jugo: el limón corta la leche.",
+      "cuidado": "Cada vaso lleva unos 10 g de azúcar añadida. Si la cuidas, pon 2 cucharadas: queda menos cremosa, pero rica.",
+      "foto": "Real food photography, close-up of a tall glass of frosty white slushy cinnamon milk like fresh snow, a dusting of ground cinnamon on top, a cinnamon stick and a curl of lemon peel beside it, frost on the glass, bright summer side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "camote-horno-canela-chile",
+      "nombre": "Bastones de camote al horno con canela y chile",
+      "gancho": "Dulces, picantes y dorados. Una cucharada de maicena evita que salgan blandos.",
+      "momento": "Cena",
+      "minutos": 45,
+      "porciones": "4 porciones",
+      "ingredientes": [
+        "2 camotes (batatas, boniatos) medianos, unos 600 g",
+        "1 cucharada (8 g) de maicena (fécula de maíz)",
+        "2 cucharadas de aceite",
+        "½ cucharadita de canela en polvo",
+        "½ cucharadita de chile (ají) en polvo o de pimentón",
+        "½ cucharadita de sal",
+        "½ limón"
+      ],
+      "pasos": [
+        "Calienta el horno a 220 °C (425 °F). Lava los camotes y córtalos con su cáscara en bastones de 1 cm.",
+        "Sécalos muy bien con un trapo. Revuélvelos con la maicena y luego con el aceite, hasta que brillen.",
+        "Acomódalos en una bandeja grande con papel de hornear, sin que se toquen: amontonados se cuecen en su vapor.",
+        "Hornea 15 minutos, dales la vuelta y hornea 12 más, hasta que se doren en las puntas.",
+        "Recién salidos, échales la canela, el chile y la sal. Exprime el limón al servir."
+      ],
+      "truco": "Las especias van al final: media hora de horno fuerte quema la canela y la vuelve amarga. Y la sal, si va antes, los ablanda.",
+      "foto": "Real food photography, close-up of crispy golden orange baked sweet potato sticks with browned edges on parchment paper, dusted with cinnamon and red chili powder, a squeezed lime half beside them, warm evening side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "platanos-tentacion-canela",
+      "nombre": "Plátanos en tentación, con canela y naranja",
+      "gancho": "El plátano negro, ese que nadie quiere, es el mejor para esta salsa.",
+      "momento": "Merienda",
+      "minutos": 30,
+      "porciones": "4 porciones",
+      "ingredientes": [
+        "2 plátanos machos (de cocinar) muy maduros, con la cáscara casi negra",
+        "1 cucharada de mantequilla",
+        "Jugo de 2 naranjas (180 ml)",
+        "½ taza (120 ml) de agua",
+        "1 rama de canela",
+        "1 cucharada de panela (piloncillo) rallada, si hace falta",
+        "1 pizca de sal"
+      ],
+      "pasos": [
+        "Pela los plátanos y corta cada uno en 4 trozos.",
+        "Dóralos en la mantequilla, 3 minutos por lado a fuego medio.",
+        "Agrega el jugo, el agua, la rama y la sal. Tapa y cocina 10 minutos a fuego bajo.",
+        "Destapa, dales la vuelta y báñalos con la salsa 5 minutos más, hasta que espese y brille. Pruébala y decide si le hace falta panela.",
+        "Sírvelos tibios, con un trozo de queso fresco."
+      ],
+      "truco": "¿Siguen amarillos? Guárdalos en una bolsa de papel con una manzana. En pocos días se ponen negros y dulces.",
+      "cuidado": "El plátano maduro ya tiene bastante azúcar. Con diabetes, come 1 o 2 trozos, junto con la comida y no solos.",
+      "foto": "Real food photography, close-up of thick caramelized ripe plantain pieces in a glossy amber orange and cinnamon sauce in a skillet, a cinnamon stick in the sauce, a slice of fresh white cheese beside them, warm afternoon side light, dark green background, no text, no people"
+    },
+    {
+      "id": "crema-mani-canela",
+      "nombre": "Crema de maní con canela, en frasco",
+      "gancho": "Maní, canela y licuadora. Sin azúcar, y sabes exactamente lo que lleva.",
+      "momento": "Para guardar",
+      "minutos": 20,
+      "porciones": "1 frasco de 300 g",
+      "ingredientes": [
+        "2 tazas (300 g) de maní (cacahuate) tostado, sin cáscara ni sal",
+        "1 cucharadita de canela en polvo",
+        "¼ de cucharadita de sal",
+        "1 cucharada de aceite, solo si la licuadora se traba"
+      ],
+      "pasos": [
+        "Calienta el maní en una sartén, 5 minutos a fuego bajo. Tibio suelta su aceite mucho antes.",
+        "Tritúralo en la licuadora o el procesador, 1 minuto. Apaga y baja con una cuchara lo que quedó en las paredes.",
+        "Repite, con descansos para el motor: pasa de arena a bola y de bola a crema. Son unos 8 minutos en total.",
+        "Agrega la canela y la sal, y tritura 20 segundos más.",
+        "Guárdala en un frasco limpio y seco. Dura 1 mes en el refrigerador."
+      ],
+      "truco": "Ni una gota de agua: la crema se endurece y se hace pasta. Si quedó espesa, agrega aceite de a una cucharadita.",
+      "cuidado": "No es para alérgicos al maní. A los niños pequeños dásela untada en capa fina: una cucharada entera puede atragantarlos.",
+      "foto": "Real food photography, close-up of an open glass jar of glossy creamy homemade peanut butter with a cinnamon swirl, a knife spreading it on a slice of toast, scattered toasted peanuts and a cinnamon stick beside it, warm side light, dark navy background, no text, no people"
+    }
+  ],
+  "cantidad": {
+    "titulo": "¿Cuánta canela al día, según tu peso?",
+    "texto": "El límite europeo es de 0,1 mg de cumarina por kilo de peso al día. En cucharaditas rasas, sale esta tabla. Regla fácil con cassia: ½ cucharadita al día, sumando todo. Una porción de estas recetas queda por debajo del tope de un adulto. ¿La usas a diario? Compra Ceilán. En México, la rama suele ser de Sri Lanka, la antigua Ceilán; la molida importada viene más de Vietnam, y es cassia. En EE. UU., la común es cassia.",
+    "filas": [
+      ["Persona de 50 kg", "Cassia: hasta ⅔ de cucharadita (1,7 g)"],
+      ["Persona de 60 kg", "Cassia: hasta ¾ de cucharadita (2 g)"],
+      ["Persona de 80 kg", "Cassia: hasta 1 cucharadita (2,6 g)"],
+      ["Niño de 15 kg", "Cassia: hasta 1 pizca grande (0,5 g)"],
+      ["Rama de cassia", "1 al día, reposada 15 min y sin hervir"],
+      ["Ceilán", "Casi sin cumarina: no hay que hacer cuentas"]
+    ]
+  },
+  "evita": [
+    "Si tienes una enfermedad del hígado, o tomas a diario medicinas que pueden afectarlo, como paracetamol (acetaminofén), estatinas o metotrexato: elige Ceilán, en cantidad de comida, y consulta antes. No dejes tu medicina.",
+    "Si usas insulina o pastillas para la diabetes: avisa a tu médico antes de tomarla a diario o en cápsulas. No dejes ni cambies tu tratamiento por la canela.",
+    "Si tomas anticoagulantes u otra medicina todos los días: pregunta antes de pasar de la cantidad de cocina.",
+    "Si estás embarazada o amamantas: solo la cantidad de la comida, nada de cápsulas ni de aceite esencial.",
+    "Si es para un niño que come avena o arroz con leche con canela casi a diario: usa Ceilán. Con poco peso, se llega pronto al límite.",
+    "Esta guía no reemplaza a tu médico. Si notas la piel o los ojos amarillos, orina oscura o dolor en la parte alta de la barriga, deja la canela y busca atención."
+  ],
+  "errores": [
+    "Usar polvo sin revisar la marca: la FDA de EE. UU. tiene más de 20 marcas en su lista de canela molida con plomo, varias de tiendas latinas, y pide tirarlas. Compara la tuya: la lista está en las fuentes.",
+    "Hervir la cassia para que «rinda más»: lo que rinde es la cumarina. Apaga el fuego, mete la rama y tapa 15 minutos.",
+    "Echar el polvo sobre la leche o el café caliente: flota y hace grumos. Mézclalo primero con el azúcar, o con una cucharadita de agua.",
+    "Tragar una cucharada de polvo seco, como en el reto de internet: puede irse a los pulmones. No lo hagas ni dejes que lo hagan los niños.",
+    "Ponerla al principio, en el horno o la sartén bien caliente: se quema en minutos y amarga. Va al final, o junto con el líquido."
+  ],
+  "mito": {
+    "mito": "El agua de canela en ayunas adelgaza.",
+    "verdad": "No está probado. Los Institutos de Salud de EE. UU. dicen que no está claro que la canela ayude a bajar de peso, y no encontramos pruebas de que en ayunas funcione mejor. Lo que sí suma es tomarla sin azúcar en lugar de un refresco (gaseosa). Si es cassia: 1 rama al día como mucho, reposada y sin hervir."
+  },
+  "fuentes": [
+    { "nombre": "Instituto Federal de Evaluación de Riesgos de Alemania (BfR) – Cumarina en la canela: preguntas y respuestas (en inglés)", "url": "https://www.bfr.bund.de/en/service/frequently-asked-questions/topic/faq-on-coumarin-in-cinnamon-and-other-foods/" },
+    { "nombre": "PMC – Cumarina en ramas hervidas y en reposo, por tipo de canela (Turkish Journal of Medical Sciences, 2025, en inglés)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11913506/" },
+    { "nombre": "NCCIH (Institutos Nacionales de Salud de EE. UU.) – Cinnamon: Usefulness and Safety (en inglés)", "url": "https://www.nccih.nih.gov/health/cinnamon" },
+    { "nombre": "FDA – Lista de canela molida con plomo, actualizada en diciembre de 2026 (en inglés)", "url": "https://www.fda.gov/food/alerts-advisories-safety-information/more-ground-cinnamon-products-added-fda-public-health-alert-due-presence-elevated-levels-lead" },
+    { "nombre": "PubMed – Canela y diabetes tipo 2, revisión de 24 estudios (Phytotherapy Research, 2024, en inglés)", "url": "https://pubmed.ncbi.nlm.nih.gov/37818728/" },
+    { "nombre": "PMC – Daño al hígado, probablemente por agua de canela: un caso (Cureus, 2025, en inglés)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12555773/" }
+  ],
+  "relacionadas": ["avena", "sin-azucar", "curcuma"]
+}

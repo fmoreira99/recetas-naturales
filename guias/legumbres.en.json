@@ -1,0 +1,328 @@
+{
+  "id": "legumbres",
+  "slug": "beans-lentils",
+  "chip": "Beans and lentils",
+  "emoji": "🍲",
+  "titulo": "Beans and Lentils with Less Gas: The Water to Pour Off, Plus 9 Recipes",
+  "entrada": "Still cooking beans in their soaking water? Part of the gas is in there. See how much to eat in week one, which bean goes easiest on you, and 9 recipes, from a big pot to a coconut dessert.",
+  "descripcion": "How to get less gas from beans, whether lentils need soaking, the danger of raw red beans, and 9 recipes with beans, lentils and chickpeas.",
+  "portada": ["BEANS WITHOUT GAS?", "9 RECIPES"],
+  "respuestas": [
+    {
+      "p": "How do I avoid the gas?",
+      "r": "Soak them, pour off that water, which takes some of the gas-causing sugars with it, and cook them in fresh water. Start with 2 or 3 tablespoons a day. In three studies with ½ cup a day, up to half of the people noticed more gas in the first week; by week four, fewer than 1 in 4 did."
+    },
+    {
+      "p": "Do lentils need soaking?",
+      "r": "No, they cook in about 30 minutes. Sort them, rinse them and into the pot they go. If they sit heavy with you, soak them for a few hours and pour off the water. Dried beans and chickpeas do need it: 8 to 12 hours, and in the fridge if your kitchen is hot."
+    },
+    {
+      "p": "Are canned beans any good?",
+      "r": "Yes. They're already cooked, and they're safe. Drain and rinse them: that washes away 20 to 40% of the salt, depending on the test, along with some of what causes gas. One 15 oz can gives you about 1½ cups, the same as ½ cup of dried beans."
+    },
+    {
+      "p": "Do I need rice with them for complete protein?",
+      "r": "They go well together, but they don't have to share a plate: your body combines them over the day. Go for more beans than rice. In a Harvard study of 1,879 adults in Costa Rica, swapping one serving of white rice for beans was linked to 35% less metabolic syndrome (high blood pressure, sugar and blood fats)."
+    },
+    {
+      "p": "Are raw red kidney beans toxic?",
+      "r": "Raw or undercooked, yes. They have a lectin that brings on severe vomiting and diarrhea in 1 to 3 hours. Soak them for 5 hours or more, pour off the water and boil them hard for 30 minutes, as the FDA advises. A slow cooker alone doesn't get hot enough. White kidney beans have it too, just less. Canned ones are safe."
+    },
+    {
+      "p": "Can I eat them with diabetes or kidney disease?",
+      "r": "With diabetes, yes: ½ cup has about 20 g of carbs, and about 7 of those are fiber, which slows the rise in blood sugar. If you use insulin or pills, tell your doctor before you change your diet. With kidney disease it depends on your lab results; on hemodialysis, your dietitian sets the amount."
+    }
+  ],
+  "recetas": [
+    {
+      "id": "frijoles-de-olla",
+      "nombre": "Pot Beans That Go Easier on You",
+      "gancho": "One pot gives you as much as 4 cans. You pour off the soaking water, and part of the gas goes with it.",
+      "momento": "To make ahead",
+      "minutos": 110,
+      "porciones": "about 6 cups (plus 8 h soaking)",
+      "ingredientes": [
+        "1 lb (500 g) dried black or pinto beans",
+        "4 quarts (4 liters) water: 2 for soaking and 2 for the pot",
+        "½ onion",
+        "3 whole garlic cloves",
+        "1 bay leaf or 1 sprig of epazote",
+        "1 tablespoon oil",
+        "1½ teaspoons salt"
+      ],
+      "pasos": [
+        "Pick out any stones and broken beans. Rinse the beans and leave them in 2 quarts of water for 8 to 12 hours. If your kitchen is hot, do it in the fridge.",
+        "Pour off that water and rinse. Put them in a pot with 2 quarts of fresh water, the onion, garlic, bay leaf, oil and salt. Yes, the salt goes in now: it won't make them tough.",
+        "Once they boil, give them 10 minutes on high heat and skim off the foam.",
+        "Lower the heat, cover partway and cook for 80 to 90 minutes, always at a gentle boil. If they need more water, add it hot.",
+        "Test 4 or 5 beans: every one should mash easily between your fingers, with no hard center. If any holds out, give them 15 minutes more.",
+        "Divide them into 1½-cup portions, the same as one can. They keep for 4 days in the fridge and 6 months in the freezer."
+      ],
+      "truco": "Forgot to soak? Boil them for 3 minutes, cover for 1 hour and pour off the water. At high altitude, like Santa Fe or Mexico City, use a pressure cooker, filled only halfway: 20 to 30 minutes at pressure.",
+      "cuidado": "Red beans? Boil them hard for 30 minutes, not 10. And don't leave the pot out overnight: put the beans away within 2 hours, in shallow containers so they cool fast."
+    },
+    {
+      "id": "tacu-tacu-huevo",
+      "nombre": "Tacu Tacu with Eggs, from Yesterday's Leftovers",
+      "gancho": "The Peruvian breakfast that turns last night's rice and beans into one crisp golden cake.",
+      "momento": "Breakfast",
+      "minutos": 25,
+      "porciones": "2 people",
+      "ingredientes": [
+        "1½ cups (250 g) cooked beans, drained",
+        "1 cup (160 g) cooked rice, from the day before and cold",
+        "½ white onion, finely chopped",
+        "1 garlic clove, minced",
+        "1 teaspoon ají amarillo paste, or 1 pinch of chili powder",
+        "½ teaspoon ground cumin",
+        "4 teaspoons oil",
+        "2 eggs",
+        "¼ red onion, thinly sliced, with the juice of ½ lime",
+        "1 pinch of salt"
+      ],
+      "pasos": [
+        "Mash half the beans with a fork and leave the rest whole.",
+        "Brown the white onion and garlic in 1 teaspoon of the oil for 4 minutes. Add the ají and cumin, stir for 30 seconds and mix with the beans, rice and salt.",
+        "Heat 2 teaspoons of the oil in a nonstick skillet over medium heat. Spread the mixture into a cake ¾ inch thick and don't touch it for 6 minutes.",
+        "Flip it with the help of a plate and brown it for 5 minutes more. Move it to a plate.",
+        "In the same skillet, with the rest of the oil, cook the eggs with the lid on until the yolks are firm.",
+        "Set the eggs on the tacu tacu and finish with the lime-soaked onion."
+      ],
+      "truco": "The rice has to be cold: fresh rice turns to paste. If the cake falls apart, mash a few more beans, because they're the glue.",
+      "cuidado": "Yesterday's rice is fine if it spent the night in the fridge. Cook the yolks until firm, especially if you're pregnant, over 65 or have a weak immune system."
+    },
+    {
+      "id": "tortillas-lentejas",
+      "nombre": "Flourless Lentil Tortillas",
+      "gancho": "Lentils, water and a blender. Fill them like flour tortillas; each one has about 6 g of protein.",
+      "momento": "Dinner",
+      "minutos": 45,
+      "porciones": "8 tortillas (plus 3 h soaking)",
+      "ingredientes": [
+        "1 cup (200 g) lentils, brown or red",
+        "3 cups (720 ml) water for soaking",
+        "1 cup (240 ml) fresh water, plus ¼ cup more if needed",
+        "1 garlic clove",
+        "½ teaspoon ground cumin",
+        "½ teaspoon salt",
+        "1 tablespoon oil, for the skillet"
+      ],
+      "pasos": [
+        "Rinse the lentils and soak them in 3 cups of water for at least 3 hours; if they're brown, 6 is better. Drain them and pour off that water.",
+        "Blend them with the fresh water, garlic, cumin and salt for 2 minutes, until there's no grit left. It should pour like pancake batter.",
+        "Wipe a nonstick skillet with a few drops of oil over medium heat. Pour in ⅓ cup and spread it in circles with the back of a spoon.",
+        "Cook for 3 minutes, until the edge lifts by itself. Flip and cook for 2 minutes more.",
+        "Fill them with egg, chicken, cheese or vegetables. They keep for 3 days in the fridge, or 2 months in the freezer with paper between them."
+      ],
+      "truco": "The first one almost always tears: it's there to test the heat. If it sticks, it isn't done yet; once it's ready, it lets go by itself.",
+      "cuidado": "Don't swap the lentils for raw beans: those need 30 minutes of boiling to be safe."
+    },
+    {
+      "id": "garbanzos-espinaca",
+      "nombre": "Chickpeas with Spinach and Fried Bread",
+      "gancho": "From the can to the table in 20 minutes. One slice of fried, mashed bread thickens the sauce.",
+      "momento": "Quick lunch",
+      "minutos": 20,
+      "porciones": "2 plates",
+      "ingredientes": [
+        "1 can (15 oz / 425 g) chickpeas, drained and rinsed",
+        "9 oz (250 g) fresh spinach, well washed",
+        "1 slice of day-old bread",
+        "3 garlic cloves, peeled",
+        "2 tablespoons olive oil",
+        "1 tomato, grated",
+        "1 teaspoon paprika",
+        "½ teaspoon ground cumin",
+        "1 teaspoon vinegar",
+        "¾ cup (180 ml) water",
+        "¼ teaspoon salt"
+      ],
+      "pasos": [
+        "Brown the bread and garlic in the oil for 3 minutes over medium heat. Take them out and mash them with the vinegar and 3 tablespoons of the water into a paste.",
+        "In the same oil, cook the tomato for 3 minutes. Add the paprika and cumin and stir for 20 seconds.",
+        "Add the chickpeas, bread paste, salt and the rest of the water. Cook for 5 minutes.",
+        "Add the spinach by the handful and cover for 2 minutes, until it wilts. Stir and serve."
+      ],
+      "truco": "Paprika burns in seconds and turns bitter. Add it once the tomato has released its juice, never to the oil by itself.",
+      "cuidado": "Spinach is high in oxalate and vitamin K. If you've had kidney stones, use cabbage instead. If you take warfarin, eat about the same amount every week."
+    },
+    {
+      "id": "frijoles-rojos-platano",
+      "nombre": "Thick Colombian-Style Red Beans",
+      "gancho": "No flour and no cream: a green plantain melts into the pot and thickens everything.",
+      "momento": "Sunday lunch",
+      "minutos": 135,
+      "porciones": "6 bowls (plus 8 h soaking)",
+      "ingredientes": [
+        "1 lb (500 g) dried red beans, soaked for 8 to 12 hours",
+        "2½ quarts (2.5 liters) fresh water",
+        "1 green plantain, peeled",
+        "1 carrot, diced",
+        "2 tablespoons oil",
+        "1 onion, chopped, or 4 large scallions",
+        "3 ripe tomatoes, grated",
+        "2 garlic cloves, minced",
+        "1 teaspoon ground cumin",
+        "1½ teaspoons salt",
+        "½ cup chopped cilantro"
+      ],
+      "pasos": [
+        "Drain the beans, pour off the soaking water and put them in a pot with the fresh water.",
+        "Boil them hard for 30 minutes with the lid off. That strong boil is what makes them safe.",
+        "Add the carrot and the plantain in small bits. Lower the heat, cover partway and cook for 75 minutes. Stir now and then so nothing sticks.",
+        "Meanwhile, make the hogao: cook the onion in the oil for 5 minutes, add the tomato, garlic and cumin, and cook for 8 minutes, until thick.",
+        "When the beans are soft all the way through, stir in the hogao and the salt. Cook for 10 minutes more.",
+        "Turn off the heat, wait 10 minutes and serve with the cilantro. Add avocado and a little rice on the side."
+      ],
+      "truco": "Break up the plantain with your fingers, not a knife. The rough edges release more starch, and the pot thickens sooner.",
+      "cuidado": "At high altitude, water boils at a lower temperature: after the hard boil, finish them in a pressure cooker. Slow cooker? Only after those 30 minutes. With kidney disease, ask first: beans and plantain pack potassium."
+    },
+    {
+      "id": "ensalada-porotos-atun",
+      "nombre": "White Bean and Tuna Salad",
+      "gancho": "Two cans and a lemon: the office lunch that doesn't need a microwave.",
+      "momento": "To go",
+      "minutos": 15,
+      "porciones": "2 large plates",
+      "ingredientes": [
+        "1 can (15 oz / 425 g) white beans",
+        "1 can (5 oz / 140 g) tuna in water",
+        "1 red bell pepper, diced",
+        "1 celery stalk, thinly sliced",
+        "¼ red onion, thinly sliced",
+        "½ cup chopped parsley",
+        "2 tablespoons olive oil",
+        "3 tablespoons (45 ml) lemon juice",
+        "1 teaspoon mustard",
+        "1 pinch of pepper"
+      ],
+      "pasos": [
+        "Drain and rinse the beans. Leave the onion in cold water for 5 minutes and drain it, so it has less bite.",
+        "In a large bowl, mix the oil, lemon juice, mustard and pepper.",
+        "Add the beans first, on their own. Stir and wait 5 minutes.",
+        "Add the bell pepper, celery, onion, parsley and the drained tuna in chunks. Toss gently."
+      ],
+      "truco": "Those 5 minutes with just the beans make the difference: they soak up the lemon, and you won't miss the salt.",
+      "cuidado": "It keeps for 3 days in the fridge. If you take it to work, keep it cold: no more than 2 hours out."
+    },
+    {
+      "id": "hummus-mani",
+      "nombre": "Peanut Butter Hummus, No Tahini",
+      "gancho": "Tahini is pricey and you use it twice a year. Two tablespoons of peanut butter do its job.",
+      "momento": "For dipping",
+      "minutos": 15,
+      "porciones": "1½ cups (6 people)",
+      "ingredientes": [
+        "1 can (15 oz / 425 g) chickpeas, drained and rinsed",
+        "2 tablespoons peanut butter, no sugar added",
+        "3 tablespoons (45 ml) lemon juice",
+        "1 small garlic clove",
+        "¼ teaspoon ground cumin",
+        "¼ teaspoon salt",
+        "4 tablespoons (60 ml) ice water",
+        "1 tablespoon olive oil"
+      ],
+      "pasos": [
+        "Rub the chickpeas inside a clean towel and pick out the skins that come loose.",
+        "Grate the garlic into the lemon juice, add the salt and wait 5 minutes: the acid tames it.",
+        "Add the peanut butter, cumin and half the ice water. Beat with a fork until pale and fluffy.",
+        "Move it to the blender with the chickpeas. Blend for 2 minutes, adding the rest of the water little by little; stop and scrape down the sides, until smooth.",
+        "Serve with the oil on top and sticks of carrot or cucumber."
+      ],
+      "truco": "Use truly ice-cold water: whipped with the peanut butter, it makes the hummus pale and creamy. With warm water you get a heavy paste.",
+      "cuidado": "It contains peanuts, so it's not for anyone with that allergy. And because it has raw garlic and oil, keep it in the fridge and eat it within 4 days."
+    },
+    {
+      "id": "cafe-garbanzo",
+      "nombre": "Roasted Chickpea Coffee, Caffeine-Free",
+      "gancho": "It smells toasty, it won't keep you up, and it starts with one cup of raw chickpeas.",
+      "momento": "After dinner",
+      "minutos": 50,
+      "porciones": "1 jar (about 20 cups)",
+      "ingredientes": [
+        "1 cup (200 g) dried chickpeas, not soaked",
+        "1 cinnamon stick",
+        "1 cup (240 ml) water for each cup you serve"
+      ],
+      "pasos": [
+        "Wipe the chickpeas with a dry towel. Don't wash them: wet ones steam instead of roasting.",
+        "Roast them in a heavy skillet over medium-low heat, stirring often, for 30 to 35 minutes, until dark brown.",
+        "Spread them on a tray and let them cool completely.",
+        "Grind them with the cinnamon in a very dry blender, ½ cup at a time, until they look like ground coffee.",
+        "For one cup, boil 1 tablespoon in the water for 5 minutes. Turn off the heat, wait 3 and strain through a cloth or paper filter."
+      ],
+      "truco": "Take them off one shade lighter than you want: they keep roasting in their own heat. If they go black, they turn bitter.",
+      "cuidado": "Whole roasted chickpeas are rock hard, so don't bite them. Once ground, keep the powder in a dry, closed jar for up to 3 weeks."
+    },
+    {
+      "id": "habichuelas-con-dulce",
+      "nombre": "Habichuelas con Dulce, the Dominican Bean Dessert",
+      "gancho": "Red beans, coconut, sweet potato and cinnamon. Nobody guesses the ingredient until you tell them.",
+      "momento": "Dessert",
+      "minutos": 45,
+      "porciones": "8 small cups (½ cup each)",
+      "ingredientes": [
+        "1½ cups (250 g) cooked red beans, or 1 can, well rinsed",
+        "1 cup (240 ml) water",
+        "1 cup (240 ml) coconut milk",
+        "1 cup (240 ml) milk",
+        "1 small sweet potato, in small cubes (5 oz / 150 g)",
+        "¼ cup (50 g) sugar or grated piloncillo",
+        "3 tablespoons raisins",
+        "1 cinnamon stick",
+        "3 whole cloves",
+        "1 teaspoon vanilla",
+        "1 pinch of salt"
+      ],
+      "pasos": [
+        "Blend the beans with the water for 2 minutes and strain: the skins stay in the strainer.",
+        "Put them in a pot with the coconut milk, milk, cinnamon, cloves and salt. Heat over medium, stirring the whole time, until it simmers.",
+        "Add the sweet potato and lower the heat. Cook for 20 minutes, stirring often, until soft.",
+        "Add the raisins and sugar. Cook for 8 minutes more, until it coats the spoon.",
+        "Turn off the heat, take out the cinnamon and cloves, and add the vanilla. Serve warm or cold. It keeps for 4 days in the fridge."
+      ],
+      "truco": "Too thin? Mash a few cubes of sweet potato against the pot: they thicken it in 2 minutes, no cornstarch needed. It also sets more as it cools.",
+      "cuidado": "With diabetes, count about 22 g of carbs per small cup. Starting with raw red beans? Soak them, boil them hard for 30 minutes and cook until soft, as in recipe 5."
+    }
+  ],
+  "cantidad": {
+    "titulo": "How Much Can You Eat Without Bloating?",
+    "texto": "Go up little by little and your gut gets used to it. The goal: ½ cup cooked, 4 or 5 days a week, or more if you feel good. If one week sits heavy, stay at that amount for 7 more days. And drink water, because fiber needs it (if you have a fluid limit, stick to it).",
+    "filas": [
+      ["Week one", "2 or 3 tablespoons a day"],
+      ["Week two", "¼ cup a day"],
+      ["From week three", "½ cup, 4 or 5 days a week"],
+      ["1 cup dried", "2½ to 3 cups cooked"],
+      ["1 can (15 oz)", "About 1½ cups, drained"],
+      ["The one that gave the least gas in one study", "Black-eyed peas"]
+    ]
+  },
+  "evita": [
+    "If you're on dialysis or have been told your potassium is high: ask how much you can eat. With kidney disease but no dialysis, most people don't have to limit beans, but your lab results decide.",
+    "If you use insulin or diabetes pills: let your doctor know before you eat them every day, in case your dose needs adjusting.",
+    "If you have irritable bowel syndrome: start with ¼ cup of canned chickpeas, rinsed, with no garlic or onion on the same plate.",
+    "If you've had calcium oxalate stones: several beans are high in oxalate. Ask which ones suit you.",
+    "If you have G6PD deficiency: no fava beans, because they can break down your red blood cells. And if you're allergic to peanuts or soy, ask about the other legumes.",
+    "This guide doesn't replace your doctor. If the gas comes with strong pain, blood, fever, diarrhea that won't stop or weight loss you can't explain, don't blame the beans: make an appointment."
+  ],
+  "errores": [
+    "Cooking them in the soaking water and trusting epazote or cumin with the gas. They add flavor, but we found no studies in people showing less gas. Pouring off the water does help.",
+    "Going from none to a full plate. Start with 2 or 3 tablespoons and give your body 3 or 4 weeks.",
+    "Putting raw red beans in the slow cooker: it runs too cool and the toxin survives. First, 30 minutes at a hard boil on the stove.",
+    "Leaving the pot on the stove until morning. Within 2 hours, into the fridge.",
+    "Believing salt makes them tough. In Colorado State University tests, beans soaked with salt cooked faster and split less. What does keep them hard is tomato, lemon and vinegar: add those at the end."
+  ],
+  "mito": {
+    "mito": "With gout or high uric acid, you can't eat lentils or beans.",
+    "verdad": "That's an old list. The National Kidney Foundation says plant proteins don't raise the risk of gout the way red meat and organ meats do, and it recommends lentils, black beans and chickpeas. What it does ask you to limit is organ meats, seafood, beer and sugary drinks. Don't stop your gout medicine."
+  },
+  "fuentes": [
+    { "nombre": "MedlinePlus (NIH) – Cooking with legumes", "url": "https://medlineplus.gov/ency/patientinstructions/000726.htm" },
+    { "nombre": "FDA – Natural Toxins in Food: the lectin in raw beans", "url": "https://www.fda.gov/food/chemical-contaminants-metals-pesticides-food/natural-toxins-food" },
+    { "nombre": "PMC – Do beans cause gas? Three studies with ½ cup a day (Nutrition Journal, 2011)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3228670/" },
+    { "nombre": "Colorado State University Extension – Cooking Dry Beans", "url": "https://extension.colostate.edu/resource/cooking-dry-beans/" },
+    { "nombre": "National Kidney Foundation – Beans and kidney disease", "url": "https://www.kidney.org/kidney-topics/beans" },
+    { "nombre": "National Kidney Foundation – What to eat and avoid if you have gout", "url": "https://www.kidney.org/news-stories/what-to-eat-and-avoid-if-you-have-gout" }
+  ],
+  "relacionadas": ["digestion", "corazon", "rinones"]
+}

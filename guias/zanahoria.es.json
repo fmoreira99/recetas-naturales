@@ -1,0 +1,323 @@
+{
+  "id": "zanahoria",
+  "slug": "zanahoria",
+  "chip": "Zanahoria",
+  "emoji": "🥕",
+  "titulo": "¿La zanahoria mejora la vista? Solo en un caso. La verdad y 9 recetas",
+  "entrada": "Tu abuela tenía razón a medias. Mira por qué cocida rinde más, qué le falta si la comes sola y con cuántas se te pintan las manos. Y 9 recetas, del jugo sin colar a la torta en licuadora.",
+  "descripcion": "Qué hace la zanahoria por tus ojos, si es mejor cruda o cocida, cuántas al día, por qué pinta la piel, y 9 recetas: jugo, tortitas, escabeche y torta.",
+  "portada": ["¿MEJORA LA VISTA?", "9 RECETAS"],
+  "fotoPortada": "Real appetizing food photography, a bunch of fresh bright orange carrots with their green tops on a dark wooden board, one carrot sliced into glossy round coins in the foreground and a small glass of thick creamy orange carrot juice beside them, warm side light making the orange glow, deep green background, shallow depth of field, clean empty space above, crisp natural colors, no text, no labels, no people, no hands",
+  "respuestas": [
+    {
+      "p": "¿La zanahoria mejora la vista?",
+      "r": "Solo si te falta vitamina A: tu cuerpo la fabrica con lo naranja de la zanahoria y la usa para ver con poca luz. Si ya comes variado, más zanahoria no te quita los lentes ni las cataratas. ¿Ves mal de noche? Pide un examen de la vista, porque suele haber otra causa."
+    },
+    {
+      "p": "¿Es mejor cruda o cocida?",
+      "r": "Cocida rinde más. En un estudio con 8 personas, el cuerpo absorbió el 65 % del betacaroteno de la zanahoria cocida en puré y el 41 % de la cruda picada, las dos con aceite. La cruda también vale si la acompañas con algo de grasa: aguacate (palta), aceite, queso o maní (cacahuate)."
+    },
+    {
+      "p": "¿Te puede poner la piel naranja?",
+      "r": "Sí, si te pasas: unas 10 al día durante varias semanas. Se nota en las palmas, las plantas de los pies y la nariz. No es peligroso y se va solo, en semanas o meses, cuando comes menos. Pero si lo amarillo es el blanco de los ojos, no es la zanahoria: ve al médico."
+    },
+    {
+      "p": "¿Es mejor en jugo o entera?",
+      "r": "Entera, casi siempre. Un vaso de jugo de extractor (240 ml) trae el betacaroteno de más de 4 zanahorias, pero la fibra de una sola, y se bebe en un minuto. ¿Te gusta el jugo? Hazlo en licuadora y sin colar: es la primera receta de abajo."
+    },
+    {
+      "p": "¿Me sube el azúcar si tengo diabetes?",
+      "r": "Poco, en una porción normal. Una mediana trae unos 6 g de carbohidratos, y la Asociación Americana de la Diabetes la cuenta entre las verduras sin almidón. En un estudio con 10 personas con diabetes tipo 1, la cocida no subió el azúcar más que la cruda. El jugo es otra cosa: unos 22 g por vaso."
+    },
+    {
+      "p": "¿Cuántas puedo comer al día?",
+      "r": "Una o dos medianas. Con dos, un adulto ya cubre la vitamina A del día, y comer más no te afina la vista. Las cápsulas de betacaroteno son otra historia: si fumas o fumaste, no las tomes, porque en los estudios subieron el riesgo de cáncer de pulmón."
+    }
+  ],
+  "recetas": [
+    {
+      "id": "jugo-zanahoria-naranja-sin-colar",
+      "nombre": "Jugo de zanahoria y naranja que no se cuela",
+      "gancho": "Cueces 2 zanahorias la noche antes y en la mañana licúas 1 minuto. Cremoso y sin tirar nada.",
+      "momento": "Desayuno",
+      "minutos": 20,
+      "porciones": "2 vasos",
+      "ingredientes": [
+        "2 zanahorias medianas (130 g), bien cepilladas o peladas, en rodajas finas",
+        "1 taza (240 ml) de agua",
+        "Jugo de 2 naranjas (180 ml), frío",
+        "1 cucharada (15 ml) de jugo de limón",
+        "4 cubos de hielo"
+      ],
+      "pasos": [
+        "La noche antes, cocina las zanahorias en el agua, con la olla tapada, 12 minutos. Están listas cuando se aplastan con un tenedor.",
+        "Pásalas con toda su agua a un frasco. Cuando se entibien, al refrigerador (nevera, heladera).",
+        "Por la mañana, licúa las zanahorias y su agua con los jugos y el hielo, 1 minuto a máxima potencia.",
+        "Sirve sin colar. Acompáñalo con huevo, queso o un puñado de maní: ahí está la grasa que le falta."
+      ],
+      "truco": "Cuece 1 kilo el domingo y congélalo en bolsitas de 2 zanahorias. Cada mañana va una directo a la licuadora, con 1 taza de agua, y te ahorras el hielo.",
+      "cuidado": "¿Cuidas el azúcar? Usa el jugo de 1 naranja y completa con agua.",
+      "foto": "Real food photography, close-up of two glasses of thick creamy bright orange carrot and orange juice with a light foam on top, soft cooked carrot coins and a halved orange beside them, gentle morning side light, deep green background, no text, no people"
+    },
+    {
+      "id": "tortitas-zanahoria-queso",
+      "nombre": "Tortitas crujientes de zanahoria y queso",
+      "gancho": "El paso que casi todos se saltan es exprimirla. Por eso estas no se rompen ni quedan aguadas.",
+      "momento": "Cena rápida",
+      "minutos": 30,
+      "porciones": "8 tortitas (4 personas)",
+      "ingredientes": [
+        "3 zanahorias medianas (200 g), ralladas por el lado grueso",
+        "½ cucharadita de sal",
+        "2 huevos",
+        "½ taza (50 g) de queso que derrita, rallado (mozzarella, Oaxaca, quesillo)",
+        "4 cucharadas (35 g) de harina de trigo o de avena",
+        "2 tallos de cebollita de verdeo (cebollín, cebolla larga), picados",
+        "1 pizca de pimienta",
+        "2 cucharadas (30 ml) de aceite"
+      ],
+      "pasos": [
+        "Mezcla la zanahoria con la sal y espera 10 minutos. Exprímela a puñados sobre el fregadero, con fuerza.",
+        "Bate los huevos y agrega la zanahoria, el queso, la harina, la cebollita y la pimienta. Queda una masa espesa.",
+        "Calienta la mitad del aceite en una sartén antiadherente, a fuego medio. Pon 4 montones de 2 cucharadas y aplástalos hasta que midan 1 cm de alto.",
+        "Cocina 4 minutos por lado. Los primeros 3 no las toques: se sueltan solas cuando ya hicieron costra.",
+        "Repite con el resto del aceite y de la masa. Sírvelas calientes, con yogur natural o unas gotas de limón."
+      ],
+      "truco": "¿Sobraron? Duran 3 días en el refrigerador. Dales 2 minutos por lado en la sartén seca y vuelven a crujir; en el microondas se ablandan.",
+      "foto": "Real food photography, close-up of a stack of thin crispy golden brown carrot and cheese fritters with lacy edges, visible orange carrot shreds and melted cheese, chopped scallions on top, a small bowl of plain yogurt beside them, warm side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "ensalada-zanahoria-crema-aguacate",
+      "nombre": "Zanahoria rallada con crema de aguacate y limón",
+      "gancho": "El aguacate no es adorno: en un estudio, con él pasó a la sangre 6 veces más betacaroteno.",
+      "momento": "Almuerzo",
+      "minutos": 15,
+      "porciones": "2 platos o 4 guarniciones",
+      "ingredientes": [
+        "4 zanahorias medianas (250 g), ralladas por el lado grueso",
+        "1 aguacate (palta) maduro (150 g de pulpa)",
+        "Jugo de 1 limón (2 cucharadas)",
+        "2 cucharadas (30 ml) de agua",
+        "¼ de cucharadita de sal",
+        "3 cucharadas de cilantro o perejil picado",
+        "2 cucharadas (20 g) de semillas de calabaza (pepitas) o de maní"
+      ],
+      "pasos": [
+        "Tuesta las semillas en una sartén seca, 3 minutos a fuego medio, hasta que empiecen a saltar. Apártalas.",
+        "Aplasta el aguacate con el limón, el agua y la sal, hasta que quede una crema.",
+        "Mezcla la crema con la zanahoria y el cilantro. Espera 5 minutos, para que la zanahoria se ablande y se bañe bien.",
+        "Pon las semillas al servir, así no pierden lo crujiente."
+      ],
+      "truco": "Ralla la zanahoria a lo largo, no de punta: salen tiras largas y jugosas en vez de papilla. Con una lata de atún o un huevo duro ya es comida completa.",
+      "foto": "Real food photography, close-up of a bowl of bright orange grated raw carrot coated in pale green creamy avocado dressing, toasted green pumpkin seeds and cilantro on top, a lime half and half an avocado beside it, fresh natural side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "zanahorias-glaseadas-sarten",
+      "nombre": "Zanahorias glaseadas en una sartén, sin azúcar añadida",
+      "gancho": "Quedan brillantes como las de restaurante, y lo dulce sale de ellas y de media naranja.",
+      "momento": "Guarnición",
+      "minutos": 25,
+      "porciones": "4 guarniciones",
+      "ingredientes": [
+        "8 zanahorias medianas (500 g), en rodajas de 1 cm",
+        "½ taza (120 ml) de agua",
+        "1 cucharada (15 g) de mantequilla (manteca, en Argentina)",
+        "½ cucharadita de comino",
+        "½ cucharadita de sal",
+        "Jugo de ½ naranja (45 ml)",
+        "1 cucharada de perejil picado"
+      ],
+      "pasos": [
+        "Pon la zanahoria en una sartén ancha con el agua, la mantequilla, el comino y la sal.",
+        "Tapa y cocina 8 minutos a fuego medio. El cuchillo debe entrar con un poco de resistencia.",
+        "Destapa, agrega el jugo de naranja y sube el fuego. Cocina unos 6 minutos, moviendo la sartén, hasta que el líquido parezca jarabe.",
+        "Cuando brillen y empiecen a dorarse, apaga y agrega el perejil."
+      ],
+      "truco": "¿Se acabó el líquido y siguen duras? Agrega 3 cucharadas de agua y tapa 2 minutos más. ¿Ya están tiernas y nadan? Sácalas y deja que el jugo se reduzca solo.",
+      "foto": "Real food photography, close-up of a wide dark skillet full of glossy glazed carrot coins with lightly browned edges, flecks of cumin and fresh chopped parsley, a squeezed orange half beside it, warm side light making the glaze shine, dark navy background, no text, no people"
+    },
+    {
+      "id": "zanahorias-escabeche-taqueria",
+      "nombre": "Zanahorias en escabeche, como en la taquería",
+      "gancho": "20 minutos de cocina y tienes 2 semanas de frasco. Sin una gota de aceite.",
+      "momento": "Para guardar",
+      "minutos": 20,
+      "porciones": "1 frasco de 1 litro",
+      "ingredientes": [
+        "6 zanahorias medianas (400 g), en rodajas de ½ cm",
+        "½ cebolla blanca en tiras",
+        "2 chiles jalapeños en rodajas, o 1 pimiento si no quieres picante",
+        "4 dientes de ajo pelados",
+        "1 taza (250 ml) de vinagre blanco de 5 % de acidez",
+        "1 taza (250 ml) de agua",
+        "2 cucharaditas de sal",
+        "1 cucharadita de azúcar",
+        "1 cucharadita de orégano seco",
+        "2 hojas de laurel y 6 granos de pimienta"
+      ],
+      "pasos": [
+        "Hierve 3 minutos el vinagre, el agua, la sal, el azúcar, el ajo, el orégano, el laurel y la pimienta.",
+        "Echa la zanahoria y cuenta 3 minutos desde que vuelva a hervir. Tiene que quedar crujiente.",
+        "Agrega la cebolla y el chile, cocina 1 minuto y apaga.",
+        "Pasa todo a un frasco de vidrio muy limpio, con el líquido cubriendo las verduras. Cuando se enfríe, tapa y refrigera.",
+        "Espera 24 horas antes de probarlas. Duran 2 semanas en frío: sácalas siempre con un tenedor limpio."
+      ],
+      "truco": "No tires el líquido del frasco. Una cucharada le da vida a unos frijoles (porotos), a una ensalada o a un atún de lata.",
+      "cuidado": "Es conserva de refrigerador, no de alacena. No bajes el vinagre: es lo que la mantiene segura. Si cuidas la presión, enjuágalas antes de comer.",
+      "foto": "Real food photography, close-up of an open glass jar packed with bright orange pickled carrot slices, green jalapeño rings, white onion strips, garlic cloves and a bay leaf in clear brine, a small plate of carrots beside it, bright side light, deep green background, no text, no people"
+    },
+    {
+      "id": "atole-zanahoria-canela",
+      "nombre": "Atole de zanahoria y canela",
+      "gancho": "Sabe a pastel de zanahoria, pero cabe en una taza y se hace en la olla.",
+      "momento": "Noche fría",
+      "minutos": 30,
+      "porciones": "3 tazas",
+      "ingredientes": [
+        "2 zanahorias medianas (130 g), en rodajas finas",
+        "1 taza (250 ml) de agua",
+        "1 rama de canela",
+        "1 pizca de sal",
+        "2 tazas (500 ml) de leche entera, fría",
+        "2 cucharadas (16 g) de maicena (fécula de maíz)",
+        "2 cucharadas de panela (piloncillo, papelón) rallada",
+        "1 cucharadita de vainilla",
+        "2 cucharadas de nueces picadas, para servir"
+      ],
+      "pasos": [
+        "Cocina la zanahoria con el agua, la canela y la sal, 12 minutos y con tapa. Saca la canela y guárdala.",
+        "Licúa la zanahoria y su agua con 1 taza de leche fría y la maicena, hasta que no quede ni un grumo.",
+        "Devuelve la mezcla a la olla con la canela, la panela y el resto de la leche.",
+        "Cocina a fuego medio-bajo sin dejar de mover. Cuando hierva, cuenta 3 minutos más: ahí espesa.",
+        "Apaga, agrega la vainilla y sirve con las nueces encima."
+      ],
+      "truco": "Al enfriarse se pone como natilla. Déjalo así y es postre de cuchara, o caliéntalo con un chorrito de leche y vuelve a ser bebida.",
+      "cuidado": "Cada taza trae unos 25 g de carbohidratos, entre la leche, la maicena y la panela. Con diabetes, quita la panela y sirve media taza.",
+      "foto": "Real food photography, close-up of a clay mug of thick creamy pale orange carrot atole topped with chopped walnuts and a dusting of cinnamon, a cinnamon stick beside it, gentle steam, cozy evening side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "untable-zanahoria-ajonjoli",
+      "nombre": "Untable de zanahoria, ajonjolí y limón",
+      "gancho": "Va en el pan, donde iba la mantequilla. Cocida y con aceite: así es como más se aprovecha.",
+      "momento": "Merienda",
+      "minutos": 30,
+      "porciones": "1½ tazas (8 porciones)",
+      "ingredientes": [
+        "6 zanahorias medianas (400 g), en rodajas de 1 cm",
+        "1 diente de ajo pelado",
+        "2 cucharadas (18 g) de ajonjolí (sésamo)",
+        "2 cucharadas (30 ml) de aceite de oliva",
+        "1 cucharada (15 ml) de jugo de limón",
+        "½ cucharadita de comino",
+        "½ cucharadita de paprika (pimentón en polvo)",
+        "½ cucharadita de sal"
+      ],
+      "pasos": [
+        "Hierve la zanahoria y el ajo en agua que apenas los cubra, 15 minutos, hasta que estén muy tiernos. Escurre bien.",
+        "Devuélvelos a la olla caliente, sin agua, y muévelos 1 minuto: se va la humedad y el untable queda espeso.",
+        "Tuesta el ajonjolí en una sartén seca, 2 minutos a fuego medio, hasta que huela a nuez.",
+        "Licúa todo a pulsos, bajando la mezcla con una cuchara entre golpe y golpe. Si la licuadora se traba, agrega 1 cucharada de agua.",
+        "Guárdalo tapado en el refrigerador, hasta 4 días."
+      ],
+      "truco": "Con el jugo de otro medio limón y 2 cucharadas de agua se vuelve aderezo. Báñalo sobre papas cocidas, pollo frío o una arepa.",
+      "cuidado": "Lleva ajo y aceite: siempre en el refrigerador y 4 días como máximo. Para más tiempo, congélalo. ¿Alergia al sésamo? Usa semillas de girasol.",
+      "foto": "Real food photography, close-up of a thick slice of toasted country bread generously spread with smooth deep orange carrot dip, toasted sesame seeds, a drizzle of olive oil and a pinch of paprika on top, a small bowl of the dip beside it, warm side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "budin-salado-zanahoria-queso",
+      "nombre": "Budín salado de zanahoria y queso",
+      "gancho": "Medio kilo de zanahorias, 3 huevos y cena para 6. Al otro día, frío, sabe todavía mejor.",
+      "momento": "Cena de horno",
+      "minutos": 90,
+      "porciones": "6 porciones",
+      "ingredientes": [
+        "8 zanahorias medianas (500 g), en rodajas",
+        "1 cebolla picada",
+        "1 cucharada (15 ml) de aceite, y un poco para el molde",
+        "3 huevos",
+        "½ taza (120 ml) de leche",
+        "1 taza (100 g) de queso rallado",
+        "½ taza (50 g) de pan rallado (pan molido)",
+        "½ cucharadita de sal",
+        "1 pizca de nuez moscada"
+      ],
+      "pasos": [
+        "Calienta el horno a 180 °C (350 °F). Hierve la zanahoria 15 minutos, déjala 5 minutos en un colador y aplástala con un tenedor.",
+        "Mientras tanto, cocina la cebolla en el aceite, 6 minutos a fuego medio.",
+        "Bate los huevos con la leche, la sal y la nuez moscada. Mézclalos con la zanahoria, la cebolla, el queso y el pan rallado.",
+        "Viértelo en un molde de pan (budinera) de 22 cm, aceitado. Hornea de 40 a 50 minutos, hasta que el centro esté firme y el cuchillo salga limpio.",
+        "Espera 10 minutos antes de desmoldar: recién salido del horno se quiebra. Lo que sobre dura 3 días en el refrigerador."
+      ],
+      "truco": "Aplástala con tenedor, no en la licuadora. Con trocitos el budín queda firme; licuada suelta agua y se hunde en el centro.",
+      "foto": "Real food photography, close-up of a golden baked savory carrot and cheese loaf with two slices cut to show the moist bright orange inside with melted cheese, a sprig of parsley, rustic board, warm oven-like side light, dark green background, no text, no people"
+    },
+    {
+      "id": "torta-zanahoria-licuadora-chocolate",
+      "nombre": "Torta (pastel) de zanahoria en licuadora con chocolate",
+      "gancho": "La de las cocinas de Brasil: zanahoria cruda, una licuadora y la mitad del azúcar de siempre.",
+      "momento": "Postre",
+      "minutos": 60,
+      "porciones": "12 cuadrados",
+      "ingredientes": [
+        "3 zanahorias grandes (250 g), crudas, peladas y en trozos",
+        "3 huevos",
+        "½ taza (120 ml) de aceite suave",
+        "¾ de taza (150 g) de azúcar",
+        "2¼ tazas (270 g) de harina de trigo",
+        "1 cucharada (12 g) de polvo de hornear",
+        "1 pizca de sal",
+        "100 g de chocolate con 60 % de cacao o más, en trozos",
+        "¼ de taza (60 ml) de leche"
+      ],
+      "pasos": [
+        "Calienta el horno a 180 °C (350 °F). Aceita y enharina un molde de 20 × 30 cm.",
+        "Licúa la zanahoria con los huevos y el aceite, 2 minutos, hasta que no se vea ni un pedacito. Agrega el azúcar y licúa 30 segundos.",
+        "Mezcla en un tazón la harina, el polvo de hornear y la sal. Vierte lo licuado y revuelve con cuchara, solo hasta que no veas harina.",
+        "Hornea de 30 a 35 minutos, hasta que un palillo salga limpio del centro.",
+        "Calienta la leche sin que hierva, apaga y echa el chocolate. Espera 1 minuto, mezcla y baña la torta tibia."
+      ],
+      "truco": "La harina va en el tazón, nunca en la licuadora: ahí se trabaja de más y la torta sale como goma.",
+      "cuidado": "Es un postre, no una verdura: cada cuadrado trae unos 17 g de azúcar, con el baño incluido.",
+      "foto": "Real food photography, close-up of a tall fluffy square of vivid orange blender carrot cake with a thick glossy dark chocolate glaze dripping down the side, more squares and a raw carrot blurred behind, warm side light, dark navy background, no text, no people"
+    }
+  ],
+  "cantidad": {
+    "titulo": "¿Cuánta zanahoria al día?",
+    "texto": "Una mediana (60 g) cubre más de la mitad de la vitamina A que un adulto necesita en el día; dos la completan. De ahí en adelante no ves mejor, solo comes más zanahoria. Lo que sí cambia el resultado es la compañía: con un poco de grasa, el cuerpo la aprovecha mucho más.",
+    "filas": [
+      ["Cruda o cocida", "1 o 2 medianas al día"],
+      ["Con qué comerla", "1 cucharadita de aceite, ¼ de aguacate, queso o huevo"],
+      ["Jugo de extractor", "½ vaso (120 ml), de vez en cuando"],
+      ["Señal de que te pasaste", "Las palmas de las manos se ven naranjas"],
+      ["Cápsulas de betacaroteno", "No, si fumas o fumaste"]
+    ]
+  },
+  "evita": [
+    "Si fumas, fumaste o trabajaste con asbesto: la zanahoria del plato no es el problema, pero los suplementos de betacaroteno sí, porque pueden subir el riesgo de cáncer de pulmón.",
+    "Si tienes enfermedad del riñón y te limitan el potasio: cruda y en jugo suma bastante. Cocida en agua y escurrida tiene menos. Que tu nutricionista te diga cuánta.",
+    "Si usas insulina o pastillas para la diabetes: entera cabe en tu plato, pero un vaso de jugo trae unos 22 g de carbohidratos. Avisa a tu médico antes de tomarlo a diario.",
+    "Si eres alérgico al polen de abedul: cruda puede picarte en la boca; cocida suele caer bien. Labios hinchados o falta de aire son una emergencia.",
+    "Si es para un bebé: hasta los 6 meses, nada de purés caseros de zanahoria, por los nitratos. Y a los menores de 4 años no les des trozos crudos y duros, porque se atragantan.",
+    "Esta guía no reemplaza a tu médico. Si ves borroso, te cuesta manejar de noche o el blanco de los ojos se te pone amarillo, pide cita."
+  ],
+  "errores": [
+    "Comerla sola, con limón y sal: es rica, pero sin nada de grasa desperdicias buena parte del betacaroteno. Agrega maní, queso o aguacate.",
+    "Guardarla con las hojas o al lado de las manzanas: las hojas le chupan el agua, y el gas de las manzanas la amarga. Sin hojas, en una bolsa y en el refrigerador, dura de 2 a 3 semanas.",
+    "Hervirla en una olla llena y tirar el caldo: ahí se va el sabor. Usa el agua justa para cubrirla, tapa y guarda lo que quede para la sopa o el arroz.",
+    "Cambiar la entera por un jugo de extractor todos los días: menos fibra, más azúcar de golpe y, con el tiempo, palmas naranjas.",
+    "Dejar para después el examen de la vista «porque ya como zanahoria». El glaucoma, por ejemplo, al principio casi nunca da señales."
+  ],
+  "mito": {
+    "mito": "Si como mucha zanahoria, voy a dejar los lentes.",
+    "verdad": "Los lentes corrigen cómo enfoca el ojo, y eso no lo cambia ningún alimento. La vitamina A solo se nota en la vista cuando faltaba, algo raro si comes variado. El riesgo sube con una dieta muy limitada, enfermedad celíaca, Crohn, cirrosis, alcoholismo o una cirugía para bajar de peso. Si es tu caso, háblalo con tu médico: ahí la zanahoria sola no alcanza."
+  },
+  "fuentes": [
+    { "nombre": "Academia Americana de Oftalmología – Common Eye and Vision Myths (en inglés)", "url": "https://www.aao.org/eye-health/tips-prevention/common-eye-vision-myths-facts" },
+    { "nombre": "MedlinePlus – Vitamina A", "url": "https://medlineplus.gov/spanish/ency/article/002400.htm" },
+    { "nombre": "Cleveland Clinic – Carotenemia: cuando la piel se pone naranja (en inglés)", "url": "https://health.clevelandclinic.org/carotenemia" },
+    { "nombre": "PubMed – Betacaroteno de la zanahoria cruda y de la cocida (Eur J Nutr, 2003, en inglés)", "url": "https://pubmed.ncbi.nlm.nih.gov/14673607/" },
+    { "nombre": "PubMed – Zanahoria con aguacate y vitamina A (J Nutr, 2014, en inglés)", "url": "https://pubmed.ncbi.nlm.nih.gov/24899156/" },
+    { "nombre": "Asociación Americana de la Diabetes – Verduras sin almidón", "url": "https://diabetes.org/es/alimentos-nutricion/leer-etiquetas-de-alimentos/verduras-sin-almidon" }
+  ],
+  "relacionadas": ["aguacate", "jengibre", "remolacha"]
+}

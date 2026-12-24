@@ -1,0 +1,285 @@
+{
+  "id": "linaza",
+  "slug": "flaxseed",
+  "chip": "Flaxseed",
+  "emoji": "🟤",
+  "titulo": "Whole Flaxseed Can Pass Right Through You. How Much, How to Grind, 8 Recipes",
+  "entrada": "Flaxseed is cheap and goes a long way, unless you eat it whole, dry or with your pills. See how to grind it at home, how much a day, and 8 recipes, from 90-second bread to crunchy cutlets.",
+  "descripcion": "Ground or whole flaxseed, how many tablespoons a day, how to grind and store it at home, whether it clashes with your medicine, and 8 easy recipes.",
+  "portada": ["GROUND OR WHOLE?", "8 RECIPES"],
+  "respuestas": [
+    {
+      "p": "Is it better ground or whole?",
+      "r": "Ground. Whole seeds can leave your body undigested, and their omega-3 goes with them. In a 3-month study with muffins, that omega-3 rose in the blood of people who ate ground flaxseed; in those who ate it whole, it didn't. Whole seeds can help keep you regular, as long as you drink plenty of water."
+    },
+    {
+      "p": "How much a day?",
+      "r": "1 to 2 tablespoons, ground (7 to 14 g), with a big glass of water for each one. Start with 1 teaspoon and build up over two weeks to avoid gas. Toasted or baked beats raw: uncooked, it can release some cyanide, and heat lowers that a lot. More isn't better."
+    },
+    {
+      "p": "Do I have to soak it?",
+      "r": "Ground, no: stir it into something moist, like yogurt, oatmeal, soup or a smoothie, and drink water. Soaking whole seeds overnight softens them but doesn't open them. And strained flaxseed water? It's gentle and you get some of the gel, but the omega-3 and much of the fiber stay behind in the strainer."
+    },
+    {
+      "p": "How do I grind it at home, and how long does it keep?",
+      "r": "In a coffee grinder, ¼ cup at a time, 15 seconds in pulses. In a blender, bone-dry and at least ½ cup. Keep it in a dark, closed jar in the fridge: about 3 months. Whole seeds last a year in the pantry. If it tastes bitter or smells like paint, it's rancid: toss it."
+    },
+    {
+      "p": "What if I take medicine or I'm pregnant?",
+      "r": "Take your pills 1 hour before flaxseed, or 2 hours after it, because it can delay how you absorb them. On blood thinners, or medicine for thyroid, blood sugar or blood pressure? Ask your doctor first. In pregnancy and breastfeeding, the European Medicines Agency doesn't recommend it: bring it up at your checkup."
+    },
+    {
+      "p": "Flaxseed or chia?",
+      "r": "Whichever one you'll eat every day. For the same amount (½ oz / 14 g), flaxseed has a little more plant omega-3 (3 g vs. 2½) and chia a bit more fiber (almost 5 g vs. 4) and more calcium. The difference is in the kitchen: flaxseed needs grinding; chia can be eaten whole, well soaked."
+    }
+  ],
+  "recetas": [
+    {
+      "id": "linaza-tostada-molida-frasco",
+      "nombre": "Toasted, Home-Ground Flaxseed for the Jar",
+      "gancho": "Half an hour today and you have a daily spoonful for almost a month. Your kitchen will smell like nuts.",
+      "momento": "Make ahead",
+      "minutos": 30,
+      "porciones": "about 26 tablespoons",
+      "ingredientes": [
+        "1 cup (6 oz / 170 g) whole flaxseed, golden or brown",
+        "2 tablespoons (18 g) sesame seeds",
+        "½ teaspoon cinnamon"
+      ],
+      "pasos": [
+        "Toast the flaxseed in a wide, dry skillet over medium-low heat for 5 minutes. Keep stirring: it's ready when it starts to pop and smells nutty.",
+        "Add the sesame seeds and toast 1 minute more.",
+        "Spread it on a plate and wait 15 minutes. You can't grind it hot: it turns to paste.",
+        "Grind in batches, in pulses. In a coffee grinder, ¼ cup for 15 seconds. In a blender, ½ cup, shaking the jar between pulses.",
+        "Mix with the cinnamon and store in a dark, tightly closed jar in the fridge. Write the date on it: it keeps for about 3 months."
+      ],
+      "truco": "Stop when it looks like coarse sand. Keep going and the oil comes out and it clumps. Blender throwing seeds at the walls instead of grinding? Add more: they have to cover the blades.",
+      "cuidado": "Never by the dry spoonful: always with something moist and a glass of water. Allergic to sesame? Leave it out."
+    },
+    {
+      "id": "pan-linaza-90-segundos",
+      "nombre": "90-Second Flaxseed Bread, No Flour",
+      "gancho": "For when there's no bread in the house: one mug, one egg, the microwave and then the toaster.",
+      "momento": "Savory breakfast",
+      "minutos": 10,
+      "porciones": "4 slices (2 people)",
+      "ingredientes": [
+        "4 tablespoons (28 g) ground flaxseed",
+        "½ teaspoon baking powder",
+        "1 pinch of salt",
+        "1 egg",
+        "1 tablespoon (15 ml) oil, plus a few drops for the mug"
+      ],
+      "pasos": [
+        "Oil a wide microwave-safe mug, 10 oz (300 ml) or bigger. Mix the flaxseed, baking powder and salt right in it.",
+        "Add the egg and oil. Beat with a fork until there's no powder left at the bottom, then wait 2 minutes for it to thicken.",
+        "Microwave for 90 seconds on high. The center should look dry and firm; if it's damp, give it 15 seconds more.",
+        "Wait 1 minute and turn it out. Cut it into 4 slices and brown them in the toaster or a dry skillet: that's what makes it taste like bread.",
+        "Have 2 slices with cheese, avocado or tomato, and a big glass of water. The other 2 keep for 2 days in the fridge."
+      ],
+      "truco": "No microwave? Pour the batter into a small oiled skillet, cover and cook over low heat for 4 minutes per side. Craving something sweet? Swap the salt for cinnamon and top it with banana.",
+      "cuidado": "It's bread for two: the whole thing has 28 g of flaxseed, and the daily limit is 20. Your half already gives you your 2 tablespoons."
+    },
+    {
+      "id": "licuado-guayaba-linaza",
+      "nombre": "Guava and Flaxseed Smoothie",
+      "gancho": "Guava brings the aroma, flaxseed brings the body: it's like drinkable yogurt, with no added sugar.",
+      "momento": "Breakfast",
+      "minutos": 10,
+      "porciones": "2 glasses",
+      "ingredientes": [
+        "7 oz (200 g) ripe guava (4 small or 2 large)",
+        "1 cup (240 ml) cold water",
+        "1 cup (240 ml) cold milk or plant milk",
+        "2 tablespoons toasted ground flaxseed",
+        "¼ teaspoon cinnamon",
+        "3 ice cubes"
+      ],
+      "pasos": [
+        "Blend the guava with the water for 30 seconds and strain: the seeds are very hard.",
+        "Pour the juice back into the blender with the milk, flaxseed, cinnamon and ice. Blend for 40 seconds.",
+        "Wait 5 minutes for the flaxseed to thicken it, then serve.",
+        "Have it with a glass of water on the side. If you save it for later, blend it again with a splash of milk."
+      ],
+      "truco": "No guava around? Use 1 cup of mango or strawberries and skip the straining. With papaya, swap the milk for water, because together they turn bitter."
+    },
+    {
+      "id": "emoliente-linaza-cebada",
+      "nombre": "Emoliente: Warm Peruvian Barley and Flaxseed Drink",
+      "gancho": "The hot drink sold on street corners in Lima. The flaxseed makes it smooth, almost silky.",
+      "momento": "Chilly afternoon",
+      "minutos": 45,
+      "porciones": "4 cups",
+      "ingredientes": [
+        "¼ cup (50 g) barley, hulled or pearled",
+        "6 cups (1.5 liters) water",
+        "2 tablespoons (20 g) whole flaxseed",
+        "1 cinnamon stick",
+        "Peel of 1 apple or ¼ pineapple, well washed",
+        "1 handful of fresh lemongrass or lemon verbena, or 2 chamomile tea bags",
+        "Juice of 1 lime",
+        "1 tablespoon brown sugar, if you want it sweet"
+      ],
+      "pasos": [
+        "Toast the barley in the dry pot for 5 minutes over medium heat, until it's golden and smells like bread.",
+        "Add the water, flaxseed, cinnamon and fruit peel. Once it boils, lower the heat and cook for 25 minutes, partly covered.",
+        "Turn off the heat, add the herbs, cover and wait 5 minutes.",
+        "Strain right away. If it cools, the flaxseed gel clogs the strainer.",
+        "Add the lime juice and sugar, and serve hot."
+      ],
+      "truco": "Too thick? Stretch it with hot water. And don't toss the barley: pick out the cinnamon, herbs and peels and add it to a soup, flaxseed and all.",
+      "cuidado": "Barley has gluten; if you have celiac disease, use quinoa. Since the flaxseed gets strained out, this cup doesn't count as your spoonful for the day."
+    },
+    {
+      "id": "milanesas-pollo-linaza",
+      "nombre": "Flax-Crusted Chicken Cutlets (Milanesas)",
+      "gancho": "They crunch like the regular ones and carry 1 tablespoon of flaxseed each. Nobody guesses.",
+      "momento": "Lunch",
+      "minutos": 35,
+      "porciones": "4 cutlets",
+      "ingredientes": [
+        "4 thin chicken breast cutlets (about 1 lb / 500 g)",
+        "½ teaspoon salt",
+        "1 egg",
+        "1 tablespoon mustard",
+        "¼ cup (28 g) ground flaxseed",
+        "¾ cup (75 g) dry breadcrumbs",
+        "1 teaspoon paprika",
+        "½ teaspoon garlic powder",
+        "¼ cup (60 ml) oil",
+        "1 lemon, for serving"
+      ],
+      "pasos": [
+        "Pound the cutlets to about ½ inch (1 cm) thick and salt them.",
+        "Beat the egg with the mustard in a shallow bowl. In another, mix the flaxseed, breadcrumbs, paprika and garlic.",
+        "Dip each cutlet in the egg, then in the dry mix, pressing with your palm. Refrigerate them for 10 minutes so the crust stays on.",
+        "Fry them in the oil over medium heat, 4 minutes per side, in two batches if they don't fit without overlapping. There should be no pink left inside (165°F / 74 °C).",
+        "Drain on paper towels and serve with lemon."
+      ],
+      "truco": "They work in the oven too: 400°F (200 °C) for 18 minutes, brushed with the same oil and flipped halfway.",
+      "cuidado": "Watch the color: flaxseed browns before the bread does. If they're getting dark too fast, lower the heat. Give a child half: that's their flaxseed limit for the day."
+    },
+    {
+      "id": "ensalada-tomate-migas-linaza",
+      "nombre": "Tomato Salad with Crunchy Flaxseed Crumbs",
+      "gancho": "Stale bread, flaxseed and oregano in a skillet: the crunch that makes you finish your salad.",
+      "momento": "Light dinner",
+      "minutos": 15,
+      "porciones": "4 servings",
+      "ingredientes": [
+        "3 tablespoons (45 ml) olive oil",
+        "1 cup (60 g) stale bread, crumbled",
+        "3 tablespoons ground flaxseed",
+        "1 teaspoon dried oregano",
+        "4 ripe tomatoes, in wedges",
+        "1 cucumber, sliced",
+        "¼ red onion, thinly sliced",
+        "3½ oz (100 g) queso fresco or fresh mozzarella, cubed",
+        "1 tablespoon (15 ml) vinegar or lemon juice",
+        "½ teaspoon salt"
+      ],
+      "pasos": [
+        "Heat 1 tablespoon of the oil over medium heat. Toast the bread for 4 minutes, stirring the whole time, until it sounds dry.",
+        "Add the flaxseed and oregano and toast 1 minute more. Move it to a plate right away, because it keeps browning in the pan.",
+        "Toss the tomatoes, cucumber, onion and cheese with the salt, vinegar and the rest of the oil.",
+        "Scatter the crumbs on top just as you serve."
+      ],
+      "truco": "Make a double batch of crumbs. In a tightly closed jar they stay crunchy for 3 days, and they perk up tomato soup, eggs or pasta."
+    },
+    {
+      "id": "pesto-cilantro-linaza",
+      "nombre": "Cilantro and Flaxseed Pesto",
+      "gancho": "Flaxseed does the job of pine nuts, and you don't have to pay for pine nuts.",
+      "momento": "Sauce",
+      "minutos": 15,
+      "porciones": "1 cup (8 servings)",
+      "ingredientes": [
+        "⅓ cup (80 ml) olive oil",
+        "Juice of 1 lemon (2 tablespoons / 30 ml)",
+        "¼ cup (60 ml) water",
+        "1 garlic clove",
+        "2 packed cups (2 oz / 60 g) cilantro, tender stems included",
+        "¼ cup (28 g) toasted ground flaxseed",
+        "¼ cup (25 g) grated Parmesan or aged cheese",
+        "¼ teaspoon salt"
+      ],
+      "pasos": [
+        "Blend the oil with the lemon juice, water and garlic for 10 seconds.",
+        "Add the cilantro a little at a time, pulsing until it's green and even.",
+        "Add the flaxseed, cheese and salt. Blend for 10 seconds more and wait 5 minutes: it thickens by itself.",
+        "Serve 2 tablespoons per person over pasta, potatoes, fish or chicken."
+      ],
+      "truco": "Putting it on pasta? Save half a cup of the cooking water. About 3 tablespoons loosen the pesto and make it cling to the noodles.",
+      "cuidado": "It has raw garlic and oil, so always refrigerate it and use it within 4 days. To keep it longer, freeze it in cubes."
+    },
+    {
+      "id": "panquecitos-naranja-sin-huevo",
+      "nombre": "Eggless Orange Flaxseed Muffins",
+      "gancho": "1 tablespoon of ground flaxseed plus 3 of water stands in for an egg. Here you can watch it work.",
+      "momento": "Snack",
+      "minutos": 45,
+      "porciones": "12 muffins",
+      "ingredientes": [
+        "½ cup (56 g) ground flaxseed",
+        "6 tablespoons (90 ml) water",
+        "½ cup (100 g) sugar",
+        "⅓ cup (80 ml) neutral oil",
+        "Zest of 1 orange",
+        "¾ cup (180 ml) orange juice",
+        "1¾ cups (210 g) all-purpose flour",
+        "2 teaspoons baking powder",
+        "¼ teaspoon baking soda",
+        "1 pinch of salt"
+      ],
+      "pasos": [
+        "Heat the oven to 375°F (190 °C). Mix 2 tablespoons of the flaxseed with the water and wait 10 minutes, until it looks like egg white.",
+        "Whisk that gel with the sugar, oil, orange zest and juice.",
+        "In another bowl, mix the flour, the rest of the flaxseed, the baking powder, baking soda and salt. Stir into the wet mixture without overmixing.",
+        "Divide among 12 lined muffin cups, filling them ¾ full.",
+        "Bake for 20 minutes, until a toothpick comes out clean. Wait 10 minutes before you peel off the liners."
+      ],
+      "truco": "Freeze them the same day. After 30 seconds in the microwave they taste fresh-baked; on the counter they last 2 days.",
+      "cuidado": "Each one has about 8 g of added sugar. A flax egg works in breads and pancakes, not in custards or meringues."
+    }
+  ],
+  "cantidad": {
+    "titulo": "The Right Amount, in Tablespoons",
+    "texto": "A little, every day and with water: that's how flaxseed pays off. One ground tablespoon (7 g) has 37 calories, about 2 g of fiber and 1½ g of plant omega-3. Count what's in your bread or smoothie too, and stay under 20 g a day, the limit Germany's food safety agency advises. And cholesterol? It may lower it a little, but the studies used 30 to 50 g, above that limit: don't give up your pills for it.",
+    "filas": [
+      ["First week", "1 ground teaspoon a day"],
+      ["After that", "1 to 2 ground tablespoons (7 to 14 g)"],
+      ["Water", "1 big glass (8 oz / 250 ml) per tablespoon"],
+      ["Smoothie or cutlet", "Each serving has 1 tablespoon"],
+      ["Half a 90-second bread", "It has 2, so it covers your day"],
+      ["Your pills", "1 hour before flaxseed, or 2 hours after"]
+    ]
+  },
+  "evita": [
+    "If you have trouble swallowing, or have had a narrowed or blocked esophagus or intestine: don't eat it without your doctor's okay, because it swells in water. The same goes if your fluids are limited because of your heart or kidneys.",
+    "If you take blood thinners, opioids for pain, loperamide for diarrhea, or medicine for thyroid, diabetes or blood pressure: ask first. And if you're having surgery, tell them you eat it.",
+    "If you're pregnant or breastfeeding: the European Medicines Agency doesn't recommend it, and in pregnancy some studies suggest it's possibly unsafe, though they aren't conclusive. Don't eat it daily without talking to your prenatal provider.",
+    "If you have or had a hormone-sensitive cancer, such as some breast, uterine or ovarian cancers: ask your oncologist. Flaxseed has lignans, which can act a little like estrogen.",
+    "If it's for kids: don't give raw ground flaxseed to young children. From age 4, no more than 1 level teaspoon a day, and baked is better.",
+    "This guide doesn't replace your doctor. If constipation isn't better in 3 days, if there's blood, or if your habits changed suddenly more than 2 weeks ago, make an appointment instead of eating more flaxseed."
+  ],
+  "errores": [
+    "Eating it dry by the spoonful with two sips of water: it swells on the way down, and it can choke you or back you up even more.",
+    "Grinding a pound and leaving it in the pantry: its oil goes rancid and bitter. Grind enough for 3 or 4 weeks and keep it cold.",
+    "Going from zero to 3 tablespoons: here comes the gas, and by day three you've quit.",
+    "Frying with flaxseed oil: it can't take the heat. Use it cold, and remember that the oil has no fiber.",
+    "Paying more for the golden kind: it's as nutritious as the brown. The difference is the color."
+  ],
+  "mito": {
+    "mito": "A glass of flaxseed water on an empty stomach flattens your belly.",
+    "verdad": "A review of 45 trials found an average loss of 2 pounds (1 kg). The best results came from the seed itself, not from extracts: 30 g or more a day for 12 weeks or longer. That's nothing like a glass of strained water, and 30 g is already over the daily limit. Eat it for the fiber, at whatever time you won't forget, just not right before bed."
+  },
+  "fuentes": [
+    { "nombre": "Mayo Clinic – Flaxseed: Is ground better than whole?", "url": "https://www.mayoclinic.org/healthy-lifestyle/nutrition-and-healthy-eating/expert-answers/flaxseed/faq-20058354" },
+    { "nombre": "NCCIH, National Institutes of Health – Flaxseed and Flaxseed Oil", "url": "https://www.nccih.nih.gov/health/flaxseed-and-flaxseed-oil" },
+    { "nombre": "European Medicines Agency – Linseed", "url": "https://www.ema.europa.eu/en/medicines/herbal/lini-semen" },
+    { "nombre": "BfR, Germany's food safety agency – Hydrocyanic acid and cadmium in linseeds (2026)", "url": "https://www.bfr.bund.de/en/notification/hydrocyanic-acid-and-cadmium-in-linseeds" },
+    { "nombre": "PubMed – Omega-3 in the blood from whole, milled or oil flaxseed (J Am Coll Nutr, 2008)", "url": "https://pubmed.ncbi.nlm.nih.gov/18689552/" },
+    { "nombre": "PubMed – Flaxseed and body weight: a review of 45 trials (Obes Rev, 2017)", "url": "https://pubmed.ncbi.nlm.nih.gov/28635182/" }
+  ],
+  "relacionadas": ["chia", "papaya", "avena"]
+}

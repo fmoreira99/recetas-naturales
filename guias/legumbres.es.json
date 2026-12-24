@@ -1,0 +1,338 @@
+{
+  "id": "legumbres",
+  "slug": "legumbres",
+  "chip": "Frijoles y lentejas",
+  "emoji": "🍲",
+  "titulo": "Frijoles y lentejas con menos gases: el agua que debes tirar y 9 recetas",
+  "entrada": "¿Cocinas los frijoles en el agua del remojo? Ahí se quedó parte de lo que da gas. Mira cuánto comer la primera semana, cuál cae mejor y 9 recetas, de la olla familiar a un postre con coco.",
+  "descripcion": "Cómo evitar los gases de los frijoles, si las lentejas se remojan, el peligro del frijol rojo crudo y 9 recetas con frijoles, lentejas y garbanzos.",
+  "portada": ["¿FRIJOLES SIN GASES?", "9 RECETAS"],
+  "fotoPortada": "Real appetizing food photography, a rustic clay pot of glossy black beans in thick dark broth with a wooden spoon lifting some out, a small bowl of cooked brown lentils and a few dry red beans scattered beside it, chopped white onion and a sprig of cilantro on top, gentle steam, warm side light, dark navy blue background, shallow depth of field, clean empty space above, crisp natural colors, no text, no labels, no people, no hands",
+  "respuestas": [
+    {
+      "p": "¿Cómo evito los gases?",
+      "r": "Remójalos, tira esa agua, que se lleva parte de los azúcares que dan gas, y cocínalos en agua nueva. Empieza con 2 o 3 cucharadas al día. En tres estudios con ½ taza diaria, hasta la mitad de la gente notó más gases la primera semana; a la cuarta, menos de 1 de cada 4."
+    },
+    {
+      "p": "¿Hay que remojar las lentejas?",
+      "r": "No hace falta: se cocinan en unos 30 minutos. Revísalas, lávalas y a la olla. Si te caen pesadas, remójalas unas horas y tira el agua. Los frijoles (porotos, caraotas, habichuelas) y los garbanzos sí lo piden: de 8 a 12 horas, y en el refrigerador (nevera, heladera) si hace calor."
+    },
+    {
+      "p": "¿Las de lata sirven?",
+      "r": "Sí: ya vienen cocidas y son seguras. Escúrrelas y enjuágalas, porque así se va entre un 20 y un 40 % de la sal, según la prueba, y algo de lo que da gas. Una lata de 400 g rinde cerca de 1½ tazas, lo mismo que ½ taza de frijol seco."
+    },
+    {
+      "p": "¿Se comen con arroz para completar la proteína?",
+      "r": "Son buena pareja, pero no hace falta en el mismo plato: el cuerpo las junta durante el día. Mejor más frijol que arroz: en un estudio de Harvard con 1879 adultos de Costa Rica, cambiar una porción de arroz blanco por una de frijoles se asoció con 35 % menos síndrome metabólico (presión, azúcar y grasas altas a la vez)."
+    },
+    {
+      "p": "¿El frijol rojo crudo es tóxico?",
+      "r": "Crudo o a medio cocer, sí: trae una lectina que en 1 a 3 horas da vómito y diarrea fuertes. Remójalo 5 horas o más, tira el agua y hiérvelo a borbotones 30 minutos, como pide la FDA. La olla lenta sola no calienta lo suficiente. El frijol blanco grande también la trae, aunque menos. El de lata ya es seguro."
+    },
+    {
+      "p": "¿Puedo si tengo diabetes o mal los riñones?",
+      "r": "Con diabetes, sí: ½ taza tiene unos 20 g de carbohidratos, y cerca de 7 son fibra, que frena la subida del azúcar. Si usas insulina o pastillas, avisa a tu médico antes de cambiar la dieta. Con enfermedad renal depende de tus análisis; en hemodiálisis, la cantidad la pone tu nutricionista."
+    }
+  ],
+  "recetas": [
+    {
+      "id": "frijoles-de-olla",
+      "nombre": "Frijoles de olla que caen mejor",
+      "gancho": "Una olla rinde lo mismo que 4 latas. El agua del remojo se tira, y con ella, parte del gas.",
+      "momento": "Para varios días",
+      "minutos": 110,
+      "porciones": "unas 6 tazas (más 8 h de remojo)",
+      "ingredientes": [
+        "500 g de frijoles (porotos, caraotas) negros, bayos o pintos",
+        "4 litros de agua: 2 para el remojo y 2 para la olla",
+        "½ cebolla",
+        "3 dientes de ajo enteros",
+        "1 hoja de laurel o 1 ramita de epazote",
+        "1 cucharada de aceite",
+        "1½ cucharaditas de sal"
+      ],
+      "pasos": [
+        "Quita piedritas y granos rotos. Lava los frijoles y déjalos en 2 litros de agua, de 8 a 12 horas. Si hace calor, en el refrigerador.",
+        "Tira esa agua y enjuaga. Ponlos en la olla con 2 litros de agua nueva, la cebolla, el ajo, el laurel, el aceite y la sal. Sí, la sal desde ahora: no los endurece.",
+        "Cuando hiervan, déjalos 10 minutos a fuego alto y quita la espuma.",
+        "Baja el fuego, tapa a medias y cocina de 80 a 90 minutos, siempre con burbujas suaves. Si falta agua, agrégala caliente.",
+        "Prueba 4 o 5 granos: todos deben aplastarse fácil entre los dedos, sin centro duro. Si alguno resiste, dales 15 minutos más.",
+        "Repártelos en porciones de 1½ tazas, lo mismo que una lata. Duran 4 días en el refrigerador y 6 meses en el congelador."
+      ],
+      "truco": "¿Olvidaste remojarlos? Hiérvelos 3 minutos, tápalos 1 hora y tira el agua. En ciudades altas, como Bogotá, Quito o Ciudad de México, usa olla a presión, llena solo hasta la mitad: de 20 a 30 minutos desde que suena.",
+      "cuidado": "¿Frijol rojo? Que hierva fuerte 30 minutos, no 10. Y no dejes la olla fuera toda la noche: guárdalos antes de 2 horas, en recipientes bajos, para que se enfríen rápido.",
+      "foto": "Real food photography, close-up of a dark clay pot of glossy whole black beans in thick shiny broth, a wooden ladle lifting beans, chopped white onion and cilantro on top, gentle steam, warm side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "tacu-tacu-huevo",
+      "nombre": "Tacu tacu con huevo, de las sobras de ayer",
+      "gancho": "El desayuno peruano que convierte el arroz y los frijoles de ayer en una tortilla crujiente.",
+      "momento": "Desayuno",
+      "minutos": 25,
+      "porciones": "2 personas",
+      "ingredientes": [
+        "1½ tazas (250 g) de frijoles cocidos y escurridos",
+        "1 taza (160 g) de arroz cocido, de ayer y frío",
+        "½ cebolla blanca picada fina",
+        "1 diente de ajo picado",
+        "1 cucharadita de pasta de ají amarillo, o 1 pizca de chile en polvo",
+        "½ cucharadita de comino",
+        "4 cucharaditas de aceite",
+        "2 huevos",
+        "¼ de cebolla morada en tiras finas, con el jugo de ½ limón",
+        "1 pizca de sal"
+      ],
+      "pasos": [
+        "Aplasta la mitad de los frijoles con un tenedor y deja enteros los demás.",
+        "Dora la cebolla blanca y el ajo en 1 cucharadita de aceite, 4 minutos. Agrega el ají y el comino, revuelve 30 segundos y mezcla con los frijoles, el arroz y la sal.",
+        "Calienta 2 cucharaditas de aceite en una sartén antiadherente, a fuego medio. Extiende la mezcla como una tortilla de 2 cm de alto y no la toques en 6 minutos.",
+        "Dale la vuelta con ayuda de un plato y dórala 5 minutos más. Sírvela.",
+        "En la misma sartén, con el resto del aceite, cocina los huevos tapados, hasta que la yema esté firme.",
+        "Pon los huevos sobre el tacu tacu y termina con la cebolla con limón."
+      ],
+      "truco": "El arroz tiene que estar frío: recién hecho se vuelve masa. Si la mezcla se abre, aplasta unos frijoles más, porque son el pegamento.",
+      "cuidado": "El arroz de ayer sirve si durmió en el refrigerador. Y la yema, firme, sobre todo en el embarazo, desde los 65 años o con las defensas bajas.",
+      "foto": "Real food photography, close-up of a crispy golden Peruvian rice and bean cake topped with a fried egg with a set yolk and pink pickled red onion strips, browned crust visible at the edge, morning side light, dark green background, no text, no people"
+    },
+    {
+      "id": "tortillas-lentejas",
+      "nombre": "Tortillas de lentejas sin harina",
+      "gancho": "Lentejas, agua y licuadora. Se rellenan como las de harina, y cada una trae unos 6 g de proteína.",
+      "momento": "Cena",
+      "minutos": 45,
+      "porciones": "8 tortillas (más 3 h de remojo)",
+      "ingredientes": [
+        "1 taza (200 g) de lentejas, cafés o rojas",
+        "3 tazas (720 ml) de agua para el remojo",
+        "1 taza (240 ml) de agua nueva, y ¼ más si hace falta",
+        "1 diente de ajo",
+        "½ cucharadita de comino",
+        "½ cucharadita de sal",
+        "1 cucharada de aceite, para la sartén"
+      ],
+      "pasos": [
+        "Lava las lentejas y remójalas en 3 tazas de agua, 3 horas como mínimo; si son cafés, mejor 6. Escúrrelas y tira esa agua.",
+        "Licúalas con el agua nueva, el ajo, el comino y la sal, 2 minutos, hasta que no queden granitos. Debe correr como masa de panqueques.",
+        "Unta una sartén antiadherente con unas gotas de aceite, a fuego medio. Vierte ⅓ de taza y extiéndela en círculos con el fondo de una cuchara.",
+        "Cocina 3 minutos, hasta que la orilla se levante sola. Voltea y cocina 2 minutos más.",
+        "Rellénalas con huevo, pollo, queso o verduras. Duran 3 días en el refrigerador, o 2 meses en el congelador con papel entre una y otra."
+      ],
+      "truco": "La primera casi siempre se rompe: es la que mide el calor. Si se pega, todavía le falta; cuando está lista, se despega sola.",
+      "cuidado": "No cambies las lentejas por frijoles crudos: esos necesitan 30 minutos de hervor para ser seguros.",
+      "foto": "Real food photography, close-up of a stack of thin soft golden-brown lentil tortillas with toasted spots, one folded with chicken, avocado and greens, a small bowl of dry lentils beside it, warm evening side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "garbanzos-espinaca",
+      "nombre": "Garbanzos con espinaca y pan tostado",
+      "gancho": "De la lata a la mesa en 20 minutos. Un pan frito y aplastado espesa la salsa, sin crema.",
+      "momento": "Almuerzo rápido",
+      "minutos": 20,
+      "porciones": "2 platos",
+      "ingredientes": [
+        "1 lata de 400 g de garbanzos, escurridos y enjuagados",
+        "250 g de espinaca fresca, bien lavada",
+        "1 rebanada de pan de ayer",
+        "3 dientes de ajo pelados",
+        "2 cucharadas de aceite de oliva",
+        "1 tomate (jitomate) rallado",
+        "1 cucharadita de pimentón (paprika)",
+        "½ cucharadita de comino",
+        "1 cucharadita de vinagre",
+        "¾ de taza (180 ml) de agua",
+        "¼ de cucharadita de sal"
+      ],
+      "pasos": [
+        "Dora el pan y los ajos en el aceite, 3 minutos a fuego medio. Sácalos y aplástalos con el vinagre y 3 cucharadas del agua, hasta tener una pasta.",
+        "En el mismo aceite cocina el tomate 3 minutos. Agrega el pimentón y el comino, y revuelve 20 segundos.",
+        "Echa los garbanzos, la pasta de pan, la sal y el resto del agua. Cocina 5 minutos.",
+        "Agrega la espinaca a puñados y tapa 2 minutos, hasta que baje. Revuelve y sirve."
+      ],
+      "truco": "El pimentón se quema en segundos y amarga. Échalo cuando el tomate ya soltó su jugo, nunca en el aceite solo.",
+      "cuidado": "La espinaca tiene mucho oxalato y vitamina K. Si has tenido cálculos, cámbiala por repollo (col). Si tomas warfarina, come una cantidad parecida cada semana.",
+      "foto": "Real food photography, close-up of a shallow clay dish of chickpeas and wilted spinach in a thick paprika-red tomato sauce, a piece of golden fried bread on the side, glossy olive oil, warm side light, dark green background, no text, no people"
+    },
+    {
+      "id": "frijoles-rojos-platano",
+      "nombre": "Frijoles rojos espesos, al estilo antioqueño",
+      "gancho": "No llevan harina ni crema: el plátano verde se deshace en la olla y los deja espesos.",
+      "momento": "Almuerzo de domingo",
+      "minutos": 135,
+      "porciones": "6 platos (más 8 h de remojo)",
+      "ingredientes": [
+        "500 g de frijoles rojos, remojados de 8 a 12 horas",
+        "2½ litros de agua nueva",
+        "1 plátano verde de cocinar, pelado",
+        "1 zanahoria en cubitos",
+        "2 cucharadas de aceite",
+        "1 cebolla picada, o 4 tallos de cebolla larga (cebollín)",
+        "3 tomates (jitomates) maduros, rallados",
+        "2 dientes de ajo picados",
+        "1 cucharadita de comino",
+        "1½ cucharaditas de sal",
+        "½ taza de cilantro picado"
+      ],
+      "pasos": [
+        "Escurre los frijoles, tira el agua del remojo y ponlos en la olla con el agua nueva.",
+        "Hiérvelos a borbotones 30 minutos, sin tapa. Ese hervor fuerte es el que los hace seguros.",
+        "Agrega la zanahoria y el plátano en trocitos. Baja el fuego, tapa a medias y cocina 75 minutos. Remueve cada tanto, para que no se pegue.",
+        "Mientras tanto, haz el hogao: cocina la cebolla en el aceite 5 minutos, suma el tomate, el ajo y el comino, y cocina 8 minutos, hasta que espese.",
+        "Cuando el frijol esté blando hasta el centro, mezcla el hogao y la sal. Cocina 10 minutos más.",
+        "Apaga, espera 10 minutos y sirve con el cilantro. Acompáñalo con aguacate (palta) y poco arroz."
+      ],
+      "truco": "Parte el plátano con los dedos, no con cuchillo. Los bordes rotos sueltan más almidón y el caldo espesa antes.",
+      "cuidado": "En ciudades altas el agua hierve a menos grados: tras el hervor, termínalos en olla a presión. ¿Olla lenta? Solo después de esos 30 minutos. Con enfermedad renal, pregunta antes: frijol y plátano suman mucho potasio.",
+      "foto": "Real food photography, close-up of a deep black bowl of thick Colombian red beans with bits of green plantain and carrot in creamy broth, fresh cilantro, avocado slices and a small mound of white rice beside it, steam, warm side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "ensalada-porotos-atun",
+      "nombre": "Ensalada de porotos blancos y atún",
+      "gancho": "Dos latas y un limón: el almuerzo de oficina que no pide microondas.",
+      "momento": "Para llevar",
+      "minutos": 15,
+      "porciones": "2 platos grandes",
+      "ingredientes": [
+        "1 lata de 400 g de frijoles (porotos, alubias) blancos",
+        "1 lata de 140 g de atún en agua",
+        "1 pimiento rojo (morrón) en cubitos",
+        "1 rama de apio en rodajitas",
+        "¼ de cebolla morada en tiras finas",
+        "½ taza de perejil picado",
+        "2 cucharadas de aceite de oliva",
+        "3 cucharadas (45 ml) de jugo de limón",
+        "1 cucharadita de mostaza",
+        "1 pizca de pimienta"
+      ],
+      "pasos": [
+        "Escurre y enjuaga los frijoles. Pon la cebolla en agua fría 5 minutos y escúrrela: así pica menos.",
+        "En un tazón mezcla el aceite, el limón, la mostaza y la pimienta.",
+        "Echa primero los frijoles solos, revuelve y espera 5 minutos.",
+        "Agrega el pimiento, el apio, la cebolla, el perejil y el atún escurrido, en trozos. Mezcla con cuidado."
+      ],
+      "truco": "Esos 5 minutos con los frijoles solos hacen la diferencia: absorben el limón y no echas de menos la sal.",
+      "cuidado": "En el refrigerador dura 3 días. Si la llevas al trabajo, que viaje fría: no más de 2 horas fuera.",
+      "foto": "Real food photography, close-up of a wide bowl of creamy white beans with chunks of tuna, diced red pepper, celery, thin red onion and chopped parsley, glossy lemon dressing, lemon half beside it, fresh side light, dark green background, no text, no people"
+    },
+    {
+      "id": "hummus-mani",
+      "nombre": "Hummus con crema de maní, sin tahini",
+      "gancho": "El tahini es caro y cuesta encontrarlo. Dos cucharadas de crema de maní (cacahuate) hacen su trabajo.",
+      "momento": "Para untar",
+      "minutos": 15,
+      "porciones": "1½ tazas (6 personas)",
+      "ingredientes": [
+        "1 lata de 400 g de garbanzos, escurridos y enjuagados",
+        "2 cucharadas de crema de maní (mantequilla de cacahuate) sin azúcar",
+        "3 cucharadas (45 ml) de jugo de limón",
+        "1 diente de ajo pequeño",
+        "¼ de cucharadita de comino",
+        "¼ de cucharadita de sal",
+        "4 cucharadas (60 ml) de agua helada",
+        "1 cucharada de aceite de oliva"
+      ],
+      "pasos": [
+        "Frota los garbanzos dentro de un paño limpio y retira las cáscaras que se suelten.",
+        "Ralla el ajo sobre el jugo de limón, agrega la sal y espera 5 minutos: el ácido le baja lo picante.",
+        "Suma la crema de maní, el comino y la mitad del agua helada. Bate con un tenedor hasta que se ponga claro y esponjoso.",
+        "Pásalo a la licuadora con los garbanzos. Licúa 2 minutos, con el resto del agua de a poco; para y baja con una cuchara lo que quede en las paredes, hasta que esté liso.",
+        "Sirve con el aceite por encima y palitos de zanahoria o de pepino."
+      ],
+      "truco": "El agua, helada de verdad: al batirse con el maní lo deja claro y cremoso. Con agua tibia queda una pasta pesada.",
+      "cuidado": "Lleva maní: no es para alérgicos. Y como tiene ajo crudo y aceite, guárdalo en el refrigerador y cómelo en 4 días.",
+      "foto": "Real food photography, close-up of a shallow bowl of smooth creamy beige hummus with a swirl of olive oil, a few whole chickpeas and crushed peanuts on top, carrot and cucumber sticks beside it, soft side light, dark navy background, no text, no people"
+    },
+    {
+      "id": "cafe-garbanzo",
+      "nombre": "Café de garbanzo tostado, sin cafeína",
+      "gancho": "Huele a tostado, no te quita el sueño y sale de una taza de garbanzos crudos.",
+      "momento": "Después de la cena",
+      "minutos": 50,
+      "porciones": "1 frasco (unas 20 tazas)",
+      "ingredientes": [
+        "1 taza (200 g) de garbanzos secos, sin remojar",
+        "1 rama de canela",
+        "1 taza (240 ml) de agua por cada taza que sirvas"
+      ],
+      "pasos": [
+        "Limpia los garbanzos con un paño seco. No los laves: mojados se cuecen en vez de tostarse.",
+        "Tuéstalos en una sartén gruesa a fuego medio-bajo, moviéndolos seguido, de 30 a 35 minutos, hasta que estén color café oscuro.",
+        "Extiéndelos en una bandeja y deja que se enfríen del todo.",
+        "Muélelos con la canela en la licuadora bien seca, de a ½ taza, hasta que parezcan café molido.",
+        "Para una taza, hierve 1 cucharada en el agua 5 minutos. Apaga, espera 3 y cuela con filtro de tela o de papel."
+      ],
+      "truco": "Sácalos un tono antes del que quieres: se siguen tostando con su propio calor. Si llegan a negro, amargan.",
+      "cuidado": "Enteros y tostados son durísimos: no los muerdas. Ya molido, guárdalo en un frasco seco y cerrado, hasta 3 semanas.",
+      "foto": "Real food photography, close-up of a dark ceramic cup of steaming brown roasted chickpea coffee, dark roasted whole chickpeas and a small jar of the ground powder with a spoon, a cinnamon stick, cozy evening side light, dark navy background, no text, no labels, no people"
+    },
+    {
+      "id": "habichuelas-con-dulce",
+      "nombre": "Habichuelas con dulce, el postre dominicano",
+      "gancho": "Frijol rojo, coco, camote y canela. Nadie adivina el ingrediente hasta que lo cuentas.",
+      "momento": "Postre",
+      "minutos": 45,
+      "porciones": "8 vasitos de ½ taza",
+      "ingredientes": [
+        "1½ tazas (250 g) de frijoles rojos ya cocidos, o 1 lata bien enjuagada",
+        "1 taza (240 ml) de agua",
+        "1 taza (240 ml) de leche de coco",
+        "1 taza (240 ml) de leche",
+        "1 camote (batata, boniato) pequeño, en cubitos (150 g)",
+        "¼ de taza (50 g) de azúcar o de panela (piloncillo) rallada",
+        "3 cucharadas de pasas",
+        "1 rama de canela",
+        "3 clavos de olor",
+        "1 cucharadita de vainilla",
+        "1 pizca de sal"
+      ],
+      "pasos": [
+        "Licúa los frijoles con el agua, 2 minutos, y cuélalos: la cáscara se queda en el colador.",
+        "Ponlos en una olla con la leche de coco, la leche, la canela, los clavos y la sal. Calienta a fuego medio, sin dejar de mover, hasta que hierva suave.",
+        "Agrega el camote y baja el fuego. Cocina 20 minutos, removiendo seguido, hasta que esté blando.",
+        "Suma las pasas y el azúcar. Cocina 8 minutos más, hasta que cubra la cuchara.",
+        "Apaga, saca la canela y los clavos, y agrega la vainilla. Sirve tibio o frío. Dura 4 días en el refrigerador."
+      ],
+      "truco": "¿Quedó aguado? Aplasta unos cubos de camote contra la olla: espesan en 2 minutos, sin maicena. Y recuerda que al enfriarse cuaja más.",
+      "cuidado": "Con diabetes, cuenta unos 22 g de carbohidratos por vasito. ¿Partes de frijol rojo crudo? Remojo, 30 minutos de hervor fuerte y cocción hasta que esté blando, como en la receta 5.",
+      "foto": "Real food photography, close-up of small glasses of silky mauve-brown sweet red bean pudding with coconut milk, orange sweet potato cubes, raisins and a cinnamon stick, light dusting of cinnamon, soft side light, dark navy background, no text, no people"
+    }
+  ],
+  "cantidad": {
+    "titulo": "¿Cuánto comer para no inflamarte?",
+    "texto": "Sube poco a poco y el intestino se acostumbra. La meta: ½ taza cocida, 4 o 5 días por semana, o más si te cae bien. Si una semana te sienta pesada, quédate en esa cantidad 7 días más. Y toma agua, porque la fibra la necesita (si tienes un límite de líquidos, respétalo).",
+    "filas": [
+      ["Primera semana", "2 o 3 cucharadas al día"],
+      ["Segunda semana", "¼ de taza al día"],
+      ["Desde la tercera", "½ taza, 4 o 5 días por semana"],
+      ["1 taza en seco", "2½ a 3 tazas ya cocida"],
+      ["1 lata de 400 g", "Cerca de 1½ tazas, escurrida"],
+      ["El que menos gas dio en un estudio", "Frijol carita (caupí, cabecita negra)"]
+    ]
+  },
+  "evita": [
+    "Si estás en diálisis o te han dicho que tu potasio está alto: pregunta cuántas puedes comer. Con enfermedad renal sin diálisis, mucha gente no tiene que limitarlas, pero eso lo dicen tus análisis.",
+    "Si usas insulina o pastillas para la diabetes: avisa antes de comerlas a diario, por si hay que ajustar la dosis.",
+    "Si tienes colon irritable: empieza con ¼ de taza de garbanzos de lata, enjuagados, y sin ajo ni cebolla en el mismo plato.",
+    "Si has tenido cálculos de oxalato: varios frijoles tienen bastante. Pregunta cuáles te convienen.",
+    "Si tienes deficiencia de G6PD: nada de habas, pueden romper tus glóbulos rojos. Y si eres alérgico al maní o a la soya (soja), pregunta por las demás legumbres.",
+    "Esta guía no reemplaza a tu médico. Si los gases vienen con dolor fuerte, sangre, fiebre, diarrea que no para o bajas de peso sin querer, no culpes a los frijoles: pide cita."
+  ],
+  "errores": [
+    "Cocerlos en el agua del remojo y confiarle los gases al epazote o al comino. Dan sabor, pero no encontramos estudios en personas que muestren menos gases. Tirar el agua sí ayuda.",
+    "Pasar de cero a un plato lleno. Empieza con 2 o 3 cucharadas y dale 3 o 4 semanas al cuerpo.",
+    "Meter frijol rojo crudo en la olla lenta: calienta poco y la toxina aguanta. Primero, 30 minutos de hervor fuerte en la estufa.",
+    "Dejar la olla en la estufa hasta mañana. Antes de 2 horas, al refrigerador.",
+    "Creer que la sal los endurece. En pruebas de la Universidad Estatal de Colorado, con sal en el remojo se cocinaron antes y se rompieron menos. Los que sí los dejan duros son el tomate, el limón y el vinagre: van al final."
+  ],
+  "mito": {
+    "mito": "Con gota o ácido úrico alto no puedes comer lentejas ni frijoles.",
+    "verdad": "Es una lista vieja. La National Kidney Foundation dice que las proteínas vegetales no suben el riesgo de gota como la carne roja y las vísceras, y recomienda lentejas, frijoles negros y garbanzos. Lo que sí pide limitar son las vísceras, los mariscos, la cerveza y las bebidas azucaradas. Tu medicina para la gota no se deja."
+  },
+  "fuentes": [
+    { "nombre": "MedlinePlus (NIH) – Cocinar con legumbres", "url": "https://medlineplus.gov/spanish/ency/patientinstructions/000726.htm" },
+    { "nombre": "FDA – Natural Toxins in Food: la lectina del frijol crudo (en inglés)", "url": "https://www.fda.gov/food/chemical-contaminants-metals-pesticides-food/natural-toxins-food" },
+    { "nombre": "PMC – ¿Los frijoles dan gases? Tres estudios con ½ taza al día (Nutrition Journal, 2011, en inglés)", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3228670/" },
+    { "nombre": "Universidad Estatal de Colorado – Cooking Dry Beans (en inglés)", "url": "https://extension.colostate.edu/resource/cooking-dry-beans/" },
+    { "nombre": "National Kidney Foundation – Beans: frijoles y enfermedad renal (en inglés)", "url": "https://www.kidney.org/kidney-topics/beans" },
+    { "nombre": "National Kidney Foundation – Qué comer y qué evitar si tienes gota", "url": "https://www.kidney.org/es/noticias-historias/que-comer-y-que-evitar-si-tienes-gota" }
+  ],
+  "relacionadas": ["digestion", "corazon", "rinones"]
+}
