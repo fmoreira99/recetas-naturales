@@ -1,4 +1,5 @@
 // Páginas «Quiénes somos» y «Privacidad» en los dos idiomas (HTML simple).
+import config from '../config.mjs';
 export const legal = {
   acerca: {
     es: {
@@ -49,7 +50,7 @@ export const legal = {
 <p>Los anuncios son de Adsterra y sus anunciantes. Ellos pueden usar cookies o tecnologías parecidas para mostrar publicidad y medirla, según sus propias políticas. Puedes bloquear o borrar las cookies en los ajustes de tu navegador; las recetas se ven igual.</p>
 <h2>Enlaces a otros sitios</h2>
 <p>Al tocar «Enviar por WhatsApp», «Compartir en Facebook» o una fuente, sales de este sitio y valen las reglas del otro.</p>
-<h2>Menores</h2>
+${config.recetario?.es?.url ? '<p>El recetario en PDF se vende en Hotmart. Ahí dejas tu correo y pagas; nosotros nunca vemos los datos de tu tarjeta.</p>\n' : ''}<h2>Menores</h2>
 <p>El sitio está pensado para adultos.</p>
 <p>Última actualización: 24 de diciembre de 2026.</p>`,
     },

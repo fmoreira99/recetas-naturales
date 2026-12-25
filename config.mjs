@@ -63,6 +63,41 @@ const config = {
   // Recetas retiradas: su link manda a la guía que las reemplaza. (El ajo crudo en miel por semanas es riesgo de botulismo; la guía trae la versión segura.)
   // El agua de canela hervida con 2 ramas pasaba la cantidad prudente de cassia que explica la guía de canela.
   retiradas: { 'honey-garlic-jar': 'ajo', 'cinnamon-water-morning': 'canela' },
+  // Recetario en PDF. Con `url` vacío no aparece en ninguna parte; al poner el link de pago de Hotmart se encienden su página y la franja de cada guía.
+  recetario: {
+    es: {
+      url: process.env.RECETARIO_URL || '',
+      precio: '7 USD',
+      titulo: 'Recetas naturales para todo el día',
+      subtitulo: '{n} recetas en tu celular, cuatro semanas de menús y la lista de compras de cada semana.',
+      boton: 'Quiero el recetario',
+      nota: 'Pago único en Hotmart. Llega a tu correo en PDF.',
+      franja: { titulo: 'Todas las recetas, sin internet', texto: 'El recetario completo en PDF, con cuatro semanas de menús y sus listas de compras.', boton: 'Ver el recetario' },
+      trae: [
+        ['{n} recetas ordenadas por momento del día', 'Desayunos, almuerzos, cenas, antojos, postres y bebidas, de la más rápida a la más larga. Cada una con foto, medidas en tazas y cucharadas, y pasos cortos.'],
+        ['Cuatro semanas de menús', 'Desayuno, almuerzo y cena de lunes a domingo para dos personas. Lo que sobra un día se usa al siguiente.'],
+        ['La lista de compras de cada semana', 'Ya sumada, para llevarla al mercado en el celular.'],
+        ['Índice por ingrediente', '¿Tienes media papaya o un manojo de espinaca? Buscas el ingrediente, tocas la receta y la abres.'],
+        ['Si tomas medicinas, mira esto antes', 'Los avisos de cada alimento, ordenados por situación: presión, diabetes, riñones, anticoagulantes, embarazo y más.'],
+      ],
+      muestra: [
+        ['hoja-receta', 'Página de una receta: arroz amarillo con pollo, con foto, tiempo, porciones e ingredientes'],
+        ['hoja-pasos', 'Los seis pasos del arroz con pollo y el truco para que no amargue'],
+        ['hoja-menu', 'El martes de la primera semana: desayuno, almuerzo, cena y antojo, con el número de página de cada receta'],
+        ['hoja-compras', 'Lista de compras de la primera semana, con casillas y cantidades sumadas'],
+      ],
+      dudas: [
+        ['¿Cómo lo recibo?', 'Pagas en Hotmart y te llega un correo con el PDF. Lo guardas en tu celular y lo abres sin internet, las veces que quieras.'],
+        ['Si las recetas están gratis en la página, ¿por qué pagar?', 'Las recetas del sitio seguirán gratis. El recetario agrega los menús, las listas de compras y el índice por ingrediente, sin anuncios y sin internet.'],
+        ['¿Es un libro impreso?', 'No. Es un archivo PDF, con letra grande para leerlo en el celular. También puedes imprimir las páginas que quieras.'],
+        ['¿Sirve para curar o para adelgazar?', 'No. Es un libro de cocina de casa. Si tomas medicinas, estás embarazada o tienes una enfermedad, consulta a tu doctor antes de cambiar lo que comes.'],
+        ['¿Quién hizo las recetas y las fotos?', 'El equipo de Documentariun, con herramientas de inteligencia artificial para redactar, revisar e ilustrar. Las fotos son ilustrativas: tu plato puede verse distinto.'],
+        ['¿Y si no me gusta?', 'Tienes 7 días para pedir la devolución de tu dinero en Hotmart.'],
+      ],
+      cierre: { titulo: 'La próxima semana ya está pensada', texto: 'Abres el menú, llevas la lista al mercado y cocinas. {n} recetas con ingredientes que se consiguen en cualquier mercado.' },
+      aviso: 'Es cocina de casa e información general, no un consejo médico, y no reemplaza a tu doctor.',
+    },
+  },
   // Receta suelta → guía con más recetas del mismo ingrediente.
   guiaDeReceta: {
     'golden-milk-turmeric': 'curcuma',
